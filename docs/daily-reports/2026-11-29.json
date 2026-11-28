@@ -3,7 +3,7 @@
   "timezone": "Asia/Taipei",
   "baseCommit": "bb44ad3484162d8fcdf83241aef0438db2a076e3",
   "startedAt": "2026-11-29T05:00:38.7254827+08:00",
-  "status": "in-progress",
+  "status": "blocked",
   "currentPhase": "COMMIT_DEPLOY",
   "completedAt": null,
   "scholarshipBaselineSlugs": [
@@ -409,8 +409,15 @@
   ],
   "peterImports": [],
   "socialPosts": [],
-  "gaps": [],
-  "manualActions": [],
+  "gaps": [
+    "Push main and matching Pages deployment",
+    "Live readback of 3 news, 3 awards, Peter original and 3 historical rewrites",
+    "15 regular native social posts plus new Facebook page post and all photo receipts",
+    "Live radar count/screenshots, desktop/mobile/search/SEO/RSS acceptance"
+  ],
+  "manualActions": [
+    "Explicit approval requested for this batch main push/deployment and native15+1 publication; no login intervention needed."
+  ],
   "preflight": {
     "facebook": "LTUOSSDTaiwan correct account and composer",
     "linkedin": "Peter Chen peter-chen-26a754228 composer",
@@ -541,14 +548,17 @@
       "vlog source/built",
       "public service disclosures"
     ],
-    "log": "docs/daily-checks/2026-11-29/build.log"
+    "log": "docs/daily-checks/2026-11-29/build.log",
+    "postRotationBuild": "success",
+    "postRotationLog": "docs/daily-checks/2026-11-29/build-after-ltu.log"
   },
   "campusLeads": [
     {
       "university": "國立成功大學",
       "url": "https://oia.ncku.edu.tw/p/406-1032-307994,r3325.php?Lang=zh-tw",
       "summary": "2027 Tufts summer research: 8 NCKU undergraduates, June28–Aug28, max NTD80000, Feb15 deadline; host approval and eligibility required.",
-      "verifiedAt": "2026-11-28T21:38:31.770797+00:00"
+      "verifiedAt": "2026-11-28T21:38:31.770797+00:00",
+      "secondSource": "https://students.tufts.edu/tufts-global-education/summer-global-research-taiwan"
     },
     {
       "university": "國立清華大學",
@@ -575,7 +585,13 @@
     "restrictions": "Prior browser safety restrictions preserved; no bypass or retrial.",
     "sunmoon": "https://www.sunmoonnews.com.tw/ inspected; no qualifying new education item found.",
     "rotationAcceptance": "pending live desktop/mobile and month/year tests",
-    "sourceNote": "9 originals read: 3 CTEE native, EDN/NOWnews/UDN2/BusinessToday/YuanFeng web. BusinessToday is labelled advertorial; names retained per originals."
+    "sourceNote": "9 originals read: 3 CTEE native, EDN/NOWnews/UDN2/BusinessToday/YuanFeng web. BusinessToday is labelled advertorial; names retained per originals.",
+    "selectedOriginals": [
+      "https://www.ctee.com.tw/news/20250723702079-431204",
+      "https://udn.com/news/story/6898/9271435",
+      "https://udn.com/news/story/6929/8583109"
+    ],
+    "localRotationEvidence": "docs/daily-checks/2026-11-29/ltu-rotation-local.json"
   },
   "researchExceptions": [
     {
@@ -586,5 +602,31 @@
       "source": "Australian agent regulation archive candidate",
       "reason": "Secondary report duplicated primary release; excluded from today’s three rewrites."
     }
-  ]
+  ],
+  "blocker": {
+    "type": "automatic-approval-review-rejection",
+    "detectedAt": "2026-11-29T05:39:00+08:00",
+    "action": "git push origin main",
+    "reason": "Reviewer did not recognise standing automation authorization as specific trusted-user authorization for protected/default main publication.",
+    "requestedApproval": true,
+    "retryAttempted": false
+  },
+  "pendingContentCommit": "561b1782f7c02e16ad9c369388f1712271cf9370",
+  "localAcceptance": {
+    "impactedPages": 20,
+    "canonicalAndH1": "passed",
+    "englishChineseResidue": "none",
+    "mobileCards": "6 cards visually inspected at360px; not a browser mobile-site acceptance",
+    "evidence": "docs/daily-checks/2026-11-29/impacted-local-pages.json"
+  },
+  "continuation": [
+    "Await explicit main-push approval; do not retry rejected push or use alternate publication route without it.",
+    "Re-fetch main, integrate any changes without overwriting content; push prepared commits once authorised.",
+    "Wait matching Pages run success, verify20ZHENpages/photos/3newawardsweeklyRSS and live radar count313 before publishing.",
+    "Fresh native account and recent-post dedupe; publish3campaigns x4platforms plus campusIGThreadsLinkedIn plus newFB1. Facebook image-first; Threads radar topic獎學金 and4children.",
+    "Collect actual IDs, publicURLs, photoIDs, screenshots and timestamps immediately; no retry on ambiguous submit without readback.",
+    "Live desktop/mobile search/filter/clear/zero/loadmore, LTU3rotation, articleSEO/feeds; updatearchivequeue onlyafterlive.",
+    "Run dailyverifier COMPLETE, save receipts in OneDrive and memory."
+  ],
+  "lastCheckpointAt": "2026-11-28T21:44:25.522577+00:00"
 }
