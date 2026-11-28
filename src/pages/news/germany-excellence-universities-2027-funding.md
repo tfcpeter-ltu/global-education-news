@@ -12,19 +12,28 @@ imageAlt: "Freiburg大學Kollegiengebäude I資料照"
 imageCredit: "Giftzwerg 88 / CC BY-SA 3.0; cropped"
 imageSource: "https://commons.wikimedia.org/wiki/File:Kollegiengeb%C3%A4ude_I_Universit%C3%A4t_Freiburg_04.jpg"
 imageLicense: "CC BY-SA 3.0"
-sources: [{"label": "Primary source", "url": "https://www.wissenschaftsrat.de/SharedDocs/Pressemitteilungen/EN/PM_2126_ExStra_EN"}, {"label": "Independent cross-check", "url": "https://sign-network.eu/news/2026_10_06_WDR_cosmo-italiano_universities_of_excellence/"}]
+sources: [{"label": "WR and DFG — 2 October 2026 funding decisions", "url": "https://www.wissenschaftsrat.de/SharedDocs/Pressemitteilungen/EN/PM_2126_ExStra_EN"}, {"label": "SIGN — independent WDR programme context, 6 October 2026", "url": "https://sign-network.eu/news/2026_10_06_WDR_cosmo-italiano_universities_of_excellence/"}]
+updated: "2026-11-28T21:29:10.910672+00:00"
 ---
 
-## 決定在10月，資助從2027年開始
+德國十月二日公布新一輪卓越大學評選，研究資助將於二〇二七年一月一日啟動。新增的不是五個一般招生項目，而是三所大學與兩個大學聯盟；連同三月已獲確認續約的十組，總計十五組受資助單位。對準備赴德國讀研究所的台灣學生，這份名單能提示研究資源分布，卻不能直接回答哪個學程適合自己。
 
-德國科學與人文委員會及DFG於10月2日公布卓越大學評選結果，從11份申請選出5組新增資助對象：Freiburg、Jena、Cologne三所大學，以及Rhine-Main Universities與Ruhr Innovation Lab兩個聯盟。本文整理已公布結果，不將其當作今天才宣布的消息；新資助自2027年1月開始。
+新入選單校為弗萊堡、耶拿大學與科隆大學。萊茵—美因聯盟包括達姆施塔特工業大學、法蘭克福歌德大學與美因茨大學；魯爾創新實驗室則結合波鴻魯爾大學及多特蒙德工業大學。聯盟把多個校園放入同一資助架構，因此「十五組」不能改寫成「十五所大學」，更不能把聯盟名稱當成一所另外招生的新學校。
 
-## 聯盟與單校不能混算
+官方公告所列年度資金總額為二億零八百萬歐元，由原有一億四千八百萬歐元加上六千萬歐元組成。這是整條卓越大學資助線的年度規模，涵蓋新增及續約對象，不是每所學校各拿到相同金額，也不是直接發給國際學生的獎學金池。若在招生宣傳看見總經費，應追問它最後投入哪種研究條件。
 
-Rhine-Main由TU Darmstadt、Goethe Frankfurt與Johannes Gutenberg Mainz組成；Ruhr Innovation Lab包括Ruhr Bochum及TU Dortmund。連同十組延續資助者，共十五組機構或聯盟，並非十五所單獨大學。SIGN科學家網絡10月6日整理WDR節目討論，提供這項研究資助制度的外部脈絡。
+這次公告同時揭露預算的限制：因新增名額用滿，且申請金額普遍接近上限，核配額相對各單位所申請金額，未來七年平均約需減少百分之二十一。這個比例的分母是申請額，不能當作德國所有大學的預算都被刪減同樣比例，也不能據此推定某個研究團隊一定縮編。額度、核定與實際執行是不同層次。
 
-## 台灣學生仍要比較課程與指導
+德國官方將這項競爭放在提升整體研究能力的脈絡，強調國際同儕評審與跨領域布局；在德義大利科學家網絡SIGN於十月六日介紹WDR節目時，則特別提醒資助重點是研究，學生還會在意就業、師生比與國際化。這提供了不同於獲選喜訊的選校視角：研究聲望是資訊之一，並不是一張涵蓋所有學習經驗的成績單。
 
-卓越策略著重研究能力與制度發展，不是所有科系教學品質的統一排名。選校時應另查授課語言、學位要求、研究主題與指導安排；獎學金及入學申請須依個別公告辦理，不因卓越資格而自動取得。照片為Freiburg大學建築資料照。
+對申請研究型碩博士的人而言，較有用的下一步是沿著名單查到實際研究群，再看自己的題目能否接上。跨校聯盟可能讓合作對象更清楚，但公告本身沒有替學生承諾共同指導、跨校修課或研究設備使用權。這些權利必須回到學程、研究單位或合約確認，不能從「聯盟」兩字自行推導。
+
+授課型學位的比較也需要另一套證據。課程內容、授課語言、實作機會、評量方式與學生支持，應由當期課程手冊及校方服務資料回答。即使某校有卓越資格，也可能有不符合自己背景的學程；未列入這條資助線，也不等於每個系所都缺乏適合的訓練。這是編輯部對名單用途的分析，並非另行替德國大學排名。
+
+台灣家庭估算成本時，尤其要把機構研究經費與個人財務分開。獲選公告沒有變更你的學費身分，也沒有保證助教、研究助理或獎學金。若教授提到計畫資源，應再確認聘任期間、工作內容、資助條件與學位申請程序；同樣地，獲得個別資助也不應被解讀成整個學位的所有費用都有保障。
+
+下一個可追蹤節點除了二〇二七年資助啟動，還包括專家委員會預定於同年六月向聯邦與各邦聯合科學會議提出的經驗報告。公告沒有提供新一輪計畫的學生學習成果，所以目前無法判斷投入是否改善所有受資助校園的教學或職涯結果。真正值得追蹤的是具體計畫與資源如何落地，而非只把標章加進選校清單。
+
+報導方法與更新：本文於2026年11月29日重讀原始公告與獨立報導後擴寫，保留原發布日；未進行本報採訪，不把當時預告寫成今日已完成結果。
 
 [Photo attribution and adaptation license](/images/daily/2026-10-27/credits.html#de)
