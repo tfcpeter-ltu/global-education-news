@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "updatedAt": "2026-11-29T03:11:33.071294+00:00",
+  "updatedAt": "2026-11-29T11:27:49.843189+08:00",
   "posts": [
     {
       "campaign": "news",
@@ -382,6 +382,26 @@
       "copyVersion": "2026-11-29-v1",
       "previewStatus": "VERIFIED",
       "previewVerifiedAt": "2026-11-29T03:04:03.766Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "platform": "threads",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "url": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH",
+      "postId": "DgT3IC9k1AH",
+      "id": "DgT3IC9k1AH",
+      "publishedAt": "2026-11-29T11:26:00+08:00",
+      "publishedAtPrecision": "minute",
+      "verifiedAt": "2026-11-29T11:27:49.843189+08:00",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "mediaStatus": "VERIFIED",
+      "visibility": "public",
+      "mediaVerifiedAt": "2026-11-29T11:27:49.843189+08:00",
+      "mediaEvidence": "docs/daily-checks/2026-11-29/study-abroad-threads-public.json",
+      "imageCount": 1,
+      "copyVersion": "2026-11-29-v1"
     }
   ]
 }

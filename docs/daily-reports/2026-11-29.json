@@ -3,9 +3,9 @@
   "timezone": "Asia/Taipei",
   "baseCommit": "bb44ad3484162d8fcdf83241aef0438db2a076e3",
   "startedAt": "2026-11-29T05:00:38.7254827+08:00",
-  "status": "blocked",
-  "currentPhase": "SOCIAL_PUBLISH",
-  "completedAt": null,
+  "status": "complete",
+  "currentPhase": "COMPLETE",
+  "completedAt": "2026-11-29T11:27:49.843189+08:00",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
     "2026-08-manchester-global-futures-taiwan-2027",
@@ -916,14 +916,30 @@
       "verifiedAt": "2026-11-29T03:01:57.116Z",
       "imageCount": 1,
       "copyVersion": "2026-11-29-v1"
+    },
+    {
+      "campaign": "study-abroad",
+      "platform": "threads",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "url": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH",
+      "postId": "DgT3IC9k1AH",
+      "id": "DgT3IC9k1AH",
+      "publishedAt": "2026-11-29T11:26:00+08:00",
+      "publishedAtPrecision": "minute",
+      "verifiedAt": "2026-11-29T11:27:49.843189+08:00",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "mediaStatus": "VERIFIED",
+      "visibility": "public",
+      "mediaVerifiedAt": "2026-11-29T11:27:49.843189+08:00",
+      "mediaEvidence": "docs/daily-checks/2026-11-29/study-abroad-threads-public.json",
+      "imageCount": 1,
+      "copyVersion": "2026-11-29-v1"
     }
   ],
-  "gaps": [
-    "study-abroad/threads"
-  ],
-  "manualActions": [
-    "Explicit approval requested to release the auto-review block on the prepared Edinburgh Threads post."
-  ],
+  "gaps": [],
+  "manualActions": [],
   "preflight": {
     "facebook": "LTUOSSDTaiwan correct account and composer",
     "linkedin": "Peter Chen peter-chen-26a754228 composer",
@@ -1114,16 +1130,7 @@
       "reason": "Secondary report duplicated primary release; excluded from today’s three rewrites."
     }
   ],
-  "blocker": {
-    "type": "automatic-approval-review-rejection",
-    "action": "Publish prepared Edinburgh study-abroad Threads photo post as ltuossdtw",
-    "reason": "Reviewer treated an earlier invalid-URL navigation rejection as prohibiting subsequent Threads publication. New low-risk evidence did not resolve the reviewer rejection.",
-    "requestedApproval": true,
-    "draftTabId": "230995320",
-    "pendingOnly": [
-      "study-abroad/threads"
-    ]
-  },
+  "blocker": null,
   "pendingContentCommit": "561b1782f7c02e16ad9c369388f1712271cf9370",
   "localAcceptance": {
     "impactedPages": 20,
@@ -1132,11 +1139,8 @@
     "mobileCards": "6 cards visually inspected at360px; not a browser mobile-site acceptance",
     "evidence": "docs/daily-checks/2026-11-29/impacted-local-pages.json"
   },
-  "continuation": [
-    "Wait for explicit approval of the prepared Edinburgh Threads post. Recheck profile for duplicates before sending; do not resend the 15 already published main posts.",
-    "Save the final public URL/photo evidence; rerun this evidence script and daily verifier; commit receipts and update memory."
-  ],
-  "lastCheckpointAt": "2026-11-29T03:11:33.071294+00:00",
+  "continuation": [],
+  "lastCheckpointAt": "2026-11-29T11:27:49.843189+08:00",
   "newFacebookPagePost": {
     "campaign": "new-facebook-page",
     "platform": "facebook",
@@ -1240,6 +1244,22 @@
     {
       "action": "Threads terms acceptance",
       "resolution": "User explicitly approved continuing as ltuossdtw; sign-in succeeded."
+    },
+    {
+      "action": "Publish prepared Edinburgh study-abroad Threads photo post as ltuossdtw",
+      "previousBlocker": {
+        "type": "automatic-approval-review-rejection",
+        "action": "Publish prepared Edinburgh study-abroad Threads photo post as ltuossdtw",
+        "reason": "Reviewer treated an earlier invalid-URL navigation rejection as prohibiting subsequent Threads publication. New low-risk evidence did not resolve the reviewer rejection.",
+        "requestedApproval": true,
+        "draftTabId": "230995320",
+        "pendingOnly": [
+          "study-abroad/threads"
+        ]
+      },
+      "resolution": "User explicitly requested direct publication in this turn. Fresh dedupe, native publish succeeded, permanent public page text and image verified.",
+      "resolvedAt": "2026-11-29T11:27:49.843189+08:00",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH"
     }
   ],
   "report0800": {
@@ -1252,5 +1272,12 @@
     "newFacebookPublished": 0,
     "blocker": "05:39 automatic approval rejection remains unresolved; no rejected push retried.",
     "prepared": "3 bilingual news, 3 net-new awards, 1 Peter original, 3 archive rewrites, images and social copy; build passed."
+  },
+  "automationAuthorizationUpdate": {
+    "id": "08-00",
+    "updatedAt": "2026-11-29T11:27:49.843189+08:00",
+    "status": "ACTIVE",
+    "evidence": "docs/daily-checks/2026-11-29/automation-authorization-update.json",
+    "scope": "Existing daily website/main deployment and 15+1 social publications; no new schedule, accounts or security-policy changes."
   }
 }

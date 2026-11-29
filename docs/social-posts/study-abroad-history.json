@@ -1537,11 +1537,9 @@
     },
     {
       "date": "2026-11-29",
-      "status": "partial",
+      "status": "published",
       "evidence": "docs/social-posts/2026-11-29/publication-log.json",
-      "pendingNetworks": [
-        "threads"
-      ],
+      "pendingNetworks": [],
       "posts": [
         {
           "network": "facebook",
@@ -1557,6 +1555,11 @@
           "network": "linkedin",
           "id": "7532639185967460352",
           "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532639185967460352/"
+        },
+        {
+          "network": "threads",
+          "id": "DgT3IC9k1AH",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH"
         }
       ],
       "country": "United Kingdom",
