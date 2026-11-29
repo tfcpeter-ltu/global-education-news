@@ -1,0 +1,36 @@
+{
+  "date": "2026-11-29",
+  "baseline": "08c27c2bbf68cae27c01dadf7b960b2338748158",
+  "contentCommit": "92e90d6784fac4de95fbf9acf983d31d8b9c9675",
+  "deployment": {
+    "runId": 46223094693,
+    "status": "completed",
+    "conclusion": "success"
+  },
+  "videos": {
+    "before": 237,
+    "after": 243,
+    "added": 6,
+    "external": 5,
+    "ltu": 1
+  },
+  "social": {
+    "expected": 10,
+    "publishedVerified": 0,
+    "copyPrepared": 10,
+    "imagesPrepared": 2
+  },
+  "validation": [
+    "Source and built Vlog tests passed243",
+    "1073 bilingual page pairs passed",
+    "Live Chinese and English HTTP200,243cards,6new IDs and summaries",
+    "Six original thumbnails HTTP200"
+  ],
+  "limitations": [
+    "Native playback and responsive browser acceptance not completed",
+    "Social publication stopped after automatic approval review rejected documentation restoration; no bypass attempted",
+    "No cloud synchronization verified"
+  ],
+  "savedToLocalOneDrive": true,
+  "cloudSyncVerified": false
+}
