@@ -12,11 +12,17 @@ import {
   type Experience,
   type WritingTask,
 } from "@/lib/writing";
+import AiApplicationPanel from "../ai-application-panel";
+import { validateAiSessions, type AiSession } from "@/lib/ai-application";
 const STORAGE = "ltu-writing-preview-v1";
 function example() {
   return {
     id: "DEMO-STUDENT",
     name: "示範學生",
+    major: "資訊科學／商業分析",
+    countries: ["加拿大", "英國"],
+    entryYear: "2027",
+    aiSessions: [] as AiSession[],
     applications: [
       { id: "DEMO-A", university: "示範大學 A", program: "資訊科學" },
       { id: "DEMO-B", university: "示範大學 B", program: "商業分析" },
@@ -45,7 +51,7 @@ function example() {
 }
 export default function WritingPreview() {
   const [student, setStudent] = useState(example),
-    [tab, setTab] = useState("experiences"),
+    [tab, setTab] = useState("ai"),
     [filter, setFilter] = useState("all"),
     [loaded, setLoaded] = useState(false),
     [dirty, setDirty] = useState(false);
@@ -60,7 +66,8 @@ export default function WritingPreview() {
           saved.applications.every(
             (a: { id: string }) => a && typeof a.id === "string",
           ) &&
-          !validateWriting(saved)
+          !validateWriting(saved) &&
+          !validateAiSessions(saved)
         )
           setStudent(saved);
       }
@@ -108,7 +115,7 @@ export default function WritingPreview() {
             LTU<span>OSSD</span>
           </b>
           <div>
-            升學文書輔導<small>STUDENT GUIDANCE</small>
+            AI 大學申請助手<small>STUDENT APPLICATION STUDIO</small>
           </div>
         </div>
         <div className="top-actions">
@@ -141,6 +148,7 @@ export default function WritingPreview() {
         </div>
         <nav className="writing-preview-tabs" aria-label="學生檔案分頁">
           {[
+            ["ai", "AI 申請工作台"],
             ["applications", "選校與申請"],
             ["experiences", "經歷素材"],
             ["writing", "文書輔導"],
@@ -155,7 +163,22 @@ export default function WritingPreview() {
             </Button>
           ))}
         </nav>
-        {tab === "experiences" ? (
+        {tab === "ai" ? (
+          <AiApplicationPanel
+            student={student}
+            applicationFilter={filter}
+            onFilterChange={setFilter}
+            onChange={(rows) => {
+              setStudent({ ...student, aiSessions: rows });
+              setDirty(true);
+            }}
+            onWriting={(rows) => {
+              setStudent({ ...student, writingTasks: rows });
+              setDirty(true);
+            }}
+            onOpenWriting={() => setTab("writing")}
+          />
+        ) : tab === "experiences" ? (
           <ExperiencesPanel
             student={student}
             onChange={(rows) => {
@@ -187,6 +210,10 @@ export default function WritingPreview() {
                 <ApplicationWritingSummary
                   student={student}
                   applicationId={a.id}
+                  onAI={() => {
+                    setFilter(a.id);
+                    setTab("ai");
+                  }}
                   onOpen={() => {
                     setFilter(a.id);
                     setTab("writing");

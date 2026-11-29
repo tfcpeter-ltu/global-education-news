@@ -274,10 +274,12 @@ export function ApplicationWritingSummary({
   student,
   applicationId,
   onOpen,
+  onAI,
 }: {
   student: Student;
   applicationId: string;
   onOpen: () => void;
+  onAI?: () => void;
 }) {
   const tasks = (student.writingTasks || []).filter(
     (t) => t.applicationId === applicationId,
@@ -295,9 +297,12 @@ export function ApplicationWritingSummary({
           </p>
         </div>
       </div>
-      <Button variant="outline" onClick={onOpen}>
-        管理此校文書
-      </Button>
+      <div className="ai-actions">
+        {onAI && <Button onClick={onAI}>AI協助此校申請</Button>}
+        <Button variant="outline" onClick={onOpen}>
+          管理此校文書
+        </Button>
+      </div>
     </div>
   );
 }

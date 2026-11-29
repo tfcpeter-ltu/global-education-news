@@ -1,0 +1,37 @@
+LTU AI申請工作台（學生使用自己的ChatGPT）
+2026-11-30
+
+本版定位
+參考EduPro的背景整理、全套文書與分項寫作流程，LTU提供任務提示詞、學生背景與成果管理。
+實際AI對話、分析、改寫與模型用量發生在學生自己的ChatGPT；本版沒有嵌入式AI生成，也沒有ChatGPT OAuth額度串接。
+LTU不要求學生提供密碼、Cookie或API金鑰。開啟連結只前往https://chatgpt.com/，不把學生資料塞進網址。
+
+操作流程
+1. 進入AI申請工作台，選擇通用準備或一筆選校申請。
+2. 選背景分析、選校規劃、全套文書、PS、命題文書、CV、推薦人素材、改寫校對。
+3. 修改任務提示詞及背景資料；需要時從經歷卡勾選素材並帶入。內部素材預設不帶出。
+4. 檢查完整提示詞，確認資料範圍後複製；開啟ChatGPT，由學生登入自己的帳號貼上並對話。
+5. 將ChatGPT成果複製回LTU，保存一次成果版本，再按學生頁上方儲存。
+6. 全套回覆保留<<<LTU:PS>>>、<<<LTU:CV>>>、<<<LTU:RL>>>、<<<LTU:ESSAY>>>標記，便可拆分成待核對文書草稿；原始策略及全文仍在AI任務。
+7. 文書草稿沿用原有修訂、審閱與提交紀錄，不會自動核准或送件。
+
+資料與相容性
+新增aiSessions[]存在既有學生data JSON，沿用既有API的權限與版本衝突檢查，無SQL遷移。
+每個AI任務保存可修改提示詞、背景、成果及最多10次成果快照；每位學生最多40個AI任務。
+舊客戶端不提供aiSessions欄位時，伺服器保留既有資料。
+選校研究結果可保存在AI任務；新增正式選校仍須確認來源與條件。
+預覽用虛構學生與獨立localStorage；不是正式資料庫寫入驗收。LTU登入角色仍沿用既有教師／管理員權限，沒有新增學生身分系統。
+
+用量控制
+GET學生資料不再將LTU API key視為啟用條件。
+原/api/advice端點已停用，已登入請求回應410；未登入仍401。
+學生保存資料、複製提示詞、打開ChatGPT及回存成果，均不呼叫OpenAI API。
+
+測試
+node --test scripts/test-writing.ts scripts/test-ai-application.ts
+pnpm exec tsc --noEmit --incremental false
+pnpm build
+套件與建置僅在OneDrive外工作副本；原始碼與鎖定檔回存OneDrive。
+
+發布
+只更新codex/ltu-writing-guidance-20261130預覽分支；不得合併main或推廣production。

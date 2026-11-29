@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./writing.css";
+import "./ai-application.css";
 
 export const metadata: Metadata = {
   title: "LTU OSSD 升學輔導資料庫",

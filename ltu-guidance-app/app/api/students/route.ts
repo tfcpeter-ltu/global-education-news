@@ -1,5 +1,6 @@
+import { validateAiSessions } from "@/lib/ai-application";
 import { validateWriting, validateWritingTransition } from "@/lib/writing";
-import { rest, runtime, user } from "@/lib/database";
+import { rest, user } from "@/lib/database";
 import seed from "@/data/seed.json";
 export const dynamic = "force-dynamic";
 const json = (v: unknown, status = 200) =>
@@ -28,7 +29,7 @@ export async function GET(req: Request) {
       })),
       unassigned: metadata[0]?.data ?? seed.unassigned,
       archiveSheets: seed.archiveSheets,
-      aiReady: !!runtime().OPENAI_API_KEY,
+      aiReady: false,
     });
   } catch (e) {
     console.error(e);
@@ -70,6 +71,10 @@ export async function POST(req: Request) {
       if (!("writingTasks" in s) && previous.writingTasks)
         s.writingTasks = previous.writingTasks;
     }
+    if (!("aiSessions" in s) && previous.aiSessions)
+      s.aiSessions = previous.aiSessions;
+    const aiError = validateAiSessions(s);
+    if (aiError) return json({ error: aiError }, 400);
     const writingError =
       validateWriting(s) || validateWritingTransition(previous, s);
     if (writingError) return json({ error: writingError }, 400);
