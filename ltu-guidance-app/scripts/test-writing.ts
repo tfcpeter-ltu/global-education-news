@@ -173,3 +173,25 @@ test("更換申請學校或文書類型須重新確認", () => {
   t.type = "簡歷 CV";
   assert.equal(approved(t), false);
 });
+
+test("版本日期跨UTC午夜時統一為台灣日期", async () => {
+  const { formatWritingTime } = await import("../lib/writing-display.ts");
+  assert.match(
+    formatWritingTime("2026-11-29T19:51:38Z"),
+    /2026\/11\/30.*03:51.*台灣時間/,
+  );
+  assert.match(
+    formatWritingTime("2026-11-30T16:01:00Z"),
+    /2026\/12\/01.*00:01/,
+  );
+  assert.equal(formatWritingTime("invalid"), "日期待確認");
+});
+test("下載文字保留中文與換行並帶UTF8編碼標記", async () => {
+  const { writingTextFile } = await import("../lib/writing-display.ts");
+  const file = writingTextFile("DEMO:A/稿件.txt", "中文經歷\nSecond line");
+  assert.equal(file.name, "DEMO_A_稿件.txt");
+  assert.equal(file.blob.type, "text/plain;charset=utf-8");
+  const bytes = new Uint8Array(await file.blob.arrayBuffer());
+  assert.deepEqual([...bytes.slice(0, 3)], [239, 187, 191]);
+  assert.equal(await file.blob.text(), "中文經歷\nSecond line");
+});

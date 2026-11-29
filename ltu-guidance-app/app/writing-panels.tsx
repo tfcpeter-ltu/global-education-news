@@ -1,5 +1,6 @@
 "use client";
 import { useState } from "react";
+import { formatWritingTime, writingTextFile } from "@/lib/writing-display";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -88,14 +89,21 @@ function Choice({
   );
 }
 function download(name: string, body: string) {
-  const url = URL.createObjectURL(
-    new Blob([body], { type: "text/plain;charset=utf-8" }),
-  );
+  const file = writingTextFile(name, body);
+  const url = URL.createObjectURL(file.blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = name;
-  a.click();
-  setTimeout(() => URL.revokeObjectURL(url), 1000);
+  a.download = file.name;
+  a.hidden = true;
+  document.body.appendChild(a);
+  try {
+    a.click();
+    toast.success("已送出文字檔下載請求，請查看瀏覽器下載狀態。");
+  } finally {
+    a.remove();
+    // Give the browser time to consume the Blob, including on mobile devices.
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+  }
 }
 
 export function ExperiencesPanel({
@@ -684,8 +692,7 @@ export function WritingPanel({
                     <CheckCircle2 size={19} />
                     <b>v{version.number}</b>
                     <span>
-                      {version.author} ·{" "}
-                      {new Date(version.createdAt).toLocaleString("zh-TW")}
+                      {version.author} · {formatWritingTime(version.createdAt)}
                     </span>
                     <span className="badge">
                       {matchesVersion(active)
@@ -772,7 +779,8 @@ export function WritingPanel({
                     {[...active.versions].reverse().map((v) => (
                       <details key={v.id} className="app-section">
                         <summary>
-                          v{v.number} · {v.author} · {v.createdAt.slice(0, 10)}
+                          v{v.number} · {v.author} ·{" "}
+                          {formatWritingTime(v.createdAt)}
                         </summary>
                         <pre className="writing-text">{v.text}</pre>
                         <p className="muted">
