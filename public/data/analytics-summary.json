@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "updatedAt": "2026-11-28T08:53:17.597Z",
+  "updatedAt": "2026-11-29T08:42:01.776Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
-      "title": "英國研究所滿意度達87%：申請碩士前，先看誰回答了問卷｜環球教育新聞網 Global Education News",
-      "path": "/news/uk-ptes-2026-postgraduate-satisfaction-sample/",
-      "views": 13
+      "title": "加拿大放寬研究人員工作報酬認定：領津貼不再一律排除，博士生仍須核對條件｜環球教育新聞網 Global Education News",
+      "path": "/news/canada-researcher-stipend-express-entry-policy-2026/",
+      "views": 10
     },
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
@@ -15,81 +15,81 @@
       "views": 7
     },
     {
+      "title": "英中教育峰會恢復：跨國課程增加，申請前先分清開辦階段｜環球教育新聞網 Global Education News",
+      "path": "/news/uk-china-education-summit-partnership-stages-2026/",
+      "views": 6
+    },
+    {
+      "title": "英國學生簽證核發續降：先分清主申請人、眷屬與拒簽率｜環球教育新聞網 Global Education News",
+      "path": "/news/uk-study-visa-grants-september-2026/",
+      "views": 6
+    },
+    {
       "title": "中英重啟教育部長對話，簽署涵蓋九領域的合作協議｜環球教育新聞網 Global Education News",
       "path": "/news/uk-china-education-ministerial-dialogue-november-2026/",
       "views": 5
-    },
-    {
-      "title": "加拿大開放免費資料素養課：從看懂數字到說清楚證據｜環球教育新聞網 Global Education News",
-      "path": "/news/canada-statcan-free-data-literacy-courses-2026/",
-      "views": 4
-    },
-    {
-      "title": "加拿大放寬研究人員工作報酬認定：領津貼不再一律排除，博士生仍須核對條件｜環球教育新聞網 Global Education News",
-      "path": "/news/canada-researcher-stipend-express-entry-policy-2026/",
-      "views": 2
     }
   ],
   "countries": [
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 72,
-      "share": 29.8
+      "sessions": 77,
+      "share": 30.2
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 55,
-      "share": 22.7
+      "sessions": 66,
+      "share": 25.9
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 23,
-      "share": 9.5
+      "sessions": 22,
+      "share": 8.6
+    },
+    {
+      "name": "新加坡",
+      "mapName": "Singapore",
+      "sessions": 10,
+      "share": 3.9
     },
     {
       "name": "英國",
       "mapName": "United Kingdom",
       "sessions": 10,
-      "share": 4.1
+      "share": 3.9
     },
     {
-      "name": "新加坡",
-      "mapName": "Singapore",
-      "sessions": 9,
-      "share": 3.7
+      "name": "瑞典",
+      "mapName": "Sweden",
+      "sessions": 8,
+      "share": 3.1
     },
     {
       "name": "泰國",
       "mapName": "Thailand",
-      "sessions": 9,
-      "share": 3.7
+      "sessions": 8,
+      "share": 3.1
     },
     {
       "name": "印度",
       "mapName": "India",
       "sessions": 7,
-      "share": 2.9
+      "share": 2.7
     },
     {
-      "name": "瑞典",
-      "mapName": "Sweden",
-      "sessions": 6,
-      "share": 2.5
-    },
-    {
-      "name": "德國",
-      "mapName": "Germany",
-      "sessions": 4,
-      "share": 1.7
+      "name": "愛爾蘭",
+      "mapName": "Ireland",
+      "sessions": 5,
+      "share": 2
     },
     {
       "name": "Spain",
       "mapName": "Spain",
       "sessions": 4,
-      "share": 1.7
+      "share": 1.6
     }
   ]
 }
