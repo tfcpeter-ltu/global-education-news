@@ -948,6 +948,33 @@
           "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgSfZQWkykU"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-29/publication-log.json",
+      "pendingNetworks": [],
+      "posts": [
+        {
+          "network": "linkedin",
+          "id": "7532639609491636224",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532639609491636224/"
+        },
+        {
+          "network": "instagram",
+          "id": "DgT0GC_D5Oz",
+          "publicUrl": "https://www.instagram.com/p/DgT0GC_D5Oz/"
+        },
+        {
+          "network": "threads",
+          "id": "DgT0Nxfk5qm",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgT0Nxfk5qm"
+        }
+      ],
+      "schools": [
+        "National Cheng Kung University"
+      ],
+      "topic": "2027 Tufts summer research; eight students and maximum NTD80000"
     }
   ]
 }

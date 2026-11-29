@@ -1534,6 +1534,34 @@
           "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgSe-EpExRC"
         }
       ]
+    },
+    {
+      "date": "2026-11-29",
+      "status": "partial",
+      "evidence": "docs/social-posts/2026-11-29/publication-log.json",
+      "pendingNetworks": [
+        "threads"
+      ],
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1134489639327233",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid031qAWq5K8a9Lcg8BRwQFYfjzyVBvExbABxKP9uooxJ4hdWzNuNnMbKUXYo8n3nxx8l"
+        },
+        {
+          "network": "instagram",
+          "id": "DgTzxQMj0NB",
+          "publicUrl": "https://www.instagram.com/p/DgTzxQMj0NB/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7532639185967460352",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532639185967460352/"
+        }
+      ],
+      "country": "United Kingdom",
+      "schoolName": "University of Edinburgh",
+      "storyAngle": "Outside courses: degree rules, prerequisites, places and adviser registration"
     }
   ]
 }

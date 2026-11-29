@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 136,
+  "remaining": 133,
   "items": [
     {
       "path": "src/pages/news/australia-aiec-2026-future-thinking.md",
@@ -31,24 +31,6 @@
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
       "date": "\"2026-10-27T05:18:30.060671+08:00\"",
       "bodyCjk": 291,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/germany-excellence-universities-2027-funding.md",
-      "date": "\"2026-10-27T05:18:30.060671+08:00\"",
-      "bodyCjk": 262,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/act-school-stoppages-october-2026-followup.md",
-      "date": "\"2026-10-26T05:11:51.822053+08:00\"",
-      "bodyCjk": 270,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/england-bell-review-school-safeguarding-2026.md",
-      "date": "\"2026-10-26T05:11:51.822053+08:00\"",
-      "bodyCjk": 289,
       "needsEditorialReview": true
     },
     {
@@ -820,7 +802,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-11-21T02:34:23.065Z",
+  "updatedAt": "2026-11-29T03:11:33.071294+00:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -940,28 +922,42 @@
       ],
       "liveEvidence": "docs/daily-checks/2026-11-21/live-http-independent-read.json",
       "verifiedAt": "2026-11-21T02:34:23.065Z"
+    },
+    {
+      "date": "2026-11-29",
+      "slugs": [
+        "germany-excellence-universities-2027-funding",
+        "act-school-stoppages-october-2026-followup",
+        "england-bell-review-school-safeguarding-2026"
+      ],
+      "count": 3,
+      "commit": "847bd3473233155f7df2a062cea97f7eb63065d4",
+      "verifiedAt": "2026-11-29T03:10:25.523555+00:00",
+      "liveEvidence": "docs/daily-checks/2026-11-29/live-http-seo.json"
     }
   ],
   "lastBatch": {
-    "date": "2026-11-17",
-    "count": 3,
+    "date": "2026-11-29",
     "slugs": [
-      "australia-2027-csp-allocation-pool",
-      "germany-international-student-retention-fit-2026",
-      "new-zealand-november-16-graduate-work-pathways"
+      "germany-excellence-universities-2027-funding",
+      "act-school-stoppages-october-2026-followup",
+      "england-bell-review-school-safeguarding-2026"
     ],
-    "commit": "ace72ae9a6afadfac2b5b30727868d7c49d2af6b",
-    "verifiedAt": "2026-11-17T01:04:56.947Z",
-    "evidence": "docs/daily-checks/2026-11-17/live-audit.json"
+    "count": 3,
+    "commit": "847bd3473233155f7df2a062cea97f7eb63065d4",
+    "verifiedAt": "2026-11-29T03:10:25.523555+00:00",
+    "liveEvidence": "docs/daily-checks/2026-11-29/live-http-seo.json"
   },
   "lastCompleted": {
-    "date": "2026-11-22",
+    "date": "2026-11-29",
     "slugs": [
-      "central-asia-tashkent-education-forum-mobility-2026",
-      "idp-emerging-futures-10-australia-study-choice-2026",
-      "uk-budget-2026-graduate-visa-conditional-two-years"
+      "germany-excellence-universities-2027-funding",
+      "act-school-stoppages-october-2026-followup",
+      "england-bell-review-school-safeguarding-2026"
     ],
-    "commit": "3e2c481c9248b719e23e2d887cbcb0e9ff7ea261",
-    "verifiedAt": "2026-11-21T22:27:05.252Z"
+    "count": 3,
+    "commit": "847bd3473233155f7df2a062cea97f7eb63065d4",
+    "verifiedAt": "2026-11-29T03:10:25.523555+00:00",
+    "liveEvidence": "docs/daily-checks/2026-11-29/live-http-seo.json"
   }
 }
