@@ -35,6 +35,7 @@ export default function AiApplicationPanel({
   onOpenWriting,
   applicationFilter,
   onFilterChange,
+  saveLabel = "儲存紀錄",
 }: {
   student: AiStudent;
   onChange: (sessions: AiSession[]) => void;
@@ -42,6 +43,7 @@ export default function AiApplicationPanel({
   onOpenWriting: () => void;
   applicationFilter: string;
   onFilterChange: (v: string) => void;
+  saveLabel?: string;
 }) {
   const sessions = student.aiSessions || [];
   const [wizard, setWizard] = useState(!(student.aiSessions || []).length);
@@ -581,7 +583,8 @@ export default function AiApplicationPanel({
                       </Button>
                     </div>
                     <p className="muted">
-                      最後請按頁面上方「儲存紀錄」；預覽則按「儲存示範資料」。回存不等於已核實，也不會自動送出大學申請。
+                      最後請按頁面上方「{saveLabel}
+                      」。回存不等於已核實，也不會自動送出大學申請。
                     </p>
                     {active.recipe === "suite" && (
                       <p className="notice">

@@ -575,6 +575,7 @@ export default function StudentPortal() {
           </section>
         ) : tab === "ai" ? (
           <AiApplicationPanel
+            saveLabel="儲存到LTU雲端"
             student={student}
             applicationFilter={filter}
             onFilterChange={setFilter}

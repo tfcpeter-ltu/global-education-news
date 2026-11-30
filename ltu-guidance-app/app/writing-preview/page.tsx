@@ -167,6 +167,7 @@ export default function WritingPreview() {
         </nav>
         {tab === "ai" ? (
           <AiApplicationPanel
+            saveLabel="儲存示範資料"
             student={student}
             applicationFilter={filter}
             onFilterChange={setFilter}
