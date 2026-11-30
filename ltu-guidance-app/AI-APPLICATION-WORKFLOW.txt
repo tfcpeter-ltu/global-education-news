@@ -35,3 +35,9 @@ pnpm build
 
 發布
 只更新codex/ltu-writing-guidance-20261130預覽分支；不得合併main或推廣production。
+
+2026-11-30 實測EduPro後改版：五步申請Agent、文書設定與編輯器
+先以虛構檔案在EduPro實際查看專業、學校、文書類型、詳情、生成流程；小額生成一份短稿並保存與匯出。
+LTU加入ApplicationWizard、WritingFields、可保存writingSettings及所選文書匯入篩選。對舊aiSessions仍相容。
+編輯器新增選文/全文改寫指引、單步復原重做、草稿TXT與可列印HTML匯出。不代表已審核定稿。
+AI仍在學生自己的ChatGPT執行，LTU不呼叫模型API。以手動複製及貼回完成往返。

@@ -80,3 +80,31 @@ test("AI任務格式、申請歸屬與數量有驗證，舊資料相容", () => 
   assert.ok(validateAiSessions({ ...s, aiSessions: [a] }));
   assert.ok(validateAiSessions({ ...s, aiSessions: "bad" }));
 });
+
+test("寫作設定保存到提示詞，選取的文書限制實際拆分", () => {
+  const a = newAiSession("suite", student(), "A1");
+  a.settings = {
+    degree: "大學本科",
+    major: "CS",
+    documents: ["PS"],
+    length: 100,
+    unit: "中文字元",
+    language: "繁體中文",
+    outlineOnly: true,
+    essay: "官方題目",
+    focus: "保留聲音",
+    recommender: "",
+    template: "精簡學術履歷",
+  };
+  a.result = "<<<LTU:PS>>>\nPS\n<<<LTU:CV>>>\n不應匯入的CV";
+  assert.ok(promptFor(a).includes('"length": 100'));
+  assert.ok(promptFor(a).includes('"outlineOnly": true'));
+  assert.ok(promptFor(a).includes("官方題目"));
+  assert.deepEqual(
+    resultDrafts(a).map((t) => t.type),
+    ["個人陳述"],
+  );
+  assert.equal(validateAiSessions({ ...student(), aiSessions: [a] }), null);
+  const invalid = { ...a, settings: { ...a.settings, length: 999999 } };
+  assert.ok(validateAiSessions({ ...student(), aiSessions: [invalid] }));
+});
