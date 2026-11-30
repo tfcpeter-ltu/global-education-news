@@ -17,13 +17,13 @@ export function studentAuth() {
     },
   }));
 }
-export async function studentFetch(init: RequestInit = {}) {
+export async function portalFetch(path: string, init: RequestInit = {}) {
   const {
     data: { session },
     error,
   } = await studentAuth().auth.getSession();
   if (error || !session) throw Error("請重新登入。");
-  return fetch("/api/student/workspace", {
+  return fetch(path, {
     ...init,
     cache: "no-store",
     headers: {
@@ -31,4 +31,8 @@ export async function studentFetch(init: RequestInit = {}) {
       Authorization: `Bearer ${session.access_token}`,
     },
   });
+}
+
+export function studentFetch(init: RequestInit = {}) {
+  return portalFetch("/api/student/workspace", init);
 }

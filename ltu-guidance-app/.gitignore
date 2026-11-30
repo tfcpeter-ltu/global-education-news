@@ -47,3 +47,4 @@ next-env.d.ts
 
 # Local acceptance-test credentials; never sync or commit.
 scripts/.student-test-secrets.json
+scripts/.counseling-test-secrets.json

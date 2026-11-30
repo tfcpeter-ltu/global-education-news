@@ -325,6 +325,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
   return (
     <>
       <div className="auth-toolbar">
+        <a href="/counseling">師生輔導與指派（預覽）</a>
         {access?.admin && (
           <Button variant="outline" onClick={() => setReview(!review)}>
             {review ? "返回升學輔導" : "老師註冊審核"}

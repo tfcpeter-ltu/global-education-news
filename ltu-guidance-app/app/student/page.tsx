@@ -4,6 +4,7 @@ import { Toaster, toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import StudentFeedback from "../student-feedback";
 import AiApplicationPanel from "../ai-application-panel";
 import { ExperiencesPanel, ApplicationWritingSummary } from "../writing-panels";
 import { studentAuth, studentFetch } from "@/lib/student-client";
@@ -376,6 +377,7 @@ export default function StudentPortal() {
           <Button onClick={() => load().catch((e) => setError(e.message))}>
             重新載入
           </Button>
+          <a href="/counseling">老師／管理員輔導入口</a>
           <Button variant="outline" onClick={logout}>
             登出
           </Button>
@@ -387,7 +389,8 @@ export default function StudentPortal() {
     <>
       <Toaster richColors />
       <div className="writing-preview-banner">
-        學生專屬雲端預覽 · 不連結既有正式學生檔案 · 僅本人可讀寫
+        學生專屬雲端預覽 · 不連結既有正式學生檔案 ·
+        學生自行編輯，管理員指派的老師可查看及批註
       </div>
       <header className="top">
         <div className="brand">
@@ -428,6 +431,7 @@ export default function StudentPortal() {
             ["applications", "選校與申請"],
             ["ai", "AI申請工作台"],
             ["writing", "我的文書"],
+            ["feedback", "輔導回饋"],
           ].map(([key, label]) => (
             <Button
               key={key}
@@ -439,7 +443,9 @@ export default function StudentPortal() {
             </Button>
           ))}
         </nav>
-        {tab === "profile" ? (
+        {tab === "feedback" ? (
+          <StudentFeedback />
+        ) : tab === "profile" ? (
           <section className="panel studio-fields">
             <h1>我的升學檔案</h1>
             <p>先補背景，再到經歷素材與AI工作台。修改後請儲存到雲端。</p>
