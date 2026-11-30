@@ -108,3 +108,27 @@ test("寫作設定保存到提示詞，選取的文書限制實際拆分", () =>
   const invalid = { ...a, settings: { ...a.settings, length: 999999 } };
   assert.ok(validateAiSessions({ ...student(), aiSessions: [invalid] }));
 });
+
+test("單篇提示不帶其他文書，匯入保留篇幅與計數方式", () => {
+  const a = newAiSession("ps", student(), "A1");
+  a.settings = {
+    degree: "本科",
+    major: "CS",
+    documents: ["PS", "CV", "RL", "ESSAY"],
+    length: 100,
+    unit: "中文字元",
+    language: "繁體中文",
+    outlineOnly: false,
+    essay: "",
+    focus: "",
+    recommender: "",
+    template: "精簡學術履歷",
+  };
+  a.result = "虛構短稿";
+  const p = promptFor(a);
+  assert.ok(p.includes('"PS"'));
+  assert.ok(!p.includes('"CV"'));
+  const draft = resultDrafts(a)[0];
+  assert.equal(draft.requirement.limit, 100);
+  assert.equal(draft.requirement.unit, "字元");
+});

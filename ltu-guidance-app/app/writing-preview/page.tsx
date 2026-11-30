@@ -55,6 +55,8 @@ export default function WritingPreview() {
     [filter, setFilter] = useState("all"),
     [loaded, setLoaded] = useState(false),
     [dirty, setDirty] = useState(false);
+  const [schoolName, setSchoolName] = useState("");
+  const [schoolProgram, setSchoolProgram] = useState("");
   useEffect(() => {
     try {
       const s = localStorage.getItem(STORAGE);
@@ -202,6 +204,59 @@ export default function WritingPreview() {
             <p className="muted">
               每所學校有各自的文書清單，切換後不會混入另一所學校的任務。
             </p>
+            <form
+              className="studio-fields"
+              onSubmit={(e) => {
+                e.preventDefault();
+                if (!schoolName.trim() || !schoolProgram.trim()) return;
+                if (student.applications.length >= 30) {
+                  toast.error("預覽最多30個候選申請");
+                  return;
+                }
+                setStudent({
+                  ...student,
+                  applications: [
+                    ...student.applications,
+                    {
+                      id: crypto.randomUUID(),
+                      university: schoolName.trim(),
+                      program: schoolProgram.trim(),
+                    },
+                  ],
+                });
+                setDirty(true);
+                setSchoolName("");
+                setSchoolProgram("");
+                toast.success("已加入待核對候選學校，請儲存示範資料。");
+              }}
+            >
+              <div className="studio-field-row">
+                <label>
+                  候選學校名稱
+                  <input
+                    required
+                    maxLength={200}
+                    value={schoolName}
+                    onChange={(e) => setSchoolName(e.target.value)}
+                    placeholder="例如：University of Waterloo"
+                  />
+                </label>
+                <label>
+                  科系名稱
+                  <input
+                    required
+                    maxLength={200}
+                    value={schoolProgram}
+                    onChange={(e) => setSchoolProgram(e.target.value)}
+                    placeholder="例如：Computer Science（待查證）"
+                  />
+                </label>
+              </div>
+              <Button type="submit">新增待核對候選學校</Button>
+              <p className="muted">
+                新增僅記錄候選，入學要求、題目與政策仍須核對官方來源。
+              </p>
+            </form>
             {student.applications.map((a) => (
               <section className="app-section" key={a.id}>
                 <h3>
