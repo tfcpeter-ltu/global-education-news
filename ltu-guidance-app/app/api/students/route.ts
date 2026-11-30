@@ -1,12 +1,15 @@
 import { validateAiSessions } from "@/lib/ai-application";
 import { validateWriting, validateWritingTransition } from "@/lib/writing";
-import { rest, user } from "@/lib/database";
+import { rest, user, staff } from "@/lib/database";
 import seed from "@/data/seed.json";
 export const dynamic = "force-dynamic";
 const json = (v: unknown, status = 200) =>
   Response.json(v, { status, headers: { "Cache-Control": "no-store" } });
 export async function GET(req: Request) {
-  if (!(await user(req))) return json({ error: "請先登入" }, 401);
+  const actor = await user(req);
+  if (!actor) return json({ error: "請先登入" }, 401);
+  if (!(await staff(req, actor)))
+    return json({ error: "此入口僅限已核准教師或管理員" }, 403);
   try {
     const [studentsRes, consultsRes, metadataRes] = await Promise.all([
       rest(req, "guidance_students?select=id,data,version,updated_at&order=id"),
@@ -37,7 +40,10 @@ export async function GET(req: Request) {
   }
 }
 export async function POST(req: Request) {
-  if (!(await user(req))) return json({ error: "請先登入" }, 401);
+  const actor = await user(req);
+  if (!actor) return json({ error: "請先登入" }, 401);
+  if (!(await staff(req, actor)))
+    return json({ error: "此入口僅限已核准教師或管理員" }, 403);
   if (req.headers.get("origin") !== new URL(req.url).origin)
     return json({ error: "無效請求" }, 403);
   try {

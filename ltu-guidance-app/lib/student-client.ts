@@ -1,0 +1,34 @@
+"use client";
+import { createClient } from "@supabase/supabase-js";
+const url =
+  process.env.NEXT_PUBLIC_SUPABASE_URL ||
+  "https://amaslsruxvgwpruykhmp.supabase.co";
+const key =
+  process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
+  "sb_publishable_pt7RTkDPNp9SN1coiDoPnQ_pOVVkHOV";
+let client: ReturnType<typeof createClient> | undefined;
+export function studentAuth() {
+  return (client ??= createClient(url, key, {
+    auth: {
+      storageKey: "ltu-student-preview-auth-v1",
+      persistSession: true,
+      autoRefreshToken: true,
+      detectSessionInUrl: false,
+    },
+  }));
+}
+export async function studentFetch(init: RequestInit = {}) {
+  const {
+    data: { session },
+    error,
+  } = await studentAuth().auth.getSession();
+  if (error || !session) throw Error("請重新登入。");
+  return fetch("/api/student/workspace", {
+    ...init,
+    cache: "no-store",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${session.access_token}`,
+    },
+  });
+}

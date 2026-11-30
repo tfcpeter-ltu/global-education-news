@@ -522,3 +522,49 @@
     font-size: 13px;
   }
 }
+
+/* Student cloud preview: keep controls usable on narrow screens. */
+.studio-fields {
+  max-width: 900px;
+}
+.studio-fields h1 {
+  font-size: 28px;
+  margin-bottom: 16px;
+}
+.studio-fields p {
+  line-height: 1.8;
+  margin: 14px 0;
+}
+.studio-fields label {
+  margin-top: 12px;
+}
+.auth-card p {
+  overflow-wrap: anywhere;
+}
+.auth-card a {
+  text-decoration: underline;
+}
+.top-actions {
+  flex-wrap: wrap;
+}
+@media (max-width: 700px) {
+  .top {
+    flex-wrap: wrap;
+    gap: 16px;
+  }
+  .top-actions {
+    width: 100%;
+    gap: 8px;
+  }
+  .top-actions > span {
+    width: 100%;
+    font-size: 13px;
+  }
+  .writing-preview-tabs {
+    overflow-x: auto;
+    flex-wrap: nowrap;
+  }
+  .writing-preview-tabs button {
+    flex-shrink: 0;
+  }
+}
