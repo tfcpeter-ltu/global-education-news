@@ -11,6 +11,7 @@ import {
 } from "@/lib/supabase-client";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import CounselingPortal from "./counseling-portal";
 import TeacherReview from "./teacher-review";
 export default function AuthGate({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false),
@@ -37,6 +38,11 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
         return;
       }
       throw Error(d.error);
+    }
+    if (!d.approved) {
+      const cloud = await apiFetch("/api/counseling");
+      const role = (await cloud.json()) as { role?: string };
+      if (cloud.ok && ["teacher", "admin"].includes(role.role || "")) { setAccess({ ...d, cloudOnly: true }); setReady(true); return; }
     }
     setAccess(d);
     setReady(true);
@@ -90,6 +96,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
         <section className="auth-card">正在確認登入狀態…</section>
       </main>
     );
+  if (ready && access?.cloudOnly) return <><header className="teacher-toolbar"><strong>LTU 升學輔導資料庫 · 學生雲端檔案與批註</strong><Button variant="outline" onClick={signOut}>登出</Button></header><main><p>僅列出管理員指派給你的學生。點選姓名開啟同一份學生雲端檔案；未授予既有全體學生資料的權限。</p><CounselingPortal embedded /></main></>;
   if (ready && !access?.profile && !access?.admin)
     return (
       <main className="auth-page">

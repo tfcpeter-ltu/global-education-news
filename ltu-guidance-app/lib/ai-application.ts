@@ -44,11 +44,18 @@ export const aiRecipes = [
   },
   {
     id: "cv",
-    title: "履歷 CV",
+    title: "履歷 Resume／CV",
     tag: "讓經歷一目了然",
     description: "整理教育、專題、活動、服務與技能。",
     instruction:
-      "整理申請用CV，包含教育、課程專題、活動與服務、獎項和技能。使用行動動詞，清楚區分個人貢獻與團隊成果；不推算GPA、不補造數字或技術能力。日期與證據不確定者標成待確認，提供精簡版與修改理由。",
+      "先確認學校需要 Resume 或 CV，再整理對應版本，包含教育、課程專題、活動與服務、獎項和技能。使用行動動詞，清楚區分個人貢獻與團隊成果；不推算GPA、不補造數字或技術能力。日期與證據不確定者標成待確認，提供精簡版與修改理由。",
+  },
+  {
+    id: "portfolio",
+    title: "作品集 Portfolio",
+    tag: "呈現作品與創作思考",
+    description: "規劃作品集目錄、專案介紹與個人貢獻。",
+    instruction: "先確認目標科系官方作品集規定、頁數、格式和截止日期。請我提供真實作品名稱、日期、媒材或工具、作品連結、個人角色、創作過程、具體成果及反思，再整理作品集順序與各作品說明。缺資料先追問，不虛構作品、圖片或成果；草稿用於作品集文字內容，最終作品與視覺排版需另行整理。遵守校方AI規定。",
   },
   {
     id: "rl",
@@ -237,6 +244,7 @@ export function resultDrafts(session: AiSession): WritingTask[] {
     cv: "簡歷 CV",
     rl: "推薦人素材",
     revise: "個人陳述",
+    portfolio: "作品說明",
   };
   const parts =
     session.recipe === "suite"

@@ -4,6 +4,7 @@ import { Toaster, toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
+import StudentJourney from "../student-journey";
 import StudentFeedback from "../student-feedback";
 import AiApplicationPanel from "../ai-application-panel";
 import { ExperiencesPanel, ApplicationWritingSummary } from "../writing-panels";
@@ -389,7 +390,7 @@ export default function StudentPortal() {
     <>
       <Toaster richColors />
       <div className="writing-preview-banner">
-        學生專屬雲端預覽 · 不連結既有正式學生檔案 ·
+        學生升學工作室預覽 · 與升學輔導資料庫共用個人雲端檔案 ·
         學生自行編輯，管理員指派的老師可查看及批註
       </div>
       <header className="top">
@@ -424,6 +425,7 @@ export default function StudentPortal() {
             {error}
           </p>
         )}
+        <StudentJourney tab={tab} onSelect={setTab} />
         <nav className="writing-preview-tabs" aria-label="學生工作室分頁">
           {[
             ["profile", "我的檔案"],
@@ -448,7 +450,7 @@ export default function StudentPortal() {
         ) : tab === "profile" ? (
           <section className="panel studio-fields">
             <h1>我的升學檔案</h1>
-            <p>先補背景，再到經歷素材與AI工作台。修改後請儲存到雲端。</p>
+            <p>請填寫正確、完整的學歷、成績與申請方向；不確定的資訊先標示待確認。再補充具體經歷，讓 AI 與老師理解你的優勢。修改後請儲存到雲端。</p>
             {(
               [
                 ["name", "顯示姓名"],

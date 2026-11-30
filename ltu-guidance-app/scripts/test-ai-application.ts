@@ -28,7 +28,7 @@ function student(): AiStudent {
 test("涵蓋背景、選校、全套及各文書任務", () =>
   assert.deepEqual(
     aiRecipes.map((r) => r.id),
-    ["background", "schools", "suite", "ps", "essay", "cv", "rl", "revise"],
+    ["background", "schools", "suite", "ps", "essay", "cv", "portfolio", "rl", "revise"],
   ));
 test("預設不帶姓名與內部經歷，選取後仍排除私人追問與證據連結", () => {
   const s = student();
@@ -132,3 +132,5 @@ test("單篇提示不帶其他文書，匯入保留篇幅與計數方式", () =>
   assert.equal(draft.requirement.limit, 100);
   assert.equal(draft.requirement.unit, "字元");
 });
+
+test("作品集成果可回存為作品說明且保留申請歸屬", () => { const a = newAiSession("portfolio", student(), "A1"); a.result = "校園研究專題：我的角色是整理30份問卷，製作圖表並反思資料限制。"; assert.equal(validateAiSessions({ applications: [{id:"A1"}], aiSessions: [a] }), null); const drafts = resultDrafts(a); assert.equal(drafts.length,1); assert.equal(drafts[0].type,"作品說明"); assert.equal(drafts[0].applicationId,"A1"); assert.equal(drafts[0].draft,a.result); assert.ok(promptFor(a).includes("不虛構作品")); });
