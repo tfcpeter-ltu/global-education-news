@@ -6,6 +6,15 @@ const url =
 const key =
   process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY ||
   "sb_publishable_pt7RTkDPNp9SN1coiDoPnQ_pOVVkHOV";
+export const studentVerificationRedirect = "https://students.ossdtw.com/student/verified";
+// A separate in-memory client consumes the verification link, then signs out.
+// It never opens a workspace or persists the link's credentials.
+export function studentVerificationClient() {
+  return createClient(url, key, { auth: {
+    storageKey: "ltu-student-email-verification-v1",
+    persistSession: false, autoRefreshToken: false, detectSessionInUrl: false,
+  } });
+}
 let client: ReturnType<typeof createClient> | undefined;
 export function studentAuth() {
   return (client ??= createClient(url, key, {

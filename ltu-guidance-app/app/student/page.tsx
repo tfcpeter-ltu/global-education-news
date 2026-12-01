@@ -9,7 +9,8 @@ import StudentJourney from "../student-journey";
 import StudentFeedback from "../student-feedback";
 import AiApplicationPanel from "../ai-application-panel";
 import { ExperiencesPanel, ApplicationWritingSummary } from "../writing-panels";
-import { studentAuth, studentFetch, portalFetch } from "@/lib/student-client";
+import { studentAuth, studentFetch, portalFetch, studentVerificationRedirect } from "@/lib/student-client";
+import { studentVerificationSignal } from "@/lib/student-verification";
 import { type StudentWorkspace } from "@/lib/student-workspace";
 import { formatWritingTime } from "@/lib/writing-display";
 export default function StudentPortal() {
@@ -20,7 +21,6 @@ export default function StudentPortal() {
     [password, setPassword] = useState(""),
     [confirm, setConfirm] = useState(""),
     [name, setName] = useState(""),
-    [code, setCode] = useState(""),
     [error, setError] = useState(""),
     [notice, setNotice] = useState(""),
     [busy, setBusy] = useState(false);
@@ -36,6 +36,25 @@ export default function StudentPortal() {
   const [showPassword, setShowPassword] = useState(false);
   const [showConfirm, setShowConfirm] = useState(false);
   useEffect(() => { setShowPassword(false); setShowConfirm(false); }, [mode]);
+  useEffect(() => {
+    const query = new URLSearchParams(window.location.search);
+    if (query.get("verified") === "1") {
+      setMode("login");
+      setNotice("Email 驗證已完成，請輸入帳號與密碼登入。");
+      window.history.replaceState(null, "", "/student");
+    }
+  }, []);
+  useEffect(() => {
+    const verified = (event: StorageEvent) => {
+      if (event.key === studentVerificationSignal && event.newValue && mode === "verify") {
+        setMode("login"); setError("");
+        setPassword(""); setConfirm("");
+        setNotice("Email 驗證已完成，請輸入帳號與密碼登入。");
+      }
+    };
+    window.addEventListener("storage", verified);
+    return () => window.removeEventListener("storage", verified);
+  }, [mode]);
   const generation = useRef(0);
   const identity = useRef<string | null>(null);
   async function load() {
@@ -161,7 +180,6 @@ export default function StudentPortal() {
     setLogged(false);
     setDirty(false);
     setPassword("");
-    setCode("");
     setVersion(0);
     setFilter("all");
     setTab("profile");
@@ -172,7 +190,7 @@ export default function StudentPortal() {
     if (!email.trim()) { setError("請先填寫註冊時的 Email"); return; }
     setBusy(true); setError(""); setNotice("");
     try {
-      const { error } = await studentAuth().auth.resend({ type: "signup", email: email.trim() });
+      const { error } = await studentAuth().auth.resend({ type: "signup", email: email.trim(), options: { emailRedirectTo: studentVerificationRedirect } });
       if (error) throw error;
       setNotice("已受理重寄要求。未驗證帳號請查看最新驗證信及垃圾郵件；已驗證的 LTU 帳號請直接登入，不需要重新註冊。請勿連續重寄，以最新一封信為準。");
     } catch (e) { setError((e as Error).message || "重寄失敗，請稍後重試"); }
@@ -191,6 +209,7 @@ export default function StudentPortal() {
           email: email.trim(),
           password,
           options: {
+            emailRedirectTo: studentVerificationRedirect,
             data: { name: name.trim(), requested_role: "guidance_student" },
           },
         });
@@ -202,38 +221,9 @@ export default function StudentPortal() {
         } else {
           setMode("verify");
           setNotice(
-            "註冊申請已處理。新帳號請檢查收件匣及垃圾郵件；若 Email 曾在 LTU 系統完成驗證，請直接用原密碼登入，重複註冊不一定會再寄信。若信中沒有驗證碼，請複製驗證按鈕的完整連結到下方完成驗證。",
+            "請到信箱點選驗證信中的按鈕。驗證完成後會自動回到學生／員工登入，請輸入註冊的 Email 與密碼。若曾在 LTU 系統完成驗證，請直接登入，不必等新信。",
           );
         }
-      } else if (mode === "verify") {
-        let result;
-        if (code.trim().startsWith("https://")) {
-          const link = new URL(code.trim());
-          const expected = new URL(
-            process.env.NEXT_PUBLIC_SUPABASE_URL ||
-              "https://amaslsruxvgwpruykhmp.supabase.co",
-          );
-          if (
-            link.origin !== expected.origin ||
-            link.pathname !== "/auth/v1/verify" ||
-            link.searchParams.get("type") !== "signup" ||
-            !link.searchParams.get("token")
-          )
-            throw Error("請貼上本系統註冊驗證信中的完整連結");
-          result = await auth.verifyOtp({
-            token_hash: link.searchParams.get("token")!,
-            type: "signup",
-          });
-        } else {
-          result = await auth.verifyOtp({
-            email: email.trim(),
-            token: code.trim(),
-            type: "signup",
-          });
-        }
-        if (result.error) throw result.error;
-        setCode("");
-        await load();
       } else {
         const { error } = await auth.signInWithPassword({
           email: email.trim(),
@@ -316,18 +306,7 @@ export default function StudentPortal() {
                   autoComplete="username"
                 />
               </label>
-              {mode === "verify" ? (
-                <label>
-                  驗證碼或驗證信完整連結
-                  <Input
-                    required
-                    type="password"
-                    autoComplete="one-time-code"
-                    value={code}
-                    onChange={(e) => setCode(e.target.value)}
-                  />
-                </label>
-              ) : (
+              {mode !== "verify" && (
                 <>
                   <label>
                     <span>密碼</span>
@@ -378,7 +357,7 @@ export default function StudentPortal() {
               )}
               {mode === "verify" && (
                 <div className="student-verification-help">
-                  <p>驗證信可能提供按鈕連結而非數字碼。可在信中複製驗證連結，貼到上方後按「驗證並登入」。已驗證帳號請切換「學生／員工登入」。</p>
+                  <p>請查看收件匣及垃圾郵件，點選最新驗證信中的按鈕即可。這裡不需要輸入驗證碼或貼連結。驗證完成後，請用帳號密碼登入。</p>
                   <Button type="button" variant="outline" disabled={busy} onClick={resendVerification}>重寄 Email 驗證信</Button>
                 </div>
               )}
@@ -392,15 +371,13 @@ export default function StudentPortal() {
                   {notice}
                 </p>
               )}
-              <Button disabled={busy}>
+              {mode === "verify" ? <Button type="button" onClick={() => { setMode("login"); setNotice("請使用已完成 Email 驗證的帳號與原密碼登入。"); setError(""); }}>已完成驗證，前往登入</Button> : <Button disabled={busy}>
                 {busy
                   ? "處理中…"
                   : mode === "register"
                     ? "建立學生帳號"
-                    : mode === "verify"
-                      ? "驗證並登入"
-                      : "登入學生工作室"}
-              </Button>
+                    : "登入學生工作室"}
+              </Button>}
             </form>
             <p className="muted">
               個人雲端檔案 · AI使用自己的ChatGPT · <a href="/counseling">教師入口</a> · <a href="/student/demo">查看 Demo 範例</a>
