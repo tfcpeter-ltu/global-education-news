@@ -137,10 +137,10 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
     return (
       <main className="auth-page">
         <section className="auth-card">
-          <span className="eyebrow">LTU COUNSELING · PREVIEW</span>
+          <span className="eyebrow">LTU COUNSELING</span>
           <h1>師生輔導與管理員指派</h1>
           <p>
-            使用已驗證的LTU帳號登入。教師需先申請預覽資格，再由管理員核准與指派學生。
+            使用已驗證的LTU帳號登入。教師需先申請輔導資格，再由管理員核准與指派學生。
           </p>
           <form
             onSubmit={(e) => {
@@ -287,7 +287,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
                     onChange={(e) => setName(e.target.value)}
                   />
                 </label>
-                <Button disabled={busy}>申請預覽教師資格</Button>
+                <Button disabled={busy}>申請教師輔導資格</Button>
               </form>
             )}
           </section>
@@ -420,7 +420,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
         )}
         {(admin || teacher) && (
           <section className="panel">
-            <h1>{admin ? "預覽學生檔案" : "我負責的學生"}</h1>
+            <h1>{admin ? "學生雲端檔案" : "我負責的學生"}</h1>
             {!index.students.length && (
               <p>尚無可存取學生，請管理員確認指派。</p>
             )}

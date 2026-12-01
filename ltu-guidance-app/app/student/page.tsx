@@ -248,7 +248,7 @@ export default function StudentPortal() {
         <Toaster richColors />
         <main className="auth-page">
           <section className="auth-card">
-            <span className="eyebrow">LTU STUDENT · PREVIEW</span>
+            <span className="eyebrow">LTU STUDENT</span>
             <h1>學生升學申請工作室</h1>
             <p>學生整理經歷、選校與文書；已核准員工使用原有 LTU Email 與密碼登入，會直接進入老師／管理員工作台，不必重新註冊。</p>
             <div className="ai-actions">
