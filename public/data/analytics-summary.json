@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-11-30T09:49:22.803Z",
+  "updatedAt": "2026-12-01T17:20:53.088Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
@@ -8,11 +8,6 @@
       "title": "加拿大放寬研究人員工作報酬認定：領津貼不再一律排除，博士生仍須核對條件｜環球教育新聞網 Global Education News",
       "path": "/news/canada-researcher-stipend-express-entry-policy-2026/",
       "views": 8
-    },
-    {
-      "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
-      "path": "/news/",
-      "views": 6
     },
     {
       "title": "英中教育峰會恢復：跨國課程增加，申請前先分清開辦階段｜環球教育新聞網 Global Education News",
@@ -25,71 +20,76 @@
       "views": 6
     },
     {
-      "title": "中英重啟教育部長對話，簽署涵蓋九領域的合作協議｜環球教育新聞網 Global Education News",
-      "path": "/news/uk-china-education-ministerial-dialogue-november-2026/",
-      "views": 5
+      "title": "英國留學財力門檻上調：台灣學生可免先附證明，仍須備妥資金｜環球教育新聞網 Global Education News",
+      "path": "/news/uk-student-maintenance-funds-november-2026/",
+      "views": 4
+    },
+    {
+      "title": "日本大學生就職內定率73%：赴日選校不能把全國數字當個人保證｜環球教育新聞網 Global Education News",
+      "path": "/news/japan-graduate-job-offers-october-2026/",
+      "views": 3
     }
   ],
   "countries": [
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 83,
-      "share": 32.7
+      "sessions": 81,
+      "share": 34.8
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 63,
-      "share": 24.8
+      "sessions": 64,
+      "share": 27.5
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 27,
-      "share": 10.6
+      "sessions": 22,
+      "share": 9.4
     },
     {
       "name": "英國",
       "mapName": "United Kingdom",
-      "sessions": 10,
+      "sessions": 9,
       "share": 3.9
-    },
-    {
-      "name": "新加坡",
-      "mapName": "Singapore",
-      "sessions": 8,
-      "share": 3.1
     },
     {
       "name": "瑞典",
       "mapName": "Sweden",
       "sessions": 8,
-      "share": 3.1
-    },
-    {
-      "name": "泰國",
-      "mapName": "Thailand",
-      "sessions": 8,
-      "share": 3.1
-    },
-    {
-      "name": "印度",
-      "mapName": "India",
-      "sessions": 6,
-      "share": 2.4
+      "share": 3.4
     },
     {
       "name": "愛爾蘭",
       "mapName": "Ireland",
+      "sessions": 6,
+      "share": 2.6
+    },
+    {
+      "name": "泰國",
+      "mapName": "Thailand",
+      "sessions": 6,
+      "share": 2.6
+    },
+    {
+      "name": "印度",
+      "mapName": "India",
       "sessions": 5,
-      "share": 2
+      "share": 2.1
+    },
+    {
+      "name": "新加坡",
+      "mapName": "Singapore",
+      "sessions": 5,
+      "share": 2.1
     },
     {
       "name": "Brazil",
       "mapName": "Brazil",
       "sessions": 3,
-      "share": 1.2
+      "share": 1.3
     }
   ]
 }
