@@ -1,10 +1,11 @@
 'use client';
+import {admissionsZone} from '@/lib/admissions-zone';
 import {useEffect,useState} from 'react';import {apiFetch} from '@/lib/supabase-client';import type {BlythRoster} from '@/lib/blyth-progress';import {Button} from '@/components/ui/button';import SyncedCourseRecords from './synced-course-records';
-type Legacy={id:string;name:string;nickname?:string;admissionsZone?:string};type Index={roster:BlythRoster[];admin:boolean;lastSync:{received_at:string}|null};
+type Legacy={id:string;name:string;nickname?:string;cohort?:string;admissionsZone?:string};type Index={roster:BlythRoster[];admin:boolean;lastSync:{received_at:string}|null};
 export default function CandidateRoster({students,onRefresh,onOpen}:{students:Legacy[];onRefresh:()=>void;onOpen:(s:Legacy)=>void}){
  const [index,setIndex]=useState<Index|null>(null),[error,setError]=useState(''),[search,setSearch]=useState(''),[selected,setSelected]=useState<string[]>([]),[busy,setBusy]=useState(false),[version,setVersion]=useState(0),[inspect,setInspect]=useState(''),[target,setTarget]=useState<Record<string,string>>({}),[confirmed,setConfirmed]=useState(false);
  useEffect(()=>{let alive=true;apiFetch('/api/blyth-roster').then(async r=>{const d=await r.json() as Index&{error?:string};if(!r.ok)throw Error(d.error);if(alive)setIndex(d);}).catch(e=>{if(alive)setError(e.message);});return()=>{alive=false;};},[version]);
- const legacy=students.filter(s=>s.admissionsZone==='candidate'&&!index?.roster.some(r=>r.guidance_id===s.id));
+ const legacy=students.filter(s=>admissionsZone(s)==='candidate'&&!index?.roster.some(r=>r.guidance_id===s.id));
  const roster=index?.roster.filter(r=>r.zone==='candidate'&&[r.profile.name,r.profile.nameEn,r.profile.school,r.profile.grade].some(v=>v?.toLowerCase().includes(search.toLowerCase())))||[];
  const toggle=(id:string)=>{setSelected(v=>v.includes(id)?v.filter(x=>x!==id):[...v,id]);setConfirmed(false);};
  async function change(action:'prepare'|'link',source?:string){setBusy(true);setError('');try{
