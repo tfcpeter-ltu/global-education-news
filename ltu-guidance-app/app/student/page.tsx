@@ -3,6 +3,7 @@ import { useEffect, useState, useRef, type FormEvent } from "react";
 import { Toaster, toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Eye, EyeOff } from "lucide-react";
 import { Textarea } from "@/components/ui/textarea";
 import StudentJourney from "../student-journey";
 import StudentFeedback from "../student-feedback";
@@ -32,6 +33,9 @@ export default function StudentPortal() {
     [school, setSchool] = useState(""),
     [program, setProgram] = useState("");
   const [accountRole, setAccountRole] = useState("student");
+  const [showPassword, setShowPassword] = useState(false);
+  const [showConfirm, setShowConfirm] = useState(false);
+  useEffect(() => { setShowPassword(false); setShowConfirm(false); }, [mode]);
   const generation = useRef(0);
   const identity = useRef<string | null>(null);
   async function load() {
@@ -164,6 +168,16 @@ export default function StudentPortal() {
     setNotice("已登出");
     setError("");
   }
+  async function resendVerification() {
+    if (!email.trim()) { setError("請先填寫註冊時的 Email"); return; }
+    setBusy(true); setError(""); setNotice("");
+    try {
+      const { error } = await studentAuth().auth.resend({ type: "signup", email: email.trim() });
+      if (error) throw error;
+      setNotice("已受理重寄要求。未驗證帳號請查看最新驗證信及垃圾郵件；已驗證的 LTU 帳號請直接登入，不需要重新註冊。請勿連續重寄，以最新一封信為準。");
+    } catch (e) { setError((e as Error).message || "重寄失敗，請稍後重試"); }
+    finally { setBusy(false); }
+  }
   async function submit(e: FormEvent) {
     e.preventDefault();
     setBusy(true);
@@ -188,7 +202,7 @@ export default function StudentPortal() {
         } else {
           setMode("verify");
           setNotice(
-            "請檢查驗證信及垃圾郵件。已有帳號請改用登入；此提示不代表一定寄出新信。可輸入信中驗證碼，或複製驗證按鈕的完整連結到下方，不必開啟正式站。",
+            "註冊申請已處理。新帳號請檢查收件匣及垃圾郵件；若 Email 曾在 LTU 系統完成驗證，請直接用原密碼登入，重複註冊不一定會再寄信。若信中沒有驗證碼，請複製驗證按鈕的完整連結到下方完成驗證。",
           );
         }
       } else if (mode === "verify") {
@@ -316,9 +330,11 @@ export default function StudentPortal() {
               ) : (
                 <>
                   <label>
-                    密碼
+                    <span>密碼</span>
+                    <span className="student-password-field">
                     <Input
-                      type="password"
+                      id="student-password"
+                      type={showPassword ? "text" : "password"}
                       required
                       minLength={mode === "register" ? 12 : undefined}
                       autoComplete={
@@ -329,26 +345,42 @@ export default function StudentPortal() {
                       value={password}
                       onChange={(e) => setPassword(e.target.value)}
                     />
+                    <button type="button" className="student-password-toggle" aria-label={showPassword ? "遮蔽密碼" : "顯示密碼"} aria-controls="student-password" aria-pressed={showPassword} onClick={() => setShowPassword(v => !v)}>
+                      {showPassword ? <EyeOff size={20} aria-hidden="true" /> : <Eye size={20} aria-hidden="true" />}
+                    </button>
+                    </span>
                   </label>
                   {mode === "register" && (
                     <label>
-                      確認密碼
+                      <span>確認密碼</span>
+                      <span className="student-password-field">
                       <Input
-                        type="password"
+                        id="student-confirm-password"
+                        type={showConfirm ? "text" : "password"}
                         required
                         minLength={12}
                         autoComplete="new-password"
                         value={confirm}
                         onChange={(e) => setConfirm(e.target.value)}
                       />
+                      <button type="button" className="student-password-toggle" aria-label={showConfirm ? "遮蔽確認密碼" : "顯示確認密碼"} aria-controls="student-confirm-password" aria-pressed={showConfirm} onClick={() => setShowConfirm(v => !v)}>
+                        {showConfirm ? <EyeOff size={20} aria-hidden="true" /> : <Eye size={20} aria-hidden="true" />}
+                      </button>
+                      </span>
                     </label>
                   )}
                 </>
               )}
               {mode === "register" && (
                 <p>
-                  密碼至少12字元。首次註冊需完成Email驗證；不會自動取得教師權限或認領既有學生檔案。
+                  密碼至少12字元。首次註冊需完成 Email 驗證。曾在 LTU 系統註冊並驗證的 Email，請直接用原密碼登入，不必重新註冊。學生註冊不會取得教師權限或認領既有學生檔案。
                 </p>
+              )}
+              {mode === "verify" && (
+                <div className="student-verification-help">
+                  <p>驗證信可能提供按鈕連結而非數字碼。可在信中複製驗證連結，貼到上方後按「驗證並登入」。已驗證帳號請切換「學生／員工登入」。</p>
+                  <Button type="button" variant="outline" disabled={busy} onClick={resendVerification}>重寄 Email 驗證信</Button>
+                </div>
               )}
               {error && (
                 <p role="alert" className="notice">
