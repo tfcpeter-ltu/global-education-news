@@ -1,3 +1,6 @@
-import CounselingPortal from "../counseling-portal";
-import StudentEntryBanner from "../student-entry-banner";
-export default function Page() { return <><StudentEntryBanner/><CounselingPortal /></>; }
+import { redirect } from "next/navigation";
+
+// Existing teacher bookmarks lead to the same workbench and session.
+export default function Page() {
+  redirect("/");
+}
