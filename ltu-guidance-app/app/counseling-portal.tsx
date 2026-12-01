@@ -7,6 +7,7 @@ import { apiFetch, getSession } from "@/lib/supabase-client";
 import { studentAuth, portalFetch } from "@/lib/student-client";
 import { type StudentWorkspace } from "@/lib/student-workspace";
 import { type Feedback, type FeedbackReply } from "@/lib/counseling";
+import SyncedCourseRecords from "./synced-course-records";
 import { FeedbackList } from "./student-feedback";
 type Teacher = { user_id: string; name: string; email: string; status: string };
 type Binding = { student_id: string; teacher_id: string; active: boolean };
@@ -455,7 +456,7 @@ export default function CounselingPortal({ embedded = false, studentId, compact 
                   </Button>
                 </p>
                 <nav className="ai-actions" aria-label="學生自主申請分頁">{[["profile","學生背景"],["experiences","經歷素材"],["applications","選校申請"],["writing","文書輔導"],["feedback","師生回饋"]].map(([id,label])=><Button key={id} variant={cloudTab===id?"default":"outline"} onClick={()=>{setCloudTab(id);setTarget("");}}>{label}</Button>)}</nav>
-                {cloudTab==="profile"&&<section className="app-section"><h3>學生本人填寫的背景</h3><dl>{[["姓名",detail.student.name],["入學年度",detail.student.entryYear],["科系方向",detail.student.major],["國家",detail.student.countries.join("、")],["申請資格",detail.student.qualification],["語言成績",detail.student.ielts],["OSSD 課程",detail.student.ossdCourses],["預算",detail.student.budget]].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value||"待學生補充"}</dd></div>)}</dl></section>}
+                {cloudTab==="profile"&&<section className="app-section"><h3>學生本人填寫的背景</h3><SyncedCourseRecords accountId={detail.student.id} studentMode={!embedded}/><dl>{[["姓名",detail.student.name],["入學年度",detail.student.entryYear],["科系方向",detail.student.major],["國家",detail.student.countries.join("、")],["申請資格",detail.student.qualification],["語言成績",detail.student.ielts],["OSSD 課程",detail.student.ossdCourses],["預算",detail.student.budget]].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value||"待學生補充"}</dd></div>)}</dl></section>}
                 {cloudTab==="applications"&&<section className="app-section"><h3>學生選校與申請</h3>{!detail.student.applications.length&&<p>學生尚未新增目標學校。</p>}{detail.student.applications.map(a=><article key={a.id}><h4>{a.university||"待確認學校"} · {a.program||"待確認科系"}</h4><p>入學：{a.intake||"待確認"} · 截止日：{a.deadline||"待確認"}</p><p>{a.materials||"申請材料待逐校確認"}</p>{a.officialUrl&&/^https:\/\//.test(a.officialUrl)&&<a href={a.officialUrl} target="_blank" rel="noopener noreferrer">官方申請資料 ↗</a>}<p>關聯文書 {detail.student.writingTasks.filter(t=>t.applicationId===a.id).length} 篇</p><Button variant="outline" onClick={()=>setCloudTab("writing")}>查看學生文書</Button></article>)}</section>}
                 {(cloudTab==="experiences"||cloudTab==="writing")&&!targets.some(t=>t.kind===(cloudTab==="experiences"?"experience":"writing"))&&<p>學生尚未儲存此類內容。</p>}
                 {targets.filter(t=>t.kind===(cloudTab==="experiences"?"experience":cloudTab==="writing"?"writing":"none")).map((t) => (

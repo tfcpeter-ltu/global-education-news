@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Eye, EyeOff } from "lucide-react";
 import { Textarea } from "@/components/ui/textarea";
+import SyncedCourseRecords from "../synced-course-records";
 import StudentJourney from "../student-journey";
 import StudentFeedback from "../student-feedback";
 import AiApplicationPanel from "../ai-application-panel";
@@ -475,7 +476,7 @@ export default function StudentPortal() {
           <StudentFeedback />
         ) : tab === "profile" ? (
           <section className="panel studio-fields">
-            <h1>我的升學檔案</h1>
+            <h1>我的升學檔案</h1><SyncedCourseRecords studentMode/>
             <p>請填寫正確、完整的學歷、成績與申請方向；不確定的資訊先標示待確認。再補充具體經歷，讓 AI 與老師理解你的優勢。修改後請儲存到雲端。</p>
             {(
               [

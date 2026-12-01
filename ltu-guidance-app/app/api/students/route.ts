@@ -24,6 +24,7 @@ export async function GET(req: Request) {
     const consults = (id: string) =>
       consultations.filter((r) => r.student_id === id).map((r) => r.data);
     return json({
+      canManageZones: ["tfcpeter@gmail.com","blythacademy.taiwan@gmail.com","editor.jsti.ltu@gmail.com"].includes((actor.email||"").toLowerCase()),
       students: rows.map((r) => ({
         ...r.data,
         version: r.version,
