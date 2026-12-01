@@ -1,3 +1,5 @@
+import {isBlythGraduate} from '@/lib/blyth-graduation';
+import type {BlythRoster} from '@/lib/blyth-progress';
 import { validateAiSessions } from "@/lib/ai-application";
 import { validateWriting, validateWritingTransition } from "@/lib/writing";
 import { rest, user, staff } from "@/lib/database";
@@ -11,22 +13,25 @@ export async function GET(req: Request) {
   if (!(await staff(req, actor)))
     return json({ error: "此入口僅限已核准教師或管理員" }, 403);
   try {
-    const [studentsRes, consultsRes, metadataRes] = await Promise.all([
+    const [studentsRes, consultsRes, metadataRes, blythRes] = await Promise.all([
       rest(req, "guidance_students?select=id,data,version,updated_at&order=id"),
       rest(req, "guidance_consultations?select=id,student_id,data&order=id"),
       rest(req, "guidance_metadata?select=data&key=eq.unassigned&limit=1"),
+      rest(req, "guidance_blyth_roster?select=guidance_id,profile&guidance_id=not.is.null&limit=2000"),
     ]);
-    if (!studentsRes.ok || !consultsRes.ok || !metadataRes.ok)
+    if (!studentsRes.ok || !consultsRes.ok || !metadataRes.ok || !blythRes.ok)
       throw Error("query failed");
     const rows: any[] = await studentsRes.json(),
       consultations: any[] = await consultsRes.json(),
       metadata: any[] = await metadataRes.json();
+    const graduates = new Set((await blythRes.json() as BlythRoster[]).filter(r=>isBlythGraduate(r.profile)).map(r=>r.guidance_id));
     const consults = (id: string) =>
       consultations.filter((r) => r.student_id === id).map((r) => r.data);
     return json({
       canManageZones: ["tfcpeter@gmail.com","blythacademy.taiwan@gmail.com","editor.jsti.ltu@gmail.com"].includes((actor.email||"").toLowerCase()),
       students: rows.map((r) => ({
         ...r.data,
+        ...(graduates.has(r.id)?{admissionsZone:"graduated"}:{}),
         version: r.version,
         updatedAt: r.updated_at,
         consultations: consults(r.id),

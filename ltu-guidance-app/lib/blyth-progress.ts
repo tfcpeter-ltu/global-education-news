@@ -1,7 +1,7 @@
 export type Assessment={title:string;score:number|null;weight?:number|null;raw?:string};
 export type CourseRecord={key:string;title:string;code:string;snapshot:string;score:number|null;scoreKind:string;progress:number|null;status:string;statusNote:string;statusUpdatedAt?:number|null;present:boolean;needsReview?:boolean;assessments:Assessment[]};
 export type CourseObservation={id:string;course_key:string;snapshot:string;source_time:string;data:CourseRecord};
-export type BlythRoster={source_id:string;profile:{name:string;nameEn:string;school:string;grade:string;entryYear?:number;enrollmentStatus?:string;graduationStatus?:string};zone:'candidate'|'preparing';guidance_id:string|null;snapshot:string;updated_at:string};
+export type BlythRoster={source_id:string;profile:{name:string;nameEn:string;school:string;grade:string;entryYear?:number;enrollmentStatus?:string;graduationStatus?:string};zone:'candidate'|'preparing'|'graduated';guidance_id:string|null;snapshot:string;updated_at:string};
 export type ProgressArchive={roster:BlythRoster|null;observations:CourseObservation[]};
 export function summarizeCourses(observations:CourseObservation[]){
  const groups=new Map<string,CourseObservation[]>();
