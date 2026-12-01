@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-01",
+  "baseline": "14ea558df623d6f2487139287acb703cd07b13bb",
+  "contentCommit": "e284c442127e845f49d95320a123186c5117754a",
+  "deployment": {
+    "runId": 46572773391,
+    "conclusion": "success",
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success"
+  },
+  "videos": {
+    "before": 249,
+    "after": 255,
+    "added": 6,
+    "external": 5,
+    "ltu": 1
+  },
+  "social": {
+    "expected": 10,
+    "publishedVerified": 8,
+    "blockedX": 2,
+    "copyPrepared": 10,
+    "imagesPrepared": 2
+  },
+  "validation": [
+    "777Astro pages built outside OneDrive",
+    "255source and built Vlog checks passed",
+    "1080bilingual page pairs passed",
+    "Live Chinese and English255cards,six newIDs,summaries and six HTTP200thumbnails",
+    "Native search,source filter,zero/reset,mobile section switch and English return-home checked",
+    "Eight public social URLs with body,publisher and actual image inspected"
+  ],
+  "limitations": [
+    "Full six-video playback not verified; empty embedded frame and screenshot timeout recorded",
+    "Requested390viewport observed487px; no horizontal overflow468px; override reset",
+    "X requires human verification; two posts not attempted",
+    "Native screenshots observed but no local screenshot files saved"
+  ],
+  "savedToLocalOneDrive": true,
+  "cloudSyncVerified": false
+}

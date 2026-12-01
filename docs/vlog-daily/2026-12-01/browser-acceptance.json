@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-01",
+  "catalog": 255,
+  "today": 6,
+  "traditionalChineseSearch": "約克 returned2,officialfilter retained2",
+  "zeroResult": true,
+  "resetCount": 255,
+  "mobile": {
+    "requested": {
+      "width": 390,
+      "height": 844
+    },
+    "observed": {
+      "width": 487,
+      "scrollWidth": 468
+    },
+    "studyTourSwitch": true,
+    "overrideReset": true
+  },
+  "english": {
+    "searchYork": 4,
+    "todaysYorkResultsIncluded": true,
+    "homeReturn": "https://globalednews.com/en/"
+  },
+  "players": {
+    "clickedSixDailyButtons": true,
+    "studyInitialEmbed": "QJqtgtI0NzM",
+    "tourEmbed": "qqAfIf_SgEc",
+    "playbackVerified": false,
+    "limitation": "YouTube-nocookie frame body was empty; screenshot capture timed out. Initial iframe src remains unchanged when the API switches videos; do not use it as proof of six playback successes."
+  },
+  "socialPublicUrls": {
+    "Facebook": [
+      "https://www.facebook.com/photo/?fbid=1136676525775211&set=a.107747308668143",
+      "https://www.facebook.com/photo/?fbid=1136680219108175&set=a.107747308668143"
+    ],
+    "Instagram": [
+      "https://www.instagram.com/ltuossdtw/p/DgZFXc4j5-x/",
+      "https://www.instagram.com/ltuossdtw/p/DgZFk8Pj2u0/"
+    ],
+    "YouTube": [
+      "https://www.youtube.com/post/UgkxB4JY9wNahwCRiARQodytcKEDSqW0m_U2",
+      "https://www.youtube.com/post/Ugkx-5nC-fB5IBdmcdLVc70sBpV9Y_WWoe4K"
+    ],
+    "Threads": [
+      "https://www.threads.com/@ltuossdtw/post/DgZFXe1k_GY",
+      "https://www.threads.com/@ltuossdtw/post/DgZFedEkwN0"
+    ],
+    "X": []
+  },
+  "X": {
+    "url": "https://x.com/account/access",
+    "status": "Cloudflare human verification required",
+    "challengeClicked": false
+  }
+}
