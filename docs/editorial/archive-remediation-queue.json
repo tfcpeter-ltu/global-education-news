@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 133,
+  "remaining": 130,
   "items": [
     {
       "path": "src/pages/news/australia-aiec-2026-future-thinking.md",
@@ -46,27 +46,9 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/utokyo-fujigaki-president-selection-2027.md",
-      "date": "\"2026-10-25T05:11:56.053756+08:00\"",
-      "bodyCjk": 286,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/uwa-chennai-final-approval-october-2026.md",
-      "date": "\"2026-10-25T05:11:56.053756+08:00\"",
-      "bodyCjk": 282,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/arizona-2027-tuition-freeze-proposal.md",
       "date": "\"2026-10-24T05:12:53.459607+08:00\"",
       "bodyCjk": 261,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/england-tef-quality-consultation-october-2026.md",
-      "date": "\"2026-10-24T05:12:53.459607+08:00\"",
-      "bodyCjk": 270,
       "needsEditorialReview": true
     },
     {
@@ -802,7 +784,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-11-29T03:11:33.071294+00:00",
+  "updatedAt": "2026-12-01T02:31:14.093825+00:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -934,30 +916,42 @@
       "commit": "847bd3473233155f7df2a062cea97f7eb63065d4",
       "verifiedAt": "2026-11-29T03:10:25.523555+00:00",
       "liveEvidence": "docs/daily-checks/2026-11-29/live-http-seo.json"
+    },
+    {
+      "date": "2026-12-01",
+      "slugs": [
+        "utokyo-fujigaki-president-selection-2027",
+        "uwa-chennai-final-approval-october-2026",
+        "england-tef-quality-consultation-october-2026"
+      ],
+      "count": 3,
+      "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
+      "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
     }
   ],
   "lastBatch": {
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "slugs": [
-      "germany-excellence-universities-2027-funding",
-      "act-school-stoppages-october-2026-followup",
-      "england-bell-review-school-safeguarding-2026"
+      "utokyo-fujigaki-president-selection-2027",
+      "uwa-chennai-final-approval-october-2026",
+      "england-tef-quality-consultation-october-2026"
     ],
     "count": 3,
-    "commit": "847bd3473233155f7df2a062cea97f7eb63065d4",
-    "verifiedAt": "2026-11-29T03:10:25.523555+00:00",
-    "liveEvidence": "docs/daily-checks/2026-11-29/live-http-seo.json"
+    "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
+    "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
   },
   "lastCompleted": {
-    "date": "2026-11-29",
+    "date": "2026-12-01",
     "slugs": [
-      "germany-excellence-universities-2027-funding",
-      "act-school-stoppages-october-2026-followup",
-      "england-bell-review-school-safeguarding-2026"
+      "utokyo-fujigaki-president-selection-2027",
+      "uwa-chennai-final-approval-october-2026",
+      "england-tef-quality-consultation-october-2026"
     ],
     "count": 3,
-    "commit": "847bd3473233155f7df2a062cea97f7eb63065d4",
-    "verifiedAt": "2026-11-29T03:10:25.523555+00:00",
-    "liveEvidence": "docs/daily-checks/2026-11-29/live-http-seo.json"
+    "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
+    "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
   }
 }

@@ -2,8 +2,8 @@
   "date": "2026-12-01",
   "timezone": "Asia/Taipei",
   "startedAt": "2026-12-01T05:01:00.8836954+08:00",
-  "status": "in-progress",
-  "currentPhase": "PREPARE",
+  "status": "completed",
+  "currentPhase": "VERIFY",
   "baselineCommit": "4ab1211950407a1774d819cebe9d0611fe4ea744",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -320,7 +320,51 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "uk-student-maintenance-funds-november-2026",
+      "title": "英國留學財力門檻上調：台灣學生可免先附證明，仍須備妥資金",
+      "url": "https://globalednews.com/news/uk-student-maintenance-funds-november-2026/",
+      "englishUrl": "https://globalednews.com/en/news/uk-student-maintenance-funds-november-2026/",
+      "sources": [
+        "https://www.gov.uk/student-visa/money",
+        "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-student",
+        "https://thepienews.com/uk-becomes-less-affordable-for-students/"
+      ],
+      "status": "published",
+      "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00"
+    },
+    {
+      "slug": "australia-onshore-visa-charge-november-2026",
+      "title": "澳洲境內申請部分簽證加收1,500澳元：學生與畢業生須重算預算",
+      "url": "https://globalednews.com/news/australia-onshore-visa-charge-november-2026/",
+      "englishUrl": "https://globalednews.com/en/news/australia-onshore-visa-charge-november-2026/",
+      "sources": [
+        "https://www.legislation.gov.au/F2026L01607/asmade/2026-11-27/text/original/epub/OEBPS/document_1/document_1.html",
+        "https://www.legislation.gov.au/F2026L01607/2026-11-27/2026-11-27/es/original/pdf",
+        "https://thepienews.com/australia-adds-aud-1500-onshore-charge-for-student-visa-applicants/"
+      ],
+      "status": "published",
+      "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00"
+    },
+    {
+      "slug": "new-zealand-graduate-work-visa-november-23-2026",
+      "title": "紐西蘭畢業工作簽證新制已上線：六個月短期途徑與學士後文憑分開看",
+      "url": "https://globalednews.com/news/new-zealand-graduate-work-visa-november-23-2026/",
+      "englishUrl": "https://globalednews.com/en/news/new-zealand-graduate-work-visa-november-23-2026/",
+      "sources": [
+        "https://www.immigration.govt.nz/about-us/news-centre/post-study-and-short-term-graduate-work-visas-now-on-enhanced-immigration-online/",
+        "https://www.immigration.govt.nz/assets/inz/documents/amendment-circulars/Amendment-Circular-2026-36.pdf",
+        "https://www.immigration.govt.nz/visas/short-term-graduate-work-visa/",
+        "https://www.gildlegal.co.nz/post-study-work-visa-changes-delayed-to-23-november/"
+      ],
+      "status": "published",
+      "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2026-12-emmir-masters-2027",
@@ -338,7 +382,8 @@
       "baselineAbsent": true,
       "verifiedAt": "2026-12-01T01:41:33.634220+00:00",
       "updateSummary": "台灣申請人可參與全球競爭，須具移民研究相關學士背景，例如社會科學、教育、法律或新聞，並於截止前完成學位，提供最終成績，最低相當於C+。須證明相關知識及英語能力；曾領EMJM獎學金者不能再申請本獎。",
-      "publishedVerifiedAt": null
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "status": "published"
     },
     {
       "slug": "2026-12-planthealth-masters-2027",
@@ -356,7 +401,8 @@
       "baselineAbsent": true,
       "verifiedAt": "2026-12-01T01:41:33.635001+00:00",
       "updateSummary": "台灣學生可循非歐盟申請資格參與。需農藝、農業科學或相關理學學士，相當於180 ECTS，並有至少4 ECTS植物健康或作物保護學習。應屆生可申請，但入學時須取得學位；英語至少B2，完整英語授課學位可依規定提出校方證明。",
-      "publishedVerifiedAt": null
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "status": "published"
     },
     {
       "slug": "2026-12-emotion-masters-2027",
@@ -373,7 +419,8 @@
       "baselineAbsent": true,
       "verifiedAt": "2026-12-01T01:41:33.635509+00:00",
       "updateSummary": "台灣申請人須具獲認可的相關學士或以上學位、相當於180 ECTS，成績須呈現生物與化學基礎，並在申請截止前已完成學位。不是等到九月入學才畢業即可。非英語母語申請人須符合英語證明規則，台灣英語授課學位本身不在指定國家免試條件內。",
-      "publishedVerifiedAt": null
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "status": "published"
     }
   ],
   "scholarshipChecks": [
@@ -393,7 +440,8 @@
       "baselineAbsent": true,
       "verifiedAt": "2026-12-01T01:41:33.634220+00:00",
       "updateSummary": "台灣申請人可參與全球競爭，須具移民研究相關學士背景，例如社會科學、教育、法律或新聞，並於截止前完成學位，提供最終成績，最低相當於C+。須證明相關知識及英語能力；曾領EMJM獎學金者不能再申請本獎。",
-      "publishedVerifiedAt": null
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "status": "published"
     },
     {
       "slug": "2026-12-planthealth-masters-2027",
@@ -411,7 +459,8 @@
       "baselineAbsent": true,
       "verifiedAt": "2026-12-01T01:41:33.635001+00:00",
       "updateSummary": "台灣學生可循非歐盟申請資格參與。需農藝、農業科學或相關理學學士，相當於180 ECTS，並有至少4 ECTS植物健康或作物保護學習。應屆生可申請，但入學時須取得學位；英語至少B2，完整英語授課學位可依規定提出校方證明。",
-      "publishedVerifiedAt": null
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "status": "published"
     },
     {
       "slug": "2026-12-emotion-masters-2027",
@@ -428,14 +477,392 @@
       "baselineAbsent": true,
       "verifiedAt": "2026-12-01T01:41:33.635509+00:00",
       "updateSummary": "台灣申請人須具獲認可的相關學士或以上學位、相當於180 ECTS，成績須呈現生物與化學基礎，並在申請截止前已完成學位。不是等到九月入學才畢業即可。非英語母語申請人須符合英語證明規則，台灣英語授課學位本身不在指定國家免試條件內。",
-      "publishedVerifiedAt": null
+      "publishedVerifiedAt": "2026-12-01T02:29:06.863616+00:00",
+      "status": "published"
     }
   ],
-  "socialPosts": [],
-  "peterImports": [],
-  "gaps": [
-    "Research, content, build, deployment, native social publication and acceptance pending"
+  "socialPosts": [
+    {
+      "category": "news",
+      "platform": "Facebook",
+      "url": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02gDCNJytpUoy7tMmfn5ogdNuwmqcjG7tW6u6jrVNTjNoGRRPUFYp2Yc34Tygf59sml",
+      "nativeId": "1136580155784848",
+      "photoId": "1136578872451643",
+      "photoAttachedAt": "2026-12-01T01:55:32.050Z",
+      "copyAddedAt": "2026-12-01T01:55:45.931Z",
+      "verifiedAt": "2026-12-01T02:02:10.021Z",
+      "screenshot": "docs/daily-checks/2026-12-01/news-facebook-public.jpg",
+      "campaign": "news",
+      "network": "facebook",
+      "id": "1136580155784848",
+      "postId": "1136580155784848",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02gDCNJytpUoy7tMmfn5ogdNuwmqcjG7tW6u6jrVNTjNoGRRPUFYp2Yc34Tygf59sml",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:02:10.021Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/news-facebook-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/news-facebook-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/news/uk-student-maintenance-funds-november-2026/",
+      "photoReadyEvidence": "docs/daily-checks/2026-12-01/news-photo-ready.txt",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-01T02:02:10.021Z",
+      "photoAttachments": [
+        {
+          "id": "1136578872451643",
+          "url": "https://www.facebook.com/photo/?fbid=1136578872451643"
+        }
+      ]
+    },
+    {
+      "category": "news",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/p/DgY2f8gj9A3/",
+      "verifiedAt": "2026-12-01T02:02:10.021Z",
+      "screenshot": "docs/daily-checks/2026-12-01/news-instagram-public.jpg",
+      "campaign": "news",
+      "network": "instagram",
+      "id": "DgY2f8gj9A3",
+      "postId": "DgY2f8gj9A3",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/p/DgY2f8gj9A3/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:02:10.021Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/news-instagram-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/news-instagram-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/news/uk-student-maintenance-funds-november-2026/"
+    },
+    {
+      "category": "news",
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ltuossdtw/post/DgY2n-Ek1WS",
+      "verifiedAt": "2026-12-01T02:02:10.021Z",
+      "screenshot": "docs/daily-checks/2026-12-01/news-threads-public.jpg",
+      "campaign": "news",
+      "network": "threads",
+      "id": "DgY2n-Ek1WS",
+      "postId": "DgY2n-Ek1WS",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY2n-Ek1WS",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:02:10.021Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/news-threads-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/news-threads-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/news/uk-student-maintenance-funds-november-2026/"
+    },
+    {
+      "category": "news",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/peter-chen-26a754228_%E8%8B%B1%E5%9C%8B%E7%95%99%E5%AD%B8%E8%B2%A1%E5%8A%9B%E9%96%80%E6%AA%BB%E4%B8%8A%E8%AA%BF%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E4%B9%9F%E8%A6%81%E9%87%8D%E7%AE%97%E9%A0%90%E7%AE%97-%E5%85%8D%E5%85%88%E9%99%84%E8%B2%A1%E5%8A%9B%E8%AD%89%E6%98%8E%E4%B8%8D%E7%AD%89%E6%96%BC%E5%85%8D%E5%82%99%E7%94%9F%E6%B4%BB%E8%B2%BB%E8%88%87%E5%AD%B8%E8%B2%BB-share-7533348762241470464-WCrs/",
+      "verifiedAt": "2026-12-01T02:02:10.021Z",
+      "screenshot": "docs/daily-checks/2026-12-01/news-linkedin-public.jpg",
+      "campaign": "news",
+      "network": "linkedin",
+      "id": "7533348762241470464",
+      "postId": "7533348762241470464",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E8%8B%B1%E5%9C%8B%E7%95%99%E5%AD%B8%E8%B2%A1%E5%8A%9B%E9%96%80%E6%AA%BB%E4%B8%8A%E8%AA%BF%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E4%B9%9F%E8%A6%81%E9%87%8D%E7%AE%97%E9%A0%90%E7%AE%97-%E5%85%8D%E5%85%88%E9%99%84%E8%B2%A1%E5%8A%9B%E8%AD%89%E6%98%8E%E4%B8%8D%E7%AD%89%E6%96%BC%E5%85%8D%E5%82%99%E7%94%9F%E6%B4%BB%E8%B2%BB%E8%88%87%E5%AD%B8%E8%B2%BB-share-7533348762241470464-WCrs/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:02:10.021Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/news-linkedin-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/news-linkedin-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/news/uk-student-maintenance-funds-november-2026/"
+    },
+    {
+      "category": "scholarship",
+      "platform": "Facebook",
+      "url": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid0NNegULBwTtHsrmmJW635z9KSdQS5DeJLvtSCo6AYSHe5jeqqLL926V21DAHsUFLbl",
+      "photoId": "1136584525784411",
+      "photoAttachedAt": "2026-12-01T02:03:39.729Z",
+      "copyAddedAt": "2026-12-01T02:03:40.174Z",
+      "verifiedAt": "2026-12-01T02:06:44.179Z",
+      "screenshot": "docs/daily-checks/2026-12-01/scholarship-facebook-public.jpg",
+      "campaign": "scholarship",
+      "network": "facebook",
+      "id": "pfbid0NNegULBwTtHsrmmJW635z9KSdQS5DeJLvtSCo6AYSHe5jeqqLL926V21DAHsUFLbl",
+      "postId": "pfbid0NNegULBwTtHsrmmJW635z9KSdQS5DeJLvtSCo6AYSHe5jeqqLL926V21DAHsUFLbl",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid0NNegULBwTtHsrmmJW635z9KSdQS5DeJLvtSCo6AYSHe5jeqqLL926V21DAHsUFLbl",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:06:44.179Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/scholarship-facebook-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/scholarship-facebook-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "photoReadyEvidence": "docs/daily-checks/2026-12-01/scholarship-photo-ready.txt",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-01T02:06:44.179Z",
+      "photoAttachments": [
+        {
+          "id": "1136584525784411",
+          "url": "https://www.facebook.com/photo/?fbid=1136584525784411"
+        }
+      ]
+    },
+    {
+      "category": "scholarship",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/p/DgY3QJFj4vK/",
+      "verifiedAt": "2026-12-01T02:06:44.179Z",
+      "screenshot": "docs/daily-checks/2026-12-01/scholarship-instagram-public.jpg",
+      "campaign": "scholarship",
+      "network": "instagram",
+      "id": "DgY3QJFj4vK",
+      "postId": "DgY3QJFj4vK",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/p/DgY3QJFj4vK/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:06:44.179Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/scholarship-instagram-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/scholarship-instagram-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/scholarships/"
+    },
+    {
+      "category": "scholarship",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94%E5%85%8D%E8%B2%BB%E5%85%AC%E7%9B%8A%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99-%E5%B7%B2%E6%94%B6%E9%8C%84316%E7%AD%86%E7%8D%8E%E5%AD%B8%E9%87%91%E8%B3%87%E6%96%99%E9%99%AA%E4%BD%A0%E6%AF%94%E8%BC%83%E8%B3%87%E6%A0%BC-share-7533350469709258753-Irfn/",
+      "verifiedAt": "2026-12-01T02:06:44.179Z",
+      "screenshot": "docs/daily-checks/2026-12-01/scholarship-linkedin-public.jpg",
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "id": "7533350469709258753",
+      "postId": "7533350469709258753",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94%E5%85%8D%E8%B2%BB%E5%85%AC%E7%9B%8A%E8%B3%87%E8%A8%8A%E6%9C%8D%E5%8B%99-%E5%B7%B2%E6%94%B6%E9%8C%84316%E7%AD%86%E7%8D%8E%E5%AD%B8%E9%87%91%E8%B3%87%E6%96%99%E9%99%AA%E4%BD%A0%E6%AF%94%E8%BC%83%E8%B3%87%E6%A0%BC-share-7533350469709258753-Irfn/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:06:44.179Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/scholarship-linkedin-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/scholarship-linkedin-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/scholarships/"
+    },
+    {
+      "category": "scholarship",
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ltuossdtw/post/DgY3v1Ek9ZY",
+      "verifiedAt": "2026-12-01T02:11:18.336Z",
+      "screenshot": "docs/daily-checks/2026-12-01/scholarship-threads-public.jpg",
+      "threadReplies": [
+        {
+          "id": "DgY3xs3Eykq",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY3xs3Eykq",
+          "verifiedAt": "2026-12-01T02:11:18.336Z"
+        },
+        {
+          "id": "DgY3yK0k9hp",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY3yK0k9hp",
+          "verifiedAt": "2026-12-01T02:11:18.336Z"
+        },
+        {
+          "id": "DgY3ym7k8Yz",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY3ym7k8Yz",
+          "verifiedAt": "2026-12-01T02:11:18.336Z"
+        },
+        {
+          "id": "DgY3zBQk_20",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY3zBQk_20",
+          "verifiedAt": "2026-12-01T02:11:18.336Z"
+        }
+      ],
+      "lastReplyVerificationPending": false,
+      "campaign": "scholarship",
+      "network": "threads",
+      "id": "DgY3v1Ek9ZY",
+      "postId": "DgY3v1Ek9ZY",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY3v1Ek9ZY",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:11:18.336Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/scholarship-threads-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/scholarship-threads-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "sequenceEvidence": "docs/daily-checks/2026-12-01/scholarship-threads-sequence.txt",
+      "topic": "獎學金"
+    },
+    {
+      "category": "study-abroad",
+      "platform": "Facebook",
+      "url": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02nGXSnxso3b7pXayzq48X3PSHPY6rqhm7T1feJV9sappfSyyibBgGm8yMkWoyiSfkl",
+      "photoId": "1136587385784125",
+      "photoAttachedAt": "2026-12-01T02:07:55.260Z",
+      "copyAddedAt": "2026-12-01T02:08:02.666Z",
+      "verifiedAt": "2026-12-01T02:11:18.336Z",
+      "screenshot": "docs/daily-checks/2026-12-01/study-abroad-facebook-public.jpg",
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "id": "pfbid02nGXSnxso3b7pXayzq48X3PSHPY6rqhm7T1feJV9sappfSyyibBgGm8yMkWoyiSfkl",
+      "postId": "pfbid02nGXSnxso3b7pXayzq48X3PSHPY6rqhm7T1feJV9sappfSyyibBgGm8yMkWoyiSfkl",
+      "status": "PUBLISHED",
+      "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02nGXSnxso3b7pXayzq48X3PSHPY6rqhm7T1feJV9sappfSyyibBgGm8yMkWoyiSfkl",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:11:18.336Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/study-abroad-facebook-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/study-abroad-facebook-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "photoReadyEvidence": "docs/daily-checks/2026-12-01/study-abroad-photo-ready.txt",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-01T02:11:18.336Z",
+      "photoAttachments": [
+        {
+          "id": "1136587385784125",
+          "url": "https://www.facebook.com/photo/?fbid=1136587385784125"
+        }
+      ]
+    },
+    {
+      "category": "study-abroad",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/p/DgY3xrjj_R7/",
+      "verifiedAt": "2026-12-01T02:11:18.336Z",
+      "screenshot": "docs/daily-checks/2026-12-01/study-abroad-instagram-public.jpg",
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "id": "DgY3xrjj_R7",
+      "postId": "DgY3xrjj_R7",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/p/DgY3xrjj_R7/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:11:18.336Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/study-abroad-instagram-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/study-abroad-instagram-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/study-abroad/"
+    },
+    {
+      "category": "study-abroad",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/peter-chen-26a754228_share-7533351474005884928-0pSn/",
+      "verifiedAt": "2026-12-01T02:11:18.336Z",
+      "copyRepairedInPlace": true,
+      "screenshot": "docs/daily-checks/2026-12-01/study-abroad-linkedin-public.jpg",
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "id": "7533351474005884928",
+      "postId": "7533351474005884928",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_share-7533351474005884928-0pSn/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:11:18.336Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/study-abroad-linkedin-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/study-abroad-linkedin-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/study-abroad/"
+    },
+    {
+      "category": "study-abroad",
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ltuossdtw/post/DgY389DE-Nm",
+      "verifiedAt": "2026-12-01T02:11:18.336Z",
+      "screenshot": "docs/daily-checks/2026-12-01/study-abroad-threads-public.jpg",
+      "campaign": "study-abroad",
+      "network": "threads",
+      "id": "DgY389DE-Nm",
+      "postId": "DgY389DE-Nm",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY389DE-Nm",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:11:18.336Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/study-abroad-threads-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/study-abroad-threads-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/study-abroad/"
+    },
+    {
+      "category": "taiwan-universities",
+      "platform": "Instagram",
+      "url": "https://www.instagram.com/p/DgY4VdsDwsu/",
+      "verifiedAt": "2026-12-01T02:14:53.238Z",
+      "screenshot": "docs/daily-checks/2026-12-01/taiwan-universities-instagram-public.jpg",
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "id": "DgY4VdsDwsu",
+      "postId": "DgY4VdsDwsu",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.instagram.com/p/DgY4VdsDwsu/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:14:53.238Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/taiwan-universities-instagram-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/taiwan-universities-instagram-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/taiwan-universities/"
+    },
+    {
+      "category": "taiwan-universities",
+      "platform": "LinkedIn",
+      "url": "https://www.linkedin.com/posts/peter-chen-26a754228_%E6%83%B3%E5%9C%A82027%E5%B9%B4%E5%87%BA%E5%9C%8B%E4%BA%A4%E6%8F%9B%E5%85%88%E6%8A%8A%E9%81%B8%E6%A0%A1%E8%88%87%E5%AD%B8%E5%88%86%E6%8E%92%E5%A5%BD-%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E7%AC%AC%E4%B8%80%E6%A2%AF%E6%AC%A112%E6%9C%881%E6%97%A5%E9%96%8B%E6%94%BE%E7%94%B3%E8%AB%8B-share-7533352472938209280-3Cnw/",
+      "verifiedAt": "2026-12-01T02:14:53.238Z",
+      "screenshot": "docs/daily-checks/2026-12-01/taiwan-universities-linkedin-public.jpg",
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "id": "7533352472938209280",
+      "postId": "7533352472938209280",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E6%83%B3%E5%9C%A82027%E5%B9%B4%E5%87%BA%E5%9C%8B%E4%BA%A4%E6%8F%9B%E5%85%88%E6%8A%8A%E9%81%B8%E6%A0%A1%E8%88%87%E5%AD%B8%E5%88%86%E6%8E%92%E5%A5%BD-%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E7%AC%AC%E4%B8%80%E6%A2%AF%E6%AC%A112%E6%9C%881%E6%97%A5%E9%96%8B%E6%94%BE%E7%94%B3%E8%AB%8B-share-7533352472938209280-3Cnw/",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:14:53.238Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/taiwan-universities-linkedin-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/taiwan-universities-linkedin-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/taiwan-universities/"
+    },
+    {
+      "category": "taiwan-universities",
+      "platform": "Threads",
+      "url": "https://www.threads.com/@ltuossdtw/post/DgY4T9Ok4gP",
+      "verifiedAt": "2026-12-01T02:14:53.238Z",
+      "screenshot": "docs/daily-checks/2026-12-01/taiwan-universities-threads-public.jpg",
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "id": "DgY4T9Ok4gP",
+      "postId": "DgY4T9Ok4gP",
+      "status": "PUBLISHED",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY4T9Ok4gP",
+      "imageCount": 1,
+      "mediaKind": "uploaded-photo",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-01T02:14:53.238Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-01/taiwan-universities-threads-public.jpg",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/taiwan-universities-threads-public.jpg",
+      "copyVersion": "2026-12-01-v1",
+      "articleUrl": "https://globalednews.com/taiwan-universities/"
+    }
   ],
+  "peterImports": [],
+  "gaps": [],
   "preflight": {
     "newFacebook": "asset1355044634361784 composer verified",
     "facebook": "LTU asset101904929207004 composer verified",
@@ -464,5 +891,257 @@
     "scholarshipsPublished": 0,
     "regularSocialPublished": 0,
     "newFacebookPublished": 0
+  },
+  "archiveRemediation": {
+    "status": "complete",
+    "articles": [
+      {
+        "slug": "utokyo-fujigaki-president-selection-2027",
+        "path": "src/pages/news/utokyo-fujigaki-president-selection-2027.md",
+        "url": "https://globalednews.com/news/utokyo-fujigaki-president-selection-2027/",
+        "englishUrl": "https://globalednews.com/en/news/utokyo-fujigaki-president-selection-2027/",
+        "originalPublishedAt": "2026-10-25T05:11:56.053756+08:00",
+        "updatedAt": "2026-12-01T01:53:54.288824+00:00",
+        "status": "complete",
+        "verifiedAt": "2026-12-01T02:29:06.863616+00:00"
+      },
+      {
+        "slug": "uwa-chennai-final-approval-october-2026",
+        "path": "src/pages/news/uwa-chennai-final-approval-october-2026.md",
+        "url": "https://globalednews.com/news/uwa-chennai-final-approval-october-2026/",
+        "englishUrl": "https://globalednews.com/en/news/uwa-chennai-final-approval-october-2026/",
+        "originalPublishedAt": "2026-10-25T05:11:56.053756+08:00",
+        "updatedAt": "2026-12-01T01:53:54.288824+00:00",
+        "status": "complete",
+        "verifiedAt": "2026-12-01T02:29:06.863616+00:00"
+      },
+      {
+        "slug": "england-tef-quality-consultation-october-2026",
+        "path": "src/pages/news/england-tef-quality-consultation-october-2026.md",
+        "url": "https://globalednews.com/news/england-tef-quality-consultation-october-2026/",
+        "englishUrl": "https://globalednews.com/en/news/england-tef-quality-consultation-october-2026/",
+        "originalPublishedAt": "2026-10-24T05:12:53.459607+08:00",
+        "updatedAt": "2026-12-01T01:53:54.288824+00:00",
+        "status": "complete",
+        "verifiedAt": "2026-12-01T02:29:06.863616+00:00"
+      }
+    ],
+    "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
+    "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
+  },
+  "campusLeads": [
+    {
+      "university": "國立陽明交通大學",
+      "url": "https://www.nycu.edu.tw/oia/en/app/data/doc?detailNo=1574696868531671040&module=nycu0006&type=s",
+      "summary": "2027/28 outgoing exchange first call opens December1 09:00; closes January5 2027 17:00 Taiwan. Eligibility, nomination, host admission and scholarship are separate. December1 after09:00 now open.",
+      "verifiedAt": "2026-12-01T01:53:54.288824+00:00"
+    },
+    {
+      "university": "國立臺灣大學",
+      "url": "https://studyabroad.ntu.edu.tw/en/exchange-student/how-to-apply/",
+      "summary": "Initial November3–9 application closed. December2 16:00–December7 16:00 is first preference-listing round only for existing applicants, not new applications.",
+      "verifiedAt": "2026-12-01T01:53:54.288824+00:00"
+    },
+    {
+      "university": "國立中山大學",
+      "url": "https://oia.nsysu.edu.tw/p/405-1308-384613,c20621.php?Lang=zh-tw",
+      "summary": "2027/28 first other-country exchange application closed November17 17:00. Not advertised as open; older partner spreadsheets must not be treated as current places.",
+      "verifiedAt": "2026-12-01T01:53:54.288824+00:00"
+    }
+  ],
+  "deployment": {
+    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/46561075468",
+    "runId": 46561075468,
+    "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
+    "verifiedAt": "2026-12-01T10:28:58.4313911+08:00",
+    "workflowStatus": "completed",
+    "workflowConclusion": "success",
+    "status": "success"
+  },
+  "newFacebookPagePost": {
+    "category": "new-facebook",
+    "platform": "Facebook",
+    "url": "https://facebook.com/permalink.php?story_fbid=pfbid0eQaH43ktXykaxUw4cNL9si2uYn64QY1AaLayJttfU9UdkUJhCEZN1t48gHgr2df8l&id=61595164194381",
+    "photoId": "122127601689505473",
+    "photoUrl": "https://www.facebook.com/photo/?fbid=122127601689505473&set=a.122094964809505473",
+    "photoAttachedAt": "2026-12-01T02:14:52.865Z",
+    "copyAddedAt": "2026-12-01T02:14:53.238Z",
+    "verifiedAt": "2026-12-01T02:19:45.613Z",
+    "screenshot": "docs/daily-checks/2026-12-01/new-facebook-public.jpg",
+    "campaign": "new-facebook-page",
+    "network": "facebook",
+    "id": "pfbid0eQaH43ktXykaxUw4cNL9si2uYn64QY1AaLayJttfU9UdkUJhCEZN1t48gHgr2df8l",
+    "postId": "pfbid0eQaH43ktXykaxUw4cNL9si2uYn64QY1AaLayJttfU9UdkUJhCEZN1t48gHgr2df8l",
+    "status": "PUBLISHED",
+    "publicUrl": "https://facebook.com/permalink.php?story_fbid=pfbid0eQaH43ktXykaxUw4cNL9si2uYn64QY1AaLayJttfU9UdkUJhCEZN1t48gHgr2df8l&id=61595164194381",
+    "imageCount": 1,
+    "mediaKind": "uploaded-photo",
+    "mediaStatus": "VERIFIED",
+    "mediaVerifiedAt": "2026-12-01T02:19:45.613Z",
+    "mediaEvidence": "docs/daily-checks/2026-12-01/new-facebook-public.jpg",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-01/new-facebook-public.jpg",
+    "copyVersion": "2026-12-01-v1",
+    "articleUrl": "https://globalednews.com/news/uk-student-maintenance-funds-november-2026/",
+    "photoReadyEvidence": "docs/daily-checks/2026-12-01/new-facebook-photo-ready.txt",
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-01T02:19:45.613Z",
+    "photoAttachments": [
+      {
+        "id": "122127601689505473",
+        "url": "https://www.facebook.com/photo/?fbid=122127601689505473&set=a.122094964809505473"
+      }
+    ],
+    "pageId": "61595164194381"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-01T02:31:14.093825+00:00",
+    "httpPages": 18,
+    "ogImages": 9,
+    "liveMatchesBuiltContent": true,
+    "scholarshipTotal": 316,
+    "browserEvidence": "docs/daily-checks/2026-12-01/live-browser.json",
+    "httpEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json",
+    "scope": {
+      "checkedAt": "2026-12-01T02:31:00.132Z",
+      "radar": {
+        "total": 316,
+        "searchEnterEMMIR": 1,
+        "searchButtonUnknown": 0,
+        "reset": 316,
+        "loadMore": {
+          "before": 27,
+          "after": 51
+        },
+        "combined": "UK + masters + tuition + open"
+      },
+      "mobileHome": {
+        "h1": "國際教育新聞與全球升學情報",
+        "scrollWidth": 375,
+        "width": 390
+      },
+      "mobileRadar": {
+        "scrollWidth": 375,
+        "width": 390,
+        "searchEMMIR": true,
+        "combinedUKMasterTuitionOpen": 3,
+        "zero": 0,
+        "clear": 316,
+        "loadMore": {
+          "before": 27,
+          "after": 51
+        },
+        "livingAllowanceEMMIR": 1
+      },
+      "mobileArticle": {
+        "h1": "移民與跨文化研究EMMIR：每月1,400歐元，12月20日截止",
+        "scrollWidth": 375,
+        "width": 390
+      },
+      "campus": {
+        "search": "臺灣大學",
+        "stage": "大學生",
+        "results": 1,
+        "zeroResult": "陽明交大 (not in directory)",
+        "clear": 58
+      },
+      "diy": {
+        "query": "Aalto",
+        "results": 1
+      },
+      "desktop": {
+        "h1": "國際教育新聞與全球升學情報",
+        "scrollWidth": 2311,
+        "width": 2330
+      },
+      "ltu": {
+        "visible": 3,
+        "pool": 12,
+        "rotation": [
+          1,
+          2,
+          6
+        ]
+      },
+      "domestic": {
+        "school": "國立陽明交通大學",
+        "query": "資訊",
+        "results": 3,
+        "zero": 0,
+        "reset": 1866,
+        "scope": "Two developed department profiles and one index-only entry distinguished"
+      }
+    }
+  },
+  "ltuReview": {
+    "checkedAt": "2026-12-01T02:31:14.093825+00:00",
+    "status": "reviewed-selected-originals",
+    "sourceUrls": [
+      "https://money.udn.com/money/story/5723/8815124",
+      "https://www.nownews.com/news/6697174",
+      "https://udn.com/news/story/6898/9271435"
+    ],
+    "readScope": "All three original article bodies read December1. Economic Daily and NOWnews overlap in institutional material and are not counted as independent corroboration. Links remain historical media coverage, not current admissions promises.",
+    "rotation": [
+      1,
+      2,
+      6
+    ],
+    "pool": 12,
+    "visible": 3,
+    "rotationEvidence": "docs/daily-checks/2026-12-01/ltu-rotation-boundaries.json",
+    "priorRestrictions": "SETN, Storm and Liberty original-source safety restrictions retained; not retried or bypassed. Other nine originals not claimed freshly reread."
+  },
+  "completedAt": "2026-12-01T02:31:14.093825+00:00",
+  "manualActions": [],
+  "blocker": null,
+  "lastCheckpointAt": "2026-12-01T02:31:14.093825+00:00",
+  "resolvedBlockers": [
+    {
+      "action": "normal main push and original 15+1 publication",
+      "authorization": "授權本次推送部署及原15+1則發布",
+      "resolution": "Explicit authorization used; ordinary push and native publication succeeded."
+    }
+  ],
+  "deliveryTiming": {
+    "deadline": "2026-12-01T08:00:00+08:00",
+    "deadlineMissed": true,
+    "actualCompletedAt": "2026-12-01T02:31:14.093825+00:00"
+  },
+  "publicationNotes": [
+    "All 16 main posts and four scholarship Threads replies publicly read back; no republishing.",
+    "Aalto LinkedIn body repaired by editing the same post; retained original ID and photo.",
+    "Native platforms only. No Metricool, paid promotion, automation changes or new schedules."
+  ],
+  "verification": {
+    "status": "COMPLETE",
+    "checkedAt": "2026-12-01T02:31:35.071544+00:00",
+    "evidence": "docs/daily-checks/2026-12-01/verification.txt"
+  },
+  "build": {
+    "status": "PASS",
+    "astroPages": 777,
+    "bilingualPairs": 1080,
+    "translationMissing": 0,
+    "photoPreviews": 2150,
+    "uniquePhotos": 487,
+    "canonicalUrls": 2144,
+    "log": "docs/daily-checks/2026-12-01/acceptance-fix-build.log"
+  },
+  "security": {
+    "regressionTests": 4,
+    "failed": 0,
+    "high": 0,
+    "critical": 0,
+    "moderate": 2,
+    "low": 2,
+    "status": "PASS",
+    "note": "Initial restricted-network audit unavailable; standard network retry passed without weakening checks."
+  },
+  "evidenceStorage": {
+    "screenshots": "Saved locally in OneDrive project and hash-verified delivery folder; not pushed to public repository",
+    "cloudSyncVerified": false
   }
 }
