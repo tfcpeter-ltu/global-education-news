@@ -8,7 +8,7 @@ import StudentJourney from "../student-journey";
 import StudentFeedback from "../student-feedback";
 import AiApplicationPanel from "../ai-application-panel";
 import { ExperiencesPanel, ApplicationWritingSummary } from "../writing-panels";
-import { studentAuth, studentFetch } from "@/lib/student-client";
+import { studentAuth, studentFetch, portalFetch } from "@/lib/student-client";
 import { type StudentWorkspace } from "@/lib/student-workspace";
 import { formatWritingTime } from "@/lib/writing-display";
 export default function StudentPortal() {
@@ -34,6 +34,15 @@ export default function StudentPortal() {
   const generation = useRef(0);
   const identity = useRef<string | null>(null);
   async function load() {
+    const roleResponse = await portalFetch("/api/counseling");
+    if (!roleResponse.ok) throw Error("無法確認帳號權限，請重新登入後重試。");
+    const access = (await roleResponse.json()) as { actor_id: string; role: string };
+    const activeSession = (await studentAuth().auth.getSession()).data.session;
+    if (activeSession?.user.id !== access.actor_id) return;
+    if (access.role === "teacher" || access.role === "admin") {
+      window.location.replace("/counseling");
+      return;
+    }
     const res = await studentFetch();
     const data = (await res.json()) as {
       student: StudentWorkspace;
@@ -241,7 +250,7 @@ export default function StudentPortal() {
           <section className="auth-card">
             <span className="eyebrow">LTU STUDENT · PREVIEW</span>
             <h1>學生升學申請工作室</h1>
-            <p>用自己的帳號整理經歷、選校與文書，成果保存到個人雲端檔案。</p>
+            <p>學生整理經歷、選校與文書；已核准員工使用原有 LTU Email 與密碼登入，會直接進入老師／管理員工作台，不必重新註冊。</p>
             <div className="ai-actions">
               <Button
                 variant={mode === "login" ? "default" : "outline"}
@@ -250,7 +259,7 @@ export default function StudentPortal() {
                   setError("");
                 }}
               >
-                學生登入
+                學生／員工登入
               </Button>
               <Button
                 variant={mode === "register" ? "default" : "outline"}

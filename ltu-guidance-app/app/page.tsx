@@ -1,3 +1,4 @@
 import Workspace from './workspace';
 import AuthGate from './auth-gate';
-export default function Home(){return <AuthGate><Workspace/></AuthGate>;}
+import StudentEntryBanner from './student-entry-banner';
+export default function Home(){return <><StudentEntryBanner/><AuthGate><Workspace/></AuthGate></>;}

@@ -1,2 +1,3 @@
 import CounselingPortal from "../counseling-portal";
-export default function Page() { return <CounselingPortal />; }
+import StudentEntryBanner from "../student-entry-banner";
+export default function Page() { return <><StudentEntryBanner/><CounselingPortal /></>; }
