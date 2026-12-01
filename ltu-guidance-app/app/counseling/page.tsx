@@ -1,7 +1,8 @@
-import CounselingPortal from "../counseling-portal";
-import StudentEntryBanner from "../student-entry-banner";
-export default async function Page({ searchParams }: { searchParams: Promise<{ student?: string }> }) {
- const query=await searchParams;
- const studentId=typeof query.student==='string'&&/^[0-9a-f-]{36}$/i.test(query.student)?query.student:undefined;
- return <><StudentEntryBanner/><CounselingPortal studentId={studentId}/></>;
+import { redirect } from "next/navigation";
+
+// Keep older workbench bookmarks and assigned-student links on the shared entrance.
+export default async function Page({searchParams}: {searchParams: Promise<{student?: string}>}) {
+  const {student} = await searchParams;
+  const studentId = typeof student === "string" && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(student) ? student : undefined;
+  redirect(studentId ? `/?student=${encodeURIComponent(studentId)}` : "/");
 }
