@@ -1,6 +1,6 @@
 -- All fixtures are rolled back. Uses existing verified identities without credentials.
 begin;
-select set_config('qa.owner',(select id::text from auth.users where email='slim2007960913@gmail.com' and email_confirmed_at is not null),true);
+select set_config('qa.owner',(select u.id::text from auth.users u where u.email_confirmed_at is not null and lower(u.email) not in ('tfcpeter@gmail.com','blythacademy.taiwan@gmail.com','editor.jsti.ltu@gmail.com') and not exists(select 1 from public.ltu_preview_teacher_profiles p where p.user_id=u.id) and not exists(select 1 from public.guidance_teachers t where t.user_id=u.id) order by u.created_at limit 1),true);
 select set_config('qa.admin',(select id::text from auth.users where email='tfcpeter@gmail.com' and email_confirmed_at is not null),true);
 select set_config('qa.teacher',(select user_id::text from public.ltu_preview_teacher_profiles where status='approved' order by user_id limit 1),true);
 select set_config('qa.other',(select user_id::text from public.ltu_preview_teacher_profiles where status='approved' order by user_id desc limit 1),true);
@@ -14,7 +14,7 @@ do $$begin
  if (select count(*) from public.guidance_student_account_links where guidance_id='qa-link-rollback-20261201')<>1 then raise exception 'admin cannot read link';end if;
  begin insert into public.guidance_student_account_links(guidance_id,student_id) values('qa-link-rollback-20261201',current_setting('qa.owner')::uuid);raise exception 'duplicate link accepted';exception when unique_violation then null;end;
 end$$;
-select set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('qa.owner'),'email','slim2007960913@gmail.com','role','authenticated')::text,true);
+select set_config('request.jwt.claims',jsonb_build_object('sub',current_setting('qa.owner'),'email','student-fixture@example.invalid','role','authenticated')::text,true);
 do $$begin
  if exists(select 1 from public.guidance_student_account_links) then raise exception 'student can see teacher record link';end if;
  if exists(select 1 from public.guidance_students where id='qa-link-rollback-20261201') then raise exception 'student can read legacy teacher record';end if;

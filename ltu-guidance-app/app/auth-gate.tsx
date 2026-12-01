@@ -110,7 +110,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
         <section className="auth-card">正在確認登入狀態…</section>
       </main>
     );
-  if (ready && !access?.approved && !access?.profile && !access?.admin && !access?.cloudOnly) return <main className="auth-page"><section className="auth-card"><h1>選擇使用入口</h1><p>學生請進入自己的升學申請工作室；老師可申請教師資格後由管理員核准。</p><a href="/student">進入學生工作室 →</a><br/><a href="/counseling">教師申請／輔導工作台 →</a></section></main>;
+  if (ready && !access?.approved && !access?.profile && !access?.admin && !access?.cloudOnly) return <main className="auth-page"><section className="auth-card"><h1>選擇使用入口</h1><p>目前登入：{getSession()?.user.email}</p><p>學生請進入自己的升學申請工作室；老師可申請教師資格後由管理員核准。</p><a href="/student">進入學生工作室 →</a><br/><a href="/counseling">教師申請／輔導工作台 →</a><p><Button variant="outline" onClick={signOut}>登出並切換帳號</Button></p></section></main>;
   if (ready && access?.cloudOnly) return <><header className="teacher-toolbar"><strong>LTU 升學輔導資料庫 · 學生雲端檔案與批註</strong><Button variant="outline" onClick={signOut}>登出</Button></header><main><p>僅列出管理員指派給你的學生。點選姓名開啟同一份學生雲端檔案；未授予既有全體學生資料的權限。</p><CounselingPortal embedded /></main></>;
   if (ready && !access?.profile && !access?.admin)
     return (
@@ -347,7 +347,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
   return (
     <>
       <div className="auth-toolbar">
-        <a href="/counseling">師生輔導與指派（預覽）</a>
+        <a href="/counseling">師生輔導與指派</a>
         {access?.admin && (
           <Button variant="outline" onClick={() => setReview(!review)}>
             {review ? "返回升學輔導" : "老師註冊審核"}
