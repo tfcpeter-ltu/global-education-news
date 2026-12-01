@@ -15,7 +15,8 @@ import { Input } from "@/components/ui/input";
 import CounselingPortal from "./counseling-portal";
 import TeacherReview from "./teacher-review";
 import {studentAuth} from "@/lib/student-client";
-export default function AuthGate({ children }: { children: React.ReactNode }) {
+import { useRouter } from "next/navigation";
+export default function AuthGate({ children, requestedStudentId }: { children: React.ReactNode; requestedStudentId?: string }) {
   const [ready, setReady] = useState(false),
     [checking, setChecking] = useState(true),
     [mode, setMode] = useState("login"),
@@ -31,6 +32,10 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
     [access, setAccess] = useState<any>(null),
     [review, setReview] = useState(false);
   const activeActor=useRef("");
+  const router = useRouter();
+  const [teacherIntent, setTeacherIntent] = useState(false);
+  const studentDestination = ready && !teacherIntent && !access?.approved && !access?.profile && !access?.admin && !access?.cloudOnly;
+  useEffect(() => { if (studentDestination) router.replace("/student"); }, [studentDestination, router]);
   async function check() {
     const expectedActor=getSession()?.user.id;
     const r = await apiFetch("/api/teachers");
@@ -48,18 +53,20 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
       const cloud = await apiFetch("/api/counseling");
       const role = (await cloud.json()) as { role?: string };
       if(getSession()?.user.id!==expectedActor)return;
-      if (cloud.ok && ["teacher", "admin"].includes(role.role || "")) { setAccess({ ...d, cloudOnly: true }); setReady(true); return; }
+      if (!cloud.ok) throw Error("暫時無法確認帳號權限，請稍後再試。");
+      if (["teacher", "admin"].includes(role.role || "")) { setAccess({ ...d, cloudOnly: true }); setReady(true); return; }
     }
     setAccess(d);
     setReady(true);
   }
   useEffect(() => {
     let alive=true;
+    setTeacherIntent(new URLSearchParams(window.location.search).get("apply") === "teacher");
     const {data:{subscription}}=studentAuth().auth.onAuthStateChange((event,session)=>{
-      if(event==="SIGNED_OUT"){activeActor.current="";setReady(false);setAccess(null);}
+      if(event==="SIGNED_OUT"){activeActor.current="";setReady(false);setAccess(null);setReview(false);}
       if(event==="SIGNED_IN"&&session){
         const previous=activeActor.current;activeActor.current=session.user.id;
-        if(previous&&previous!==session.user.id){setReady(false);setAccess(null);setChecking(true);
+        if(previous&&previous!==session.user.id){setReady(false);setAccess(null);setReview(false);setChecking(true);
         setTimeout(()=>{if(alive)check().catch(e=>setError(e.message)).finally(()=>setChecking(false));},0);
         }
       }
@@ -75,6 +82,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
     setNotice("");
     try {
       if (mode === "register") {
+        setTeacherIntent(true);
         if (password.length < 8) throw Error("密碼至少需要 8 個字元");
         const d: any = await registerTeacher(email.trim(), password, {
           name: name.trim(),
@@ -110,13 +118,14 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
         <section className="auth-card">正在確認登入狀態…</section>
       </main>
     );
-  if (ready && !access?.approved && !access?.profile && !access?.admin && !access?.cloudOnly) return <main className="auth-page"><section className="auth-card"><h1>選擇使用入口</h1><p>目前登入：{getSession()?.user.email}</p><p>學生請進入自己的升學申請工作室；老師可申請教師資格後由管理員核准。</p><a href="/student">進入學生工作室 →</a><br/><a href="/counseling">教師申請／輔導工作台 →</a><p><Button variant="outline" onClick={signOut}>登出並切換帳號</Button></p></section></main>;
-  if (ready && access?.cloudOnly) return <><header className="teacher-toolbar"><strong>LTU 升學輔導資料庫 · 學生雲端檔案與批註</strong><Button variant="outline" onClick={signOut}>登出</Button></header><main><p>僅列出管理員指派給你的學生。點選姓名開啟同一份學生雲端檔案；未授予既有全體學生資料的權限。</p><CounselingPortal embedded /></main></>;
+  if (studentDestination) return <main className="auth-page"><section className="auth-card"><p role="status">正在開啟你的學生申請工作室…</p><a href="/student">前往學生申請工作室</a></section></main>;
+  if (ready && access?.cloudOnly) return <><header className="teacher-toolbar"><strong>LTU 升學輔導資料庫 · 學生雲端檔案與批註</strong><Button variant="outline" onClick={signOut}>登出</Button></header><main><p>僅列出管理員指派給你的學生。點選姓名開啟同一份學生雲端檔案；未授予既有全體學生資料的權限。</p><CounselingPortal embedded studentId={requestedStudentId}/></main></>;
   if (ready && !access?.profile && !access?.admin)
     return (
       <main className="auth-page">
         <section className="auth-card">
-          <h1>提交教師申請</h1>
+          <h1>申請教師資格</h1>
+          <p><a href="/student">回學生申請工作室</a></p>
           <p>您已登入。請填寫任教資料，提交後由管理員審核。</p>
           <form
             onSubmit={async (e) => {
@@ -221,9 +230,9 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
           <div className="eyebrow">LTU EDUCATION · COUNSELLING</div>
           <h1>LTU OSSD 升學輔導資料庫</h1>
           <p>
-            <a href="/student" className="ai-open-chatgpt">
-              學生登入／註冊 →
-            </a>
+            <a href="/student?mode=register" className="ai-open-chatgpt">
+              首次使用的學生：建立帳號 →
+            </a>{" · "}<a href="/student/demo">學生申請操作範例</a>
           </p>
           <div className="auth-modes">
             <Button
@@ -234,7 +243,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
                 setNotice("");
               }}
             >
-              教師／管理員登入
+              帳號登入
             </Button>
             <Button
               variant={mode === "register" ? "default" : "outline"}
@@ -252,7 +261,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
               ? "填寫教師資料提出申請，經管理員核准後開通。若此 Email 已註冊過，請先登入再提交教師申請。"
               : mode === "verify"
                 ? "已註冊請登入；首次註冊請完成 Email 驗證"
-                : "已註冊帳號請直接登入。尚未提出教師申請者，可於登入後提交；工作台仍需管理員核准。"}
+                : "學生、教師與管理員皆使用原有 Email 登入，系統依帳號開啟對應功能。"}
           </p>
           <form onSubmit={submit}>
             {mode === "register" && (
@@ -338,7 +347,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
                   ? "提交老師註冊申請"
                   : mode === "verify"
                     ? "驗證 Email"
-                    : "登入管理系統"}
+                    : "登入升學輔導系統"}
             </Button>
           </form>
         </section>
@@ -347,10 +356,10 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
   return (
     <>
       <div className="auth-toolbar">
-        <a href="/counseling">師生輔導與指派</a>
+        <strong>升學輔導工作台</strong>
         {access?.admin && (
           <Button variant="outline" onClick={() => setReview(!review)}>
-            {review ? "返回升學輔導" : "老師註冊審核"}
+            {review ? "返回學生名單" : "教師名單與資格審核"}
           </Button>
         )}
         <Button variant="outline" onClick={signOut}>

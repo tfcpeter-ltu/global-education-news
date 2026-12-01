@@ -1,4 +1,8 @@
 import Workspace from './workspace';
 import AuthGate from './auth-gate';
-import StudentEntryBanner from './student-entry-banner';
-export default function Home(){return <><StudentEntryBanner/><AuthGate><Workspace/></AuthGate></>;}
+
+export default async function Home({searchParams}: {searchParams: Promise<{student?: string}>}) {
+  const {student} = await searchParams;
+  const studentId = typeof student === "string" && /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i.test(student) ? student : undefined;
+  return <AuthGate requestedStudentId={studentId}><Workspace initialStudentId={studentId}/></AuthGate>;
+}

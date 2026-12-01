@@ -42,6 +42,8 @@ export default function StudentPortal() {
       setMode("login");
       setNotice("Email 驗證已完成，請輸入帳號與密碼登入。");
       window.history.replaceState(null, "", "/student");
+    } else if (query.get("mode") === "register") {
+      setMode("register");
     }
   }, []);
   useEffect(() => {
@@ -380,7 +382,7 @@ export default function StudentPortal() {
               </Button>}
             </form>
             <p className="muted">
-              個人雲端檔案 · AI使用自己的ChatGPT · <a href="/counseling">教師入口</a> · <a href="/student/demo">查看 Demo 範例</a>
+              個人雲端檔案 · AI使用自己的ChatGPT · <a href="/">統一登入</a> · <a href="/student/demo">查看 Demo 範例</a>
             </p>
           </section>
         </main>
@@ -395,7 +397,7 @@ export default function StudentPortal() {
           <Button onClick={() => load().catch((e) => setError(e.message))}>
             重新載入
           </Button>
-          <a href="/counseling">老師／管理員輔導入口</a>
+          {["teacher", "admin"].includes(accountRole) ? <a href="/">老師／管理員工作台</a> : <a href="/?apply=teacher">申請教師資格</a>}
           <Button variant="outline" onClick={logout}>
             登出
           </Button>
@@ -414,7 +416,7 @@ export default function StudentPortal() {
         <section className="notice" aria-label="師生入口切換">
           <strong>你目前以{accountRole === "admin" ? "管理員" : "教師"}帳號查看學生工作室。</strong>
           <p>這裡只顯示此登入帳號本人的檔案，不會開啟任何受輔導學生的資料。學生請用自己的帳號登入。</p>
-          <p><a href="/counseling">前往老師／管理員工作台 →</a> · <a href="/student/demo">查看學生操作 Demo →</a></p>
+          <p><a href="/">前往老師／管理員工作台 →</a> · <a href="/student/demo">查看學生操作 Demo →</a></p>
         </section>
       )}
       <header className="top">
