@@ -215,7 +215,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
           </b>
           <div>
             {admin ? "管理員師生指派" : "老師輔導工作台"}
-            <small>獨立預覽資料區</small>
+            <small>師生共用雲端輔導 · <a href="/student/demo">Demo 範例</a></small>
           </div>
         </div>
         <div className="top-actions">

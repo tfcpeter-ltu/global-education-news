@@ -372,7 +372,7 @@ export default function StudentPortal() {
               </Button>
             </form>
             <p className="muted">
-              獨立預覽資料區 · AI使用自己的ChatGPT · <a href="/">教師入口</a>
+              個人雲端檔案 · AI使用自己的ChatGPT · <a href="/counseling">教師入口</a> · <a href="/student/demo">查看 Demo 範例</a>
             </p>
           </section>
         </main>
@@ -399,7 +399,7 @@ export default function StudentPortal() {
     <>
       <Toaster richColors />
       <div className="writing-preview-banner">
-        學生升學工作室預覽 · 與升學輔導資料庫共用個人雲端檔案 ·
+        學生升學工作室 · 與升學輔導資料庫共用個人雲端檔案 ·
         學生自行編輯，管理員指派的老師可查看及批註
       </div>
       <header className="top">
