@@ -101,7 +101,7 @@ export default function CounselingPortal({ embedded = false, studentId, compact 
     studentAuth()
       .auth.getSession()
       .then(async ({ data }) => {
-        if (data.session && alive) await read();
+        if (data.session && alive) { await read(); if (studentId && alive) await open(studentId); }
       })
       .catch((e) => setError(e.message))
       .finally(() => setLoading(false));
@@ -154,6 +154,7 @@ export default function CounselingPortal({ embedded = false, studentId, compact 
                 if (error) throw error;
                 setPassword("");
                 await read();
+                if (studentId) await open(studentId);
               });
             }}
           >
