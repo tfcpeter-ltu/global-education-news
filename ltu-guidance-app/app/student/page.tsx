@@ -31,6 +31,7 @@ export default function StudentPortal() {
     [filter, setFilter] = useState("all"),
     [school, setSchool] = useState(""),
     [program, setProgram] = useState("");
+  const [accountRole, setAccountRole] = useState("student");
   const generation = useRef(0);
   const identity = useRef<string | null>(null);
   async function load() {
@@ -39,10 +40,7 @@ export default function StudentPortal() {
     const access = (await roleResponse.json()) as { actor_id: string; role: string };
     const activeSession = (await studentAuth().auth.getSession()).data.session;
     if (activeSession?.user.id !== access.actor_id) return;
-    if (access.role === "teacher" || access.role === "admin") {
-      window.location.replace("/counseling");
-      return;
-    }
+    setAccountRole(access.role);
     const res = await studentFetch();
     const data = (await res.json()) as {
       student: StudentWorkspace;
@@ -68,6 +66,7 @@ export default function StudentPortal() {
       if (event === "SIGNED_OUT") {
         identity.current = null;
         setStudent(null);
+        setAccountRole("student");
         setLogged(false);
         setDirty(false);
         setFilter("all");
@@ -250,7 +249,7 @@ export default function StudentPortal() {
           <section className="auth-card">
             <span className="eyebrow">LTU STUDENT</span>
             <h1>學生升學申請工作室</h1>
-            <p>學生整理經歷、選校與文書；已核准員工使用原有 LTU Email 與密碼登入，會直接進入老師／管理員工作台，不必重新註冊。</p>
+            <p>學生整理經歷、選校與文書；已核准員工可沿用原有 LTU Email 與密碼登入，再自行切換學生工作室或老師工作台，不必重新註冊。</p>
             <div className="ai-actions">
               <Button
                 variant={mode === "login" ? "default" : "outline"}
@@ -402,6 +401,13 @@ export default function StudentPortal() {
         學生升學工作室 · 與升學輔導資料庫共用個人雲端檔案 ·
         學生自行編輯，管理員指派的老師可查看及批註
       </div>
+      {(accountRole === "teacher" || accountRole === "admin") && (
+        <section className="notice" aria-label="師生入口切換">
+          <strong>你目前以{accountRole === "admin" ? "管理員" : "教師"}帳號查看學生工作室。</strong>
+          <p>這裡只顯示此登入帳號本人的檔案，不會開啟任何受輔導學生的資料。學生請用自己的帳號登入。</p>
+          <p><a href="/counseling">前往老師／管理員工作台 →</a> · <a href="/student/demo">查看學生操作 Demo →</a></p>
+        </section>
+      )}
       <header className="top">
         <div className="brand">
           <b>
