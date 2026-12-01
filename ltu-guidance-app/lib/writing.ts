@@ -73,7 +73,7 @@ export type WritingVersion = z.infer<typeof versionSchema>;
 export const taskSchema = z.object({
   id,
   title: short,
-  type: z.enum(["個人陳述", "命題文書", "簡歷 CV", "推薦人素材", "作品說明"]),
+  type: z.enum(["個人陳述", "命題文書", "簡歷 CV", "推薦人素材", "作品說明", "動機信", "學習歷程"]),
   applicationId: short,
   owner: short,
   stage: z.enum(writingStages),

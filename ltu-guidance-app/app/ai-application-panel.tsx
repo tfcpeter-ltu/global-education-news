@@ -26,6 +26,7 @@ import ApplicationWizard, {
   initialSettings,
 } from "./application-wizard";
 import { type WritingSettings } from "@/lib/ai-application";
+import { coachingStages } from "@/lib/admissions-coaching";
 import { formatWritingTime } from "@/lib/writing-display";
 
 export default function AiApplicationPanel({
@@ -74,7 +75,7 @@ export default function AiApplicationPanel({
         return;
       }
       const next = newAiSession(kind, student, appId);
-      if (["suite", "ps", "cv", "rl", "essay"].includes(kind))
+      if (["suite", "ps", "cv", "rl", "essay", "motivation", "learning", "portfolio"].includes(kind))
         next.settings = { ...initialSettings, major: student.major || "" };
       onChange([...sessions, { ...next, ...(settings ? { settings } : {}) }]);
       setActiveId(next.id);
@@ -123,6 +124,7 @@ export default function AiApplicationPanel({
         {
           id: crypto.randomUUID(),
           at: new Date().toISOString(),
+          coachingStage: active.coachingStage,
           instructions: active.instructions,
           settings: active.settings,
           context: active.context,
@@ -279,7 +281,7 @@ export default function AiApplicationPanel({
                           : "等待在ChatGPT執行"}
                       </span>
                     </div>
-                    {["suite", "ps", "cv", "rl", "essay"].includes(
+                    {["suite", "ps", "cv", "rl", "essay", "motivation", "learning", "portfolio"].includes(
                       active.recipe,
                     ) && (
                       <WritingFields
@@ -298,6 +300,7 @@ export default function AiApplicationPanel({
                         }}
                       />
                     )}
+                    {!["background", "schools"].includes(active.recipe) && <section className="app-section" aria-label="文書教練五階段"><h3>先問清楚，再寫出屬於你的文書</h3><p>依序補資料、比較主線、確認大綱、協作草稿與審閱修訂。每輪選擇階段後，仍由你複製提示詞到自己的 ChatGPT 執行。</p><div className="ai-actions">{coachingStages.map(([key,label]) => <Button key={key} variant={active.coachingStage === key ? "default" : "outline"} aria-pressed={active.coachingStage === key} onClick={() => { patch({coachingStage:key, ...(active.settings && (key === "draft" || key === "outline") ? {settings:{...active.settings,outlineOnly:key === "outline"}} : {})}); setConsent(false); }}>{label}</Button>)}</div><Button variant="outline" onClick={() => { patch({instructions: recipe!.instruction}); setConsent(false); toast.success("已載入加強版提示詞；背景、原稿與成果版本保留，可繼續編輯。"); }}>載入加強版提示詞</Button><p className="muted">舊任務不會自動覆寫自訂提示詞；需要更新時再按載入。文書內容仍由你核對，老師可透過原有流程批註。</p></section>}
                     <label className="field">
                       <span>可修改的任務提示詞</span>
                       <Textarea
@@ -588,7 +591,7 @@ export default function AiApplicationPanel({
                     </p>
                     {active.recipe === "suite" && (
                       <p className="notice">
-                        全套文書請保留提示詞指定的PS、CV、RL、ESSAY區塊標記，再按「建立文書草稿」分開存入。背景策略保留在原始成果中。匯入前請確認內容確實是草稿，而非待補問題。
+                        全套文書請保留提示詞指定的PS、CV、RL、ESSAY、MOTIVATION、LEARNING、PORTFOLIO區塊標記，再按「建立文書草稿」分開存入。背景策略保留在原始成果中。匯入前請確認內容確實是草稿，而非待補問題。
                       </p>
                     )}
                     {active.revisions.length > 0 && (

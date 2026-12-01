@@ -20,7 +20,10 @@ const docs = [
   ["PS", "個人陳述 PS"],
   ["CV", "履歷 CV"],
   ["RL", "推薦人素材"],
-  ["ESSAY", "命題 Essay"],
+  ["ESSAY", "小 Essay／命題文書"],
+  ["MOTIVATION", "動機信"],
+  ["LEARNING", "學習歷程"],
+  ["PORTFOLIO", "作品集 Portfolio"],
 ] as const;
 export function WritingFields({
   value,
@@ -76,7 +79,7 @@ export function WritingFields({
           </select>
         </label>
       </div>
-      {(single === "ps" || !single) && (
+      {(["ps", "motivation", "learning", "portfolio"].includes(single || "") || !single) && (
         <label className="writing-check">
           <input
             type="checkbox"
@@ -86,10 +89,9 @@ export function WritingFields({
           先寫大綱，確認主線後再寫正文
         </label>
       )}
-      {(single === "essay" ||
-        (!single && value.documents.includes("ESSAY"))) && (
+      {true && (
         <label>
-          校方題目與官方來源
+          校方題目、格式與官方來源
           <Textarea
             rows={3}
             maxLength={5000}
@@ -124,6 +126,10 @@ export function WritingFields({
           </select>
         </label>
       )}
+      <label>英文協助程度<select value={value.englishLevel || "尚待確認"} onChange={(e) => patch({englishLevel:e.target.value})}><option>尚待確認</option><option>能自行寫作，協助結構與校對</option><option>可閱讀英文，需要表達與語氣協助</option><option>先用中文釐清內容，再逐段學習英文</option></select></label>
+      <label>我自己的寫作樣本（選填）<Textarea rows={3} maxLength={3000} value={value.voiceSample || ""} onChange={(e) => patch({voiceSample:e.target.value})} placeholder="貼一小段自己寫的文字，讓協作保留你的語氣。"/></label>
+      <label>已查證的學校特色與來源<Textarea rows={3} maxLength={5000} value={value.schoolFacts || ""} onChange={(e) => patch({schoolFacts:e.target.value})} placeholder="課程、教學方式或資源，附官方網址；未確認就留待查。"/></label>
+      <label>素材事實與待補證據<Textarea rows={4} maxLength={5000} value={value.evidenceNotes || ""} onChange={(e) => patch({evidenceNotes:e.target.value})} placeholder="時間、本人角色、實際行動、成果、反思；作品集補作品與迭代過程，學習歷程補方法與證據。請勿貼不必要個資。"/></label>
       <label>
         自訂側重點
         <Textarea

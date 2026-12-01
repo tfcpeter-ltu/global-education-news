@@ -510,6 +510,8 @@ export function WritingPanel({
                       "簡歷 CV",
                       "推薦人素材",
                       "作品說明",
+                      "動機信",
+                      "學習歷程",
                     ]}
                     onChange={(v) => patch({ type: v as WritingTask["type"] })}
                   />

@@ -1,0 +1,7 @@
+Source: https://github.com/Haadhi76/SOP_Consultant
+Commit: 5522a872b44272738160b9415487421641807ced
+License: MIT (retained in LICENSE)
+Installed local skill: C:/Users/User/.codex/skills/statement-of-purpose
+LTU adaptation: lib/admissions-coaching.ts. The upstream is graduate-focused; LTU uses undergraduate-appropriate examples, preserves official question formats, and adds independently written CV, small Essay, learning-portfolio and artwork workflows.
+Only Markdown references are vendored. No upstream scripts are executed. No student data is sent to this repository or any paid API. Students explicitly copy prompts into their own ChatGPT.
+The local Codex installation becomes discoverable on the next turn; this task read and applied the installed files directly. Web-app behavior comes from the integrated code, not automatic execution of Markdown.
