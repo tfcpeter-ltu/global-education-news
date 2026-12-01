@@ -1,0 +1,70 @@
+{
+  "checkedAt": "2026-12-01T02:31:00.132Z",
+  "radar": {
+    "total": 316,
+    "searchEnterEMMIR": 1,
+    "searchButtonUnknown": 0,
+    "reset": 316,
+    "loadMore": {
+      "before": 27,
+      "after": 51
+    },
+    "combined": "UK + masters + tuition + open"
+  },
+  "mobileHome": {
+    "h1": "國際教育新聞與全球升學情報",
+    "scrollWidth": 375,
+    "width": 390
+  },
+  "mobileRadar": {
+    "scrollWidth": 375,
+    "width": 390,
+    "searchEMMIR": true,
+    "combinedUKMasterTuitionOpen": 3,
+    "zero": 0,
+    "clear": 316,
+    "loadMore": {
+      "before": 27,
+      "after": 51
+    },
+    "livingAllowanceEMMIR": 1
+  },
+  "mobileArticle": {
+    "h1": "移民與跨文化研究EMMIR：每月1,400歐元，12月20日截止",
+    "scrollWidth": 375,
+    "width": 390
+  },
+  "campus": {
+    "search": "臺灣大學",
+    "stage": "大學生",
+    "results": 1,
+    "zeroResult": "陽明交大 (not in directory)",
+    "clear": 58
+  },
+  "diy": {
+    "query": "Aalto",
+    "results": 1
+  },
+  "desktop": {
+    "h1": "國際教育新聞與全球升學情報",
+    "scrollWidth": 2311,
+    "width": 2330
+  },
+  "ltu": {
+    "visible": 3,
+    "pool": 12,
+    "rotation": [
+      1,
+      2,
+      6
+    ]
+  },
+  "domestic": {
+    "school": "國立陽明交通大學",
+    "query": "資訊",
+    "results": 3,
+    "zero": 0,
+    "reset": 1866,
+    "scope": "Two developed department profiles and one index-only entry distinguished"
+  }
+}
