@@ -1,6 +1,7 @@
 "use client";
-import { FormEvent, useEffect, useState } from "react";
+import { FormEvent, useEffect, useState, useRef } from "react";
 import {
+  restoreSession,
   getSession,
   signIn,
   signOut,
@@ -13,6 +14,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import CounselingPortal from "./counseling-portal";
 import TeacherReview from "./teacher-review";
+import {studentAuth} from "@/lib/student-client";
 export default function AuthGate({ children }: { children: React.ReactNode }) {
   const [ready, setReady] = useState(false),
     [checking, setChecking] = useState(true),
@@ -28,12 +30,15 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
     [busy, setBusy] = useState(false),
     [access, setAccess] = useState<any>(null),
     [review, setReview] = useState(false);
+  const activeActor=useRef("");
   async function check() {
+    const expectedActor=getSession()?.user.id;
     const r = await apiFetch("/api/teachers");
     const d: any = await r.json();
+    if(getSession()?.user.id!==expectedActor)return;
     if (!r.ok) {
       if (r.status === 401) {
-        setSession(null);
+        await setSession(null);
         setReady(false);
         return;
       }
@@ -42,17 +47,26 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
     if (!d.approved) {
       const cloud = await apiFetch("/api/counseling");
       const role = (await cloud.json()) as { role?: string };
+      if(getSession()?.user.id!==expectedActor)return;
       if (cloud.ok && ["teacher", "admin"].includes(role.role || "")) { setAccess({ ...d, cloudOnly: true }); setReady(true); return; }
     }
     setAccess(d);
     setReady(true);
   }
   useEffect(() => {
-    if (getSession()?.access_token)
-      check()
-        .catch((e) => setError(e.message))
-        .finally(() => setChecking(false));
-    else setChecking(false);
+    let alive=true;
+    const {data:{subscription}}=studentAuth().auth.onAuthStateChange((event,session)=>{
+      if(event==="SIGNED_OUT"){activeActor.current="";setReady(false);setAccess(null);}
+      if(event==="SIGNED_IN"&&session){
+        const previous=activeActor.current;activeActor.current=session.user.id;
+        if(previous&&previous!==session.user.id){setReady(false);setAccess(null);setChecking(true);
+        setTimeout(()=>{if(alive)check().catch(e=>setError(e.message)).finally(()=>setChecking(false));},0);
+        }
+      }
+    });
+    restoreSession().then(session=>{activeActor.current=session?.user.id||"";return session?check():undefined;})
+      .catch((e)=>{if(alive)setError(e.message);}).finally(()=>{if(alive)setChecking(false);});
+    return()=>{alive=false;subscription.unsubscribe();};
   }, []);
   async function submit(e: FormEvent) {
     e.preventDefault();
@@ -96,6 +110,7 @@ export default function AuthGate({ children }: { children: React.ReactNode }) {
         <section className="auth-card">正在確認登入狀態…</section>
       </main>
     );
+  if (ready && !access?.approved && !access?.profile && !access?.admin && !access?.cloudOnly) return <main className="auth-page"><section className="auth-card"><h1>選擇使用入口</h1><p>學生請進入自己的升學申請工作室；老師可申請教師資格後由管理員核准。</p><a href="/student">進入學生工作室 →</a><br/><a href="/counseling">教師申請／輔導工作台 →</a></section></main>;
   if (ready && access?.cloudOnly) return <><header className="teacher-toolbar"><strong>LTU 升學輔導資料庫 · 學生雲端檔案與批註</strong><Button variant="outline" onClick={signOut}>登出</Button></header><main><p>僅列出管理員指派給你的學生。點選姓名開啟同一份學生雲端檔案；未授予既有全體學生資料的權限。</p><CounselingPortal embedded /></main></>;
   if (ready && !access?.profile && !access?.admin)
     return (

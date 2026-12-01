@@ -23,7 +23,7 @@ type Detail = {
   feedback: Feedback[];
   replies: FeedbackReply[];
 };
-export default function CounselingPortal({ embedded = false }: { embedded?: boolean }) {
+export default function CounselingPortal({ embedded = false, studentId, compact = false }: { embedded?: boolean; studentId?: string; compact?: boolean }) {
   const request = embedded ? apiFetch : portalFetch;
   const [index, setIndex] = useState<Index | null>(null),
     [detail, setDetail] = useState<Detail | null>(null),
@@ -39,6 +39,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
     [target, setTarget] = useState(""),
     [quote, setQuote] = useState(""),
     [comment, setComment] = useState("");
+  const [cloudTab, setCloudTab] = useState("profile");
   const actor = useRef("");
   const detailRequest = useRef(0);
   async function read() {
@@ -68,7 +69,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
   useEffect(() => {
     let alive = true;
     if (embedded) {
-      read().catch((e) => { if (alive) setError(e.message); }).finally(() => { if (alive) setLoading(false); });
+      read().then(async () => { if(studentId && alive) await open(studentId); }).catch((e) => { if (alive) setError(e.message); }).finally(() => { if (alive) setLoading(false); });
       return () => { alive = false; };
     }
     const {
@@ -208,7 +209,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
   const chosen = targets.find((t) => t.key === target);
   return (
     <>
-      <header className="top">
+      {!compact && <header className="top">
         <div className="brand">
           <b>
             LTU<span>COUNSELING</span>
@@ -231,6 +232,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
           >
             重新載入權限
           </Button>
+          <a href="/">升學輔導主入口</a>
           <a href="/student">學生端</a>
           {!embedded && <Button
             variant="outline"
@@ -248,7 +250,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
             登出
           </Button>}
         </div>
-      </header>
+      </header>}
       <div className="counseling-content">
         {error && (
           <p className="notice" role="alert">
@@ -292,7 +294,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
             )}
           </section>
         )}
-        {admin && (
+        {admin && !compact && (
           <>
             <section className="panel">
               <h1>教師資格審核</h1>
@@ -360,7 +362,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
                     onChange={(e) => setBindStudent(e.target.value)}
                   >
                     <option value="">請選擇</option>
-                    {index.students.map((s) => (
+                    {(!compact ? index.students : []).map((s) => (
                       <option key={s.user_id} value={s.user_id}>
                         {s.name} · {s.user_id.slice(-8)}
                       </option>
@@ -420,7 +422,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
         )}
         {(admin || teacher) && (
           <section className="panel">
-            <h1>{admin ? "學生雲端檔案" : "我負責的學生"}</h1>
+            {!compact && <h1>{admin ? "學生雲端檔案" : "我負責的學生"}</h1>}
             {!index.students.length && (
               <p>尚無可存取學生，請管理員確認指派。</p>
             )}
@@ -451,13 +453,18 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
                     重新載入學生內容
                   </Button>
                 </p>
-                {targets.map((t) => (
+                <nav className="ai-actions" aria-label="學生自主申請分頁">{[["profile","學生背景"],["experiences","經歷素材"],["applications","選校申請"],["writing","文書輔導"],["feedback","師生回饋"]].map(([id,label])=><Button key={id} variant={cloudTab===id?"default":"outline"} onClick={()=>{setCloudTab(id);setTarget("");}}>{label}</Button>)}</nav>
+                {cloudTab==="profile"&&<section className="app-section"><h3>學生本人填寫的背景</h3><dl>{[["姓名",detail.student.name],["入學年度",detail.student.entryYear],["科系方向",detail.student.major],["國家",detail.student.countries.join("、")],["申請資格",detail.student.qualification],["語言成績",detail.student.ielts],["OSSD 課程",detail.student.ossdCourses],["預算",detail.student.budget]].map(([label,value])=><div key={label}><dt>{label}</dt><dd>{value||"待學生補充"}</dd></div>)}</dl></section>}
+                {cloudTab==="applications"&&<section className="app-section"><h3>學生選校與申請</h3>{!detail.student.applications.length&&<p>學生尚未新增目標學校。</p>}{detail.student.applications.map(a=><article key={a.id}><h4>{a.university||"待確認學校"} · {a.program||"待確認科系"}</h4><p>入學：{a.intake||"待確認"} · 截止日：{a.deadline||"待確認"}</p><p>{a.materials||"申請材料待逐校確認"}</p>{a.officialUrl&&/^https:\/\//.test(a.officialUrl)&&<a href={a.officialUrl} target="_blank" rel="noopener noreferrer">官方申請資料 ↗</a>}<p>關聯文書 {detail.student.writingTasks.filter(t=>t.applicationId===a.id).length} 篇</p><Button variant="outline" onClick={()=>setCloudTab("writing")}>查看學生文書</Button></article>)}</section>}
+                {(cloudTab==="experiences"||cloudTab==="writing")&&!targets.some(t=>t.kind===(cloudTab==="experiences"?"experience":"writing"))&&<p>學生尚未儲存此類內容。</p>}
+                {targets.filter(t=>t.kind===(cloudTab==="experiences"?"experience":cloudTab==="writing"?"writing":"none")).map((t) => (
                   <section className="app-section" key={t.key}>
                     <h3>
                       {t.kind === "experience" ? "經歷" : "文書"} ·{" "}
                       {t.title || "未命名"}
                     </h3>
                     <pre className="writing-text">{t.text || "尚無內容"}</pre>
+                    {t.kind==="writing"&&<details><summary>修訂歷史版本</summary>{detail.student.writingTasks.find(w=>w.id===t.id)?.versions.map(v=><section key={v.id}><h4>第 {v.number} 版 · {v.summary}</h4><pre className="writing-text">{v.text}</pre></section>)}</details>}
                     {teacher && (
                       <Button
                         variant="outline"
@@ -472,7 +479,7 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
                     )}
                   </section>
                 ))}
-                {teacher && chosen && (
+                {teacher && chosen && (cloudTab==="writing"||cloudTab==="experiences") && (
                   <form
                     className="studio-fields"
                     onSubmit={(e) => {
@@ -520,12 +527,12 @@ export default function CounselingPortal({ embedded = false }: { embedded?: bool
                     <Button disabled={busy}>送出批註</Button>
                   </form>
                 )}
-                <h2>輔導往返紀錄</h2>
+                {cloudTab==="feedback"&&<><h2>輔導往返紀錄</h2>
                 <FeedbackList
                   feedback={detail.feedback}
                   replies={detail.replies}
                   currentVersion={detail.version}
-                />
+                /></>}
               </>
             )}
           </section>
