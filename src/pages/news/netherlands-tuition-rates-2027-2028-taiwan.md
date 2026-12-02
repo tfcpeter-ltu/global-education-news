@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "荷蘭2027學費預算：法定€2,771，台灣生通常適用較高校訂費率"
-description: "政府已公布2027–28法定學費；Delft公開不同身分類別費率，台灣學生須先確認自己適用哪一欄。"
+title: "荷蘭2027學費怎麼算：法定費率與台灣學生的校訂費率不同"
+description: "2027–28法定學費€2,771不適用所有國際學生；以Delft為例，先核對國籍、居留身分、學位與入學年度。"
 date: "2026-10-18T07:39:50.711083+08:00"
 author: "LTU Global Education News 編輯部"
 category: "荷蘭留學費用"
@@ -12,17 +12,32 @@ imageAlt: "Delft理工大學圖書館資料照"
 imageCredit: "M8scho / CC BY-SA 4.0; cropped"
 imageSource: "https://commons.wikimedia.org/wiki/File:Library_Delft_University_of_Technology_01.jpg"
 imageLicense: "CC BY-SA 4.0"
-sources: [{"label": "Dutch Government Gazette | Regulation published 22 June 2026", "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.html"}, {"label": "TU Delft | 2026–27 and 2027–28 fee tables", "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances"}]
+sources: [{"label": "Dutch Government Gazette — statutory fee regulation", "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-21984.html"}, {"label": "TU Delft — own fee tables and transitional arrangements", "url": "https://www.tudelft.nl/en/education/study-programme-orientation/practical-matters/tuition-fee-finances"}, {"label": "DUO — statutory fee eligibility", "url": "https://www.duo.nl/particulier/tuition-fees.jsp"}]
+updated: "2026-12-02T21:30:57.907108+00:00"
 ---
 
-規劃2027年赴荷蘭升學時，不能只拿最低學費欄估算。荷蘭政府6月22日公布的規章，將2027–28全額法定學費定為2,771歐元，2026–27為2,694歐元。這是既已公布的下一學年規則，本報於10月18日重新查核。
+準備2027年赴荷蘭念大學或研究所的台灣家庭，不能只把搜尋結果中的最低學費放進預算。政府公布2027–28學年度全額法定學費為2,771歐元，但適用哪一種費率，還取決於學生身分及課程條件。本文於12月3日補充制度與校方實際費率比較，保留10月18日的原刊登日期。
 
-## 法定與校訂費率分開看
+## 先辨認規章涵蓋的費用
 
-Delft理工大學的2027–28一般校訂費率為本科20,563歐元、碩士26,479歐元。法定費率適用指定國籍或符合條件的居留身分；僅具台灣國籍的一般國際申請人通常應以校訂費率規劃。
+荷蘭政府公報於2026年6月22日刊登教育部規章，費率表把2026–27與2027–28學年分欄，分別列為2,694及2,771歐元。這是法定學費的年度調整，不是所有學校對所有國際學生的統一報價。公告日期、適用學年與學生自己的入學日期，應在選校表中分開記錄，才不會把今年的數字錯用到明年。
 
-## 預算還缺哪些項目
+政府教育執行機構DUO說明，法定費率須同時符合受政府資助課程、既有學位及國籍或居留資格等條件。指定國籍之外，部分荷蘭居留許可也可能符合規定；因此不能簡化成只有歐盟護照能用，也不能把持有一般留學居留資格當成自動符合。個人情況須由學校依資料確認。
 
-校方另有舊生過渡安排，不能套用所有新生。編輯建議：依入學年度、課程與身分取得正式費用確認，再另外編列住宿、生活及必要行政支出。Delft的數字是校方費率，不是全荷蘭國際生統一價格。
+## 用Delft看見兩種費率的落差
 
-[Photo attribution and adaptation license](/images/daily/2026-10-18/credits.html#netherlands)
+Delft理工大學自行公布的2027–28一般校訂費率，學士為20,563歐元、碩士為26,479歐元；其法定學費欄則同樣列出2,771歐元。大學頁面不是政府公報的重刊，還包含自身訂價與學籍安排，因此可用來交叉辨認制度如何落到個別學校。這些數字僅屬Delft，不能延伸為全荷蘭學校的收費。
+
+只有台灣國籍、又不符合其他指定居留條件的一般申請者，通常應先以校訂費率規劃，再向學校取得正式確認。如果同時具另一國籍、已有荷蘭居留身分，或曾在當地完成學位，應完整提供資料，而不是自行挑選較便宜的欄位。學生不必在資訊不齊時自行解釋法規，但需要問清楚自己的身分如何被分類。
+
+舊生過渡安排也不能套用新生。Delft另列特定既有學籍的過渡費率，並要求同一學程持續註冊；中斷或轉換學程可能失去該安排。看到學長姐分享較低帳單時，應先比對入學年度及適用條款，不能只因同校同學位，就認定下一屆也會得到相同價格。
+
+## 從年度學費走向完成學位的預算
+
+學費比較仍只是選校預算的一部分。住宿、餐食、交通、保險與必要行政支出，應依自己的生活安排另外估列；若學程跨越兩個以上學年，也要問後續年度費率如何公布。用第一年學費乘上修業年數可以作初步情境，卻不等於學校已承諾整段期間固定價格。
+
+同樣地，有獎學金頁面不代表自己一定拿得到補助。先把已正式核定的資助與尚在申請的機會分開，再看補助涵蓋學費、生活費或僅部分支出。若兩所學校的名目學費差距不大，資助續領、住宿取得及修業時間可能更影響實際負擔；這是比較方法，不是對任何學校成本的保證。
+
+## 台灣家庭下一步可做什麼
+
+建議向招生或財務窗口取得一份適用於自己入學年度、學位與身分的費用說明，並保存回覆與付款通知。遇到不同網頁金額不一致時，應先核對項目與年度，再向學校確認，不把兩張表相加成新的總額。本文沒有替個人判定居留資格，也未自行採訪；後續以政府更新、校方費率表與個人正式通知持續核對。
