@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-02",
+  "baseline": "92406335140d0a430a89b5ec1a5e31ec312c7a48",
+  "contentCommit": "2e55d624334c8cb6a2bb52adce76cec682a5e677",
+  "deployment": {
+    "runId": 46807351494,
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success",
+    "conclusion": "success"
+  },
+  "videos": {
+    "before": 255,
+    "after": 261,
+    "added": 6,
+    "external": 5,
+    "ltu": 1
+  },
+  "validation": {
+    "sourceTest": "passed 261",
+    "builtTest": "passed 261",
+    "bilingual": "passed 1080 page pairs",
+    "astroPages": 777,
+    "allPriorRecordsUnchanged": true,
+    "liveHttp": "Both bilingual routes200,261cards,6daily,all six summaries and thumbnails200"
+  },
+  "social": {
+    "expected": 10,
+    "publishedVerified": 0,
+    "prepared": 10,
+    "images": 2,
+    "reason": "Browser manual takeover pending from Dec1 X Cloudflare challenge; control has not been returned. No browser calls made today under takeover protocol."
+  },
+  "limitations": [
+    "No new live visual, search/filter interaction or actual embedded playback verified today because browser control is pending user return. Source metadata permits embeds; this is not playback proof.",
+    "Captions returned empty or absent; editorial summaries bounded to official titles and descriptions.",
+    "Low-view and historical films are editorial selections, not global popularity leaders."
+  ],
+  "localOneDriveSaved": true,
+  "cloudSyncVerified": false
+}
