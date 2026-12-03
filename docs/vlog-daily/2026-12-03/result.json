@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-03",
+  "baseline": "89affd4b518b027c53b8f7d46393fd9026966426",
+  "contentCommit": "fc8017e8df4f7fa9ee638b39a88b4cd601f35321",
+  "deployment": {
+    "runId": 47032014995,
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success",
+    "conclusion": "success"
+  },
+  "videos": {
+    "before": 261,
+    "after": 267,
+    "added": 6,
+    "external": 5,
+    "ltu": 1
+  },
+  "validation": {
+    "sourceTest": "passed267",
+    "builtTest": "passed267",
+    "bilingual": "passed1080pagepairs",
+    "astroPages": 777,
+    "allPriorRecordsUnchanged": true,
+    "liveHttp": "Both bilingual routes200,267cards,6daily,all six summaries and thumbnails200"
+  },
+  "social": {
+    "expected": 10,
+    "publishedVerified": 0,
+    "prepared": 10,
+    "images": 2,
+    "reason": "Native browser manual takeover remains pending from December1 X human verification; no user return of control received. No CUA calls today. This does not imply authentication failures on the other platforms."
+  },
+  "limitations": [
+    "No current live visual, search/filter interaction or actual embedded playback verified while browser takeover is pending. Embed permission metadata is not playback proof.",
+    "Available caption responses empty or absent; summaries limited to official titles and descriptions.",
+    "Monash homepage request403; official channel identity supported by indexed official brand/social pages and matching YouTube handle/channel ID.",
+    "Editorial selections include low-view and historic films, not global ranking claims."
+  ],
+  "localOneDriveSaved": true,
+  "cloudSyncVerified": false
+}
