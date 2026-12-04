@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "copyVersion": "2026-12-03-v1",
-  "status": "prepared-pending-live-verification",
+  "status": "prepared",
   "campaign": "news",
   "articleTitle": "留學人流改變，選校別只追熱門",
   "articleUrl": "https://globalednews.com/news/oecd-student-inflows-2025-destination-comparison-2026/",
@@ -38,5 +38,6 @@
   ],
   "imageCredit": "OECD La Muette · MySociety · CC BY 2.0",
   "imageSource": "https://globalednews.com/images/daily/2026-11-30/credits.html",
-  "imageLicenseNote": "Photo attribution and source/license links embedded in card and linked credits page; adaptations share original CC BY-SA license where applicable."
+  "imageLicenseNote": "Photo attribution and source/license links embedded in card and linked credits page; adaptations share original CC BY-SA license where applicable.",
+  "publicationNote": "Article is live. This individual social-copy file was not separately published; use the campaign publication ledger."
 }

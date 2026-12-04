@@ -1595,6 +1595,37 @@
       "country": "Finland",
       "schoolName": "Aalto University",
       "storyAngle": "Science and Technology 180 ECTS; minor 20–25 ECTS with prerequisites and approval"
+    },
+    {
+      "date": "2026-12-03",
+      "actualPublicationDate": "2026-12-04",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-12-03/publication-log.json",
+      "posts": [
+        {
+          "network": "threads",
+          "id": "DgguodfE1Mi",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgguodfE1Mi"
+        },
+        {
+          "network": "linkedin",
+          "id": "7534457500364890112",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7534457500364890112/"
+        },
+        {
+          "network": "facebook",
+          "id": "1139800435462820",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02dVAvZtzSKuY1B2sAcG768deyLZDUSLHUaEBkftY2MrPZD2cG6EwzworQjH94EsXBl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgguqsrEyDJ",
+          "publicUrl": "https://www.instagram.com/p/DgguqsrEyDJ/"
+        }
+      ],
+      "country": "Netherlands",
+      "schoolName": "Delft University of Technology",
+      "storyAngle": "Housing service fee is not rent or a room guarantee; refund stage and alternative housing"
     }
   ]
 }

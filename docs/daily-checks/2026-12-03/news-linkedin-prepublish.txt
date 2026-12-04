@@ -1,0 +1,47 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+- dialog "廣告選項":
+  - button "關閉":
+  - figure
+  - button "Peter Chen":
+    - paragraph: Peter Chen
+  - button "向所有人公開":
+    - paragraph: 向所有人公開
+  - button "回應：所有人":
+    - paragraph: 回應：所有人
+  - button "新增合作者":
+    - paragraph: 新增合作者
+  - status
+  - textbox [active]:
+    - paragraph: 學生付清課程後遇到學校停辦，輔導工作應從哪些文件開始？
+    - paragraph: 先分清接續課程支援、退款與住宿安排。
+    - paragraph: 樸茨茅斯LSI/IH語言學校11月27日停辦。English UK已啟動學生支援；符合條件者可協調相近課程，但不是原校退款，也不保證地點、時段完全相同。
+    - paragraph: 已繳清費用、在停辦前已開課或原定開課的學生，應備妥課程與付款資料聯絡支援單位。住宿安排須個別確認，未成年學生尤其要先處理安全與監護。本文整理學校公告、English UK條件與獨立報導，協助家庭問對問題。
+    - paragraph: 選校與輔導時，請回到原始條件核對自己的情況。
+    - paragraph: https://globalednews.com/news/lsi-ih-portsmouth-closure-student-support-2026/
+    - paragraph: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+    - paragraph: https://globalednews.com/newsletter/
+  - button:
+    - figure
+  - button "Edit":
+  - button "Close":
+  - button "校對":
+    - generic: 校對
+  - button "顯示表情符號選擇工具":
+  - link "已排定":
+    - /url: https://www.linkedin.com/sharing/compose
+  - button "發表":
+    - generic: 發表
+  - heading "0 則通知" [level=2]

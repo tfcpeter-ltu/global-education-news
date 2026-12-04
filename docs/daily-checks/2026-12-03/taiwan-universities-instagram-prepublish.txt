@@ -1,0 +1,174 @@
+- heading "建立貼文" [level=1]
+- toolbar
+- heading "想要建立廣告貼文嗎？" [level=4]
+- button "關閉":
+  - generic: 關閉
+- generic: 廣告貼文只能在 Facebook 上建立。一旦你在「發佈到」區段中選擇你的 Facebook 粉絲專頁，「貼文詳細資料」中就會出現一個切換開關，可讓你將此設定為廣告貼文。
+- button "查看更多":
+  - generic: 查看更多
+- generic "發佈到":
+  - heading "發佈到" [level=3]
+  - generic: 發佈到
+  - combobox "發佈到 ltuossdtw":
+    - img "Instagram"
+    - generic: ltuossdtw
+- generic "影音素材":
+  - heading "影音素材" [level=3]
+  - generic: 在 Instagram 分享相片和影片。貼文不得超過 10 張／段相片或影片。
+  - list:
+    - generic: 1080 x 1350
+    - button "編輯相片":
+      - generic: 編輯相片
+    - button "編輯":
+      - generic: 編輯
+    - button "移除相片":
+      - generic: 移除相片
+  - button "新增相片 / 影片":
+    - generic: 新增相片 / 影片
+- generic "貼文詳細資料":
+  - heading "貼文詳細資料" [level=3]
+  - heading "文字" [level=4]
+  - combobox "在對話方塊中寫點內容，即可為貼文加上文字。" [active]:
+    - generic: 台大交換志願填寫中，送出前先查課程與學分。
+    - generic: 第一階段至12月7日16:00，限已完成前階段申請者。
+    - generic: 這是2027／28學年度第一學期交換的志願填寫，不是新開放報名。最多填30個志願，限原申請類組；系統只能檢查部分基本條件，仍須確認接待校科系、語言、英語授課與學分認列。
+    - generic: 送出後不能要求更改，校內提名後仍須通過接待校審查。
+    - generic: 國內大學資料庫：https://globalednews.com/taiwan-universities/
+    - generic: 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+    - generic: https://globalednews.com/newsletter/
+    - generic: 照片：peellden / CC BY-SA 3.0
+    - generic: https://globalednews.com/images/daily/2026-12-03/credits.html#campus
+  - button "點擊即可開啟主題標籤功能表。":
+    - generic: 點擊即可開啟主題標籤功能表。
+  - button "選擇表情符號":
+    - generic: 選擇表情符號
+  - strong: 使用 AI 撰寫
+  - link "修正文法":
+    - /url: "#"
+  - link "縮短":
+    - /url: "#"
+  - link "長篇":
+    - /url: "#"
+  - link "有趣":
+    - /url: "#"
+  - link "專業":
+    - /url: "#"
+  - link "更多":
+    - /url: "#"
+    - text: 更多
+  - button "地點":
+- heading "排程" [level=3]
+- generic: 設定日期和時間
+- switch "設定日期和時間"
+- heading "分享到" [level=3]
+- switch "分享到 Threads"
+- img "Threads"
+- generic: ltuossdtw
+- generic: Threads ・ 公開
+- switch "加強推廣"
+- generic: 加強推廣
+- button "取消":
+  - generic: 取消
+- button "稍後再完成":
+  - generic: 稍後再完成
+- button "發佈":
+  - generic: 發佈
+- heading "Instagram 動態消息預覽" [level=3]
+- article:
+  - generic: ltuossdtw
+  - button "讚"
+  - button "留言"
+  - button "分享"
+  - button "儲存"
+  - text: ltuossdtw
+  - generic: 台大交換志願填寫中，送出前先查課程與學分。
+  - text: 第一階段至12月7日16:00，限已完成前階段申請者...
+  - button "more"
+- button "Meta AI 商家助理"
+- generic: "1"
+- status: 未讀訊息
+- button "Meta Business Suite":
+  - generic: Meta Business Suite
+- button "切換帳號":
+  - img "Instagram"
+  - img "Facebook"
+- navigation "連結":
+  - generic: 連結
+  - list:
+    - link "首頁":
+      - /url: https://business.facebook.com/latest/home?asset_id=101904929207004
+      - generic: 首頁
+    - generic: 首頁
+    - link "通知":
+      - generic: 通知
+    - generic: 通知
+    - link "廣告管理員":
+      - generic: 廣告管理員
+    - generic: 廣告管理員
+    - link "收件匣":
+      - /url: https://business.facebook.com/latest/inbox?asset_id=101904929207004
+      - generic: 收件匣
+    - generic: 收件匣
+    - link "潛在顧客中心":
+      - /url: https://business.facebook.com/latest/leads_center?asset_id=101904929207004
+      - generic: 潛在顧客中心
+    - generic: 潛在顧客中心
+    - link "內容":
+      - /url: https://business.facebook.com/latest/posts?asset_id=101904929207004
+      - generic: 內容
+    - generic: 內容
+    - link "創作者行銷":
+      - /url: https://business.facebook.com/creator_marketing_hub/overview/?asset_id=101904929207004
+      - generic: 創作者行銷
+    - generic: 創作者行銷
+    - link "規劃工具":
+      - /url: https://business.facebook.com/latest/content_calendar?asset_id=101904929207004
+      - generic: 規劃工具
+    - generic: 規劃工具
+    - link "廣告":
+      - /url: https://business.facebook.com/latest/ad_center/ads_summary?asset_id=101904929207004
+      - generic: 廣告
+    - generic: 廣告
+    - link "洞察報告":
+      - /url: https://business.facebook.com/latest/insights?asset_id=101904929207004
+      - generic: 洞察報告
+    - generic: 洞察報告
+    - link "營利":
+      - /url: https://business.facebook.com/latest/monetization?asset_id=101904929207004
+      - generic: 營利
+    - generic: 營利
+    - link "所有工具":
+      - generic: 所有工具
+    - generic: 所有工具
+    - separator
+    - link "帳單和付款":
+      - /url: https://business.facebook.com/billing_hub/payment_settings/?placement=bizapp_ad_center
+      - generic: 帳單和付款
+    - generic: 帳單和付款
+    - link "受眾":
+      - /url: https://business.facebook.com/ads/manager/audiences/?nav_source=business_manager
+      - generic: 受眾
+    - generic: 受眾
+    - link "事件管理工具":
+      - /url: https://business.facebook.com/events_manager2/?nav_source=biz_nav
+      - generic: 事件管理工具
+    - generic: 事件管理工具
+    - button "編輯邊欄導覽":
+      - generic: 編輯
+- link "搜尋":
+  - generic: 搜尋
+- generic: 搜尋
+- navigation "連結":
+  - generic: 連結
+  - list:
+    - link "設定":
+      - /url: https://business.facebook.com/latest/settings/profiles
+      - generic: 設定
+    - generic: 設定
+- link "使用說明":
+  - generic: 使用說明
+- generic: 使用說明
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

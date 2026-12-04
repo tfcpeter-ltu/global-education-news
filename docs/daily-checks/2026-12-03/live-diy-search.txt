@@ -1,0 +1,232 @@
+- navigation "Language":
+  - link "繁體中文":
+    - /url: https://globalednews.com/study-abroad/universities.html?country=&major=&goal=
+  - link "English":
+    - /url: https://globalednews.com/en/study-abroad/universities.html?country=&major=&goal=
+- banner:
+  - link "LTU 國際學術中心 留學 DIY 導航 Study Abroad Navigator":
+    - /url: /study-abroad/index.html
+    - img "LTU 國際學術中心"
+    - strong: 留學 DIY 導航
+    - generic: Study Abroad Navigator
+  - navigation "留學 DIY 主導覽":
+    - link "開始規劃":
+      - /url: /study-abroad/student-start.html
+    - link "我的規劃":
+      - /url: /study-abroad/plan.html
+    - link "找課程":
+      - /url: /study-abroad/course-search.html
+    - link "找大學":
+      - /url: /study-abroad/universities.html
+    - link "我的選校":
+      - /url: /study-abroad/shortlist.html
+    - link "科系決策":
+      - /url: /study-abroad/major-decision.html
+    - link "怎麼申請":
+      - /url: /study-abroad/apply.html
+    - generic "更多工具"
+- complementary "資料儲存方式":
+  - strong: 免註冊可使用基本功能與 110 間大學資料。
+  - text: 免費註冊後可搜尋完整大學資料庫，並將查詢與規劃結果雲端儲存、長期保留。
+  - link "免費註冊／登入 →":
+    - /url: /study-abroad/member.html
+- main:
+  - generic: University & Major Finder
+  - heading "我想讀這個科系，哪些大學真的值得我研究？" [level=1]
+  - paragraph: 結果不只列學校名稱，也一起看全球聲望、當地就業、研究／實務方向、申請競爭度、文件、科系 prerequisite、官方查核狀態與招生說明會。
+  - text: OXFORD · CAMBRIDGE · GLOBAL EDUCATION
+  - complementary "大學資料庫使用權限":
+    - strong: 免費版開放 110 間大學。
+    - text: 註冊後可再解鎖 219 間，搜尋完整 329 間大學，並雲端保存查詢與規劃結果。
+    - link "免費註冊 →":
+      - /url: /study-abroad/member.html
+  - complementary:
+    - strong: 想直接找已查核的課程？
+    - paragraph: 依科目、學位、國家與院校搜尋本站整理的大學官方課程紀錄。
+    - link "搜尋官方課程資料庫 →":
+      - /url: /study-abroad/course-search.html
+  - searchbox "搜尋大學、城市、科系" [active]: Delft
+  - combobox:
+    - option "全部國家" [selected]
+    - option "英國"
+    - option "加拿大"
+    - option "美國"
+    - option "澳洲"
+    - option "歐洲"
+    - option "日本"
+    - option "韓國"
+    - option "中國大陸"
+    - option "新加坡"
+    - option "香港"
+  - combobox:
+    - option "全部科系" [selected]
+    - option "會計學 · Accounting"
+    - option "航太工程 · Aerospace Engineering"
+    - option "人工智慧 · AI"
+    - option "動畫 · Animation"
+    - option "建築學 · Architecture"
+    - option "藝術與設計 · Art & Design"
+    - option "航空 · Aviation"
+    - option "生物學／生命科學 · Biology"
+    - option "生物醫學科學 · Biomedical Sciences"
+    - option "商學／商務管理 · Business"
+    - option "化學 · Chemistry"
+    - option "傳播學 · Communication"
+    - option "作曲 · Composition"
+    - option "資訊工程／電腦科學 · Computer Science"
+    - option "資料科學 · Data Science"
+    - option "牙醫學 · Dentistry"
+    - option "設計 · Design"
+    - option "經濟學 · Economics"
+    - option "教育學 · Education"
+    - option "工程 · Engineering"
+    - option "英語文學 · English"
+    - option "環境科學與研究 · Environmental Science"
+    - option "時尚設計 · Fashion"
+    - option "影視製作 · Film Production"
+    - option "金融 · Finance"
+    - option "遊戲設計 · Game Design"
+    - option "健康科學 · Health Sciences"
+    - option "歷史學 · History"
+    - option "餐旅管理 · Hospitality"
+    - option "人文與博雅研究 · Humanities"
+    - option "國際關係 · International Relations"
+    - option "新聞學 · Journalism"
+    - option "運動科學 · Kinesiology"
+    - option "數學 · Mathematics"
+    - option "機械工程 · Mechanical Engineering"
+    - option "醫學 · Medicine"
+    - option "音樂商務 · Music Business"
+    - option "音樂表演 · Music Performance"
+    - option "音樂製作 · Music Production"
+    - option "護理學 · Nursing"
+    - option "藥學 · Pharmacy"
+    - option "物理學 · Physics"
+    - option "政治學 · Political Science"
+    - option "心理學 · Psychology"
+    - option "公共衛生 · Public Health"
+    - option "公共政策 · Public Policy"
+    - option "理學 · Science"
+    - option "社會科學 · Social Sciences"
+    - option "社會學 · Sociology"
+    - option "運動管理 · Sport Management"
+    - option "統計學 · Statistics"
+    - option "戲劇與表演研究 · Theatre"
+    - option "觀光管理 · Tourism"
+  - combobox:
+    - option "全部目標" [selected]
+    - option "公共政策"
+    - option "名校／研究"
+    - option "城市資源"
+    - option "科技"
+    - option "科系探索"
+    - option "音樂／表演"
+    - option "商學／金融"
+    - option "商學／就業"
+    - option "國際環境"
+    - option "就業"
+    - option "實務導向"
+    - option "雙語環境"
+    - option "藝術設計"
+    - option "Co-op／就業"
+    - option "placement"
+    - option "Sport"
+  - combobox "指定大學榜單":
+    - option "全部榜單" [selected]
+    - option "THE 2026 英國前 50（含並列）（60 所）"
+    - option "Maclean’s 2026 醫博類（15 所）"
+    - option "Maclean’s 2026 綜合類（10 所）"
+    - option "Maclean’s 2026 基礎大學類（6 所）"
+    - option "QS 2027 澳洲前 15（15 所）"
+    - option "U.S. News 2026 美國 National Universities 前 100 範圍（108 所）"
+    - option "QS 2027 日本重點 30 校／國際學程（30 所）"
+    - option "新加坡自治大學（6 所）（6 所）"
+    - option "新加坡主要私立教育機構（非排名）（10 所）"
+    - option "QS 2027 韓國前 10（10 所）"
+    - option "QS 2027 中國內地前 30（30 所）"
+  - combobox "QS 2027 世界大學排名":
+    - option "全部 QS 名次" [selected]
+    - option "QS 2027 前 50"
+    - option "QS 2027 第 51–100"
+    - option "QS 2027 第 101–200"
+    - option "QS 2027 第 201–500"
+  - combobox "QS 2026 學術領域":
+    - option "全部 QS 學術領域" [selected]
+    - option "藝術與人文｜QS 2026"
+    - option "工程與科技｜QS 2026"
+    - option "生命科學與醫學｜QS 2026"
+    - option "自然科學｜QS 2026"
+    - option "社會科學與管理｜QS 2026"
+  - strong: 榜單版本與方法：
+  - text: 英國採 THE 2026、加拿大採 Maclean’s 2026 三類型、美國採 U.S. News 2026 National Universities、澳洲／日本／韓國／中國內地採 QS 2027；新加坡私立教育機構是 SSG／EduTrust 查核清單，不是排名。QS 學術領域採 2026。不同榜單不互相換算；排名也不等於錄取條件。
+  - strong: 怎麼判讀：
+  - text: 世界排名高的研究型大學，通常在研究資源、學術聲望與博士路徑較強；但當地企業、專業領域或創意產業的評價，不一定和世界排名完全相同。若以就業為主，請同時看 Co-op／placement、城市產業、專業認證與雇主認可度。看到值得研究的學校，可先看官方說明會，再加入「我的選校」。
+  - strong: 找到 1 間資料庫中的大學。先收藏真正願意深入研究的學校，再到「我的選校」追蹤申請進度。
+  - article:
+    - generic: 歐洲
+    - generic: Delft, Netherlands
+    - heading "Delft University of Technology" [level=3]
+    - generic: 官方課程頁待逐校核對
+    - paragraph:
+      - strong: 適合誰：
+      - text: 工程、科技與設計研究導向突出，適合數理與工程背景強的學生。
+    - generic: Computer Science
+    - generic: Engineering
+    - generic: Architecture
+    - generic: Aerospace Engineering
+    - generic: 全球聲望／研究
+    - text: 全球聲望／研究型強；研究導向較強
+    - generic: 當地就業／產業
+    - text: 當地評價需看科系、城市與雇主市場；就業／實務連結值得重點比較
+    - generic: 申請競爭度
+    - text: 高到非常高
+    - generic: 申請平台
+    - text: 各國中央平台／校方直申
+    - heading "你要準備什麼？" [level=4]
+    - generic: 高中成績單
+    - generic: 畢業／在學證明
+    - generic: 英文或當地語言成績
+    - generic: 動機文件／CV（依校）
+    - paragraph:
+      - strong: 這個科系要特別確認：
+      - text: Mathematics 幾乎是核心；工程常另看 Physics／Chemistry，CS／AI 可能重數學能力。
+    - paragraph:
+      - strong: 選校提醒：
+      - text: 確認課程偏理論、軟體、AI、硬體、產業專案或 Co-op。
+    - paragraph: 歐洲不是單一制度；資格認定、學費與語言要求必須依國家查。
+    - link "完整分析":
+      - /url: university-detail.html?school=Delft%20University%20of%20Technology&major=
+    - link "▶ 找官方說明會":
+      - /url: https://www.youtube.com/results?search_query=Delft%20University%20of%20Technology%20official%20undergraduate%20admissions%20webinar
+    - button "☆ 收藏"
+    - link "官方網站":
+      - /url: https://www.tudelft.nl/en/
+    - link "怎麼申請":
+      - /url: apply.html?country=europe&major=
+    - link "準備文件":
+      - /url: documents.html?country=europe&major=&school=Delft%20University%20of%20Technology
+    - link "Peter 相關文章":
+      - /url: peter-library.html?country=europe&q=Delft%20University%20of%20Technology
+    - button "＋ 加入比較"
+- contentinfo:
+  - strong: 留學導航 Study Abroad Navigator
+  - paragraph: Peter 的國際教育講座 × LTU 國際學術中心
+  - paragraph: 此頁提供第一輪研究判斷；正式申請前仍需回查大學官方課程、先修科目、英文、作品集／面試與截止日。
+- generic: 我的選校 1 間
+- link "我的選校 →":
+  - /url: shortlist.html
+- link "我的選校 1 間 →":
+  - /url: shortlist.html
+- contentinfo:
+  - text: 營運者：布萊斯教育有限公司（LTU Education Center Co.）｜統一編號 91023087
+  - link "網站安全與服務識別":
+    - /url: /security/
+  - text: ·
+  - link "隱私權政策":
+    - /url: /privacy/
+  - text: ·
+  - link "聯絡我們":
+    - /url: /contact/
+- paragraph:
+  - link "Photo source & license · cropped for sharing":
+    - /url: /image-credits/#787ec4d1b3d0dfef97a70780.jpg

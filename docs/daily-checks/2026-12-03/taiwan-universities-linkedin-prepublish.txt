@@ -1,0 +1,48 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+- dialog "廣告選項":
+  - button "關閉":
+  - figure
+  - button "Peter Chen":
+    - paragraph: Peter Chen
+  - button "向所有人公開":
+    - paragraph: 向所有人公開
+  - button "回應：所有人":
+    - paragraph: 回應：所有人
+  - button "新增合作者":
+    - paragraph: 新增合作者
+  - status
+  - textbox [active]:
+    - paragraph: 交換志願表不只是一張校名排名清單。
+    - paragraph: 台大已申請學生，12月7日16:00前完成第一階段志願。
+    - paragraph: 本次對象為已完成前階段申請者；初次報名已於11月9日截止。志願最多30個，須在原申請類組內選擇。校方提醒，系統僅能檢核部分基本條件，學生還要查接待科系、語言門檻、可修課程與學分認列。
+    - paragraph: 輔導時可請學生替每個志願列出可修課程及費用安排，避免只按名氣排列。志願送出後不能要求更改，校內提名也不等於接待校已錄取。
+    - paragraph: 國內大學資料庫：https://globalednews.com/taiwan-universities/
+    - paragraph: 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+    - paragraph: https://globalednews.com/newsletter/
+    - paragraph: 照片：peellden / CC BY-SA 3.0
+    - paragraph: https://globalednews.com/images/daily/2026-12-03/credits.html#campus
+  - button:
+    - figure
+  - button "Edit":
+  - button "Close":
+  - button "校對":
+    - generic: 校對
+  - button "顯示表情符號選擇工具":
+  - link "已排定":
+    - /url: https://www.linkedin.com/sharing/compose
+  - button "發表":
+    - generic: 發表
+  - heading "0 則通知" [level=2]

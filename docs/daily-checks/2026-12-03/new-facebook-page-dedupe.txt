@@ -1,0 +1,329 @@
+- banner:
+  - button [disabled]:
+  - link "Facebook":
+    - /url: /
+  - button:
+  - combobox "搜尋 Facebook"
+  - navigation "Facebook":
+    - list:
+      - link "首頁":
+        - /url: /
+      - link "Reel":
+        - /url: /reel/?s=tab
+      - link "粉絲專頁":
+        - /url: /pages/?category=your_pages&ref=bookmarks
+      - link "企業管理平台主控板":
+        - /url: /professional_dashboard/?ref=tab_bar
+      - link "廣告中心":
+        - /url: /61585164670358/ad_center/
+  - navigation "帳號控制項和設定":
+    - button "Facebook 功能表":
+    - link "Messenger":
+      - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=954919414363863
+      - link "Messenger":
+        - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=954919414363863
+    - button "通知，7則未讀":
+    - button:
+      - generic: 未讀通知數量
+      - generic: "7"
+    - button "帳號，你的個人檔案":
+      - img "你的個人檔案"
+- navigation "粉絲專頁導覽":
+  - heading "管理粉絲專頁" [level=1]
+  - button "隱藏功能表":
+  - button "環球國際教育新聞網":
+    - heading "環球國際教育新聞網" [level=2]:
+      - generic: 環球國際教育新聞網
+  - separator
+  - button "企業管理平台主控板":
+    - generic: 企業管理平台主控板
+  - button "洞察報告":
+    - generic: 洞察報告
+  - button "規劃工具":
+    - generic: 規劃工具
+  - button "營利":
+    - generic: 營利
+  - button "廣告中心":
+    - generic: 廣告中心
+  - button "刊登廣告":
+    - generic: 刊登廣告
+  - button "加強推廣 Instagram 貼文":
+    - generic: 加強推廣 Instagram 貼文
+  - button "設定":
+    - generic: 設定
+  - heading "更多工具" [level=2]:
+    - generic: 更多工具
+  - button "收合":
+  - generic: 管理你在 Meta 應用程式上的業務。
+  - link "Meta 驗證":
+    - /url: https://business.facebook.com/latest/settings/mv4b/?nav_ref=mv4b_fb_profile_plus_nav_action_section&entry_point=mv4b_fb_profile_plus_nav_action_section&lp_entry_point=mv4b_fb_profile_plus_nav_action_section
+    - generic: Meta 驗證
+  - link "潛在顧客中心":
+    - /url: https://www.facebook.com/latest/leads_center?asset_id=1355044634361784&nav_ref=manage_page_ap_plus_left_nav_leads_center_button
+    - generic: 潛在顧客中心
+  - link "Meta Business Suite":
+    - /url: https://business.facebook.com/latest/home/?business_id=1108451491737424&asset_id=1355044634361784&nav_ref=manage_page_ap_plus_left_nav_mbs_button
+    - generic: Meta Business Suite
+  - link "非營利組織管理工具":
+    - /url: https://www.facebook.com/nonprofit-manager/?source_surface=profile_page
+    - generic: 非營利組織管理工具
+  - generic: 切換為環球國際教育新聞網的粉絲專頁以採取更多動作
+  - button "切換":
+    - generic: 切換
+  - separator
+  - button "刊登廣告":
+    - button "刊登廣告" [disabled]:
+      - generic: 刊登廣告
+- main "粉絲專頁個人檔案內容":
+  - link "查看個人檔案封面相片":
+    - /url: https://www.facebook.com/photo/?fbid=122094963693505473&set=a.122094963717505473
+  - link "環球國際教育新聞網":
+    - /url: https://www.facebook.com/photo/?fbid=122094963687505473&set=a.122094963711505473&__tn__=%3C
+    - img "環球國際教育新聞網"
+  - button "環球國際教育新聞網":
+    - generic: 環球國際教育新聞網
+  - link "38 位追蹤者":
+    - /url: https://www.facebook.com/profile.php?id=61595164194381&sk=followers
+    - strong: "38"
+    - text: 位追蹤者
+  - text: •
+  - link "正在追蹤 0 人":
+    - /url: https://www.facebook.com/profile.php?id=61595164194381&sk=following
+    - text: 正在追蹤
+    - strong: "0"
+    - text: 人
+  - button "追蹤":
+    - generic: 追蹤
+  - button "搜尋環球國際教育新聞網的個人檔案":
+    - generic: 搜尋
+  - generic: 每日精選全球國際教育新聞與趨勢,涵蓋留學政策、大學排名、升學資訊與教育科技,陪你掌握國際教育第一手動態。
+  - list "精選內容詳細資料":
+    - button "教育，類別": 教育
+  - tablist:
+    - generic: 更多
+    - tab [disabled] [selected]:
+      - generic: 全部
+    - tab [disabled]:
+      - generic: 關於
+    - tab [disabled]:
+      - generic: Reel
+    - tab [disabled]:
+      - generic: 相片
+    - tab [disabled]:
+      - generic: 追蹤者
+    - tab [disabled] [selected]:
+      - generic: 更多
+  - button "「個人檔案設定」的「查看更多」選項":
+  - heading "詳細資料" [level=2]:
+    - generic: 詳細資料
+  - list "詳細資料":
+    - button "尚無評分（0 則評論）":
+      - generic: 尚無評分（0 則評論）
+    - link "5F,No 65, Sec 2, Chiyuan 1st Rd,, 112":
+      - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.bing.com%2Fmaps%2Fdefault.aspx%3Fv%3D2%26pc%3DFACEBK%26mid%3D8100%26where1%3D5F%252CNo%252065%252C%2520Sec%25202%252C%2520Chiyuan%25201st%2520Rd%252C%252C%2520112%26FORM%3DFBKPL1%26mkt%3Den-US%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFsQ1hpRllaODY2bnN0OUtVc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH2v_6P6Y_xPwsakbMtuYXfWFRcqVFrxXyws6TLqDPpUhpw_dl16BTyds5c7b_aem_NA7218wbRRvZCm1mNxAV9w&h=AUBLXlxIHWqkiH7gdc9AH4VfRddu8DUQHM4WXaAIMx_EYRlD3CZ_twxaaplfXsLuduGsPm0w8j5UBjhBqdEcPlbjJmLzQp1jUMJn7-cLwfcdmVMur4RCIWeFw9dmrcK1YNNYiQrw6XrBY2Klt058
+  - heading "聯絡資料" [level=2]:
+    - generic: 聯絡資料
+  - list "聯絡資料":
+    - generic: +886 912 500 077
+    - link "tfcpeter@gmail.com":
+      - /url: mailto:tfcpeter@gmail.com
+  - status "載入中……":
+    - list:
+  - heading "貼文" [level=2]:
+    - generic: 貼文
+  - button "篩選條件":
+    - generic: 篩選條件
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - link "環球國際教育新聞網":
+    - /url: https://www.facebook.com/profile.php?id=61595164194381&__cft__[0]=AZhjmBjyj7XYVeQMCITv1hqnIh1AjAYkMpp-SZIE3by9iETvXyARQ228BWT6T7IDt23tQJ2sakCPop226inM2IAt5ATTLoy4oZ7a50KzlCWqiWMGpQlLEGA_NFUmDubuRKgLPjhoKtutG8pgPvihqETljXVwCgDMIgQy98Yot3Ul1XdsvKNcGEfft2j_0IU&__tn__=%3C%3C%2CP-R
+    - img "環球國際教育新聞網"
+  - heading "環球國際教育新聞網 加強推廣" [level=3]:
+    - link "環球國際教育新聞網":
+      - /url: https://www.facebook.com/profile.php?id=61595164194381&__cft__[0]=AZhjmBjyj7XYVeQMCITv1hqnIh1AjAYkMpp-SZIE3by9iETvXyARQ228BWT6T7IDt23tQJ2sakCPop226inM2IAt5ATTLoy4oZ7a50KzlCWqiWMGpQlLEGA_NFUmDubuRKgLPjhoKtutG8pgPvihqETljXVwCgDMIgQy98Yot3Ul1XdsvKNcGEfft2j_0IU&__tn__=-UC%2CP-R
+      - generic: 環球國際教育新聞網
+    - generic: ·
+    - link "加強推廣":
+      - /url: https://www.facebook.com/ad_center/create/boostpost/?ad_account_id=553385757614110&entry_point=www_profile_plus_timeline&page_id=1355044634361784&target_id=122127601809505473&__cft__[0]=AZhjmBjyj7XYVeQMCITv1hqnIh1AjAYkMpp-SZIE3by9iETvXyARQ228BWT6T7IDt23tQJ2sakCPop226inM2IAt5ATTLoy4oZ7a50KzlCWqiWMGpQlLEGA_NFUmDubuRKgLPjhoKtutG8pgPvihqETljXVwCgDMIgQy98Yot3Ul1XdsvKNcGEfft2j_0IU&__tn__=-UC%2CP-R
+  - generic: 3天, 3天前
+  - generic: 2026年12月1日 星期二上午10:15
+  - link "3天, 3天前":
+    - /url: "?__cft__[0]=AZhjmBjyj7XYVeQMCITv1hqnIh1AjAYkMpp-SZIE3by9iETvXyARQ228BWT6T7IDt23tQJ2sakCPop226inM2IAt5ATTLoy4oZ7a50KzlCWqiWMGpQlLEGA_NFUmDubuRKgLPjhoKtutG8pgPvihqETljXVwCgDMIgQy98Yot3Ul1XdsvKNcGEfft2j_0IU&__tn__=%2CO%2CP-R#?ccc"
+    - generic "3天":
+      - generic: n͏
+      - generic: r͏
+      - generic: p͏
+      - generic: s͏
+      - generic: S͏
+      - generic: o͏
+      - generic: t͏
+      - generic: o͏
+      - generic: e͏
+      - generic: d͏
+      - generic: 7͏
+      - generic: 1͏
+      - generic: 0͏
+      - generic: 1͏
+      - generic: 1͏
+      - generic: 4͏
+      - generic: 9͏
+      - generic: 6͏
+      - generic: 0͏
+      - generic: a͏
+      - generic: a͏
+      - generic: 3͏
+      - generic: 0͏
+      - generic: 3͏
+      - generic: a͏
+      - generic: 8͏
+      - generic: 1͏
+      - generic: 3͏
+      - generic: 4͏
+      - generic: 日͏
+      - generic: 上͏
+      - generic: l͏
+      - generic: 午͏
+      - generic: 7͏
+      - generic: 2͏
+      - generic: 6͏
+      - generic: 6͏
+      - generic: 1͏
+      - generic: 5͏
+      - generic: 月͏
+      - generic: m͏
+      - generic: a͏
+      - generic: m͏
+      - generic: 1͏
+      - generic: 1͏
+      - generic: i͏
+      - generic: f͏
+      - generic: :͏
+      - generic: t͏
+      - generic: f͏
+      - generic: i͏
+      - generic: 5͏
+      - generic: 1͏
+      - generic: 5͏
+      - generic: l͏
+      - generic: c͏
+      - generic: 2͏
+      - generic: 8͏
+      - generic: t͏
+      - generic: 8͏
+  - generic: ·
+  - img "分享對象：所有人"
+  - button "對環球國際教育新聞網的這則貼文採取的動作":
+  - generic: 英國留學財力門檻上調，台灣學生也要重算預算。
+  - text: 免先附財力證明，不等於免備生活費與學費。……
+  - button "查看更多"
+  - link "可能是文字的圖像":
+    - /url: https://www.facebook.com/photo/?fbid=122127601689505473&set=a.122094964809505473&__cft__[0]=AZhjmBjyj7XYVeQMCITv1hqnIh1AjAYkMpp-SZIE3by9iETvXyARQ228BWT6T7IDt23tQJ2sakCPop226inM2IAt5ATTLoy4oZ7a50KzlCWqiWMGpQlLEGA_NFUmDubuRKgLPjhoKtutG8pgPvihqETljXVwCgDMIgQy98Yot3Ul1XdsvKNcGEfft2j_0IU&__tn__=EH-R
+    - img "可能是文字的圖像"
+  - button "對環球國際教育新聞網的貼文表示讚"
+  - button "對環球國際教育新聞網的貼文傳達心情":
+  - button "回應環球國際教育新聞網的貼文"
+  - button "分享環球國際教育新聞網的貼文"
+  - button "切換到其他個人檔案或粉絲專頁":
+  - textbox "以 Peterの國際教育講座的身分留言":
+    - paragraph
+  - generic: 以 Peterの國際教育講座的身分留言
+  - list:
+    - button "以虛擬替身貼圖回應"
+    - button "插入表情符號":
+    - button "附加相片或影片"
+    - button "以 GIF 回應"
+    - button "以貼圖回應"
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - blockquote:
+    - generic: Facebook
+  - article:
+    - status "載入中……"
+  - article:
+    - status "載入中……"
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

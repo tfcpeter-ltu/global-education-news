@@ -1,20 +1,8 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 130,
+  "remaining": 125,
   "items": [
-    {
-      "path": "src/pages/news/australia-aiec-2026-future-thinking.md",
-      "date": "\"2026-10-28T05:12:13.722712+08:00\"",
-      "bodyCjk": 252,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/canada-asylum-portal-november-2026-update.md",
-      "date": "\"2026-10-28T05:12:13.722712+08:00\"",
-      "bodyCjk": 254,
-      "needsEditorialReview": true
-    },
     {
       "path": "src/pages/news/us-cu-denver-hyderabad-2027-plan.md",
       "date": "\"2026-10-28T05:12:13.722712+08:00\"",
@@ -43,12 +31,6 @@
       "path": "src/pages/news/ontario-private-college-osap-validation-2026.md",
       "date": "\"2026-10-25T05:11:56.053756+08:00\"",
       "bodyCjk": 305,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/arizona-2027-tuition-freeze-proposal.md",
-      "date": "\"2026-10-24T05:12:53.459607+08:00\"",
-      "bodyCjk": 261,
       "needsEditorialReview": true
     },
     {
@@ -160,12 +142,6 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/netherlands-tuition-rates-2027-2028-taiwan.md",
-      "date": "\"2026-10-18T07:39:50.711083+08:00\"",
-      "bodyCjk": 225,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/liverpool-bengaluru-campus-opening-2026.md",
       "date": "\"2026-10-17T05:07:45.105870+08:00\"",
       "bodyCjk": 202,
@@ -271,12 +247,6 @@
       "path": "src/pages/news/us-cpt-guidance-lawsuit-october-2026.md",
       "date": "\"2026-10-07T06:10:00+08:00\"",
       "bodyCjk": 263,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/uk-international-student-levy-2028-draft.md",
-      "date": "\"2026-10-06T06:30:00+08:00\"",
-      "bodyCjk": 237,
       "needsEditorialReview": true
     },
     {
@@ -784,7 +754,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-01T02:31:14.093825+00:00",
+  "updatedAt": "2026-12-04T03:33:01.623085+00:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -928,30 +898,54 @@
       "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
       "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
       "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
+    },
+    {
+      "date": "2026-12-03",
+      "slugs": [
+        "uk-international-student-levy-2028-draft",
+        "netherlands-tuition-rates-2027-2028-taiwan",
+        "arizona-2027-tuition-freeze-proposal"
+      ],
+      "count": 3,
+      "commit": "f0d8fd689c5cacb3c97eb567446282c775426678",
+      "verifiedAt": "2026-12-04T03:10:21.680978+00:00",
+      "liveEvidence": "docs/daily-checks/2026-12-03/live-http-seo.json",
+      "staleAlreadyCompletedRemoved": [
+        "australia-aiec-2026-future-thinking",
+        "canada-asylum-portal-november-2026-update"
+      ]
     }
   ],
   "lastBatch": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "slugs": [
-      "utokyo-fujigaki-president-selection-2027",
-      "uwa-chennai-final-approval-october-2026",
-      "england-tef-quality-consultation-october-2026"
+      "uk-international-student-levy-2028-draft",
+      "netherlands-tuition-rates-2027-2028-taiwan",
+      "arizona-2027-tuition-freeze-proposal"
     ],
     "count": 3,
-    "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
-    "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
+    "commit": "f0d8fd689c5cacb3c97eb567446282c775426678",
+    "verifiedAt": "2026-12-04T03:10:21.680978+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-03/live-http-seo.json",
+    "staleAlreadyCompletedRemoved": [
+      "australia-aiec-2026-future-thinking",
+      "canada-asylum-portal-november-2026-update"
+    ]
   },
   "lastCompleted": {
-    "date": "2026-12-01",
+    "date": "2026-12-03",
     "slugs": [
-      "utokyo-fujigaki-president-selection-2027",
-      "uwa-chennai-final-approval-october-2026",
-      "england-tef-quality-consultation-october-2026"
+      "uk-international-student-levy-2028-draft",
+      "netherlands-tuition-rates-2027-2028-taiwan",
+      "arizona-2027-tuition-freeze-proposal"
     ],
     "count": 3,
-    "commit": "f5486ca37e324a5914142029265948f8e67cd0aa",
-    "verifiedAt": "2026-12-01T02:29:06.863616+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-01/live-http-seo.json"
+    "commit": "f0d8fd689c5cacb3c97eb567446282c775426678",
+    "verifiedAt": "2026-12-04T03:10:21.680978+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-03/live-http-seo.json",
+    "staleAlreadyCompletedRemoved": [
+      "australia-aiec-2026-future-thinking",
+      "canada-asylum-portal-november-2026-update"
+    ]
   }
 }

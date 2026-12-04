@@ -1,0 +1,42 @@
+
+  - button "取消":
+    - generic: 取消
+  - heading "新串文" [level=1]:
+    - generic: 新串文
+  - button "草稿":
+  - button "更多":
+  - img "ltuossdtw的大頭貼照"
+  - generic: ltuossdtw
+  - searchbox "社群或主題"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph:
+      - text: 台大交換志願填寫中，送出前先查課程與學分。
+      - text: 第一階段至12月7日16:00，限已完成前階段申請者。
+      - text: 不是新報名；最多30志願、限原類組，送出後不能要求更改。先查語言、可修課程與學分；提名後仍須接待校審查。
+      - link "https://globalednews.com/taiwan-universities/":
+        - /url: https://globalednews.com/taiwan-universities/
+      - text: 免費會員週報：https://globalednews.com/newsletter/
+      - text: 照片：peellden / CC BY-SA 3.0
+      - link "https://globalednews.com/images/daily/2026-12-03/credits.html#campus":
+        - /url: https://globalednews.com/images/daily/2026-12-03/credits.html#campus
+  - img "圖像"
+  - button "移除":
+    - img "移除"
+  - button "附加動作":
+  - button "選擇「讚」特效":
+    - img "選擇「讚」特效"
+  - button "新增表情符號":
+    - img "新增表情符號"
+  - button "加上貼圖":
+    - img "加上貼圖"
+  - button "新增地點":
+    - img "新增地點"
+  - img "ltuossdtw的大頭貼照"
+  - button "新增到串文":
+    - generic: 新增到串文
+  - button "發佈":
+    - generic: 發佈
+  - button "貼文選項":
+    - generic: 貼文選項
+  - button "Threads 朋友":
+    - generic: Threads 朋友

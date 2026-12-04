@@ -1,0 +1,45 @@
+{
+  "status": "PASS",
+  "checkedAt": "2026-12-04T03:31:02.282Z",
+  "desktop": {
+    "viewport": 1280,
+    "radarTotal": 319,
+    "amaseEnterSearch": 1,
+    "zeroResults": true,
+    "reset": true,
+    "loadMoreVisibleArticles": 48,
+    "newsAndHomepage": true
+  },
+  "mobile": {
+    "viewport": 390,
+    "clientWidth": 375,
+    "scrollWidth": 375,
+    "radarNohaCombinedFilters": 1,
+    "brandNavigationAndHeadlines": true,
+    "homepagePhotosLoaded": true
+  },
+  "search": {
+    "diyDelft": 1,
+    "campusNationalTaiwanUniversity": 1
+  },
+  "ltu": {
+    "visible": 3,
+    "pool": 12,
+    "originalReadScope": "Three selected originals read Dec3; Dec4 daily rotation includes other historical media links, not claimed newly reread."
+  },
+  "evidence": [
+    "live-radar-desktop.jpg",
+    "live-radar-mobile.jpg",
+    "live-radar-mobile-results.jpg",
+    "live-home-desktop.jpg",
+    "live-home-mobile.jpg",
+    "live-home-mobile-news.jpg",
+    "live-news-desktop.jpg",
+    "live-diy-search.txt",
+    "live-campus-search.txt"
+  ],
+  "notes": [
+    "Scholarship batch remains Dec3; publication actual Dec4; current-day highlights correctly do not claim Dec4 daily research.",
+    "Ads closed through normal visible close control for mobile inspection."
+  ]
+}

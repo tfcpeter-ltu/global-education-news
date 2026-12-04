@@ -1,0 +1,39 @@
+
+  - button "取消":
+    - generic: 取消
+  - heading "新串文" [level=1]:
+    - generic: 新串文
+  - button "草稿":
+  - button "更多":
+  - img "ltuossdtw的大頭貼照"
+  - generic: ltuossdtw
+  - searchbox "社群或主題"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph:
+      - text: 英國語言學校突然停辦，已付的課程怎麼辦？
+      - text: 先確認學生支援資格，留好付款與報名證明。
+      - text: LSI/IH Portsmouth於11/27停辦。English UK支援有資格條件，接續課程不等於退款；先保留付款與報名資料，住宿和未成年照顧另行確認。
+      - link "https://globalednews.com/news/lsi-ih-portsmouth-closure-student-support-2026/":
+        - /url: https://globalednews.com/news/lsi-ih-portsmouth-closure-student-support-2026/
+      - text: 免費會員週報：https://globalednews.com/newsletter/
+  - img "圖像"
+  - button "移除":
+    - img "移除"
+  - button "附加動作":
+  - button "選擇「讚」特效":
+    - img "選擇「讚」特效"
+  - button "新增表情符號":
+    - img "新增表情符號"
+  - button "加上貼圖":
+    - img "加上貼圖"
+  - button "新增地點":
+    - img "新增地點"
+  - img "ltuossdtw的大頭貼照"
+  - button "新增到串文":
+    - generic: 新增到串文
+  - button "發佈":
+    - generic: 發佈
+  - button "貼文選項":
+    - generic: 貼文選項
+  - button "Threads 朋友":
+    - generic: Threads 朋友

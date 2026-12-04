@@ -1,7 +1,7 @@
 {
   "date": "2026-12-03",
   "copyVersion": "2026-12-03-v1",
-  "status": "prepared-pending-live-verification",
+  "status": "prepared",
   "campaign": "news",
   "articleTitle": "匈牙利留學成長，職涯支持怎麼查",
   "articleUrl": "https://globalednews.com/news/hungary-pecs-international-students-career-support-2026/",
@@ -38,5 +38,6 @@
   ],
   "imageCredit": "Pecs campus · Molnár Attila Viktor · CC BY-SA 3.0",
   "imageSource": "https://globalednews.com/images/daily/2026-11-30/credits.html",
-  "imageLicenseNote": "Photo attribution and source/license links embedded in card and linked credits page; adaptations share original CC BY-SA license where applicable."
+  "imageLicenseNote": "Photo attribution and source/license links embedded in card and linked credits page; adaptations share original CC BY-SA license where applicable.",
+  "publicationNote": "Article is live. This individual social-copy file was not separately published; use the campaign publication ledger."
 }
