@@ -3,8 +3,8 @@
   "timezone": "Asia/Taipei",
   "baseCommit": "dff4ce012db34ed8d9f198e74458e4ae168c35b3",
   "startedAt": "2026-12-03T04:58:43+08:00",
-  "status": "in-progress",
-  "currentPhase": "BUILD",
+  "status": "awaiting-publication-approval",
+  "currentPhase": "COMMIT_DEPLOY",
   "completedAt": null,
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -642,5 +642,56 @@
     "checkedAt": "2026-12-02T21:23:43.046432+00:00",
     "url": "https://www.sunmoonnews.com.tw/",
     "scope": "Homepage current and category headline listings read; listed recent items concern property, lifestyle, technology and health, with no new international-education lead selected. Not an assertion that every archive page was searched."
-  }
+  },
+  "blocker": {
+    "checkedAt": "2026-12-02T21:39:14.533368+00:00",
+    "action": "git push origin main",
+    "status": "rejected-before-process-creation",
+    "commit": "9dfc14a82c216d2d351655aaed55acd480db72f1",
+    "reason": "Automatic approval review did not recognize trusted specific authorization for this main push and production deployment. Explicit user confirmation requested; no retry or bypass.",
+    "published": false
+  },
+  "lastCheckpointAt": "2026-12-02T21:39:14.533368+00:00",
+  "localValidation": {
+    "status": "PASS",
+    "checkedAt": "2026-12-02T21:42:44.681054+00:00",
+    "contentCommit": "9dfc14a82c216d2d351655aaed55acd480db72f1",
+    "fullBuild": true,
+    "astroPages": 784,
+    "englishPages": 1089,
+    "missingTranslations": 0,
+    "photoPreviews": 2168,
+    "originalImages": 494,
+    "canonicalPages": 2162,
+    "localArticlePairs": 10,
+    "tests": [
+      "news-depth",
+      "Facebook-photo-evidence",
+      "scholarship-status",
+      "dependency-regressions",
+      "dependency-gate",
+      "bilingual",
+      "education-SEO",
+      "vlog-source-and-built",
+      "public-service-safety",
+      "search-index"
+    ],
+    "security": {
+      "high": 0,
+      "critical": 0,
+      "moderate": 2,
+      "low": 2
+    },
+    "browserEvidence": "docs/daily-checks/2026-12-03/local-browser.json",
+    "localOnly": true
+  },
+  "gaps": [
+    "Main push/deployment requires explicit confirmation after actual automatic-review rejection.",
+    "Live 20-page, images, homepage, search and SEO acceptance pending deployment.",
+    "15 regular plus1 new Facebook main posts and4 scholarship Threads children not published.",
+    "Archive queue remains unchanged pending live verification."
+  ],
+  "manualActions": [
+    "Confirm publication of prepared December3 commit and original15+1 social scope."
+  ]
 }
