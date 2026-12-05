@@ -3,9 +3,9 @@
   "student": "林予安 Yu-An Lin（虛構研究所申請學生）",
   "background": "資訊科學學士（2022年9月～2026年6月，虛構學校）；2025年9月至2026年1月用 Python 與 pandas 整理30份虛構問卷回覆，標記缺失值、記錄清理規則並比較描述性摘要，完成課程報告與可重現筆記。沒有期刊發表，不宣稱因果推論。",
   "target": "2027年研究型碩士：資料科學與資料品質；校名及申請設定均為虛構軟體測試情境。",
-  "verification": "已使用新版完整提示詞，在已登入的 ChatGPT 網頁帳號實際產出英文成果；以虛構學生帳號回存雲端，管理員核准並綁定虛構老師，老師批註後學生可讀取與回覆，老師重新載入亦可看到。沒有使用付費 API 或購買服務。",
+  "verification": "已在同一個已登入的 ChatGPT 網頁對話依老師批註實際修訂兩篇英文文書；學生官方 API 回存初稿 V1 與修訂稿 V2，老師帳號重新讀取後針對修訂版留下確認，學生讀取並回覆，再由老師重新載入確認。師生均為虛構測試帳號，老師確認為模擬驗收，非真人教師簽核；沒有付費 API 或購買服務。",
   "fileVersion": 2,
-  "resultVersions": 1,
+  "resultVersions": 2,
   "documents": [
     {
       "key": "SOP",
@@ -13,7 +13,12 @@
       "text": "My interest in data quality developed through a class project examining missing responses in campus survey data. Using Python and pandas, I cleaned 30 survey responses, documented processing rules, and compared descriptive summaries. This experience helped me understand how sampling methods and missing data can limit conclusions. I wish to pursue the Research MSc in Data Science at LTU Demo Graduate School to strengthen my understanding of statistical inference and reproducible research. My goal is to investigate missing data more rigorously and develop research practices that support transparent, reliable, and evidence-based analysis.",
       "words": 92,
       "comment": "主線清楚，已連結資料清理經歷與研究方向。下一版請補充一個你實際採用的缺失值標記規則，並保留樣本限制的說明；不要增加未查證的教授或校系特色。維持100個英文單詞內。",
-      "reply": "已收到，我會補充真實方法與限制，保留原版本後再修訂。"
+      "reply": "已收到，我會補充真實方法與限制，保留原版本後再修訂。",
+      "revisedText": "My interest in data quality developed through a course project examining missing responses in campus survey data. Using Python and pandas, I applied isna() to flag empty survey fields and retained the affected rows. I documented that these flags identified missing responses but could not explain their causes; I performed no imputation or causal inference. This decision showed me that identifying missingness is only an initial step. I now seek research training in statistical methods to investigate missing-data patterns, assess sampling limitations, and produce reproducible, appropriately qualified conclusions.",
+      "revisedWords": 88,
+      "changes": "補上 isna() 標記空白、保留資料列及缺失原因不明的限制，將經驗連到研究訓練需求。",
+      "confirmation": "【英文修訂確認｜虛構老師實測】V2 已補 pandas isna() 標記空白並保留資料列的決定，且保留抽樣、缺失原因不明及無因果推論的限制；研究訓練需求較初稿具體。篇幅在100英文單詞內。此為短版教學文字確認，正式申請仍須核對真實校系與篇幅。",
+      "versionId": "c6887128-e730-4142-801a-dc2ba3fc45ff"
     },
     {
       "key": "ACADEMIC CV",
@@ -21,7 +26,13 @@
       "text": "Yu-An Lin\n\nEducation\n\nBSc Computer Science\n\nLTU Demo University | September 2022 – June 2026\n\nAcademic Project\n\nSurvey Data Quality | September 2025 – January 2026\n\nCleaned 30 survey responses using Python and pandas.\n\nIdentified missing values and documented data-cleaning rules.\n\nCompared descriptive summaries.\n\nProduced a course report and reproducible analysis notes.\n\nRecognised limitations associated with sampling and missing data.\n\nTechnical Skills\n\nPython, pandas, data cleaning, descriptive statistics, reproducible documentation.\n\nResearch Interests\n\nMissing data, data quality, statistical inference, and reproducible research.\n\nLanguage Qualification\n\nIELTS: 7.0 (self-reported).",
       "words": 86,
       "comment": "結構清楚，學歷與專題狀態一致。請把專題條列整理成「個人行動＋Python／pandas方法＋可證成果」，保留未發表論文的真實狀態；只列能說明的技能，維持100個英文單詞內。",
-      "reply": "已收到，我會補充真實方法與限制，保留原版本後再修訂。"
+      "reply": "已收到，我會補充真實方法與限制，保留原版本後再修訂。",
+      "revisedText": "Yu-An Lin\n\nEducation\n\nBSc Computer Science\nLTU Demo University | September 2022 – June 2026\n\nAcademic Project\n\nSurvey Data Quality | September 2025 – January 2026\n\nCleaned 30 survey responses using Python and pandas.\n\nApplied isna() to flag empty fields while retaining affected rows.\n\nDocumented missing-value identification rules and their limitations.\n\nCompared descriptive summaries across the cleaned dataset.\n\nProduced a course report and reproducible analysis notes.\n\nTechnical Skills\n\nPython, pandas, data cleaning, missing-value identification, descriptive statistics, reproducible documentation.\n\nLanguage\n\nIELTS 7.0 (self-reported).",
+      "revisedWords": 82,
+      "changes": "以本人行動、pandas 方法及課程報告／可重現筆記具體說明貢獻，保留學歷年月，不捏造發表。",
+      "confirmation": "【英文修訂確認｜虛構老師實測】V2 已改為本人行動＋Python／pandas方法＋課程報告與可重現筆記成果，學歷和日期一致，未捏造論文或獎項；篇幅在100英文單詞內。此為學術CV短版文字確認，正式申請仍須補作品證據與校方要求。",
+      "versionId": "e3d18f24-0d0c-4fce-a48f-0169b8d1b505"
     }
-  ]
+  ],
+  "addedMaterial": "依老師提問新增的虛構素材：用 pandas isna() 標記空白欄位，保留資料列並記錄規則；標記不解釋缺失原因，未插補、未做因果推論。真實學生必須補自己的真實方法，不能照抄本例。"
 }
