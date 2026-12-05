@@ -172,9 +172,9 @@ export function matchesVersion(t: WritingTask) {
     v.applicationId === t.applicationId &&
     v.documentType === t.type &&
     v.text === t.draft &&
-    JSON.stringify(v.requirement) === JSON.stringify(t.requirement) &&
-    JSON.stringify(v.materialSnapshots.map((e) => e.id).sort()) ===
-      JSON.stringify([...t.materialIds].sort())
+    contentJson(v.requirement) === contentJson(t.requirement) &&
+    contentJson(v.materialSnapshots.map((e) => e.id).sort()) ===
+      contentJson([...t.materialIds].sort())
   );
 }
 export function approved(t: WritingTask) {
@@ -269,6 +269,15 @@ export function validateWriting(student: {
   return null;
 }
 
+// JSONB may reorder object keys. Compare content while preserving array order.
+function contentJson(value: unknown): string | undefined {
+  return JSON.stringify(value, (_key, item) =>
+    item && typeof item === "object" && !Array.isArray(item)
+      ? Object.fromEntries(Object.keys(item).sort().map(key => [key, item[key]]))
+      : item,
+  );
+}
+
 // Existing versions and submitted records are append-only even for a stale editor.
 export function validateWritingTransition(
   previous: { writingTasks?: WritingTask[] },
@@ -277,20 +286,20 @@ export function validateWritingTransition(
   for (const old of previous.writingTasks || []) {
     const task = next.writingTasks?.find((t) => t.id === old.id);
     if (!task) return "已有文書不可直接移除，請保留歷史紀錄。";
-    if (old.submission && JSON.stringify(old) !== JSON.stringify(task))
+    if (old.submission && contentJson(old) !== contentJson(task))
       return "已提交文書不可覆寫，請另建補件任務。";
     if (
       old.versions.some(
         (v) =>
-          JSON.stringify(task.versions.find((n) => n.id === v.id)) !==
-          JSON.stringify(v),
+          contentJson(task.versions.find((n) => n.id === v.id)) !==
+          contentJson(v),
       )
     )
       return "歷史版本不可覆寫或移除。";
     if (
       old.reviews.some(
         (r) =>
-          !task.reviews.some((n) => JSON.stringify(n) === JSON.stringify(r)),
+          !task.reviews.some((n) => contentJson(n) === contentJson(r)),
       )
     )
       return "既有審閱紀錄不可移除。";
@@ -298,7 +307,7 @@ export function validateWritingTransition(
   for (const task of next.writingTasks || []) {
     const old = previous.writingTasks?.find((t) => t.id === task.id);
     const added = task.reviews.filter(
-      (r) => !old?.reviews.some((n) => JSON.stringify(n) === JSON.stringify(r)),
+      (r) => !old?.reviews.some((n) => contentJson(n) === contentJson(r)),
     );
     if (
       added.some(
@@ -311,8 +320,8 @@ export function validateWritingTransition(
       return "新增審閱必須對應目前已另存且符合要求的版本。";
     if (
       task.studentConfirmation &&
-      JSON.stringify(task.studentConfirmation) !==
-        JSON.stringify(old?.studentConfirmation) &&
+      contentJson(task.studentConfirmation) !==
+        contentJson(old?.studentConfirmation) &&
       (!matchesVersion(task) ||
         task.studentConfirmation.versionId !== currentVersion(task)?.id)
     )
@@ -326,3 +335,4 @@ export function validateWritingTransition(
   }
   return null;
 }
+
