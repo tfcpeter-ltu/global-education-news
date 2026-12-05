@@ -1,4 +1,5 @@
 "use client";
+import {degreeOptions,documentNames} from '@/lib/admissions-protocol';
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
@@ -37,6 +38,7 @@ export function WritingFields({
   const patch = (p: Partial<WritingSettings>) => onChange({ ...value, ...p });
   return (
     <div className="studio-fields">
+      <label>申請學位與路線<select value={value.degree} onChange={e=>patch({degree:e.target.value})}>{degreeOptions.map(d=><option key={d}>{d}</option>)}</select></label>
       <div className="studio-field-row">
         <label>
           目標篇幅
@@ -71,11 +73,11 @@ export function WritingFields({
         <label>
           輸出語言
           <select
-            value={value.language}
+            value="英文"
             onChange={(e) => patch({ language: e.target.value })}
           >
             <option>英文</option>
-            <option>繁體中文</option>
+
           </select>
         </label>
       </div>
@@ -126,6 +128,13 @@ export function WritingFields({
           </select>
         </label>
       )}
+      <details className="app-section"><summary>逐篇字數、表達風格與研究所申請細節</summary>
+        <p>未填逐篇上限時沿用上方目標篇幅；填入後只套用該文件。官方題目與上限優先，100字測試也會逐篇遵守。英文正文用英文單詞計算；校方另有字元限制時請明確填入要求。</p>
+        {(single ? ({ps:['PS'],cv:['CV'],essay:['ESSAY'],motivation:['MOTIVATION'],learning:['LEARNING'],portfolio:['PORTFOLIO'],rl:['RL']} as Record<string,string[]>)[single]||value.documents:value.documents).map(k=><label key={k}>{documentNames[k as keyof typeof documentNames]} 上限<input type="number" aria-label={k+'逐篇篇幅上限'} min={50} max={5000} value={value.documentLimits?.[k as keyof typeof documentNames]??''} placeholder={String(value.length)} onChange={e=>{const limits={...value.documentLimits};if(e.target.value==='')delete limits[k as keyof typeof limits];else limits[k as keyof typeof limits]=Math.max(50,Math.min(5000,Number(e.target.value)||50));patch({documentLimits:limits});}}/></label>)}
+        <label>英文表達風格<select value={value.style||'精確、細膩、有感染力，保留本人聲音'} onChange={e=>patch({style:e.target.value})}><option>精確、細膩、有感染力，保留本人聲音</option><option>精準學術，強調研究問題與方法</option><option>敘事細膩，強調個人選擇與反思</option><option>精簡專業，適用履歷與短答</option></select></label>
+        <label>研究／專題／論文及未來研究方向<Textarea rows={5} maxLength={6000} value={value.researchPlan||''} onChange={e=>patch({researchPlan:e.target.value})} placeholder="研究問題、實際方法與工具、本人貢獻、結果及限制、論文狀態；研究所補擬研究問題與已核實的教授／實驗室。沒有就填尚無，不要編造。"/></label>
+        <label>畢業後方向與希望帶入的貢獻<Textarea rows={3} maxLength={2000} value={value.careerPlan||''} onChange={e=>patch({careerPlan:e.target.value})} placeholder="想解決的問題、目前能力缺口、課程如何補足、下一步職涯或研究方向。"/></label>
+      </details>
       <label>英文協助程度<select value={value.englishLevel || "尚待確認"} onChange={(e) => patch({englishLevel:e.target.value})}><option>尚待確認</option><option>能自行寫作，協助結構與校對</option><option>可閱讀英文，需要表達與語氣協助</option><option>先用中文釐清內容，再逐段學習英文</option></select></label>
       <label>我自己的寫作樣本（選填）<Textarea rows={3} maxLength={3000} value={value.voiceSample || ""} onChange={(e) => patch({voiceSample:e.target.value})} placeholder="貼一小段自己寫的文字，讓協作保留你的語氣。"/></label>
       <label>已查證的學校特色與來源<Textarea rows={3} maxLength={5000} value={value.schoolFacts || ""} onChange={(e) => patch({schoolFacts:e.target.value})} placeholder="課程、教學方式或資源，附官方網址；未確認就留待查。"/></label>
@@ -194,7 +203,7 @@ export default function ApplicationWizard({
                 }
               >
                 <option>大學本科</option>
-                <option>碩士</option>
+                <option>授課型碩士</option><option>研究型碩士</option><option>MBA／商學研究所</option><option>MFA／藝術創作研究所</option><option>碩士</option>
                 <option>博士</option>
                 <option>尚待探索</option>
               </select>

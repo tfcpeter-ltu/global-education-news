@@ -1,4 +1,5 @@
 "use client";
+import OpenAdmissionsTools from './open-admissions-tools';
 import { useState, useRef } from "react";
 import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
@@ -16,6 +17,7 @@ import {
   aiContext,
   promptFor,
   resultDrafts,
+  resultLengthReport,
   CHATGPT_URL,
   type AiSession,
   type AiStudent,
@@ -26,6 +28,7 @@ import ApplicationWizard, {
   initialSettings,
 } from "./application-wizard";
 import { type WritingSettings } from "@/lib/ai-application";
+import {taskBlueprint} from "@/lib/admissions-protocol";
 import { coachingStages } from "@/lib/admissions-coaching";
 import { formatWritingTime } from "@/lib/writing-display";
 
@@ -203,6 +206,7 @@ export default function AiApplicationPanel({
         AI由學生自己的ChatGPT執行 · 不使用LTU API額度 ·
         可編輯提示詞，成果貼回後保存
       </p>
+      <OpenAdmissionsTools session={active} consent={consent} onSettings={settings=>patch({settings})} saveLabel={saveLabel}/>
       <div className="studio-layout">
         <nav className="studio-nav" aria-label="AI申請任務">
           <button
@@ -300,7 +304,7 @@ export default function AiApplicationPanel({
                         }}
                       />
                     )}
-                    {!["background", "schools"].includes(active.recipe) && <section className="app-section" aria-label="文書教練五階段"><h3>先問清楚，再寫出屬於你的文書</h3><p>依序補資料、比較主線、確認大綱、協作草稿與審閱修訂。每輪選擇階段後，仍由你複製提示詞到自己的 ChatGPT 執行。</p><div className="ai-actions">{coachingStages.map(([key,label]) => <Button key={key} variant={active.coachingStage === key ? "default" : "outline"} aria-pressed={active.coachingStage === key} onClick={() => { patch({coachingStage:key, ...(active.settings && (key === "draft" || key === "outline") ? {settings:{...active.settings,outlineOnly:key === "outline"}} : {})}); setConsent(false); }}>{label}</Button>)}</div><Button variant="outline" onClick={() => { patch({instructions: recipe!.instruction}); setConsent(false); toast.success("已載入加強版提示詞；背景、原稿與成果版本保留，可繼續編輯。"); }}>載入加強版提示詞</Button><p className="muted">舊任務不會自動覆寫自訂提示詞；需要更新時再按載入。文書內容仍由你核對，老師可透過原有流程批註。</p></section>}
+                    {!["background", "schools"].includes(active.recipe) && <section className="app-section" aria-label="文書教練五階段"><h3>先問清楚，再寫出屬於你的文書</h3><p>依序補資料、比較主線、確認大綱、協作草稿與審閱修訂。每輪選擇階段後，仍由你複製提示詞到自己的 ChatGPT 執行。</p><div className="ai-actions">{coachingStages.map(([key,label]) => <Button key={key} variant={active.coachingStage === key ? "default" : "outline"} aria-pressed={active.coachingStage === key} onClick={() => { patch({coachingStage:key, ...(active.settings && (key === "draft" || key === "outline") ? {settings:{...active.settings,outlineOnly:key === "outline"}} : {})}); setConsent(false); }}>{label}</Button>)}</div><Button variant="outline" onClick={() => { patch({instructions: recipe!.instruction + "\n\n" + taskBlueprint(recipe!.id)}); setConsent(false); toast.success("已載入加強版提示詞；背景、原稿與成果版本保留，可繼續編輯。"); }}>載入加強版提示詞</Button><p className="muted">舊任務不會自動覆寫自訂提示詞；需要更新時再按載入。文書內容仍由你核對，老師可透過原有流程批註。</p></section>}
                     <label className="field">
                       <span>可修改的任務提示詞</span>
                       <Textarea
@@ -380,7 +384,7 @@ export default function AiApplicationPanel({
                       可以貼入去識別化背景、目標學校官方題目、字數及規定。不要貼密碼、證件號碼或不必要的個人資料。
                     </p>
                     <details className="app-section">
-                      <summary>查看／手動複製完整提示詞</summary>
+                      <summary>查看／手動複製完整提示詞（含逐篇字數、段落與審稿規格）</summary>
                       <Textarea
                         aria-label="完整ChatGPT提示詞"
                         rows={12}
@@ -567,6 +571,7 @@ export default function AiApplicationPanel({
                         準備改寫提示詞
                       </Button>
                     </details>
+                    {active.result.trim()&&<section className="app-section" aria-label="逐篇字數核對"><h4>逐篇字數核對</h4>{resultLengthReport(active).map((r,i)=><p key={r.name+i}>{r.name}：{r.count} {r.unit}／上限 {r.limit} {r.count>r.limit?'（超出上限，請修訂）':'（篇幅內）'}</p>)}<p>以 LTU 的空白分隔單詞／字元方式計算；送件前請再核對校方計數器。分析與選校不列為文書。</p></section>}
                     <div className="ai-actions">
                       <Button onClick={saveResult}>
                         <History size={16} />
