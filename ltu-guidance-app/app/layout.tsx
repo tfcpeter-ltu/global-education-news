@@ -9,8 +9,9 @@ export const metadata: Metadata = {
   referrer: 'strict-origin-when-cross-origin',
   description: "學生選校、申請、錄取與簽證輔導紀錄",
 icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: [{url:"/favicon-64.png?v=20261206",type:"image/png",sizes:"64x64"}],
+    shortcut: "/favicon.ico?v=20261206",
+    apple: "/apple-touch-icon.png?v=20261206",
   },
 };
 
