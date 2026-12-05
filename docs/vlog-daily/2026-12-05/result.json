@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-05",
+  "baseline": "a7f76b9c3317ba35f6d6fa2a53ad947c06ee5ee6",
+  "contentCommit": "d5f524b40a71821f7be7c3112128069e3ccc46aa",
+  "deployment": {
+    "runId": 47477037017,
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success",
+    "conclusion": "success"
+  },
+  "videos": {
+    "before": 273,
+    "after": 279,
+    "added": 6,
+    "external": 5,
+    "ltu": 1
+  },
+  "validation": {
+    "sourceTest": "passed279",
+    "builtTest": "passed279",
+    "bilingual": "passed1089pagepairs",
+    "astroPages": 784,
+    "allPriorRecordsUnchanged": true,
+    "liveHttp": "Both routes200,279cards,6daily,all IDs,summaries and thumbnails verified",
+    "testRecovery": "First built tests ran before bilingual generation completed and encountered missing output. Reran only after build completion; source,built and bilingual checks passed."
+  },
+  "social": {
+    "expected": 10,
+    "publishedVerified": 0,
+    "prepared": 10,
+    "images": 2,
+    "reason": "December1 X manual human-verification takeover still pending without explicit user return of browser control; no CUA calls today. Other platform login status not freshly checked."
+  },
+  "limitations": [
+    "No current browser visual,search/filter interaction or actual embedded playback acceptance while takeover remains pending. Embed metadata does not prove playback.",
+    "Available captions empty or absent; summaries bounded to official title and description.",
+    "Editorial selections include low-view and historic films; lifetime views do not establish organic traffic,recent velocity or global popularity."
+  ],
+  "localOneDriveSaved": true,
+  "cloudSyncVerified": false
+}
