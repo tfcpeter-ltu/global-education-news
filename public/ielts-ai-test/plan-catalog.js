@@ -3,7 +3,7 @@
   const english = typeof location !== 'undefined' && location.pathname.startsWith('/en/');
   const text = (zh, en) => english ? en : zh;
   const common = [
-    text('2,000 套題組引擎（Beta 示範）', '2,000-set practice engine (Beta demo)'),
+    text('原創閱讀診斷與限時理解訓練', 'Original reading diagnosis and timed comprehension'),
     text('每週 2 回 Full Mock 課表', 'Two Full Mock sessions per week'),
     text('Writing／Speaking 練習與弱點筆記', 'Writing / Speaking practice and weakness notes'),
     text('寫作工作台、草稿與基本單字複習', 'Writing studio, drafts and basic vocabulary review'),

@@ -1,4 +1,5 @@
-/* BandLab Library: paper, ink, timber and quiet academic typography. */
+/* LTU IELTS AI Learning: paper, ink, timber and quiet academic typography. */
+
 .bandlab-library {
   --navy:#183d32; --navy2:#244d40; --blue:#365b4d;
   --orange:#753641; --orange2:#96525b; --green:#315f4d;
@@ -284,4 +285,7 @@
 .bandlab-workspace .review-word>p,.bandlab-workspace #radar-content>p,.bandlab-workspace .review-days label{font-size:18px!important}
 }
 
+
 .bandlab-workspace .intro>*{min-width:0;max-width:100%}.bandlab-workspace .intro>.button{white-space:normal;overflow-wrap:anywhere}.bandlab-home .mobilebar button{min-width:0;overflow-wrap:anywhere}
+/* Learning-first navigation uses ordinary links, matching the readable buttons. */
+.bandlab-library .topnav a{display:inline-flex;align-items:center;padding:10px 14px;font-family:'Noto Sans TC',sans-serif;font-size:16px;line-height:1.5;text-decoration:none;color:#183d32;border-radius:4px;white-space:nowrap}.bandlab-library .topnav a:hover{background:#e8e9df}.bandlab-library .arrival-actions a.btn{text-decoration:none}
