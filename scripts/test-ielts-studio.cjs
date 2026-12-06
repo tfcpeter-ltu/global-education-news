@@ -31,4 +31,14 @@ el('task').value = 'academic'; el('task').onchange();
 assert.equal(el('task').value, 'task2');
 assert.match(el('save-status').textContent, /儲存失敗/);
 console.log('PASS: task drafts, timer defaults, word count, resource filters, honest feedback, storage failure protection');
+const englishContext = vm.createContext({ document, window: { addEventListener() {} }, location: { pathname: '/en/ielts-ai-test/studio.html' }, localStorage: { getItem() { return null; }, setItem() {} }, setInterval() { return 1; }, clearInterval() {}, setTimeout() {}, Date, Blob, URL });
+vm.runInContext(fs.readFileSync(path.join(__dirname, '../public/ielts-ai-test/studio-i18n.js'), 'utf8'), englishContext);
+vm.runInContext(source, englishContext);
+assert.equal(el('toggle-timer').textContent, 'Start timer');
+assert.equal(el('word-target').textContent, 'Aim for at least 250 words');
+el('essay').value = 'A short English response.';
+el('check').onclick();
+assert.match(el('feedback').textContent, /Local structure check: 4 words/);
+assert.doesNotMatch(el('feedback').textContent, /[\u3400-\u9fff]/);
+console.log('PASS: English timer, word targets and dynamic feedback');
 
