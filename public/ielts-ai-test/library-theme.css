@@ -43,6 +43,11 @@
 .bandlab-library .photo-credit {font:10px/1.7 'Noto Sans TC',sans-serif;color:#6e7165;letter-spacing:.01em;margin:10px 0 0}
 .bandlab-library .photo-credit a {color:inherit;text-decoration:underline}
 .bandlab-library figure {margin:0}
+.bandlab-library .language-bar {background:#eee9dc!important;border-bottom:1px solid var(--line)!important;box-shadow:none!important;color:var(--ink)!important;padding:5px 24px!important}
+.bandlab-library .language-bar .language-inner {max-width:1440px!important;margin:auto!important}
+.bandlab-library .language-bar a {background:transparent!important;border:0!important;border-radius:0!important;color:var(--navy)!important;font:11px/1.6 'Noto Sans TC',sans-serif!important;padding:5px 12px!important}
+.bandlab-library .language-bar a[aria-current=page] {border-bottom:1px solid var(--brass)!important}
+.bandlab-library .translation-note {max-width:1320px!important;margin:16px auto!important;padding:10px 18px!important;background:transparent!important;border-color:var(--brass)!important;font-size:11px!important;color:var(--muted)!important}
 .bandlab-library em {font-style:normal;color:var(--claret)}
 .bandlab-library:lang(en) em {font-style:italic}
 
