@@ -74,6 +74,10 @@ jobs:
         run: python scripts/test-education-seo.py
       - name: Verify video controllers in both built editions
         run: node scripts/test-vlog.mjs --built
+      - name: Verify IELTS cloud AI quotas and encrypted credentials
+        run: |
+          node scripts/test-ielts-cloud-review.mjs
+          node scripts/test-ielts-key-provider.mjs
       - name: Verify public demo and operator safety disclosures
         run: node scripts/test-public-service-safety.mjs
       - name: Prepare changed URLs for IndexNow

@@ -26,8 +26,8 @@ export function buildReviewRequest(input) {
 function envKey(env,name,legacy) {
   try{return JSON.parse(env(name)||'{}').default||env(legacy)||''}catch{return env(legacy)||''}
 }
-export function createReviewHandler({env,fetcher=fetch,now=()=>Date.now()}) {
-  const config=()=>({url:env('SUPABASE_URL'),publicKey:envKey(env,'SUPABASE_PUBLISHABLE_KEYS','SUPABASE_ANON_KEY'),adminKey:envKey(env,'SUPABASE_SECRET_KEYS','SUPABASE_SERVICE_ROLE_KEY'),openai:env('OPENAI_API_KEY')});
+export function createReviewHandler({env,fetcher=fetch,now=()=>Date.now(),keyProvider=async()=>null}) {
+  const config=async()=>({url:env('SUPABASE_URL'),publicKey:envKey(env,'SUPABASE_PUBLISHABLE_KEYS','SUPABASE_ANON_KEY'),adminKey:envKey(env,'SUPABASE_SECRET_KEYS','SUPABASE_SERVICE_ROLE_KEY'),openai:env('OPENAI_API_KEY')||await keyProvider()});
   return async function handle(req) {
     const origin=req.headers.get('origin');
     const headers={'Content-Type':'application/json','Cache-Control':'no-store','Vary':'Origin','Access-Control-Allow-Headers':'authorization, apikey, content-type','Access-Control-Allow-Methods':'GET, POST, OPTIONS'};
@@ -35,7 +35,7 @@ export function createReviewHandler({env,fetcher=fetch,now=()=>Date.now()}) {
     const reply=(code,data)=>new Response(JSON.stringify(data),{status:code,headers});
     if(origin&&!origins.has(origin))return reply(403,{error:'origin_denied'});
     if(req.method==='OPTIONS')return new Response(null,{status:204,headers});
-    const c=config(),expired=now()>=Date.parse(FREE_END),ready=!!(c.url&&c.publicKey&&c.adminKey&&c.openai)&&!expired;
+    const expired=now()>=Date.parse(FREE_END),c=expired?{}:await config(),ready=!!(c.url&&c.publicKey&&c.adminKey&&c.openai)&&!expired;
     if(req.method==='GET')return reply(200,{enabled:ready,reason:expired?'free_period_ended':ready?'ready':'setup_required',free_until:FREE_END,daily_limit:3});
     if(req.method!=='POST')return reply(405,{error:'method_not_allowed'});
     if(!ready)return reply(503,{error:expired?'free_period_ended':'setup_required'});
