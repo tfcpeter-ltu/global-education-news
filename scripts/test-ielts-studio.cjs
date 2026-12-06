@@ -1,0 +1,34 @@
+const fs = require('node:fs');
+const vm = require('node:vm');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const source = fs.readFileSync(path.join(__dirname, '../public/ielts-ai-test/studio.js'), 'utf8');
+const elements = new Map();
+const storage = new Map();
+function element() { return { value: '', textContent: '', children: [], dataset: {}, addEventListener() {}, setAttribute() {}, append(...nodes) { this.children.push(...nodes); }, replaceChildren() { this.children = []; } }; }
+const document = { getElementById(id) { if (!elements.has(id)) elements.set(id, element()); return elements.get(id); }, querySelectorAll() { return []; }, createElement: element };
+document.getElementById('filter').value = '全部';
+const context = vm.createContext({ document, window: { addEventListener() {} }, localStorage: { getItem: key => storage.get(key) ?? null, setItem: (key, value) => storage.set(key, value) }, setInterval() { return 1; }, clearInterval() {}, setTimeout() {}, Date, Blob, URL });
+vm.runInContext(source, context);
+const el = id => document.getElementById(id);
+assert.equal(el('timer').textContent, '40:00');
+el('essay').value = 'An original essay.\n\nA second paragraph.';
+vm.runInContext('saveDraft()', context);
+assert.equal(el('count').textContent, '6 words');
+el('task').value = 'academic'; el('task').onchange();
+assert.equal(el('timer').textContent, '20:00');
+assert.match(el('prompt').value, /fictional city/);
+assert.equal(el('essay').value, '');
+el('essay').value = 'An overview of the table.';
+vm.runInContext('saveDraft()', context);
+el('task').value = 'task2'; el('task').onchange();
+assert.match(el('essay').value, /original essay/);
+el('filter').value = '口說'; el('filter').onchange();
+assert.equal(el('resource-grid').children.length, 5);
+el('check').onclick(); assert.match(el('feedback').textContent, /不是|不評估/);
+vm.runInContext("localStorage.setItem = () => { throw Error('quota'); }", context);
+el('task').value = 'academic'; el('task').onchange();
+assert.equal(el('task').value, 'task2');
+assert.match(el('save-status').textContent, /儲存失敗/);
+console.log('PASS: task drafts, timer defaults, word count, resource filters, honest feedback, storage failure protection');
+
