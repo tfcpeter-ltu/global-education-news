@@ -4,7 +4,7 @@
   const text = (zh, en) => english ? en : zh;
   const common = [
     text('原創閱讀診斷與限時理解訓練', 'Original reading diagnosis and timed comprehension'),
-    text('每週 2 回 Full Mock 課表', 'Two Full Mock sessions per week'),
+    text('每日 10 組原創會話跟讀與錄音', 'Ten original conversation shadowing exercises and recording'),
     text('Writing／Speaking 練習與弱點筆記', 'Writing / Speaking practice and weakness notes'),
     text('寫作工作台、草稿與基本單字複習', 'Writing studio, drafts and basic vocabulary review'),
   ];
