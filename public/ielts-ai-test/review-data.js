@@ -1,5 +1,10 @@
 window.BandLabReviewData = {
   checkedAt: '2026-12-06',
+  recentSignals: [
+    { id:'interdisciplinary-study', topicId:'education', zh:'大學主修與跨領域學習', en:'University specialisation and wider study', module:'Writing Task 2', reportedPeriod:'2026-11-14', sourceUpdatedAt:'2026-11-30', source:'Oxford English Global · TNI / TIW reports', url:'https://www.oxfordenglishglobal.com/blog/ielts-writing-task-2-questions-november-2026/', zhTask:'各列出主修深度與跨領域學習的兩項優點，再選擇能支持自己立場的例子。', enTask:'List two benefits of specialist study and two of broader study. Choose examples that support your position.' },
+    { id:'urban-land-use', topicId:'transport', zh:'都市綠地與住宅用地分配', en:'Urban green space and housing', module:'Writing Task 2', reportedPeriod:'2026-11-26', sourceUpdatedAt:'2026-12-01', source:'IELTS Writing Practice · candidate-report compilation', url:'https://ieltswritingpractice.app/recent-ielts-writing-questions/2026-11/', zhTask:'比較住房需求、公共空間與環境效益，練習提出平衡兩者的具體做法。', enTask:'Compare housing demand, public space and environmental benefits. Suggest a practical way to balance them.' },
+    { id:'changed-decision', topicId:'work', zh:'改變重要決定的經驗', en:'Changing an important decision', module:'Speaking Part 2 / 3', reportedPeriod:'2026-11–12', sourceUpdatedAt:'2026-12-03', source:'EduStars Academy · learner reports', url:'https://edustarsacademy.com/ielts/speaking-questions/', zhTask:'用自己的經驗整理原本的選擇、改變原因與結果，再說明這次經驗對後續決定有何影響。', enTask:'Outline your original choice, why it changed and the outcome. Explain how the experience affects later decisions.' },
+  ],
   sources: [
     { name: 'IELTS Liz · Essay topics', url: 'https://ieltsliz.com/100-ielts-essay-questions/', type: 'third-party' },
     { name: 'British Council · Academic Writing', url: 'https://takeielts.britishcouncil.org/prepare/ielts-free-practice-mock-tests/academic/writing', type: 'official' },

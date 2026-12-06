@@ -58,10 +58,18 @@
   function renderRadar() {
     const root = $('radar-content'); root.replaceChildren();
     if (months < 3) { root.append(node('p', t('三個月方案加上公開考題主題整理、來源查核日期與原創延伸練習。可在上方切換預覽。', 'The three-month plan adds public practice topics, dated sources and original follow-up tasks. Switch plans above to preview.'))); return; }
-    root.append(node('p', t(`來源查核：${data.checkedAt}。以下是公開備考資源中的主題分類與本站原創延伸題，並非近期實考回憶或熱門頻率排行；來源未提供題目發布日期。`, `Sources checked: ${data.checkedAt}. These are topic categories from public preparation resources with original follow-up prompts, not recent live-test recollections or a popularity ranking. The sources do not provide a publication date for each question.`)));
+    root.append(node('p', t(`來源查核：${data.checkedAt}。先提供公開資源的主題分類與本站原創練習；下方另收錄近期第三方考生回報摘要，逐則標示回報期間與來源更新日。回報未經官方核實，也不是熱門頻率排行或押題保證。`, `Sources checked: ${data.checkedAt}. General categories and original practice are followed by recent third-party learner-report summaries with report periods and source update dates. Reports are not officially verified and are not a popularity ranking or a prediction guarantee.`)));
     root.append(node('h3', topicName(topic)), node('p', topic.prompt), node('p', t('練習方式：列出兩個觀點，各選一個具體例子；再從上方單字挑兩個，檢查是否能自然用於回答。', 'Practice: outline two points with a concrete example for each. Choose two words above and check whether they fit your response naturally.')));
     const link = node('a', t('開始限時寫作 →', 'Start timed writing →')); link.href = 'studio.html'; root.append(link);
     for (const source of data.sources) { const p = node('p', undefined, 'review-source'); const a = node('a', source.name); a.href = source.url; a.target = '_blank'; a.rel = 'noopener noreferrer'; p.append(a, node('small', source.type === 'official' ? t(' · 官方練習', ' · Official practice') : t(' · 第三方教學', ' · Third-party teaching'))); root.append(p); }
+    root.append(node('h3', t('本期近期回報選題', 'Recent learner-report selections')));
+    for (const item of data.recentSignals || []) {
+      const article = node('article', undefined, 'review-word');
+      article.append(node('h4', t(item.zh, item.en)), node('p', `${item.module} · ${t('回報期間', 'Reported period')}: ${item.reportedPeriod} · ${t('來源更新', 'Source updated')}: ${item.sourceUpdatedAt}`), node('p', t(item.zhTask, item.enTask)));
+      const source = node('a', item.source); source.href = item.url; source.target = '_blank'; source.rel = 'noopener noreferrer'; article.append(source);
+      article.append(button(t('搭配此主題單字複習', 'Review vocabulary for this topic'), () => { topic = data.topics.find(x => x.id === item.topicId) || data.topics[0]; $('review-topic').value = topic.id; render(); $('vocabulary').scrollIntoView({ behavior: 'smooth' }); }));
+      root.append(article);
+    }
   }
   function revisionTasks() {
     const priorities = list();
@@ -92,7 +100,7 @@
   $('build-review').addEventListener('click', () => { const combined = list().map(x => x.tag.toLowerCase()).join(' '); const matched = data.topics.find(x => x.keywords.some(k => combined.includes(k))); if (matched) { topic = matched; $('review-topic').value = matched.id; } render(); save(); });
   $('export-review').addEventListener('click', () => {
     if (months !== 3) return;
-    const summary = ['LTU BandLab · ' + getPlan(months).name, t('本機複習摘要；非 AI 評分。', 'Local review summary; not an AI assessment.'), ...list().map(x => `${x.module}: ${x.tag} (${x.count})`), '', topicName(topic), ...topic.words.map(([word, meaning, phrase]) => `${word} — ${meaning} — ${phrase}`), '', ...revisionTasks().map(x => `${state.done[x.id] ? '[x]' : '[ ]'} Day ${x.day} (${x.date}) ${x.focus}: ${x.activity}`), '', 'Sources checked: ' + data.checkedAt, ...data.sources.map(x => x.url)].join('\n');
+    const summary = ['LTU BandLab · ' + getPlan(months).name, t('本機複習摘要；非 AI 評分。', 'Local review summary; not an AI assessment.'), ...list().map(x => `${x.module}: ${x.tag} (${x.count})`), '', topicName(topic), ...topic.words.map(([word, meaning, phrase]) => `${word} — ${meaning} — ${phrase}`), '', ...revisionTasks().map(x => `${state.done[x.id] ? '[x]' : '[ ]'} Day ${x.day} (${x.date}) ${x.focus}: ${x.activity}`), '', 'Sources checked: ' + data.checkedAt, ...data.sources.map(x => x.url), ...(data.recentSignals || []).map(x => `${t(x.zh, x.en)} | ${x.reportedPeriod} | ${x.sourceUpdatedAt} | ${x.url}`)].join('\n');
     const url = URL.createObjectURL(new Blob([summary], { type: 'text/plain;charset=utf-8' })); const a = document.createElement('a'); a.href = url; a.download = 'BandLab-review-summary.txt'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
     if (!saving) $('review-status').textContent = t('已準備匯出；請確認下載成功。', 'Export prepared. Check that the file downloaded.');
   });
