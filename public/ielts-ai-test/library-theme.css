@@ -1,0 +1,227 @@
+/* BandLab Library: paper, ink, timber and quiet academic typography. */
+.bandlab-library {
+  --navy:#183d32; --navy2:#244d40; --blue:#365b4d;
+  --orange:#753641; --orange2:#96525b; --green:#315f4d;
+  --ink:#28372f; --muted:#6c7469; --line:#dcd5c7;
+  --bg:#f5f1e8; --card:#fffcf6; --brass:#aa8a51; --claret:#753641;
+  --shadow:none; --shadow2:none; --radius:3px;
+  background:#f5f1e8;
+  color:var(--ink);
+  font-family:'Noto Sans TC','Segoe UI',sans-serif;
+  font-size:15px; line-height:1.8;
+  -webkit-font-smoothing:antialiased;
+}
+.bandlab-library::before {content:'';position:fixed;inset:0;z-index:-1;pointer-events:none;opacity:.26;background:repeating-linear-gradient(0deg,transparent,transparent 3px,#b9a8840b 4px)}
+.bandlab-library h1,.bandlab-library h2,.bandlab-library h3,.bandlab-library .brand,.bandlab-library .brandtext b,.bandlab-library .price,.bandlab-library .band {font-family:'Cormorant Garamond','Noto Serif TC',Georgia,serif;font-weight:500;letter-spacing:.015em}
+.bandlab-library h1 {font-size:46px;line-height:1.4}
+.bandlab-library h2 {font-size:29px;line-height:1.5}
+.bandlab-library h3 {line-height:1.55}
+.bandlab-library a {color:var(--navy);text-underline-offset:5px}
+.bandlab-library button,.bandlab-library input,.bandlab-library select,.bandlab-library textarea {font:inherit}
+.bandlab-library button {cursor:pointer}
+.bandlab-library :focus-visible {outline:2px solid var(--brass);outline-offset:5px}
+.bandlab-library .btn,.bandlab-library .button,.bandlab-library .mini-btn {border-radius:2px;font-size:13px;letter-spacing:.04em;font-weight:500;box-shadow:none;transition:background .2s,color .2s,transform .2s;padding:12px 19px}
+.bandlab-library .btn.primary,.bandlab-library .primary {background:var(--claret);border-color:var(--claret);color:#fff9ed}
+.bandlab-library .btn.dark {background:var(--navy);color:#fff9ed}
+.bandlab-library .btn.outline,.bandlab-library .button,.bandlab-library button:not(.btn):not(.mini-btn):not([data-page]):not([data-tab]):not(.profile-btn):not(.close) {border:1px solid #b9bcaa;background:transparent;color:var(--navy);border-radius:2px}
+.bandlab-library .btn:hover,.bandlab-library .button:hover {transform:translateY(-1px)}
+.bandlab-library button:disabled {opacity:.48;cursor:not-allowed;transform:none}
+.bandlab-library .eyebrow,.bandlab-library .library-kicker {font-family:'Noto Sans TC',sans-serif;color:var(--brass);font-size:10px;letter-spacing:.22em;font-weight:500}
+.bandlab-library .pill,.bandlab-library .badge,.bandlab-library .tag {background:#eae9dc;color:var(--navy);border:0;border-radius:2px;font-size:10px;font-weight:500;letter-spacing:.06em}
+.bandlab-library .muted {color:var(--muted);line-height:1.9}
+.bandlab-library .card,.bandlab-library .prompt-card,.bandlab-library .editor-card,.bandlab-library .set-card,.bandlab-library .plan-card,.bandlab-library .free-card {background:var(--card);border:1px solid var(--line);border-radius:3px;box-shadow:none}
+.bandlab-library .section-title {margin:42px 0 20px;padding-bottom:15px;border-bottom:1px solid var(--line)}
+.bandlab-library .section-title p {font-size:13px;margin:5px 0;color:var(--muted)}
+.bandlab-library .progress,.bandlab-library .band-bar {border-radius:0;background:#e1e4d9;height:4px}
+.bandlab-library .progress span,.bandlab-library .band-bar span {border-radius:0;background:var(--green)}
+.bandlab-library .notice,.bandlab-library .paybox,.bandlab-library .demo-note {background:#f1ecdf;border:0;border-left:2px solid var(--brass);border-radius:0;color:#625b49;font-size:12px;line-height:1.9}
+.bandlab-library .service-disclosure {max-width:1320px;margin:40px auto 0;padding:18px 0;background:transparent;border:0;border-top:1px solid var(--line);border-radius:0;font-size:12px;color:var(--muted)}
+.bandlab-library .service-disclosure summary {cursor:pointer;color:var(--navy);font-size:12px;font-weight:500}
+.bandlab-library .service-disclosure>div {padding-top:16px;max-width:100ch}
+.bandlab-library .library-footer {border-top:1px solid var(--line);padding:28px 0 36px;margin:48px auto 0;display:flex;justify-content:space-between;gap:20px;max-width:1320px;color:#707467;font-size:11px;letter-spacing:.025em}
+.bandlab-library .library-footer a {text-decoration:underline;color:inherit}
+.bandlab-library .photo-credit {font:10px/1.7 'Noto Sans TC',sans-serif;color:#6e7165;letter-spacing:.01em;margin:10px 0 0}
+.bandlab-library .photo-credit a {color:inherit;text-decoration:underline}
+.bandlab-library figure {margin:0}
+.bandlab-library em {font-style:normal;color:var(--claret)}
+.bandlab-library:lang(en) em {font-style:italic}
+
+/* Main entrance and the existing learning centre. */
+.bandlab-home .app>.topbar {height:94px;background:#f8f5ed;border-bottom:1px solid var(--line);box-shadow:none;position:relative}
+.bandlab-home .top-inner {max-width:1440px;width:calc(100% - 80px);gap:32px}
+.bandlab-home .brandmark {width:42px;height:50px;border:1px solid var(--brass);background:none;color:var(--navy);border-radius:21px 21px 0 0;font-family:'Cormorant Garamond',Georgia,serif;font-size:36px;font-weight:500}
+.bandlab-home .brandtext b {font-size:26px;color:var(--navy);line-height:1.1}
+.bandlab-home .brandtext small {font-size:9px;font-weight:400;letter-spacing:.17em;color:var(--muted);margin-top:6px}
+.bandlab-home .topnav {gap:2px}
+.bandlab-home .topnav button {font-size:12px;font-weight:400;padding:12px 10px;border-radius:0;background:transparent;color:#5c6c60;border-bottom:1px solid transparent}
+.bandlab-home .topnav button.active {background:transparent;border-bottom-color:var(--brass);color:var(--navy)}
+.bandlab-home .profile-btn {border:0;background:transparent;color:var(--navy);font-size:12px}
+.bandlab-home .avatar {background:var(--navy);font-size:12px;font-weight:400}
+.bandlab-home .library-ribbon {max-width:1320px;margin:0 auto;padding:12px 0;display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:10px;letter-spacing:.08em;color:#68745f;border-bottom:1px solid #e4ddcf}
+.bandlab-home .library-ribbon>span::before {content:'';display:inline-block;width:5px;height:5px;background:#7a885f;border-radius:50%;margin-right:9px;vertical-align:middle}
+.bandlab-home .library-ribbon a {font-size:11px;text-decoration:none}
+.bandlab-home .shell {max-width:1320px;width:calc(100% - 80px);margin:40px auto}
+.bandlab-home .library-landing {max-width:1320px;width:calc(100% - 80px);margin:48px auto 0}
+.library-arrival {display:grid;grid-template-columns:.96fr 1.04fr;gap:72px;align-items:center}
+.library-arrival-copy {padding:30px 0 42px}
+.bandlab-library .library-arrival h1 {font-size:60px;line-height:1.5;letter-spacing:.04em;margin:20px 0 24px;font-weight:500}
+.bandlab-library:lang(en) .library-arrival h1 {font-size:80px;line-height:1.03;letter-spacing:-.025em}
+.library-arrival-copy>.arrival-note {color:#687365;max-width:35em;font-size:14px;line-height:2.15;margin:0 0 30px}
+.arrival-actions {display:flex;align-items:center;flex-wrap:wrap;gap:25px}
+.bandlab-library .arrival-actions .btn {padding:15px 27px}
+.library-text-link {font-size:13px;text-decoration:none;border-bottom:1px solid #bba774;padding-bottom:5px}
+.arrival-fineprint {font-size:10px;color:#858775;margin-top:22px;letter-spacing:.025em}
+.library-arrival-photo {align-self:stretch;display:flex;flex-direction:column;min-width:0}
+.library-photo-frame {overflow:hidden;border-radius:280px 280px 1px 1px;min-height:490px;height:100%;max-height:650px;background:#3d3425;position:relative}
+.library-photo-frame::after {content:'';position:absolute;inset:0;box-shadow:inset 0 0 0 1px #c2aa732b;pointer-events:none}
+.library-photo-frame img {width:100%;height:100%;min-height:490px;max-height:650px;object-fit:cover;object-position:48% 50%;display:block;animation:library-arrive 1.2s ease both,library-light 24s ease-out both}
+.library-room-index {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin-top:68px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 0;gap:0}
+.library-room-index article {padding:0 30px;border-left:1px solid var(--line)}
+.library-room-index article:first-child {padding-left:0;border-left:0}
+.library-room-index article:last-child {padding-right:0}
+.library-room-index .room-number {color:var(--brass);font-family:'Cormorant Garamond',Georgia,serif;font-size:17px;letter-spacing:.1em}
+.library-room-index h2 {font-size:23px;margin:8px 0 10px}
+.library-room-index p {font-size:12px;color:var(--muted);line-height:1.9;min-height:47px;max-width:30em}
+.bandlab-library .library-room-index a,.bandlab-library .library-room-index button {font-size:12px;display:inline-block;margin-top:5px;padding:0 0 4px;border:0!important;border-bottom:1px solid #bba774!important;color:var(--navy);text-decoration:none}
+.library-reading-note {display:flex;align-items:center;justify-content:space-between;gap:40px;padding:42px 0 10px}
+.library-reading-note p {font-family:'Cormorant Garamond','Noto Serif TC',serif;font-size:22px;line-height:1.7;margin:0;max-width:27em}
+.library-reading-note span {font-size:9px;letter-spacing:.2em;color:var(--brass)}
+.bandlab-home .hero {background:linear-gradient(105deg,#173d31f5,#173d31e6),url('images/oxford-library.webp') center 40%/cover;border-radius:3px;padding:46px 40px;box-shadow:none;border:1px solid #ad986957}
+.bandlab-home .hero h1 {font-size:38px;font-weight:400}
+.bandlab-home .hero p {color:#d1d8c8}
+.bandlab-home .hero-side {background:#f5f1e80d;border:1px solid #b7b59442;border-radius:1px}
+.bandlab-home .hero-mini {border-radius:0}
+.bandlab-home .metric-icon {background:transparent;color:var(--brass);font-family:'Cormorant Garamond',serif;font-size:32px;font-weight:400;border-radius:0}
+.bandlab-home .metric b {font-family:'Cormorant Garamond',serif;font-size:36px;font-weight:500}
+.bandlab-home .task {border:0;border-bottom:1px solid var(--line);border-radius:0;padding:18px 0;margin:0}
+.bandlab-home .task-num {background:transparent;border:1px solid var(--line);border-radius:0;color:var(--brass);font-family:Georgia,serif;font-weight:400;flex-shrink:0}
+.bandlab-home .task h4 {font-size:14px;font-weight:500}
+.bandlab-home .weak-chip {background:#ebe4d6;color:#6b5b3b;border-radius:2px;font-size:11px;font-weight:400}
+.bandlab-home .weak-chip.green {background:#e5e9dc;color:var(--navy)}
+.bandlab-home .calendar {gap:0}
+.bandlab-home .day {border-radius:0;box-shadow:none;border-color:var(--line);background:transparent;min-width:0}
+.bandlab-home .day.active {background:#e9edde}
+.bandlab-home .day.mock {background:#ede3df}
+.bandlab-home .day b {font-weight:400;font-size:10px;overflow-wrap:anywhere}
+.bandlab-home .toolbar .search,.bandlab-home .select {border-radius:2px;background:var(--card);border-color:var(--line)}
+.bandlab-home .set-card {padding:26px}
+.bandlab-home .set-card h3 {font-size:26px}
+.bandlab-home .set-stats {border-color:var(--line)}
+.bandlab-home .editor {background:#fffdf8;border-color:var(--line);border-radius:1px;font-family:Georgia,'Noto Serif TC',serif}
+.bandlab-home .test-header {background:var(--navy);border-radius:0}
+.bandlab-home .test-body,.bandlab-home .test-footer {background:var(--card);border-color:var(--line);border-radius:0}
+.bandlab-home .question-pane,.bandlab-home .passage-pane {background:var(--card)}
+.bandlab-home .option {border-radius:1px;border-color:var(--line)}
+.bandlab-home .record-panel {background:var(--navy);border-radius:3px}
+.bandlab-home .transcript {border-radius:2px;background:var(--card)}
+.bandlab-home .modal {border-radius:4px;background:var(--card);border-top:3px solid var(--brass)}
+.bandlab-home .modal-backdrop {background:#132b25b8;backdrop-filter:blur(5px)}
+.bandlab-home .field input,.bandlab-home .field select {border-radius:2px;background:#fffdf8;border-color:var(--line)}
+.bandlab-home .feedback-grid .fb {border-radius:0;background:#ebe8db}
+.bandlab-home .feedback-grid b {font-family:'Cormorant Garamond',serif;font-weight:500;font-size:32px}
+.bandlab-home .library-head {padding:12px 0 28px;border-bottom:1px solid var(--line)}
+.bandlab-home .library-head h1 {font-size:40px;font-weight:500}
+.membership-masthead {display:grid;grid-template-columns:1fr 340px;align-items:center;gap:50px;padding:15px 0 36px;margin-bottom:10px;border-bottom:1px solid var(--line)}
+.membership-masthead h1 {font-size:42px!important;margin:12px 0 15px}
+.membership-masthead p {font-size:13px;color:var(--muted);max-width:65ch;line-height:2}
+.membership-masthead figure img {width:100%;height:180px;object-fit:cover;object-position:center 60%;display:block}
+.membership-masthead .member-banner {display:inline-block;border:0;background:transparent;border-radius:0;padding:0;font-size:11px;color:var(--green)}
+.bandlab-home .plan-selector {gap:20px}
+.bandlab-home .plan-card {padding:34px 28px;border-radius:2px;border-color:var(--line);transform:none;box-shadow:none;background:#fffcf6}
+.bandlab-home .plan-card::before {content:'I · FOUNDATION';font-size:9px;letter-spacing:.2em;color:var(--brass);padding-bottom:16px;border-bottom:1px solid var(--line)}
+.bandlab-home .plan-card:nth-child(2)::before {content:'II · REVIEW PLUS'}
+.bandlab-home .plan-card:nth-child(3)::before {content:'III · EXAM FOCUS'}
+.bandlab-home .plan-card.recommended {border:1px solid #a48362;border-top:3px solid var(--claret);background:#f0e9de}
+.bandlab-home .plan-card h3 {font-size:25px;margin:24px 0 12px;line-height:1.7;font-weight:500}
+.bandlab-home .plan-card .price {font-size:51px;line-height:1.1;font-weight:500;letter-spacing:-.03em;white-space:nowrap}
+.bandlab-home .plan-card .price small {display:block;font-family:'Noto Sans TC',sans-serif;letter-spacing:.02em;font-size:10px;font-weight:400;margin-top:12px}
+.bandlab-home .plan-total {font-size:10px;line-height:1.9;margin-top:10px;color:var(--muted)}
+.bandlab-home .plan-features {font-size:12px;line-height:1.9;margin:22px 0 28px}
+.bandlab-home .plan-features li {position:relative;padding-left:16px;margin:8px 0}
+.bandlab-home .plan-features li::before {position:absolute;left:0;top:0;content:'—';color:var(--brass);font-weight:400}
+.bandlab-home .ribbon {font-size:9px;background:none;color:var(--claret);padding:10px 0 0;letter-spacing:.08em}
+.bandlab-home .mobilebar {background:#f8f5ec;border-color:var(--line);box-shadow:none}
+.bandlab-home .mobilebar button {background:transparent;color:#73806b;font-weight:400}
+
+/* The writing and review rooms share one reading-space system. */
+.bandlab-workspace .sidebar {width:246px;background:#18392f;border-right:0;padding:36px 27px;color:#f0eadb}
+.bandlab-workspace .sidebar .brand {color:#eee4cc;font-size:32px;font-weight:500;letter-spacing:.02em}
+.bandlab-workspace .sidebar .brand span {font-family:'Noto Sans TC',sans-serif;letter-spacing:.18em;font-size:8px;color:#b7b69b;margin-top:8px}
+.bandlab-workspace .sidebar .nav-label {color:#a7b09a;font-size:10px;letter-spacing:.08em;margin:47px 0 20px}
+.bandlab-workspace .sidebar nav {gap:0}
+.bandlab-workspace .sidebar nav button,.bandlab-workspace .sidebar nav .button {border:0;border-bottom:1px solid #b6b49724;border-radius:0;background:transparent;color:#bdc5b1;text-align:left;padding:16px 8px;font-size:12px;font-weight:400;letter-spacing:.03em;text-decoration:none}
+.bandlab-workspace .sidebar nav button[aria-selected=true] {background:#fffdf00c;color:#f4ebd4;border-left:2px solid var(--brass);padding-left:14px}
+.bandlab-workspace .sidebar-bottom {font-size:10px;line-height:2;color:#a9b39e}
+.bandlab-workspace .sidebar-bottom b {font-weight:400;color:#d9dec9}
+.bandlab-workspace .sidebar-bottom a {color:#d8d7ba;font-size:10px}
+.sidebar-library-photo {margin:32px 0 20px!important}
+.sidebar-library-photo img {width:100%;height:146px;object-fit:cover;object-position:center;filter:saturate(.75);border-radius:90px 90px 0 0;display:block;opacity:.8}
+.bandlab-library .sidebar-library-photo .photo-credit {font-size:8px;color:#c1c5ac;line-height:1.6;margin-top:8px}
+.bandlab-workspace main {margin-left:246px;padding:0 48px 45px;max-width:1760px}
+.bandlab-workspace .topbar {height:72px;background:transparent;color:#73816b;font-size:11px;border-bottom:1px solid var(--line);letter-spacing:.04em}
+.bandlab-workspace .intro {position:relative;display:grid;grid-template-columns:minmax(0,1fr) 242px;align-items:start;column-gap:38px;padding:38px 0 30px}
+.bandlab-workspace .intro>div {grid-column:1;grid-row:1}
+.bandlab-workspace .intro>.button {grid-column:1;grid-row:2;justify-self:start;align-self:end;margin:18px 0 0;font-size:11px}
+.bandlab-workspace .intro h1 {font-size:39px;line-height:1.5;margin:12px 0 10px;letter-spacing:.025em}
+.bandlab-workspace:lang(en) .intro h1 {font-size:49px;line-height:1.08;letter-spacing:-.02em}
+.bandlab-workspace .intro p {font-size:12px;color:var(--muted);line-height:1.9}
+.bandlab-workspace .room-inset {grid-column:2;grid-row:1/3;align-self:center}
+.room-inset img {width:100%;height:166px;object-fit:cover;object-position:center 45%;display:block;border-radius:100px 100px 0 0}
+.bandlab-library .room-inset .photo-credit {font-size:8px;line-height:1.6}
+.bandlab-workspace .workspace {border:1px solid var(--line);border-radius:3px;box-shadow:none;background:var(--card);grid-template-columns:minmax(250px,.75fr) minmax(320px,1.25fr)}
+.bandlab-workspace .prompt-pane {background:#efecdf;border-color:var(--line);padding:30px}
+.bandlab-workspace .editor-pane {padding:30px;background:#fffdf8}
+.bandlab-workspace .section-label {font-size:10px;letter-spacing:.13em;color:var(--navy);border-bottom:1px solid var(--line);padding-bottom:16px;margin-bottom:22px}
+.bandlab-workspace label {font-size:12px;font-weight:500;color:var(--navy)}
+.bandlab-workspace select,.bandlab-workspace textarea {border-radius:2px;border:1px solid #c8cdbb;background:#faf8f0;color:#344338;font-size:14px;padding:13px}
+.bandlab-workspace .tip {background:#e4e7d8;border:0;border-left:2px solid var(--brass);border-radius:0;padding:17px;margin:20px 0}
+.bandlab-workspace .tip b {font-weight:500;font-size:12px}
+.bandlab-workspace .tip p,.bandlab-workspace details li {font-size:12px}
+.bandlab-workspace summary {font-size:12px;font-weight:500}
+.bandlab-workspace .editor-top>b {font-size:12px;font-weight:500;letter-spacing:.07em}
+.bandlab-workspace #essay {background:transparent;font:18px/2 Georgia,'Noto Serif TC',serif;min-height:440px;border:0;padding:0;margin-top:24px}
+.bandlab-workspace #timer {color:var(--navy);font-family:'Cormorant Garamond',Georgia,serif;font-size:30px}
+.bandlab-workspace .editor-bottom {border-color:var(--line);font-size:10px}
+.bandlab-workspace .actions {gap:8px}
+.bandlab-workspace .actions button {font-size:11px;padding:10px 14px}
+.bandlab-workspace .card {padding:28px;background:var(--card);border-color:var(--line);border-radius:3px;box-shadow:none}
+.bandlab-workspace .card h2 {font-size:28px}
+.bandlab-workspace .sentence {border-color:var(--line)}
+.bandlab-workspace .sentence p {font:22px/1.75 'Cormorant Garamond',Georgia,serif}
+.bandlab-workspace .sentence button {font-size:11px;padding:8px 14px}
+.bandlab-workspace .resource {border-radius:2px;border-color:var(--line);box-shadow:none;padding:24px;background:var(--card)}
+.bandlab-workspace .resource small {font-size:9px;color:var(--brass);letter-spacing:.08em}
+.bandlab-workspace .resource h3 {font-size:29px;margin:14px 0}
+.bandlab-workspace .resource p,.bandlab-workspace .resource a {font-size:12px;font-weight:400}
+.bandlab-workspace .review-intro {margin:12px 0 28px;background:#ebe9dc;border:0;border-left:2px solid var(--brass)}
+.bandlab-workspace .review-intro>b {font-size:12px;font-weight:500}
+.bandlab-workspace .review-intro>p {font-size:11px;max-width:100ch;line-height:1.9}
+.bandlab-workspace .review-section {margin-top:36px}
+.bandlab-workspace .review-section>h2 {padding-bottom:15px;border-bottom:1px solid var(--line);font-size:27px;margin-bottom:18px}
+.bandlab-workspace .review-word {border:0;border-top:1px solid var(--line);border-radius:0;background:transparent;padding:26px 0;box-shadow:none}
+.bandlab-workspace .review-grid {column-gap:42px;row-gap:0}
+.bandlab-workspace .review-word h3 {font-size:39px;font-weight:500;letter-spacing:-.015em;margin:0 0 12px}
+.bandlab-workspace .review-word>b {font-size:12px;font-weight:500;color:var(--brass)}
+.bandlab-workspace .review-word>p {font-size:13px;color:var(--muted);line-height:1.9}
+.bandlab-workspace .review-word button {font-size:10px;padding:8px 12px;letter-spacing:.03em}
+.bandlab-workspace .review-word h4 {font-family:'Noto Serif TC',serif;font-weight:500;font-size:19px;margin:0 0 10px}
+.bandlab-workspace #radar-content>p {font-size:12px;line-height:2;max-width:96ch}
+.bandlab-workspace #radar-content>h3 {font-size:30px;margin:36px 0 15px}
+.bandlab-workspace .review-source {font-size:10px}
+.bandlab-workspace .review-days {gap:0 25px}
+.bandlab-workspace .review-days label {font-size:11px;line-height:1.9;padding:15px 0}
+.bandlab-workspace input[type=checkbox] {accent-color:var(--green)}
+.bandlab-workspace .library-footer {font-size:10px;display:block;margin-top:40px;padding-top:24px}
+.bandlab-workspace .library-footer>span {display:block;margin-top:8px}
+.bandlab-library .credits-main {max-width:900px;margin:70px auto;padding:0 28px}
+.bandlab-library .credits-main figure {margin:40px 0}
+.bandlab-library .credits-main img {width:100%;max-height:420px;object-fit:cover}
+.bandlab-library .credits-main p {font-size:13px;line-height:2}
+@keyframes library-arrive {from{opacity:.35}to{opacity:1}}
+@keyframes library-light {from{transform:scale(1.035)}to{transform:scale(1)}}
+@media(min-width:1650px){.bandlab-workspace main{padding-left:64px;padding-right:64px}.bandlab-workspace .intro{grid-template-columns:1fr 290px}.room-inset img{height:185px}}
+@media(max-width:1200px){.bandlab-home .top-inner{gap:18px;width:calc(100% - 48px)}.bandlab-home .topnav button{font-size:10px;padding:10px 7px}.bandlab-home .library-ribbon{margin-left:30px;margin-right:30px}.bandlab-home .library-landing,.bandlab-home .shell{width:calc(100% - 60px)}.library-arrival{gap:40px}.bandlab-library .library-arrival h1{font-size:46px}.bandlab-library:lang(en) .library-arrival h1{font-size:66px}.library-photo-frame,.library-photo-frame img{min-height:440px}.bandlab-workspace main{padding-left:30px;padding-right:30px}.bandlab-workspace .intro{grid-template-columns:1fr 180px;gap:24px}.room-inset img{height:146px}.bandlab-workspace .intro h1{font-size:32px}.bandlab-workspace .workspace{grid-template-columns:1fr}.bandlab-workspace .prompt-pane{border-right:0;border-bottom:1px solid var(--line)}.membership-masthead{grid-template-columns:1fr 260px;gap:35px}.bandlab-home .plan-card{padding:28px 20px}.bandlab-home .plan-card .price{font-size:42px}}
+@media(max-width:1100px){.bandlab-home .topnav{display:none}.bandlab-home .plan-selector{grid-template-columns:repeat(3,minmax(0,1fr))}.bandlab-home .plan-card h3{font-size:21px}.bandlab-home .plan-features{font-size:11px}.bandlab-workspace .sidebar{width:210px;padding:30px 22px}.bandlab-workspace main{margin-left:210px}.bandlab-workspace .intro{grid-template-columns:1fr}.bandlab-workspace .room-inset{display:none}.bandlab-workspace .intro>.button{grid-row:2}}
+@media(max-width:800px){.bandlab-home .plan-selector{grid-template-columns:1fr}.bandlab-home .plan-card{padding:30px}.bandlab-home .plan-card h3{font-size:27px}.bandlab-home .plan-card .price{font-size:48px}.bandlab-home .plan-features{font-size:13px}.membership-masthead{grid-template-columns:1fr;gap:24px}.membership-masthead figure{display:none}.membership-masthead h1{font-size:34px!important}.bandlab-home .service-disclosure,.bandlab-home .library-footer{margin-left:30px;margin-right:30px}.library-arrival{grid-template-columns:1fr;gap:24px}.library-arrival-copy{padding:5px 0 0}.library-photo-frame{border-radius:180px 180px 0 0;max-height:430px;min-height:330px}.library-photo-frame img{min-height:330px;max-height:430px;object-position:center 48%}.library-room-index{margin-top:40px}.library-room-index article{padding:0 20px}.library-room-index h2{font-size:20px}.library-reading-note{align-items:flex-start;flex-direction:column;gap:15px}.library-reading-note p{font-size:20px}.bandlab-library .library-arrival h1{font-size:43px;margin-top:12px}.bandlab-library:lang(en) .library-arrival h1{font-size:62px;max-width:12ch}}
+@media(max-width:680px){.bandlab-home .app>.topbar{height:76px}.bandlab-home .top-inner{width:calc(100% - 36px);gap:12px}.bandlab-home .brandmark{width:33px;height:41px;font-size:30px}.bandlab-home .brandtext b{font-size:25px}.bandlab-home .brandtext small{display:block;font-size:7px;letter-spacing:.14em}.bandlab-home .top-actions .pill{display:none}.bandlab-home .library-ribbon{margin:0 20px;padding:10px 0;font-size:8px}.bandlab-home .library-ribbon a{font-size:9px}.bandlab-home .library-landing,.bandlab-home .shell{width:calc(100% - 40px);margin-top:25px}.bandlab-library .library-arrival h1{font-size:38px;line-height:1.6;letter-spacing:.025em;margin-bottom:18px}.bandlab-library:lang(en) .library-arrival h1{font-size:58px;line-height:1.02}.library-arrival-copy>.arrival-note{font-size:12px;line-height:2}.arrival-actions{gap:18px}.bandlab-library .arrival-actions .btn{padding:12px 19px;font-size:11px}.library-text-link{font-size:11px}.arrival-fineprint{font-size:9px;max-width:34em}.library-photo-frame{min-height:320px;max-height:400px;border-radius:170px 170px 0 0}.library-photo-frame img{min-height:320px;max-height:400px}.library-room-index{display:block;margin-top:34px;padding:5px 0}.library-room-index article,.library-room-index article:first-child,.library-room-index article:last-child{padding:25px 0;border-left:0;border-bottom:1px solid var(--line)}.library-room-index article:last-child{border-bottom:0}.library-room-index h2{font-size:23px;margin:5px 0}.library-room-index p{min-height:0;margin:7px 0}.library-reading-note{padding:28px 0}.library-reading-note p{font-size:18px}.bandlab-home .library-footer{display:block;font-size:10px;margin:30px 20px 0;padding:25px 0 35px}.bandlab-home .library-footer>span{display:block;margin-top:8px}.bandlab-home .service-disclosure{margin:30px 20px 0;font-size:11px}.bandlab-home .hero{padding:28px 22px}.bandlab-home .hero h1{font-size:26px}.bandlab-home .library-head h1{font-size:31px}.bandlab-home .set-list{grid-template-columns:1fr}.bandlab-home .section-title h2{font-size:25px}.bandlab-home .task{gap:10px}.bandlab-home .task .mini-btn{font-size:10px;padding:8px}.bandlab-home .cards.four{gap:10px}.bandlab-workspace .sidebar{position:static;width:auto;padding:21px 20px 0;border:0}.bandlab-workspace .sidebar .brand{font-size:27px}.bandlab-workspace .sidebar .brand span{display:inline-block;font-size:7px;margin-left:9px}.bandlab-workspace .sidebar nav{display:flex;overflow:auto;gap:0;margin-top:18px}.bandlab-workspace .sidebar nav button,.bandlab-workspace .sidebar nav .button{white-space:nowrap;font-size:10px;line-height:1.7;padding:13px 10px;border-bottom:0}.bandlab-workspace .sidebar nav button[aria-selected=true]{border-left:0;border-bottom:2px solid var(--brass);padding-left:10px}.bandlab-workspace .sidebar-bottom,.bandlab-workspace .sidebar .nav-label,.sidebar-library-photo{display:none}.bandlab-workspace main{margin:0;padding:0 20px 30px}.bandlab-workspace .topbar{height:53px;font-size:9px;gap:10px}.bandlab-workspace .intro{padding:26px 0 24px}.bandlab-workspace .intro h1{font-size:29px;line-height:1.55;letter-spacing:.015em}.bandlab-workspace:lang(en) .intro h1{font-size:43px}.bandlab-workspace .intro .eyebrow{font-size:8px}.bandlab-workspace .intro>.button{margin-top:10px}.bandlab-workspace .prompt-pane,.bandlab-workspace .editor-pane,.bandlab-workspace .card{padding:21px}.bandlab-workspace .editor-top{gap:12px}.bandlab-workspace .editor-top>div{gap:9px}.bandlab-workspace #timer{font-size:28px}.bandlab-workspace .editor-top button{font-size:10px;padding:8px 12px}.bandlab-workspace .review-grid,.bandlab-workspace .review-days{grid-template-columns:1fr}.bandlab-workspace .review-word h3{font-size:36px}.bandlab-workspace .review-toolbar>div{min-width:100%}.bandlab-workspace .review-intro>p{font-size:10px}.bandlab-workspace .review-section>h2{font-size:25px}.bandlab-workspace #resource-grid{grid-template-columns:1fr}.bandlab-workspace .editor-bottom{line-height:1.8}.bandlab-workspace #essay{font-size:17px;min-height:360px}.bandlab-workspace .library-footer{font-size:9px}.bandlab-library .credits-main{margin-top:35px}.bandlab-library .credits-main h1{font-size:32px}}
+@media(prefers-reduced-motion:reduce){.bandlab-library *{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
