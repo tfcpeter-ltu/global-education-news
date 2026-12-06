@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#0e2b4d" />
 <title>LTU BandLab AI｜學生學習平台</title>
 <link rel="stylesheet" href="styles.css">
-</head>
+<style>.plan-card{display:flex;flex-direction:column;min-width:0}.plan-card .ribbon{position:static;align-self:flex-end}.plan-card .price{font-size:32px}.plan-features{flex:1}</style></head>
 <body>
 <div class="app">
 <header class="topbar" id="topbar">
@@ -52,7 +52,7 @@
   <div class="set-list" id="setList"></div><div class="pager" id="pager"></div>
 </div></section>
 
-<section id="studyplan" class="page"><div class="shell"><div class="library-head"><div><h1>你的個人化學習路徑</h1><p>選擇 30、60 或 90 天。月費固定 NT$3,000，AI 會依你的目標 Band 與每週結果重新安排後續任務。</p></div><button class="btn dark" onclick="openPlanModal()">調整學習方案</button></div><div class="section-title"><div><h2 id="planTitle">30 天 Sprint</h2><p id="planSummary">每週 2 回 Full Mock ＋ 5 天弱點回補。</p></div><span class="pill" id="planPrice">NT$3,000</span></div><div class="card"><div class="calendar" id="fullCalendar"></div></div><div class="section-title"><div><h2>AI 排程原則</h2></div></div><div class="cards three"><div class="card"><div class="metric-icon">①</div><h3>模考找弱點</h3><p class="muted">每週兩回完整模考，以正確率、速度與題型失分建立弱點排序。</p></div><div class="card"><div class="metric-icon">②</div><h3>中間日修補</h3><p class="muted">錯題會轉成 Vocabulary、Grammar、Reading/Listening reaction 與短題重練。</p></div><div class="card"><div class="metric-icon">③</div><h3>每 7 天重排</h3><p class="muted">AI 依最新結果調整下一週內容，已掌握的項目自動降頻。</p></div></div></div></section>
+<section id="studyplan" class="page"><div class="shell"><div class="library-head"><div><h1>你的個人化學習路徑</h1><p>選擇 30、60 或 90 天。方案總價依序為 NT$3,500、NT$6,000、NT$8,000；兩個月增加個人複習，三個月再增加公開考題主題整理。</p></div><button class="btn dark" onclick="openPlanModal()">調整學習方案</button></div><div class="section-title"><div><h2 id="planTitle">30 天 Sprint</h2><p id="planSummary">每週 2 回 Full Mock ＋ 5 天弱點回補。</p></div><span class="pill" id="planPrice">NT$3,500</span></div><div class="card"><div class="calendar" id="fullCalendar"></div></div><div class="section-title"><div><h2>AI 排程原則</h2></div></div><div class="cards three"><div class="card"><div class="metric-icon">①</div><h3>模考找弱點</h3><p class="muted">每週兩回完整模考，以正確率、速度與題型失分建立弱點排序。</p></div><div class="card"><div class="metric-icon">②</div><h3>中間日修補</h3><p class="muted">錯題會轉成 Vocabulary、Grammar、Reading/Listening reaction 與短題重練。</p></div><div class="card"><div class="metric-icon">③</div><h3>每 7 天重排</h3><p class="muted">AI 依最新結果調整下一週內容，已掌握的項目自動降頻。</p></div></div></div></section>
 
 <section id="writing" class="page"><div class="shell"><div class="section-title"><div><h2>Writing AI Coach</h2><p>從破題、立場、段落發展到語言精準度逐層分析。</p></div><div><button class="btn outline" onclick="newWriting('task1')">Task 1</button> <button class="btn dark" onclick="newWriting('task2')">Task 2</button></div></div><div class="workbench"><div class="prompt-card"><span class="pill" id="writingTag">TASK 2 · Band 7.0</span><h3 id="writingPrompt"></h3><div class="notice">先花 3–5 分鐘決定立場與兩個主體段核心。AI 會檢查你是否「回答題目」以及每段是否有可解釋的主張。</div><div style="margin-top:16px"><h4>AI 建議破題步驟</h4><ol class="muted" style="line-height:1.9;font-size:13px"><li>找出題型：Opinion / Discussion / Problem-Solution</li><li>圈出限定詞，避免回答範圍過大</li><li>先寫一句 thesis，再決定兩個不重複的理由</li><li>每段使用 claim → why → example → implication</li></ol></div></div><div class="editor-card"><textarea class="editor" id="essayBox" placeholder="Start writing here..." oninput="updateWordCount()"></textarea><div class="editor-stats"><span id="wordCount">0 words</span><span>自動暫存</span></div><div style="display:flex;gap:8px;justify-content:flex-end"><button class="btn outline" onclick="saveDraft()">儲存草稿</button><button class="btn primary" onclick="analyseWriting()">AI 分析</button></div><div id="writingFeedback"></div></div></div></div></section>
 
@@ -60,7 +60,7 @@
 
 <section id="notebook" class="page"><div class="shell"><div class="library-head"><div><h1>AI 弱點筆記</h1><p>不是把所有錯題堆在一起。AI 依「影響分數 × 出現頻率 × 最近是否再錯」排序，安排下一次複習。</p></div><button class="btn dark" onclick="startWeakDrill()">開始弱點回補</button></div><div class="section-title"><div><h2>本週優先弱點</h2></div></div><div class="cards three" id="weakCards"></div><div class="section-title"><div><h2>Vocabulary Memory Queue</h2><p>錯題中的關鍵字依間隔複習重新出現。</p></div></div><div class="card" id="vocabQueue"></div></div></section>
 
-<section id="membership" class="page"><div class="shell"><div class="library-head"><div><h1>會員方案</h1><p>月費固定 NT$3,000。差別只在學習週期與總會員期限；三種方案都享有完整 2,000 套題組引擎與 AI 個人化功能。</p></div><div class="member-banner" id="membershipStatus">目前：Demo 體驗會員</div></div><div class="section-title"><div><h2>選擇你的學習週期</h2><p>你可以先從一個月開始，也可以直接建立兩個月或三個月路徑。</p></div></div><div class="plan-selector" id="planCards"></div><div class="section-title"><div><h2>免費體驗</h2></div></div><div class="free-card"><h3 style="margin-top:0;color:var(--navy)">免費會員 · 3 組精華 Mini Tests</h3><p class="muted">讓學生先體驗 Reading、Listening、Writing/Speaking AI 解說與弱點筆記。免費題組題數較少，不提供完整 2,000 套 Full Mock。</p><button class="btn outline" onclick="startFreeMini()">開始免費體驗</button></div></div></section>
+<section id="membership" class="page"><div class="shell"><div class="library-head"><div><h1>會員方案</h1><p>一個月 NT$3,500、兩個月 NT$6,000、三個月 NT$8,000。從基礎練習、個人複習到考前主題整理，服務逐級增加。</p></div><div class="member-banner" id="membershipStatus">目前：Demo 體驗會員</div></div><div class="section-title"><div><h2>選擇你的學習週期</h2><p>一個月打基礎，兩個月強化複習，三個月整合考前衝刺。下方可預覽各方案工具。</p></div></div><div class="plan-selector" id="planCards"></div><div class="section-title"><div><h2>免費體驗</h2></div></div><div class="free-card"><h3 style="margin-top:0;color:var(--navy)">免費會員 · 3 組精華 Mini Tests</h3><p class="muted">讓學生先體驗 Reading、Listening、Writing/Speaking AI 解說與弱點筆記。免費題組題數較少，不提供完整 2,000 套 Full Mock。</p><button class="btn outline" onclick="startFreeMini()">開始免費體驗</button></div></div></section>
 
 <section id="testcenter" class="page"><div class="test-shell"><div class="test-header"><div><b id="testTitle">Academic Full Mock</b><small id="testSub" style="display:block;color:#bcd2e7">Reading · Set #0001</small></div><div class="timer" id="timer">60:00</div></div><div class="test-body"><div class="passage-pane" id="passagePane"></div><div class="question-pane"><div id="questionPane"></div><div class="qnav" id="qnav"></div></div></div><div class="test-footer"><button class="btn outline" onclick="exitTest()">離開並暫存</button><div><button class="btn outline" onclick="prevQuestion()">上一題</button> <button class="btn dark" onclick="nextQuestion()">下一題</button> <button class="btn primary" onclick="submitTest()">提交本科</button></div></div></div></section>
 </main>
@@ -72,8 +72,10 @@
 <div class="modal-backdrop" id="checkoutModal"><div class="modal"><button class="close" onclick="closeModal('checkoutModal')">×</button><h2>確認會員方案</h2><div id="checkoutContent"></div></div></div>
 <div class="toast" id="toast"></div>
 <script src="app1.js"></script>
-<script src="app2.js"></script>
+<script src="plan-catalog.js?v=20261206"></script>
+<script src="app2.js?v=tiers1"></script>
 <script src="app3.js"></script>
 </body>
 </html>
+
 
