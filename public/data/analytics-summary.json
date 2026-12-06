@@ -1,13 +1,18 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-05T08:59:37.435Z",
+  "updatedAt": "2026-12-06T08:49:52.978Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
-      "title": "英中教育峰會恢復：跨國課程增加，申請前先分清開辦階段｜環球教育新聞網 Global Education News",
-      "path": "/news/uk-china-education-summit-partnership-stages-2026/",
-      "views": 8
+      "title": "加拿大2027學簽受理上限刊登公報：30萬9,670件不等於核准人數｜環球教育新聞網 Global Education News",
+      "path": "/news/canada-2027-study-permit-gazette-allocations/",
+      "views": 7
+    },
+    {
+      "title": "紐西蘭 NCEA Level 2 英文增設12月4日紙本補考，成績採較優結果｜環球教育新聞網 Global Education News",
+      "path": "/news/new-zealand-ncea-level-2-english-optional-december-2026/",
+      "views": 5
     },
     {
       "title": "英國 Portsmouth 語言學校停辦：已繳費學生先確認轉校支援與住宿安排｜環球教育新聞網 Global Education News",
@@ -15,18 +20,13 @@
       "views": 5
     },
     {
-      "title": "澳洲要求追查被撤銷資格的連鎖影響：學生學歷不會一律失效｜環球教育新聞網 Global Education News",
-      "path": "/news/australia-asqa-cancelled-qualifications-evidence-review-2026/",
+      "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
+      "path": "/news/",
       "views": 4
     },
     {
-      "title": "紐西蘭 NCEA Level 2 英文增設12月4日紙本補考，成績採較優結果｜環球教育新聞網 Global Education News",
-      "path": "/news/new-zealand-ncea-level-2-english-optional-december-2026/",
-      "views": 4
-    },
-    {
-      "title": "英國留學財力門檻上調：台灣學生可免先附證明，仍須備妥資金｜環球教育新聞網 Global Education News",
-      "path": "/news/uk-student-maintenance-funds-november-2026/",
+      "title": "日本大學生就職內定率73%：赴日選校不能把全國數字當個人保證｜環球教育新聞網 Global Education News",
+      "path": "/news/japan-graduate-job-offers-october-2026/",
       "views": 4
     }
   ],
@@ -34,62 +34,62 @@
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 110,
-      "share": 37.3
+      "sessions": 129,
+      "share": 37.8
     },
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 59,
-      "share": 20
+      "sessions": 82,
+      "share": 24
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 57,
-      "share": 19.3
+      "sessions": 65,
+      "share": 19.1
     },
     {
       "name": "中國",
       "mapName": "China",
       "sessions": 22,
-      "share": 7.5
+      "share": 6.5
     },
     {
       "name": "瑞典",
       "mapName": "Sweden",
       "sessions": 6,
-      "share": 2
+      "share": 1.8
     },
     {
       "name": "Brazil",
       "mapName": "Brazil",
-      "sessions": 5,
-      "share": 1.7
+      "sessions": 4,
+      "share": 1.2
+    },
+    {
+      "name": "愛爾蘭",
+      "mapName": "Ireland",
+      "sessions": 4,
+      "share": 1.2
     },
     {
       "name": "英國",
       "mapName": "United Kingdom",
-      "sessions": 5,
-      "share": 1.7
+      "sessions": 4,
+      "share": 1.2
     },
     {
       "name": "印度",
       "mapName": "India",
-      "sessions": 4,
-      "share": 1.4
+      "sessions": 3,
+      "share": 0.9
     },
     {
       "name": "Croatia",
       "mapName": "Croatia",
       "sessions": 2,
-      "share": 0.7
-    },
-    {
-      "name": "愛爾蘭",
-      "mapName": "Ireland",
-      "sessions": 2,
-      "share": 0.7
+      "share": 0.6
     }
   ]
 }
