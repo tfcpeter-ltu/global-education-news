@@ -23,7 +23,7 @@
 .bandlab-library .btn,.bandlab-library .button,.bandlab-library .mini-btn {border-radius:2px;font-size:13px;letter-spacing:.04em;font-weight:500;box-shadow:none;transition:background .2s,color .2s,transform .2s;padding:12px 19px}
 .bandlab-library .btn.primary,.bandlab-library .primary {background:var(--claret);border-color:var(--claret);color:#fff9ed}
 .bandlab-library .btn.dark {background:var(--navy);color:#fff9ed}
-.bandlab-library .btn.outline,.bandlab-library .button,.bandlab-library button:not(.btn):not(.mini-btn):not([data-page]):not([data-tab]):not(.profile-btn):not(.close) {border:1px solid #b9bcaa;background:transparent;color:var(--navy);border-radius:2px}
+.bandlab-library .btn.outline,.bandlab-library .button,.bandlab-library button:not(.btn):not(.primary):not(.mini-btn):not([data-page]):not([data-tab]):not(.profile-btn):not(.close) {border:1px solid #b9bcaa;background:transparent;color:var(--navy);border-radius:2px}
 .bandlab-library .btn:hover,.bandlab-library .button:hover {transform:translateY(-1px)}
 .bandlab-library button:disabled {opacity:.48;cursor:not-allowed;transform:none}
 .bandlab-library .eyebrow,.bandlab-library .library-kicker {font-family:'Noto Sans TC',sans-serif;color:var(--brass);font-size:10px;letter-spacing:.22em;font-weight:500}
@@ -127,11 +127,15 @@
 .membership-masthead figure img {width:100%;height:180px;object-fit:cover;object-position:center 60%;display:block}
 .membership-masthead .member-banner {display:inline-block;border:0;background:transparent;border-radius:0;padding:0;font-size:11px;color:var(--green)}
 .bandlab-home .plan-selector {gap:20px}
-.bandlab-home .plan-card {padding:34px 28px;border-radius:2px;border-color:var(--line);transform:none;box-shadow:none;background:#fffcf6}
+.bandlab-home .plan-card {position:relative;padding:34px 28px;border-radius:2px;border-color:var(--line);transform:none;box-shadow:none;background:#fffcf6}
 .bandlab-home .plan-card::before {content:'I · FOUNDATION';font-size:9px;letter-spacing:.2em;color:var(--brass);padding-bottom:16px;border-bottom:1px solid var(--line)}
 .bandlab-home .plan-card:nth-child(2)::before {content:'II · REVIEW PLUS'}
 .bandlab-home .plan-card:nth-child(3)::before {content:'III · EXAM FOCUS'}
 .bandlab-home .plan-card.recommended {border:1px solid #a48362;border-top:3px solid var(--claret);background:#f0e9de}
+.bandlab-home .plan-card .ribbon {position:absolute;right:24px;top:28px;max-width:45%;padding:0;font-size:9px}
+.bandlab-workspace .cloud-status {padding:17px 24px;background:#ebe9dc;border:0;border-left:2px solid var(--brass);margin-bottom:24px}
+.bandlab-workspace .cloud-status p {font-size:12px;line-height:1.9;margin:4px 0}
+.bandlab-workspace button.primary {background:var(--claret);border-color:var(--claret);color:#fff9ed}
 .bandlab-home .plan-card h3 {font-size:25px;margin:24px 0 12px;line-height:1.7;font-weight:500}
 .bandlab-home .plan-card .price {font-size:51px;line-height:1.1;font-weight:500;letter-spacing:-.03em;white-space:nowrap}
 .bandlab-home .plan-card .price small {display:block;font-family:'Noto Sans TC',sans-serif;letter-spacing:.02em;font-size:10px;font-weight:400;margin-top:12px}
