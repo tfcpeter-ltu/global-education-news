@@ -31,4 +31,8 @@ h=setup({provider:{summary:'broken'}});r=await h(req());assert.equal(r.status,50
 h=setup({save:false});r=await h(req());assert.equal((await r.json()).saved,false);
 assert(validReview(review));assert(!validReview({...review,schedule:[review.schedule[0],review.schedule[0],review.schedule[0]]}));
 const payload=buildReviewRequest(input);assert.equal(payload.store,false);assert.equal(payload.max_output_tokens,1800);assert(!payload.tools);assert.equal(payload.text.format.strict,true);
+h=setup();r=await h(req({...input,mode:'invent-a-score'}));assert.equal(r.status,400);assert(!calls.some(c=>c.url.includes('api.openai.com')));
+h=setup();r=await h(req({...input,mode:'writing'}));assert.equal(r.status,502);assert.equal(finished[0].state,'failed');
+const lesson={diagnosis:'Your paragraph needs evidence.',model_answer:'An original same-question teaching response.',breakdown:[{part:'Introduction',purpose:'State a position',comparison:'The student has no clear position'},{part:'Body',purpose:'Explain and illustrate',comparison:'The student supplies no example'}],retry_task:'Write a claim and a specific example.',success_check:'Both sentences answer the question.'};
+h=setup({provider:{...review,lesson}});r=await h(req({...input,mode:'writing'}));assert.equal(r.status,200);assert.deepEqual((await r.json()).review.lesson,lesson);assert.equal(calls.filter(c=>c.url.includes('api.openai.com')).length,1);assert.equal(JSON.parse(calls.find(c=>c.url.includes('api.openai.com')).body).max_output_tokens,4000);
 console.log('PASS: verified auth, ownership, origin, input limits, expiry, no-key stop, quota, zero-cost cached retry, one provider attempt, invalid output rejection and cloud-save warning');
