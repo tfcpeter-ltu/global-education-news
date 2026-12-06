@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 125,
+  "remaining": 122,
   "items": [
     {
       "path": "src/pages/news/us-cu-denver-hyderabad-2027-plan.md",
@@ -28,12 +28,6 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/ontario-private-college-osap-validation-2026.md",
-      "date": "\"2026-10-25T05:11:56.053756+08:00\"",
-      "bodyCjk": 305,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/japan-student-residence-june-2026.md",
       "date": "\"2026-10-24T05:12:53.459607+08:00\"",
       "bodyCjk": 255,
@@ -49,12 +43,6 @@
       "path": "src/pages/news/new-zealand-schools-international-support-2027.md",
       "date": "\"2026-10-23T05:13:36.091177+08:00\"",
       "bodyCjk": 252,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/uk-refugee-education-pathway-2027-target.md",
-      "date": "\"2026-10-23T05:13:36.091177+08:00\"",
-      "bodyCjk": 255,
       "needsEditorialReview": true
     },
     {
@@ -121,12 +109,6 @@
       "path": "src/pages/news/england-v-levels-2027-qualification-transition.md",
       "date": "\"2026-10-19T10:45:06.991177+08:00\"",
       "bodyCjk": 235,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/uk-architecture-route-p-spring-2027.md",
-      "date": "\"2026-10-19T10:45:06.991177+08:00\"",
-      "bodyCjk": 259,
       "needsEditorialReview": true
     },
     {
@@ -754,7 +736,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-04T03:33:01.623085+00:00",
+  "updatedAt": "2026-12-06T01:41:19.857874+00:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -914,38 +896,54 @@
         "australia-aiec-2026-future-thinking",
         "canada-asylum-portal-november-2026-update"
       ]
+    },
+    {
+      "date": "2026-12-06",
+      "slugs": [
+        "ontario-private-college-osap-validation-2026",
+        "uk-refugee-education-pathway-2027-target",
+        "uk-architecture-route-p-spring-2027"
+      ],
+      "count": 3,
+      "commit": "152c2af2c6a0f1bbf95db977f0c4569c11a8ce2d",
+      "verifiedAt": "2026-12-06T01:40:25.068Z",
+      "liveUrls": [
+        "https://globalednews.com/news/ontario-private-college-osap-validation-2026/",
+        "https://globalednews.com/news/uk-refugee-education-pathway-2027-target/",
+        "https://globalednews.com/news/uk-architecture-route-p-spring-2027/"
+      ]
     }
   ],
   "lastBatch": {
-    "date": "2026-12-03",
+    "date": "2026-12-06",
     "slugs": [
-      "uk-international-student-levy-2028-draft",
-      "netherlands-tuition-rates-2027-2028-taiwan",
-      "arizona-2027-tuition-freeze-proposal"
+      "ontario-private-college-osap-validation-2026",
+      "uk-refugee-education-pathway-2027-target",
+      "uk-architecture-route-p-spring-2027"
     ],
     "count": 3,
-    "commit": "f0d8fd689c5cacb3c97eb567446282c775426678",
-    "verifiedAt": "2026-12-04T03:10:21.680978+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-03/live-http-seo.json",
-    "staleAlreadyCompletedRemoved": [
-      "australia-aiec-2026-future-thinking",
-      "canada-asylum-portal-november-2026-update"
+    "commit": "152c2af2c6a0f1bbf95db977f0c4569c11a8ce2d",
+    "verifiedAt": "2026-12-06T01:40:25.068Z",
+    "liveUrls": [
+      "https://globalednews.com/news/ontario-private-college-osap-validation-2026/",
+      "https://globalednews.com/news/uk-refugee-education-pathway-2027-target/",
+      "https://globalednews.com/news/uk-architecture-route-p-spring-2027/"
     ]
   },
   "lastCompleted": {
-    "date": "2026-12-03",
+    "date": "2026-12-06",
     "slugs": [
-      "uk-international-student-levy-2028-draft",
-      "netherlands-tuition-rates-2027-2028-taiwan",
-      "arizona-2027-tuition-freeze-proposal"
+      "ontario-private-college-osap-validation-2026",
+      "uk-refugee-education-pathway-2027-target",
+      "uk-architecture-route-p-spring-2027"
     ],
     "count": 3,
-    "commit": "f0d8fd689c5cacb3c97eb567446282c775426678",
-    "verifiedAt": "2026-12-04T03:10:21.680978+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-03/live-http-seo.json",
-    "staleAlreadyCompletedRemoved": [
-      "australia-aiec-2026-future-thinking",
-      "canada-asylum-portal-november-2026-update"
+    "commit": "152c2af2c6a0f1bbf95db977f0c4569c11a8ce2d",
+    "verifiedAt": "2026-12-06T01:40:25.068Z",
+    "liveUrls": [
+      "https://globalednews.com/news/ontario-private-college-osap-validation-2026/",
+      "https://globalednews.com/news/uk-refugee-education-pathway-2027-target/",
+      "https://globalednews.com/news/uk-architecture-route-p-spring-2027/"
     ]
   }
 }
