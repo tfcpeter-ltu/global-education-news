@@ -283,3 +283,5 @@
 .bandlab-workspace .topbar{height:auto;min-height:65px;flex-wrap:wrap;padding:12px 0}.bandlab-workspace .intro h1{font-size:32px}.bandlab-workspace .editor-top{flex-wrap:wrap;align-items:center}.bandlab-workspace .editor-top>div{flex-wrap:wrap}
 .bandlab-workspace .review-word>p,.bandlab-workspace #radar-content>p,.bandlab-workspace .review-days label{font-size:18px!important}
 }
+
+.bandlab-workspace .intro>*{min-width:0;max-width:100%}.bandlab-workspace .intro>.button{white-space:normal;overflow-wrap:anywhere}.bandlab-home .mobilebar button{min-width:0;overflow-wrap:anywhere}
