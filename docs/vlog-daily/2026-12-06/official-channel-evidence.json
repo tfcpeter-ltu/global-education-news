@@ -1,0 +1,48 @@
+{
+  "webSearchSources": [
+    "https://www.canterbury.ac.nz/news-and-events/regular-events/campus-tours__data/assets/pdf_file/0023/559022/Agent-handbook.pdf",
+    "https://www.ox.ac.uk/admissions/undergraduate/college-life/college-listing/jesus-college",
+    "https://www.timeshighereducation.com/sites/default/files/institution_downloads/cityu_international_undergraduate_admissions_leaflet.pdf"
+  ],
+  "rows": [
+    {
+      "url": "https://www.sussex.ac.uk/",
+      "status": 200,
+      "youtubeLinks": [
+        "https://www.youtube.com/user/universityofsussex"
+      ],
+      "title": "University of Sussex - a leading, research-intensive university",
+      "verifiedAt": "2026-12-06T03:57:19.691Z"
+    },
+    {
+      "url": "https://www.canterbury.ac.nz/news-and-events/regular-events/campus-tours",
+      "status": 200,
+      "youtubeLinks": [
+        "https://www.youtube.com/embed/_NshpVB6rik",
+        "https://www.youtube.com/watch?v=_NshpVB6rik",
+        "https://www.youtube.com/embed/_NshpVB6rik?origin=https%3A%2F%2Fwww.canterbury.ac.nz&hl=en&mute=1&loop=1&playlist=_NshpVB6rik",
+        "https://www.youtube.com/watch?v&#61;6IC4xSUzZ-w&amp;feature&#61;youtu.be",
+        "https://youtu.be/6-gaIxe9NvI",
+        "https://www.youtube.com/user/UniversityCanterbury"
+      ],
+      "title": "Campus tours | UC",
+      "verifiedAt": "2026-12-06T03:57:22.634Z"
+    },
+    {
+      "url": "https://www.utas.edu.au/",
+      "status": 403,
+      "youtubeLinks": [],
+      "title": "Just a moment...",
+      "verifiedAt": "2026-12-06T03:57:26.278Z"
+    },
+    {
+      "url": "https://www.uvic.ca/international-experiences/get-involved/uvic-global-community/index.php",
+      "status": 200,
+      "youtubeLinks": [
+        "https://www.youtube.com/uvic"
+      ],
+      "title": "UVic Global Community - International experiences - UVic",
+      "verifiedAt": "2026-12-06T03:57:26.882Z"
+    }
+  ]
+}
