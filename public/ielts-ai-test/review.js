@@ -46,7 +46,7 @@
       const id = topic.id + ':' + word, progress = state.words[id];
       const article = node('article', undefined, 'review-word');
       article.append(node('h3', word), node('b', phrase), node('p', example));
-      const definition = node('p', meaning); definition.hidden = true;
+      const definition = node('p', meaning); definition.translate = false; definition.hidden = true;
       const reveal = button(t('查看中文詞義', 'Show Chinese meaning'), () => { definition.hidden = !definition.hidden; reveal.textContent = definition.hidden ? t('查看中文詞義', 'Show Chinese meaning') : t('隱藏詞義', 'Hide meaning'); });
       const due = Number(progress?.dueAt);
       article.append(reveal, definition, node('p', Number.isFinite(due) ? t(`下次複習：${date(due)}${due <= Date.now() ? ' · 已到期' : ''}`, `Next review: ${date(due)}${due <= Date.now() ? ' · Due' : ''}`) : t('尚未複習 · 今天開始', 'Not reviewed · Start today'), 'muted'));
@@ -85,7 +85,8 @@
     $('priorities').hidden = $('vocabulary').hidden = $('radar').hidden = $('revision').hidden = months === 1;
     renderPriorities(); renderWords(); renderRadar(); renderRevision();
   }
-  $('review-tier').addEventListener('change', () => { const chosen = Number($('review-tier').value); if (getPlan(chosen)) { months = chosen; render(); } });
+  document.querySelectorAll('[data-review-section]').forEach(link => link.addEventListener('click', event => { event.preventDefault(); document.getElementById(link.dataset.reviewSection)?.scrollIntoView({ behavior: 'smooth' }); }));
+  $('review-tier').addEventListener('change', () => { const chosen = Number($('review-tier').value); if (getPlan(chosen)) { months = chosen; if (typeof history !== 'undefined') { const url = new URL(location.href); url.searchParams.set('plan', String(months)); history.replaceState(null, '', url); } render(); } });
   $('review-topic').addEventListener('change', () => { topic = data.topics.find(x => x.id === $('review-topic').value) || data.topics[0]; render(); });
   $('manual-weakness').addEventListener('input', () => { state.manual = $('manual-weakness').value; save(); });
   $('build-review').addEventListener('click', () => { const combined = list().map(x => x.tag.toLowerCase()).join(' '); const matched = data.topics.find(x => x.keywords.some(k => combined.includes(k))); if (matched) { topic = matched; $('review-topic').value = matched.id; } render(); save(); });
