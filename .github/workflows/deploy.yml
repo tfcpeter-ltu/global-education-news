@@ -54,16 +54,8 @@ jobs:
         with:
           path: .bilingual/model
           key: argos-zh-en-1.9
-      - name: Install Chinese fonts for share cards
-        timeout-minutes: 6
-        run: |
-          # The runner's Azure mirror can stall on the 61 MB font package.
-          # Keep Ubuntu's signed packages, using its official HTTPS archive.
-          if [ -f /etc/apt/apt-mirrors.txt ]; then
-            sudo sed -i 's|http://azure.archive.ubuntu.com/ubuntu|https://archive.ubuntu.com/ubuntu|g' /etc/apt/apt-mirrors.txt
-          fi
-          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 update
-          sudo apt-get -o Acquire::Retries=1 -o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 install -y fonts-noto-cjk
+      # Social cards are committed raster assets. The build only resizes photos;
+      # it does not render text, so runner fonts are not a build dependency.
       - name: Verify Facebook native photo evidence rules
         run: node scripts/test-facebook-photo-evidence.mjs
       - name: Verify news reporting depth and editorial review
