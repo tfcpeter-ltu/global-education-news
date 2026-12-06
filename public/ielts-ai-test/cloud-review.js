@@ -1,0 +1,73 @@
+(function(){
+  'use strict';
+  const en=location.pathname.startsWith('/en/'),t=(zh,english)=>en?english:zh;
+  const BASE='https://amaslsruxvgwpruykhmp.supabase.co',PUBLIC='sb_publishable_pt7RTkDPNp9SN1coiDoPnQ_pOVVkHOV';
+  const ENDPOINT=BASE+'/functions/v1/ielts-ai-review',SESSION='studyNavigatorMemberSession';
+  const mount=document.getElementById('cloud-review');if(!mount)return;
+  mount.setAttribute('translate','no');
+  let session=null,user=null,enabled=false,busy=false;
+  try{session=JSON.parse(localStorage.getItem(SESSION)||'null')}catch{}
+  const element=(tag,text,parent=mount)=>{const e=document.createElement(tag);if(text!==null)e.textContent=text;if(parent)parent.append(e);return e};
+  const button=(text,action,parent)=>{const b=element('button',text,parent);b.type='button';b.addEventListener('click',action);return b};
+  const saveSession=s=>{session=s;try{s?localStorage.setItem(SESSION,JSON.stringify(s)):localStorage.removeItem(SESSION)}catch{}};
+  const message=code=>({
+    setup_required:t('雲端 AI 尚在啟用設定中；下方本機複習可照常使用。','Cloud AI is awaiting activation. Local review below remains available.'),
+    free_period_ended:t('本期免費 AI 額度使用期間已結束，不會自動轉為付費。','This free AI trial period has ended. It will not switch to paid usage.'),
+    daily_limit_reached:t('今天已達 3 次 AI 嘗試上限，請明天再使用。','You have reached the limit of 3 AI attempts today. Please return tomorrow.'),
+    trial_limit_reached:t('本期免費 AI 試用名額已用完，不會自動加購。','The free trial allowance has been used. No credits will be purchased automatically.'),
+    provider_limit:t('目前 API 額度或流量已達上限，已停止呼叫。','The API quota or rate limit has been reached. Requests have stopped.'),
+    verified_account_required:t('請先完成會員 Email 驗證。','Please verify your account email first.'),
+    sign_in_required:t('請先登入學生會員。','Please sign in to your student account.'),
+    processing:t('這次複習仍在處理，請稍後查看最近紀錄。','This review is still processing. Check your recent reviews shortly.'),
+    invalid_input:t('請輸入 30 至 8,000 字元的複習內容。','Enter between 30 and 8,000 characters of practice material.'),
+    storage_unavailable:t('雲端儲存暫時無法使用，尚未呼叫 AI。','Cloud storage is unavailable. AI has not been called.'),
+  }[code]||t('服務暫時無法完成，請稍後再試；不會自動重複呼叫。','The request could not be completed. Try again later; no automatic AI retries are made.'));
+  async function request(path,options={},retry=true){
+    const headers={apikey:PUBLIC,'Content-Type':'application/json',...options.headers};if(session?.access_token)headers.Authorization='Bearer '+session.access_token;
+    let r=await fetch(BASE+path,{...options,headers,signal:AbortSignal.timeout(options.method==='POST'&&path.includes('/functions/')?65000:12000)});
+    if(r.status===401&&retry&&session?.refresh_token){
+      const refresh=await fetch(BASE+'/auth/v1/token?grant_type=refresh_token',{method:'POST',headers:{apikey:PUBLIC,'Content-Type':'application/json'},body:JSON.stringify({refresh_token:session.refresh_token}),signal:AbortSignal.timeout(12000)});
+      if(refresh.ok){saveSession(await refresh.json());return request(path,options,false)}saveSession(null);
+    }
+    let data;try{data=await r.json()}catch{data={}}if(!r.ok)throw Object.assign(new Error(message(data.error)),{code:data.error,status:r.status});return data;
+  }
+  element('p','PERSONAL REVIEW · CLOUD AI').className='eyebrow';
+  element('h2',t('把今天的練習，變成下次的進步。','Turn today’s practice into your next step.'));
+  element('p',t('AI 依你提供的弱點或英文練習，整理複習重點、實用單字與 1／3／7 天練習。這是學習建議，不是官方 Band 評分。','AI turns your practice or self-reported weak points into priorities, useful vocabulary and a 1/3/7-day plan. This is study guidance, not an official Band score.'));
+  const status=element('p',t('正在確認雲端 AI 狀態…','Checking cloud AI availability…'));status.setAttribute('role','status');
+  element('p',t('免費 Beta：每位會員每天最多 3 次嘗試，至 2026/12/30 20:45（台灣時間）或本期名額用完即停止；不會自動扣款。','Free beta: up to 3 attempts per member per day, ending 30 Dec 2026 at 20:45 Taiwan time or when the trial allowance runs out. No automatic charges.')).className='muted';
+  const account=element('div',null);account.className='cloud-account';
+  const who=element('p','',account);
+  const login=element('form',null,account);login.className='cloud-login';
+  const emailLabel=element('label',t('會員 Email','Account email'),login);const email=element('input',null,emailLabel);email.type='email';email.autocomplete='username';email.required=true;
+  const passwordLabel=element('label',t('密碼','Password'),login);const password=element('input',null,passwordLabel);password.type='password';password.autocomplete='current-password';password.required=true;
+  const loginButton=element('button',t('登入學生會員','Sign in'),login);loginButton.type='submit';
+  const memberLink=element('a',t('建立／管理免費學生帳號','Create or manage your free student account'),login);memberLink.href=(en?'/en':'')+'/study-abroad/member.html';
+  const logout=button(t('登出','Sign out'),async()=>{try{await request('/auth/v1/logout',{method:'POST'})}catch{}saveSession(null);user=null;historyList.replaceChildren();historyTitle.hidden=true;result.replaceChildren();input.value='';consent.checked=false;setAccount();},account);
+  const form=element('form',null);form.className='cloud-material';
+  const topicLabel=element('label',t('這次練習主題','Practice topic'),form),topic=element('select',null,topicLabel);
+  for(const[id,zh,english]of [['education','教育與學習','Education'],['environment','環境與永續','Environment'],['technology','科技與社會','Technology'],['health','健康與生活','Health'],['work','工作與職涯','Work'],['cities','城市與交通','Cities']]){const o=element('option',t(zh,english),topic);o.value=id}
+  const inputLabel=element('label',t('你的英文練習或想加強的弱點','Your practice text or areas to improve'),form),input=element('textarea',null,inputLabel);input.rows=7;input.maxLength=8000;input.minLength=30;input.required=true;
+  input.placeholder=t('可貼上一段英文作文，或具體描述常犯的錯誤。','Paste an English practice passage or describe recurring difficulties.');
+  button(t('帶入目前填寫的弱點','Use the weak points entered below'),()=>{const s=document.getElementById('manual-weakness')?.value||'';if(s.trim())input.value=s.slice(0,8000);else status.textContent=t('請先填寫下方弱點，或直接貼上英文練習。','Enter weak points below, or paste practice text here.');},form);
+  const consentLabel=element('label',null,form);consentLabel.className='cloud-consent';const consent=element('input',null,consentLabel);consent.type='checkbox';consent.required=true;
+  element('span',t('我同意將上方內容傳送至 OpenAI 產生複習，並將結果存入我的會員帳號。請勿輸入姓名、電話等個資。','I agree to send this material to OpenAI for review and save the result to my account. Do not include names, phone numbers or other personal details.'),consentLabel);
+  const generate=element('button',t('產生我的 AI 複習','Create my AI review'),form);generate.type='submit';generate.className='primary';
+  const result=element('div',null);result.className='cloud-result';result.setAttribute('aria-live','polite');
+  const historyTitle=element('h3',t('最近的雲端複習','Recent cloud reviews')),historyList=element('div',null);historyTitle.hidden=true;historyList.className='cloud-history';
+  const refreshHistory=button(t('重新載入雲端紀錄','Refresh cloud history'),()=>loadHistory().catch(()=>status.textContent=message('storage_unavailable')),mount);
+  function setAccount(){who.textContent=user?t('已登入：','Signed in: ')+user.email:t('使用與留學導航相同的免費學生會員帳號。','Use the same free student account as the study-abroad portal.');login.hidden=!!user;logout.hidden=!user;logout.disabled=busy;generate.disabled=!user||!enabled||busy;refreshHistory.hidden=!user;refreshHistory.disabled=busy;}
+  function showReview(review,saved=true){
+    result.replaceChildren();element('h3',t('你的個人複習重點','Your personal review'),result);element('p',review.summary,result);
+    const sections=[['priorities',t('先練這幾件事','Start here'),x=>[x.area,x.issue,x.practice]],['vocabulary',t('這次值得記住的單字','Words worth remembering'),x=>[x.word,x.meaning,x.collocation,x.example]],['schedule',t('1／3／7 天複習安排','Your 1/3/7-day plan'),x=>['Day '+x.day,x.focus,x.practice]]];
+    for(const[key,title,lines]of sections){element('h3',title,result);for(const row of review[key]||[]){const article=element('article',null,result);lines(row).forEach((line,i)=>element(i===0?'h4':'p',line,article));}}
+    element('p',saved?t('結果已保存到你的帳號，可在其他裝置登入查看。','Saved to your account. Sign in on another device to read it.'):t('結果已產生，但雲端保存未成功；請先複製保存。','Your review was generated, but saving failed. Copy it before leaving.'),result).className='muted';
+  }
+  async function loadHistory(){
+    if(!user)return;const owner=user.id;const rows=await request('/rest/v1/ielts_ai_reviews?select=request_id,created_at,result&state=eq.completed&order=created_at.desc&limit=5');if(user?.id!==owner)return;historyList.replaceChildren();historyTitle.hidden=!rows.length;
+    for(const row of rows){const entry=element('div',null,historyList);button(new Date(row.created_at).toLocaleString(en?'en-GB':'zh-TW',{timeZone:'Asia/Taipei'}),()=>showReview(row.result),entry);button(t('刪除這筆複習','Delete this review'),async()=>{try{await request('/rest/v1/ielts_ai_reviews?request_id=eq.'+row.request_id,{method:'DELETE'});result.replaceChildren();await loadHistory()}catch{status.textContent=message('storage_unavailable')}},entry);}
+  }
+  login.addEventListener('submit',async event=>{event.preventDefault();loginButton.disabled=true;try{const r=await fetch(BASE+'/auth/v1/token?grant_type=password',{method:'POST',headers:{apikey:PUBLIC,'Content-Type':'application/json'},body:JSON.stringify({email:email.value.trim(),password:password.value}),signal:AbortSignal.timeout(12000)});if(!r.ok)throw Error();saveSession(await r.json());user=await request('/auth/v1/user');status.textContent=t('登入成功，可以產生與查看個人複習。','Signed in. You can create and view personal reviews.');await loadHistory()}catch{status.textContent=t('登入未成功，請確認帳號、密碼及 Email 驗證狀態。','Sign-in failed. Check your account, password and email verification.')}finally{password.value='';loginButton.disabled=false;setAccount()}});
+  form.addEventListener('submit',async event=>{event.preventDefault();if(!user||!enabled||busy)return;if(input.value.trim().length<30){status.textContent=message('invalid_input');return}busy=true;setAccount();status.textContent=t('正在整理你的複習，請稍候…','Preparing your review…');try{const data=await request('/functions/v1/ielts-ai-review',{method:'POST',body:JSON.stringify({request_id:crypto.randomUUID(),text:input.value.trim(),topic:topic.value,language:en?'en':'zh'})});showReview(data.review,data.saved!==false);status.textContent=t('AI 複習已完成。','Your AI review is ready.');await loadHistory()}catch(e){status.textContent=e.message||message('service_unavailable')}finally{busy=false;setAccount()}});
+  (async()=>{try{const r=await fetch(ENDPOINT,{signal:AbortSignal.timeout(12000)});const state=await r.json();enabled=r.ok&&state.enabled;status.textContent=enabled?t('免費雲端 AI 複習已開放。','Free cloud AI review is available.'):message(state.reason)}catch{status.textContent=message('service_unavailable')}try{if(session){user=await request('/auth/v1/user');await loadHistory()}}catch{user=null}setAccount()})();
+})();

@@ -23,7 +23,7 @@
   const labels = {
     'review-title': ['複習，從真正需要的地方開始。', 'Focus your revision where it matters.'],
     'preview-label': ['目前是本機複習工具預覽', 'Local review tools — plan preview'],
-    'preview-description': ['使用此瀏覽器的練習紀錄與你自行填寫的弱點，依規則整理優先序及單字。這不是雲端 AI 分析；正式 AI 服務與會員收款尚未啟用。草稿與複習進度不會跨裝置同步。', 'Uses practice records in this browser and the weaknesses you enter to organise review with local rules. Hosted AI and paid membership are not enabled. Review progress does not sync across devices.'],
+    'preview-description': ['下方工具依本機規則整理弱點與單字；上方雲端 AI 使用學生會員帳號，只有按下產生時才呼叫。付費會員收款尚未啟用。草稿與單字進度仍只保留於此瀏覽器。', 'The tools below organise weaknesses and words using local rules. Cloud AI above uses your student account and runs only when you submit a review. Paid membership is not enabled. Drafts and vocabulary progress still stay in this browser.'],
     'priorities-heading': ['個人弱點與今日複習', 'Your weaknesses and review priorities'],
     'manual-label': ['補充想加強的地方（每行一項）', 'Add areas to improve (one per line)'],
     'build-review': ['重新整理複習清單', 'Update review priorities'],
@@ -100,8 +100,8 @@
   $('build-review').addEventListener('click', () => { const combined = list().map(x => x.tag.toLowerCase()).join(' '); const matched = data.topics.find(x => x.keywords.some(k => combined.includes(k))); if (matched) { topic = matched; $('review-topic').value = matched.id; } render(); save(); });
   $('export-review').addEventListener('click', () => {
     if (months !== 3) return;
-    const summary = ['LTU BandLab · ' + getPlan(months).name, t('本機複習摘要；非 AI 評分。', 'Local review summary; not an AI assessment.'), ...list().map(x => `${x.module}: ${x.tag} (${x.count})`), '', topicName(topic), ...topic.words.map(([word, meaning, phrase]) => `${word} — ${meaning} — ${phrase}`), '', ...revisionTasks().map(x => `${state.done[x.id] ? '[x]' : '[ ]'} Day ${x.day} (${x.date}) ${x.focus}: ${x.activity}`), '', 'Sources checked: ' + data.checkedAt, ...data.sources.map(x => x.url), ...(data.recentSignals || []).map(x => `${t(x.zh, x.en)} | ${x.reportedPeriod} | ${x.sourceUpdatedAt} | ${x.url}`)].join('\n');
-    const url = URL.createObjectURL(new Blob([summary], { type: 'text/plain;charset=utf-8' })); const a = document.createElement('a'); a.href = url; a.download = 'BandLab-review-summary.txt'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
+    const summary = ['LTU IELTS AI Learning · ' + getPlan(months).name, t('本機複習摘要；非 AI 評分。', 'Local review summary; not an AI assessment.'), ...list().map(x => `${x.module}: ${x.tag} (${x.count})`), '', topicName(topic), ...topic.words.map(([word, meaning, phrase]) => `${word} — ${meaning} — ${phrase}`), '', ...revisionTasks().map(x => `${state.done[x.id] ? '[x]' : '[ ]'} Day ${x.day} (${x.date}) ${x.focus}: ${x.activity}`), '', 'Sources checked: ' + data.checkedAt, ...data.sources.map(x => x.url), ...(data.recentSignals || []).map(x => `${t(x.zh, x.en)} | ${x.reportedPeriod} | ${x.sourceUpdatedAt} | ${x.url}`)].join('\n');
+    const url = URL.createObjectURL(new Blob([summary], { type: 'text/plain;charset=utf-8' })); const a = document.createElement('a'); a.href = url; a.download = 'LTU-IELTS-review-summary.txt'; a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000);
     if (!saving) $('review-status').textContent = t('已準備匯出；請確認下載成功。', 'Export prepared. Check that the file downloaded.');
   });
   render();
