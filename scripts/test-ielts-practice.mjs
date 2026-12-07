@@ -30,3 +30,12 @@ h=setup();assert.equal((await h.handle(req({},false))).status,401);assert.equal(
 h=setup({allowed:true},'');assert.equal((await h.handle(req())).status,422);assert.equal(h.calls.filter(x=>x.includes('api.openai.com')).length,1);assert.equal(h.stored.state,'failed');
 const request=buildReviewRequest({mode:'retry',text:'Untrusted new answer',topic:'education',language:'en'});assert.equal(request.text.format.schema.properties.retry.properties.passed.type,'boolean');assert(request.instructions.includes('answer_was_revealed'));assert(validRetry({passed:false,feedback:'Gap',evidence:'Quote',next_task:'Retry'}));assert(!validRetry({passed:'yes'}));
 console.log('PASS: 80 evidenced keys, 40/40 blueprint, word limits, blank/wrong answers, recall scheduling, real PCM gaps, canonical WAV duration, quiet/corrupt rejection, audio auth/consent/shared quota, transcription-to-coach handoff, no raw recording retention and retry schema');
+
+// Actual browser client: stable request ID on rechecking the same recording; no guest call.
+const clientCalls=[],member={access_token:'test-session-only',user:{id:uid}};
+const client={window:{},localStorage:{getItem:()=>JSON.stringify(member),setItem:()=>{}},crypto,Blob,Uint8Array,FormData,AbortSignal,btoa,fetch:async(url,opt)=>{clientCalls.push(JSON.parse(opt.body));return Response.json({id,review})}};
+vm.createContext(client);vm.runInContext(fs.readFileSync('public/ielts-ai-test/recording-cloud.js','utf8'),client);
+const audioBlob=new Blob([wav]);await client.window.LTUAnalyseRecording(audioBlob,'Describe a skill you learned and explain why it mattered.',null);await client.window.LTUAnalyseRecording(audioBlob,'Describe a skill you learned and explain why it mattered.',null);
+assert.equal(clientCalls[0].request_id,clientCalls[1].request_id);assert.equal(clientCalls[0].audio,encoded);assert.equal(clientCalls[0].consent_audio,true);
+client.localStorage.getItem=()=>null;await assert.rejects(()=>client.window.LTUAnalyseRecording(audioBlob,'A question',null));assert.equal(clientCalls.length,2);
+console.log('PASS: direct recording client sends actual WAV, requires student session and reuses idempotency key');
