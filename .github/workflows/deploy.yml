@@ -87,6 +87,7 @@ jobs:
           node scripts/test-ielts-cloud-review.mjs
           node scripts/test-ielts-key-provider.mjs
           node scripts/test-ielts-teaching.mjs
+          node scripts/test-ielts-academy.mjs
       - name: Verify public demo and operator safety disclosures
         run: node scripts/test-public-service-safety.mjs
       - name: Prepare changed URLs for IndexNow
