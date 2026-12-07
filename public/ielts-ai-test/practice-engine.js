@@ -30,5 +30,16 @@ function audit(bank){
  return {valid:errors.length===0,errors,count:ids.size};
 }
 function lessonNote(l){const key=l.retry_task+'\n'+l.success_check;let hash=2166136261;for(let i=0;i<key.length;i++)hash=Math.imul(hash^key.charCodeAt(i),16777619)>>>0;return {id:'ai-lesson-'+hash.toString(16),kind:'AI Practice',title:'AI 精準重練',prompt:l.retry_task,answer:l.success_check,reason:l.diagnosis}}
-const api={normal,grade,schedule,analyse,wav,audit,lessonNote};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.LTUPractice=api;
+
+function mergeReviewNotes(state,review,{skill='AI',requestId=null,retryNoteId=null,now=Date.now()}={}){
+ const source=state&&Array.isArray(state.notes)&&Array.isArray(state.attempts)?state:{notes:[],attempts:[],shadow:{}};const result={...source,notes:source.notes.map(n=>({...n})),attempts:[...source.attempts]};
+ const add=n=>{if(!result.notes.some(x=>x.id===n.id))result.notes.push({...n,due:now,stage:0,misses:0,checks:[],source:skill})};
+ if(review.lesson)add(lessonNote(review.lesson));
+ for(const v of review.vocabulary||[]){if(!v.word||result.notes.some(n=>n.kind==='Vocabulary'&&normal(n.title)===normal(v.word)))continue;add({id:'ai-word-'+encodeURIComponent(normal(v.word)),kind:'Vocabulary',title:v.word,prompt:v.collocation,answer:v.meaning,reason:v.example+'（本次 AI 建議複習）'})}
+ for(const p of review.priorities||[])add({id:'ai-task-'+normal(p.area)+'-'+normal(p.issue),kind:'AI Practice',title:p.area,prompt:p.issue,answer:p.practice,reason:review.lesson?.success_check||''});
+ if(retryNoteId&&review.retry&&requestId){const n=result.notes.find(x=>x.id===retryNoteId);if(n&&!(n.retryRequests||[]).includes(requestId)){Object.assign(n,schedule(n,review.retry.passed,now));n.lastFeedback=review.retry.feedback;n.lastEvidence=review.retry.evidence;n.retryRequests=[...(n.retryRequests||[]),requestId].slice(-30)}}
+ return result;
+}
+
+const api={normal,grade,schedule,analyse,wav,audit,lessonNote,mergeReviewNotes};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.LTUPractice=api;
 })(typeof window!=='undefined'?window:globalThis);

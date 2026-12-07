@@ -54,3 +54,5 @@ for(const passed of [true,false,'yes']){
 console.log('PASS: retry handler accepts actual pass/fail results and rejects malformed judgments');
 
 const targeted=E.lessonNote(review.lesson);assert.equal(targeted.prompt,review.lesson.retry_task);assert.equal(targeted.answer,review.lesson.success_check);assert.equal(targeted.id,E.lessonNote(review.lesson).id);assert.notEqual(targeted.id,E.lessonNote({...review.lesson,success_check:'A different observable check'}).id);console.log('PASS: open-ended notebook retries preserve the exact targeted exercise and success rubric');
+
+h=setup();res=await h.handle(req({mode:'listening'}));assert.equal(res.status,200);assert.equal(h.calls.filter(x=>x.includes('api.openai.com')).length,2);assert.equal(h.stored.state,'completed');assert(buildReviewRequest({mode:'listening',text:'Actual conversation and learner response',topic:'education',language:'en'}).instructions.includes('imitation practice'));console.log('PASS: listening recordings share verified audio/consent/quota pipeline and use evidence-based listening coaching');

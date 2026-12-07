@@ -23,3 +23,5 @@ await import('./test-ielts-writing-inline.mjs');
 
 for(const task_type of ['academic_task1','general_task1']){const r=buildReviewRequest({mode:'writing',task_type,text:'actual student material',topic:'cities',language:'zh'});const pattern=r.text.format.schema.properties.lesson.properties.model_answer.pattern;assert(new RegExp(pattern).test(('word ').repeat(170).trim()));assert(!new RegExp(pattern).test(('word ').repeat(169).trim()));assert.equal(r.max_output_tokens,6000)}
 console.log('PASS: writing-only schema requires complete model word budget; spoken responses and minimum-length rejection remain unchanged');
+
+await import('./test-ielts-skills-inline.mjs');
