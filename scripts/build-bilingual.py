@@ -10,7 +10,7 @@ ATTRS=['title','alt','aria-label','placeholder']; SITE='https://globalednews.com
 def norm(s):return re.sub(r'\s+',' ',s or '').strip()
 def parts(s):return [x for x in re.split(r'(?<=[。！？；])|\n+',s) if x.strip()]
 def load(p):return json.loads(p.read_text(encoding='utf-8')) if p.exists() else {}
-cache=load(CACHE); overrides=load(OVERRIDES); overrides.update(load(AD_OVERRIDES)); cache.update(overrides); wanted=set()
+cache=load(CACHE); overrides=load(OVERRIDES); overrides.update(load(AD_OVERRIDES)); overrides.update(load(ROOT/'src/data/i18n/ielts-overrides.json')); cache.update(overrides); wanted=set()
 def collect(s):
  s=norm(s)
  if s and CJK.search(s):
@@ -134,6 +134,8 @@ def decorate(doc,original,is_en):
  body.insert(0,bar)
  if is_en:
   notice=html.fragment_fromstring('<aside class="translation-note" translate="no">English translation · This edition uses automated translation. For exact eligibility, deadlines and policy wording, consult the linked official sources. <a data-language="zh" href="'+original+'">Read the Chinese original</a>.</aside>')
+  if original in ['/ielts-ai-test/','/ielts-ai-test/index.html']:
+   notice.text='English edition · Homepage copy and teaching examples have been edited in English. See linked official sources for test information. '
   main=doc.find('.//main');(main if main is not None else body).insert(0 if main is not None else 1,notice)
   # Embedded partner sites remain separate services, and are clearly identified.
   for iframe in doc.xpath('//iframe'):

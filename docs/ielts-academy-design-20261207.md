@@ -26,3 +26,5 @@
 程式檢查：`node scripts/test-ielts-academy.mjs` 驗證四科各三階段、互動答案、鍵盤tab導覽、合成語音呼叫、價格、零API示例與服務揭露。已實際進行桌面與手機瀏覽器檢查，見下方紀錄。
 
 實際視覺檢查補充：使用者已交回瀏覽器。Chrome 核對首屏並修正圖片 height 屬性造成的額外留白；內建瀏覽器核對375px內容寬度（390px含捲軸），scrollWidth=clientWidth，正文18px；實際切換Reading示例、完成NOT GIVEN重練並顯示正確回饋。兩個瀏覽器的暫時viewport override均已復原。
+
+英文品質：新增獨立 ielts-overrides.json，不改寫既有新聞翻譯檔，首頁全部中文文字節點／metadata有人工撰寫英文對應；互動示例使用academy-en.js明確英文資料，12個科目／階段組合均檢查無中文殘留，英文原句不交給自動翻譯改寫。
