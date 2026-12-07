@@ -39,3 +39,16 @@ const audioBlob=new Blob([wav]);await client.window.LTUAnalyseRecording(audioBlo
 assert.equal(clientCalls[0].request_id,clientCalls[1].request_id);assert.equal(clientCalls[0].audio,encoded);assert.equal(clientCalls[0].consent_audio,true);
 client.localStorage.getItem=()=>null;await assert.rejects(()=>client.window.LTUAnalyseRecording(audioBlob,'A question',null));assert.equal(clientCalls.length,2);
 console.log('PASS: direct recording client sends actual WAV, requires student session and reuses idempotency key');
+
+for(const passed of [true,false,'yes']){
+ const result={...review,retry:{passed,feedback:'Specific gap feedback',evidence:'The new answer says: because services are reliable.',next_task:'Add a concrete example'}};delete result.lesson;
+ const h=createReviewHandler({env:k=>cfg[k],now:()=>Date.parse('2026-12-07'),fetcher:async(url,opt={})=>{
+  if(url.endsWith('/auth/v1/user'))return Response.json({id:uid,email_confirmed_at:'2026-01-01'});
+  if(url.includes('/rpc/'))return Response.json({allowed:true});
+  if(url.endsWith('/responses'))return Response.json({status:'completed',output:[{content:[{type:'output_text',text:JSON.stringify(result)}]}]});
+  if(opt.method==='PATCH')return new Response(null,{status:204});throw Error('Unexpected path');
+ }});
+ const r=await h(new Request('https://test.invalid/review',{method:'POST',headers:{Authorization:'Bearer test-user','Content-Type':'application/json'},body:JSON.stringify({request_id:id,mode:'retry',topic:'education',language:'en',text:JSON.stringify({question:'Explain your reason',new_answer:'Services help because they are reliable.',success_check:'Give a relevant reason',answer_was_revealed:false})})}));
+ assert.equal(r.status,typeof passed==='boolean'?200:502);
+}
+console.log('PASS: retry handler accepts actual pass/fail results and rejects malformed judgments');
