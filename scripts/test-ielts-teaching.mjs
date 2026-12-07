@@ -14,3 +14,5 @@ assert.equal(buildReviewRequest({text:'sample',topic:'education',language:'zh'})
 assert.equal(validLesson({diagnosis:'x',model_answer:'x',retry_task:'x',success_check:'x',breakdown:[{part:'x',purpose:'x',comparison:'x'},{part:'x',purpose:'x',comparison:'x'}]}),true);
 assert.equal(validLesson({diagnosis:'x'}),false);
 console.log('PASS: reading answers grounded in passages, 10 original dialogues, model lengths, untrusted-input coaching, shared quota request and lesson validation');
+
+const speakingRules=buildReviewRequest({mode:'speaking',text:'A story about past nervousness and resolved reading habits.',topic:'education',language:'zh'}).instructions;assert(speakingRules.includes('not a presentation-delivery coach'));assert(speakingRules.includes('historical statement'));assert(!speakingRules.includes('300-330'));console.log('PASS: speaking-specific language coaching does not inherit writing requirements or infer current delivery from narrated history');
