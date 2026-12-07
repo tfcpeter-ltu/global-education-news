@@ -24,10 +24,11 @@ if(action==='notify'&&req.method==='POST'){
  if(!applied.ok)return reply(409,{error:applied.error||'payment_conflict'});
  return reply(200,{received:true,duplicate:applied.duplicate===true});
 }
-if(!['access','order','checkout'].includes(action))return reply(404,{error:'not_found'});
+if(!['access','order','checkout','admin'].includes(action))return reply(404,{error:'not_found'});
 if((action==='checkout'&&req.method!=='POST')||(action!=='checkout'&&req.method!=='GET'))return reply(405,{error:'method_not_allowed'});
 const auth=req.headers.get('authorization')||'';if(!/^Bearer \S+$/.test(auth))return reply(401,{error:'sign_in_required'});
 const u=await fetcher(s.url+'/auth/v1/user',{headers:{apikey:s.publicKey,Authorization:auth},signal:AbortSignal.timeout(10000)});if(!u.ok)return reply(401,{error:'sign_in_required'});const user=await u.json();if(!UUID.test(user.id||'')||user.is_anonymous||!user.email_confirmed_at)return reply(403,{error:'verified_account_required'});
+if(action==='admin'){const overview=await rpc('ielts_admin_overview',{p_user_id:user.id});return overview.authorized?reply(200,overview):reply(403,{error:'admin_required'})}
 if(action==='access'){const access=await rpc('ielts_current_membership',{p_user_id:user.id});return reply(200,{access,features:Object.fromEntries(Object.keys(FEATURES).map(k=>[k,featureAllowed(access,k,now())]))})}
 if(action==='order'){const id=url.searchParams.get('id');if(!UUID.test(id||''))return reply(400,{error:'invalid_order'});const r=await fetcher(s.url+'/rest/v1/ielts_payment_orders?select=id,plan_months,amount_twd,duration_days,status,paid_at,created_at&id=eq.'+id+'&user_id=eq.'+user.id,{headers:s.headers,signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error();const rows=await r.json();return rows.length?reply(200,{order:rows[0]}):reply(404,{error:'order_not_found'})}
 const c=await configProvider();if(!validConfig(c))return reply(503,{error:'setup_required'});if(c.checkoutEnabled!==true)return reply(503,{error:'checkout_closed'});

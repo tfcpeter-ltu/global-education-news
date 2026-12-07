@@ -1,0 +1,64 @@
+{
+  "date": "2026-12-07",
+  "brand": "LTU 雅思培訓中心",
+  "image": {
+    "mode": "built-in imagegen; no API key",
+    "prompt": "Use case: ads-marketing. Asset type: premium IELTS training centre website hero, landscape 3:2, no lettering. Create a highly polished editorial photographic illustration for LTU IELTS training: two Taiwanese university-age students, woman and man, joyfully studying at a laptop together in an elegant historic British university library with tall oak shelves, warm stone arches and green banker lamps. They feel a real moment of understanding and progress, subtle genuine smiles, attentive to the screen, not celebrating a fake test score. Foreground laptop angled toward camera shows a plausible clean dark-forest-green and ivory English learning interface: a highlighted paragraph, waveform and small vocabulary notes, only tiny abstract interface lines, no readable claims, no score or numbers. Discreet luminous mint interface annotations float near the laptop, a visual metaphor for AI explaining and linking mistakes to practice, not a sci-fi robot. Beautiful natural cinematic daylight, honest skin texture, academically refined, premium campaign art direction, tactile paper and wood, emerald accents and warm ivory. Composition students central-right with library depth, rich editorial realism, elegant restrained technology. Avoid fake testimonials, official IELTS or university logos, garbled large text, toy 3D illustration, excessive neon, childish icons, stock-photo thumbs-up. This is an explicitly AI-generated conceptual marketing image, not a real customer photo.",
+    "public_asset": "public/ielts-ai-test/images/ltu-students-ai-v2.jpg",
+    "local_master": "public/ielts-ai-test/images/ltu-students-ai-master-v2.png",
+    "disclosure": "AI-generated conceptual marketing scene, not a customer testimonial or real platform screenshot"
+  },
+  "classrooms": [
+    "reading.html",
+    "listening.html",
+    "speaking.html",
+    "writing.html",
+    "vocabulary.html"
+  ],
+  "content": {
+    "full_original_mock": 1,
+    "listening_questions": 40,
+    "reading_questions": 40,
+    "reading_diagnostic": 6,
+    "speed_drills": 3,
+    "original_dialogues": 10,
+    "target_2000_sets": "not complete; disclosed as expansion target"
+  },
+  "references": [
+    "https://shadowingenglish.com/",
+    "https://www.youtube.com/@Ieltsadvantage",
+    "https://ieltsliz.com/",
+    "https://ielts.org/take-a-test/preparation-resources/writing-test-resources"
+  ],
+  "admin": {
+    "scope": "ielts_only",
+    "existing_verified_account_reused": true,
+    "password_changed": false,
+    "other_students_answers_exposed": false,
+    "payment_toggle_available": false,
+    "ddl": "create table ielts_private.ielts_admins(user_id uuid primary key references auth.users(id) on delete cascade,created_at timestamptz not null default now());\nalter table ielts_private.ielts_admins enable row level security;\nrevoke all on ielts_private.ielts_admins from public,anon,authenticated;\ngrant select on ielts_private.ielts_admins to service_role;\ncreate function public.ielts_admin_overview(p_user_id uuid) returns jsonb language plpgsql security invoker set search_path='' as $$\nbegin\nif not exists(select 1 from ielts_private.ielts_admins where user_id=p_user_id) then return jsonb_build_object('authorized',false);end if;\nreturn jsonb_build_object('authorized',true,'scope','ielts_only','checkout_enabled',(select checkout_enabled from ielts_private.payment_config where slot='newebpay_production'),'orders',(select count(*) from public.ielts_payment_orders),'paid_orders',(select count(*) from public.ielts_payment_orders where status='paid'),'active_memberships',(select count(*) from public.ielts_memberships where status='active' and starts_at<=now() and ends_at>now()),'ai_attempts',(select count(*) from public.ielts_ai_review_usage),'ai_completed',(select count(*) from public.ielts_ai_reviews where state='completed'),'free_end','2026-12-30T12:45:00Z','updated_at',now());\nend $$;\nrevoke all on function public.ielts_admin_overview(uuid) from public,anon,authenticated;\ngrant execute on function public.ielts_admin_overview(uuid) to service_role;"
+  },
+  "verification": {
+    "database_admin_allowed": true,
+    "other_user_denied": true,
+    "anon_rpc_execute": false,
+    "member_rpc_execute": false,
+    "payment_orders": 0,
+    "checkout_enabled": false,
+    "tests": [
+      "test-ielts-centre.mjs",
+      "test-ielts-teaching.mjs",
+      "test-ielts-academy.mjs",
+      "test-ielts-practice.mjs",
+      "test-ielts-payment.mjs",
+      "test-ielts-membership.cjs",
+      "test-ielts-review-ui.cjs"
+    ],
+    "browser": "pending production deployment; local preview connection timed out"
+  },
+  "fees": {
+    "api_calls_for_development": 0,
+    "paid_services_added": 0,
+    "database_upgraded": false
+  }
+}

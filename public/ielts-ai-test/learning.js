@@ -13,9 +13,9 @@ function attempt(kind,correct,total,seconds){state.attempts.push({kind,correct,t
 function choice(q,parent){const f=el('fieldset',null,parent);f.dataset.group='group'+Math.random().toString(36).slice(2);el('legend',q.q,f);q.options.forEach((text,i)=>{const l=el('label',null,f),r=el('input',null,l);r.type='radio';r.name=f.dataset.group;r.value=i;l.append(document.createTextNode(text))});return()=>{const v=f.querySelector('input:checked');return v?Number(v.value):null}}
 function teach(parent,title,text){const p=el('div',null,parent,'feedback');el('strong',title,p);el('p',text,p)}
 function sendAI(mode,material,task_type){if(material.length>8000){msg('內容超過 8,000 字元，請縮短後再送出；沒有截斷你的作答。');return}try{sessionStorage.setItem('ltuIELTSCoachDraft',JSON.stringify({mode,text:material,...(task_type?{task_type}:{})}));location.href='review.html#cloud-review'}catch{msg('無法開啟雲端草稿，請直接複製文字到雲端 AI。')}}
-const tabs=[['reading','Reading 閱讀'],['writing','Writing 寫作'],['listening','Listening 跟讀'],['speaking','Speaking 口說'],['notebook','筆記 / 重練'],['progress','進步紀錄']];
+const tabs=[['reading','Reading 閱讀'],['writing','Writing 寫作'],['listening','Listening 跟讀'],['speaking','Speaking 口說'],['vocabulary','我的單字庫'],['notebook','筆記 / 重練'],['progress','進步紀錄']];
 tabs.forEach(([id,title])=>{const b=btn(title,()=>show(id),document.getElementById('skills'));b.dataset.skill=id});
-function show(id){cleanup();cleanup=()=>{};window.speechSynthesis?.cancel();current=id;root.replaceChildren();msg('');document.querySelectorAll('[data-skill]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.skill===id)));({reading,writing,listening,speaking,notebook,progress}[id]||reading)();history.replaceState(null,'','#'+id)}
+function show(id){cleanup();cleanup=()=>{};window.speechSynthesis?.cancel();current=id;root.replaceChildren();msg('');document.querySelectorAll('[data-skill]').forEach(b=>b.setAttribute('aria-current',String(b.dataset.skill===id)));({reading,writing,listening,speaking,vocabulary,notebook,progress}[id]||reading)();history.replaceState(null,'','#'+id)}
 function reading(){
 const p=panel('先找出你閱讀卡在哪裡。');el('p','用一篇原創短文檢查定位、同義改寫、數字、推論與 NOT GIVEN。先看正確率與時間，再練方法；這 6 題不換算 Band。',p);
 const start=btn('開始 6 題閱讀診斷',()=>{start.disabled=true;run.hidden=false;began=performance.now();},p);const run=el('div',null,p);run.hidden=true;let began=0;
@@ -65,6 +65,28 @@ function recorder(parent,questionText){
 }
 function speaking(){const p=panel('有想法、有細節，說出自己的答案。');const select=el('select',null,p);D.speaking.forEach((x,i)=>{const o=el('option',x.part,select);o.value=i});const question=el('h3',D.speaking[0].prompt,p);el('p','Part 2：準備 1 分鐘，回答 1–2 分鐘。Part 3：先表達觀點，再解釋原因、舉例並補充限制。練習目標 7–8 分，不是保證分數。',p);cleanup=recorder(p);const label=el('label','你的英文逐字稿（可用瀏覽器辨識或自行輸入）',p),input=el('textarea',null,label);input.placeholder='Speak, transcribe, then improve…';const Recognition=window.SpeechRecognition||window.webkitSpeechRecognition;let recognition;let recognizing=false;if(Recognition){recognition=new Recognition();recognition.lang='en-GB';recognition.continuous=true;recognition.interimResults=false;recognition.onresult=e=>{for(let i=e.resultIndex;i<e.results.length;i++)if(e.results[i].isFinal)input.value+=(input.value?' ':'')+e.results[i][0].transcript};recognition.onend=()=>{recognizing=false;recognize.textContent='用瀏覽器辨識逐字稿'};recognition.onerror=()=>msg('語音辨識未完成，可直接輸入逐字稿。');const recognize=btn('用瀏覽器辨識逐字稿',()=>{if(recognizing){recognition.stop();return}try{recognition.start();recognizing=true;recognize.textContent='停止辨識'}catch{msg('辨識忙碌，請稍後再試。')}},p,true);const old=cleanup;cleanup=()=>{recognition.stop();old()};el('p','瀏覽器語音辨識可能把語音傳給瀏覽器供應商；僅在你按下辨識時啟動。它不是發音評分。',p,'muted')}
 btn('AI 比較我的答案與成熟表達',()=>{if(input.value.trim().length<40)return msg('請先錄音並輸入至少 40 個字元的英文逐字稿。');sendAI('speaking','Question: '+D.speaking[select.value].prompt+'\nStudent transcript:\n'+input.value)},p);el('p','雲端 AI 分析逐字稿的內容、邏輯、用字和句型；不從文字臆測發音、停頓或實際口語 Band。',p,'muted');const d=el('details',null,p);el('summary','聽一個成熟的回答，拆解表達',d);const model=el('p',D.speaking[0].model,d,'reading');btn('聽示範',()=>speak(D.speaking[select.value].model),d,true);el('p','觀點 → 原因 → 具體經驗／例子 → 反思或限制。先想內容，不是堆難字。',d);select.onchange=()=>{question.textContent=D.speaking[select.value].prompt;model.textContent=D.speaking[select.value].model;input.value=''};}
+
+function vocabulary(){
+ const p=panel('只練還不熟的字。');el('p','英文先遮住，看中文意思拼出單字。未到期先收起；連續答對三次可暫停日常清單，忘了再排回。這些是你在此裝置收集的字，不是填好的示範進度。',p);
+ const words=state.notes.filter(n=>n.kind==='Vocabulary'),now=Date.now();
+ const due=words.filter(n=>!n.vocabPaused&&(n.due||0)<=now),paused=words.filter(n=>n.vocabPaused);
+ el('p','我的單字 '+words.length+' 個 · 今天到期 '+due.length+' 個 · 已熟暫收 '+paused.length+' 個',p,'vocab-stats');
+ const controls=el('div',null,p,'vocab-controls'),slot=el('div',null,p);let view='due';
+ function render(){slot.replaceChildren();const rows=view==='all'?words:view==='paused'?words.filter(n=>n.vocabPaused):words.filter(n=>!n.vocabPaused&&(n.due||0)<=Date.now());
+ if(!rows.length)el('p',view==='due'?'今天沒有到期的字。到閱讀教室收集不熟的字，或查看全部單字。':'這個分類目前沒有單字。',slot);
+ rows.forEach(n=>{const row=el('article',null,slot,'notebook-row vocab-quiz'),isDue=!n.vocabPaused&&(n.due||0)<=Date.now();
+ el('p',n.vocabPaused?'已熟暫收，不佔今天清單':isDue?'今天複習':'下次 '+new Date(n.due).toLocaleDateString('zh-TW'),row,'badge');
+ if(view==='paused'){el('h3',n.title,row);el('p',n.answer,row);btn('我又忘了，排回今天',()=>{n.vocabPaused=false;n.stage=0;n.due=Date.now();save();vocabulary()},row,true);return}
+ el('p',n.answer,row,'compare');const label=el('label','從意思回想英文單字',row),input=el('input',null,label);input.type='text';input.autocomplete='off';input.spellcheck=false;const result=el('p','',row);const detail=el('details',null,row);el('summary','看英文、搭配詞與例句',detail);el('h3',n.title,detail);el('p',n.prompt,detail);el('p',n.reason,detail);let revealed=false,submitted=false;detail.ontoggle=()=>{if(detail.open)revealed=true};
+ btn('校核單字',()=>{if(submitted)return;if(!input.value.trim())return msg('請先寫下英文單字。');const correct=window.LTUPractice.grade(input.value,{answers:[n.title]}).correct;
+ if(revealed||!isDue){result.textContent=correct?'練習答對；已看答案或尚未到期，不累加掌握次數。':'再對照英文與例句。這次只算練習，不改到期進度。';detail.open=true;return}
+ submitted=true;Object.assign(n,window.LTUPractice.schedule(n,correct));n.vocabPaused=correct&&n.stage>=3;save();result.textContent=correct?(n.vocabPaused?'連續三次到期校核正確，先從日常清單收起。':'正確！已安排下一次，今天不必重複刷同一個字。'):'這個字還不熟，已排到明天重練。';detail.open=true;input.disabled=true;
+ },row);
+ });}
+ btn('今天到期',()=>{view='due';render()},controls,true);btn('全部單字',()=>{view='all';render()},controls,true);btn('已熟暫收',()=>{view='paused';render()},controls,true);
+ const link=el('a','到閱讀教室收集單字 →',p);link.href='reading.html';render();
+}
+
 function notebook(){
  const p=panel('先作答、再校核，留下真正的重練證據。');el('p','客觀題由答案校核；開放題交給 AI 比較原錯誤、改善目標與新作答。自行回想不再計為已掌握。',p);
  btn('匯出我的筆記與進度',()=>{const u=URL.createObjectURL(new Blob([JSON.stringify(state,null,2)],{type:'application/json'})),a=document.createElement('a');a.href=u;a.download='ltu-ielts-notebook.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)},p,true);
@@ -87,5 +109,5 @@ function notebook(){
  });
 }
 function progress(){const p=panel('看得見的進步，來自實際練習。');el('p','只顯示你在此裝置完成的練習，不填入示範分數。不同比例、不同難度的短題不能換算雅思總分。',p);if(!state.attempts.length){el('p','還沒有紀錄。從一組閱讀診斷開始。',p);return}const kinds=[...new Set(state.attempts.map(x=>x.kind))];kinds.forEach(kind=>{const rows=state.attempts.filter(x=>x.kind===kind);if(kind==='Recording'){el('p','錄音 '+rows.length+' 次；每次的長度與低音量間隔會在錄音後比較，不顯示假分數。',p);return}const first=rows[0],last=rows.at(-1);teach(p,kind+' · '+rows.length+' 次',`第一次 ${first.correct}/${first.total}，${first.seconds} 秒 → 最近 ${last.correct}/${last.total}，${last.seconds} 秒。重做同題反映熟悉程度；請搭配新題確認遷移能力。`)});state.attempts.slice(-12).reverse().forEach(x=>el('p',new Date(x.at).toLocaleString()+' · '+x.kind+' · '+x.correct+'/'+x.total+' · '+x.seconds+' 秒',p));}
-show(tabs.some(x=>x[0]===location.hash.slice(1))?location.hash.slice(1):'reading');
+show(tabs.some(x=>x[0]===location.hash.slice(1))?location.hash.slice(1):(document.body.dataset.entry||'reading'));
 })();
