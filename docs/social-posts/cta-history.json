@@ -75,6 +75,35 @@
       "status": "published",
       "evidence": "docs/social-posts/2026-11-17/publication-log.json",
       "CTA": "追蹤環球教育新聞並免費加入會員，每週新聞與新增獎學金摘要連結。"
+    },
+    {
+      "date": "2026-12-07",
+      "actualPublicationDate": "2026-12-07",
+      "status": "published",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1143271298449067",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02jdk7jK7tyEkXRW7m4ymmuzby55xz1Xf1v5ip5Y8TZbRPQ5hLKEcZGXU9Eek2Boxxl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgoaOmUD9CP",
+          "publicUrl": "https://www.instagram.com/p/DgoaOmUD9CP/"
+        },
+        {
+          "network": "threads",
+          "id": "DgoaTr4CNNb",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgoaTr4CNNb"
+        },
+        {
+          "network": "linkedin",
+          "id": "7535538637736771584",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535538637736771584/"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-07/news.json",
+      "CTA": "免費加入會員"
     }
   ]
 }
