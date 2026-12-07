@@ -36,3 +36,6 @@ h=setup();r=await h(req({...input,mode:'writing'}));assert.equal(r.status,502);a
 const lesson={diagnosis:'Your paragraph needs evidence.',model_answer:('An original same-question teaching response. ').repeat(55),breakdown:[{part:'Introduction',purpose:'State a position',comparison:'The student has no clear position'},{part:'Body',purpose:'Explain and illustrate',comparison:'The student supplies no example'}],retry_task:'Write a claim and a specific example.',success_check:'Both sentences answer the question.'};
 h=setup({provider:{...review,lesson}});r=await h(req({...input,mode:'writing'}));assert.equal(r.status,200);assert.deepEqual((await r.json()).review.lesson,lesson);assert.equal(calls.filter(c=>c.url.includes('api.openai.com')).length,1);assert.equal(JSON.parse(calls.find(c=>c.url.includes('api.openai.com')).body).max_output_tokens,6000);
 console.log('PASS: verified auth, ownership, origin, input limits, expiry, no-key stop, quota, zero-cost cached retry, one provider attempt, invalid output rejection and cloud-save warning');
+
+const quotaStatus=await (await setup()(new Request('https://test/status'))).json();assert.equal(quotaStatus.daily_limit,30);assert.equal(quotaStatus.trial_limit,1000);assert.equal(quotaStatus.free_until,FREE_END);
+console.log('PASS: public status declares the actual 30/day, 1000/trial limits and unchanged expiry');

@@ -29,5 +29,6 @@ function audit(bank){
  for(const section of bank.sections||[]){for(const q of section.questions||[]){if(ids.has(q.id))errors.push('duplicate_id:'+q.id);ids.add(q.id);if(questions.has(normal(q.prompt)))errors.push('duplicate_question:'+q.id);questions.add(normal(q.prompt));if(!q.answers?.length||!q.evidence||!section.text.includes(q.evidence))errors.push('missing_evidence:'+q.id);if(q.answers?.some(a=>!grade(a,q).correct))errors.push('invalid_key:'+q.id);if(!q.explanation)errors.push('missing_explanation:'+q.id)}}
  return {valid:errors.length===0,errors,count:ids.size};
 }
-const api={normal,grade,schedule,analyse,wav,audit};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.LTUPractice=api;
+function lessonNote(l){const key=l.retry_task+'\n'+l.success_check;let hash=2166136261;for(let i=0;i<key.length;i++)hash=Math.imul(hash^key.charCodeAt(i),16777619)>>>0;return {id:'ai-lesson-'+hash.toString(16),kind:'AI Practice',title:'AI 精準重練',prompt:l.retry_task,answer:l.success_check,reason:l.diagnosis}}
+const api={normal,grade,schedule,analyse,wav,audit,lessonNote};if(typeof module!=='undefined'&&module.exports)module.exports=api;else root.LTUPractice=api;
 })(typeof window!=='undefined'?window:globalThis);

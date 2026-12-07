@@ -52,3 +52,5 @@ for(const passed of [true,false,'yes']){
  assert.equal(r.status,typeof passed==='boolean'?200:502);
 }
 console.log('PASS: retry handler accepts actual pass/fail results and rejects malformed judgments');
+
+const targeted=E.lessonNote(review.lesson);assert.equal(targeted.prompt,review.lesson.retry_task);assert.equal(targeted.answer,review.lesson.success_check);assert.equal(targeted.id,E.lessonNote(review.lesson).id);assert.notEqual(targeted.id,E.lessonNote({...review.lesson,success_check:'A different observable check'}).id);console.log('PASS: open-ended notebook retries preserve the exact targeted exercise and success rubric');
