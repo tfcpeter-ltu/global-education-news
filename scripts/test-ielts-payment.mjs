@@ -26,3 +26,15 @@ h=handler({applied:{ok:true,duplicate:true}});r=await h(req('notify',{body:new U
 h=handler();r=await h(req('access',{auth:true}));assert.equal((await r.json()).features.topic_radar,false);
 const sql=fs.readFileSync('docs/ielts-payment-schema-20261207.sql','utf8');for(const s of ['for update','unique(merchant_id,provider_trade_no)','payment_order_id uuid not null unique','amount_twd<>p_amount','checkout_enabled boolean not null default false','revoke all on function public.ielts_create_payment_order','using((select auth.uid())=user_id)'])assert.ok(sql.includes(s));assert.ok(!sql.includes('insert into auth.users'));assert.ok(!sql.includes('expires_at<=now()'));
 console.log('PASS: official 2.3 CBC/SHA format, approved server prices, fixed merchant, signature and receipt guards, return cannot grant membership, closed checkout, owner identity, tier expiry and SQL atomic/idempotent constraints; no external calls');
+
+for(const months of [1,2,3]){
+ const member={active:true,environment:'production',plan_months:months,starts_at:new Date(NOW-1000).toISOString(),ends_at:new Date(NOW+months*86400000*30).toISOString()};
+ h=handler({member});const response=await h(req('access',{auth:true}));const result=await response.json();
+ for(const key of ['reading_training','writing_coach','listening_shadowing','speaking_practice','study_plan'])assert.equal(result.features[key],true);
+ for(const key of ['personal_review','topic_vocabulary','spaced_review'])assert.equal(result.features[key],months>=2);
+ for(const key of ['topic_radar','revision_plan','summary_export','long_review'])assert.equal(result.features[key],months===3);
+ h=handler({member:{...member,ends_at:new Date(NOW).toISOString()}});const expired=await (await h(req('access',{auth:true}))).json();assert(Object.values(expired.features).every(x=>x===false));
+ h=handler({member:{...member,starts_at:new Date(NOW+1000).toISOString()}});const future=await (await h(req('access',{auth:true}))).json();assert(Object.values(future.features).every(x=>x===false));
+ const signed=notice({Amt:PLANS[months].price});h=handler();assert.equal((await h(req('notify',{body:new URLSearchParams(signed).toString(),origin:'https://core.newebpay.com'}))).status,200);assert.equal(JSON.parse(calls[0].body).p_amount,PLANS[months].price);
+}
+console.log('PASS: all 13 feature flags for each paid tier, expired/future denial and correctly signed notifications for all three amounts');

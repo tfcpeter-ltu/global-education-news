@@ -105,4 +105,19 @@
     if (!saving) $('review-status').textContent = t('已準備匯出；請確認下載成功。', 'Export prepared. Check that the file downloaded.');
   });
   render();
+  // Query-string plans are previews. Paid membership comes only from the server.
+  (async () => {
+    let session; try { session = JSON.parse(localStorage.getItem('studyNavigatorMemberSession') || 'null'); } catch {}
+    if (!session?.access_token) return;
+    try {
+      const response = await fetch('https://amaslsruxvgwpruykhmp.supabase.co/functions/v1/ielts-payment?action=access', { headers: { apikey: 'sb_publishable_pt7RTkDPNp9SN1coiDoPnQ_pOVVkHOV', Authorization: 'Bearer ' + session.access_token }, signal: AbortSignal.timeout(12000) });
+      if (!response.ok) return;
+      const result = await response.json();
+      if (!result.access?.active || !getPlan(result.access.plan_months)) return;
+      months = Number(result.access.plan_months);
+      $('review-tier').value = String(months); $('review-tier').disabled = true; render();
+      $('preview-label').textContent = t('已驗證的付費會員方案', 'Verified paid membership');
+      $('preview-description').textContent = t('伺服器確認：' + months + ' 個月方案，有效至 ' + date(result.access.ends_at) + '。本機複習工具依此方案顯示；雲端 AI 另受免費額度及期限限制。', 'Your server-verified membership determines the tools shown. Cloud AI remains subject to the free credit allowance and deadline.');
+    } catch {}
+  })();
 })();
