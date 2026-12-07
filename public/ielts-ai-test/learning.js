@@ -109,5 +109,6 @@ function notebook(){
  });
 }
 function progress(){const p=panel('看得見的進步，來自實際練習。');el('p','只顯示你在此裝置完成的練習，不填入示範分數。不同比例、不同難度的短題不能換算雅思總分。',p);if(!state.attempts.length){el('p','還沒有紀錄。從一組閱讀診斷開始。',p);return}const kinds=[...new Set(state.attempts.map(x=>x.kind))];kinds.forEach(kind=>{const rows=state.attempts.filter(x=>x.kind===kind);if(kind==='Recording'){el('p','錄音 '+rows.length+' 次；每次的長度與低音量間隔會在錄音後比較，不顯示假分數。',p);return}const first=rows[0],last=rows.at(-1);teach(p,kind+' · '+rows.length+' 次',`第一次 ${first.correct}/${first.total}，${first.seconds} 秒 → 最近 ${last.correct}/${last.total}，${last.seconds} 秒。重做同題反映熟悉程度；請搭配新題確認遷移能力。`)});state.attempts.slice(-12).reverse().forEach(x=>el('p',new Date(x.at).toLocaleString()+' · '+x.kind+' · '+x.correct+'/'+x.total+' · '+x.seconds+' 秒',p));}
+window.addEventListener?.('ltu-ielts-notes-changed',()=>{try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(Array.isArray(saved?.notes)){state.notes=saved.notes;if(current==='vocabulary')vocabulary()}}catch{}});
 show(tabs.some(x=>x[0]===location.hash.slice(1))?location.hash.slice(1):(document.body.dataset.entry||'reading'));
 })();

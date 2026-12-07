@@ -28,7 +28,8 @@
     "https://shadowingenglish.com/",
     "https://www.youtube.com/@Ieltsadvantage",
     "https://ieltsliz.com/",
-    "https://ielts.org/take-a-test/preparation-resources/writing-test-resources"
+    "https://ielts.org/take-a-test/preparation-resources/writing-test-resources",
+    "https://www.youtube.com/watch?v=YAsDeXcYyTg"
   ],
   "admin": {
     "scope": "ielts_only",
@@ -81,5 +82,13 @@
     "api_calls_for_development": 0,
     "paid_services_added": 0,
     "database_upgraded": false
+  },
+  "video": {
+    "title": "Scared to speak English? — BBC Learning English / 6 Minute English",
+    "url": "https://www.youtube.com/watch?v=YAsDeXcYyTg",
+    "checked": "2026-12-07",
+    "delivery": "YouTube privacy-enhanced official player, loads only after student clicks; original-site fallback",
+    "personal_vocabulary": "student-selected words, preserves existing notes and skips duplicates",
+    "transcript_copied": false
   }
 }
