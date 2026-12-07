@@ -1,5 +1,7 @@
 # IELTS learning workflow release — 2026-12-07
 
+Subsequent acceptance and quota update: see [Free credit quota and completed live acceptance](ielts-free-quota-acceptance-20261207.md). The historical 3/day and pending-acceptance statements below describe the first release, and are superseded by that report.
+
 ## Full practice paper and checks
 
 One original Academic teaching paper replaces any implication that 2,000 generated template IDs are validated papers. Three original reading passages (2,150–2,750 words combined), 40 reading questions, four original listening scripts with 40 questions, two writing prompts and Speaking Parts 1–3. All 80 objective questions have accepted answers, an exact source quotation and an explanation. Reading includes completion, identification, and TRUE/FALSE/NOT GIVEN or YES/NO/NOT GIVEN; listening includes completion and multiple choice. This limited mix is not coverage of every official question type.

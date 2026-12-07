@@ -12,3 +12,16 @@ A local Microsoft Zira synthetic-voice fixture, not a real learner performance o
 Acceptance uncovered a coaching quality defect: a statement about a past reading-from-notes habit was treated as a current delivery defect. Instructions now explicitly separate narrated events from current evidence and disallow inferring current anxiety, reading or eye contact from a transcript. Traditional Chinese explanation requirements are repeated after the teaching instructions.
 
 The notebook now preserves the exact AI lesson.retry_task and lesson.success_check as a targeted exercise, rather than relying solely on generic priority issues. Existing notes remain intact. Retry outcome acceptance and final release evidence will be appended after live checks.
+
+## Completed live retry acceptance
+The same targeted notebook item was used for two actual provider requests through the signed-in browser UI. No answer disclosure was opened.
+
+1. New answer: I like talking because it is good. Returned retry.passed=false, with a quotation of the actual inadequate answer. Saved completed request 45e41218-607f-4ed6-857f-655e5b33a29b at 2026-12-07 04:40:31 UTC. The original notebook item then showed one checked attempt and a 2026-12-08 review date.
+2. Improved answer: Responding to unforeseen questions remains a challenge, so I am practising how to justify my views with clear explanations and concrete examples. Returned retry.passed=true with the actual improved sentence as evidence. Saved completed request 2cf47896-538a-4a6c-a38b-9071c4eaab78 at 2026-12-07 04:46:22 UTC. The browser displayed the passed-target heading; the SAME notebook item showed two checked attempts and the next review date 2026-12-08.
+
+Speaking coaching was then separated from writing instructions and presentation-delivery coaching. A live regression on the same fixture transcript acknowledged the resolved habit and prescribed a measurable language rewrite, rather than eye-contact or reading-habit checks. Success criteria with unobservable eye-contact/body-language claims are rejected by the server.
+
+## Final free balance and release
+Re-read the LTU Billing Overview after acceptance: US$199.98 credit remaining, expires 2026-12-30, auto-reload OFF. This is the rounded displayed balance, not an exact cost allocation for this test. No top-up, new billing method, plan upgrade or payment was made.
+
+Frontend quota/targeted-note release f0af50e8b5633fd1092bbed1c55208ce967eccf1: GitHub Actions 47750420944 passed. Final coaching source release ec5c22af5a9a4aecf93eb6b9c14508d596cecbc2: GitHub Actions 47750975926 completed successfully. Existing Free project Edge Function version 10 is active. The live frontend displays the 30/day allowance.
