@@ -1,0 +1,95 @@
+/* Shared editorial typography: the same hierarchy in every IELTS classroom. */
+:root {
+  --ltu-text: 'DM Sans', 'Noto Sans TC', 'Microsoft JhengHei', sans-serif;
+  --ltu-display: 'Source Serif 4', 'Noto Serif TC', Georgia, serif;
+}
+body.ltu-typography {
+  font-family: var(--ltu-text);
+  font-size: 19px;
+  font-weight: 400;
+  line-height: 1.85;
+  letter-spacing: .012em;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+body.ltu-typography :is(h1,h2,h3,h4) {
+  font-family: var(--ltu-display) !important;
+  font-weight: 600;
+  letter-spacing: .025em;
+  word-break: normal;
+  overflow-wrap: break-word;
+  text-wrap: pretty;
+}
+body.ltu-typography h1 { line-height: 1.5; }
+body.ltu-typography h2 { line-height: 1.6; }
+body.ltu-typography :is(h3,h4) { line-height: 1.65; }
+body.ltu-typography :is(p,li,dd) { text-wrap: pretty; }
+body.ltu-typography :is(button,input,select,textarea,.btn,.button) {
+  font-family: var(--ltu-text) !important;
+  letter-spacing: .015em;
+}
+body.ltu-typography :is(button,.btn,.button) {
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.55;
+}
+body.ltu-typography :is(input,select,textarea) { font-size: 19px; line-height: 1.8; }
+body.ltu-typography :is(textarea,.essay) { font-weight: 400; }
+body.ltu-typography :is(.reading,.passage,.compare,.model-answer) {
+  font-family: var(--ltu-display);
+  font-size: 21px;
+  line-height: 1.95;
+  letter-spacing: .005em;
+}
+body.ltu-typography :is(.brand,.wordmark,.brandtext b,.brand-ltu) {
+  font-family: var(--ltu-display) !important;
+  font-weight: 600;
+  letter-spacing: .045em;
+}
+body.ltu-typography :is(.brand span,.brand-product,.course-title) {
+  font-family: var(--ltu-text) !important;
+  font-weight: 500;
+  letter-spacing: .06em;
+}
+body.ltu-typography :is(.eyebrow,.library-kicker,.course-no) {
+  font-family: var(--ltu-text) !important;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.65;
+  letter-spacing: .15em;
+}
+body.ltu-typography :is(.timer,.metric,.price,.band,.exam-paper-head b) {
+  font-variant-numeric: lining-nums tabular-nums;
+}
+body.ltu-typography :is(.muted,.footnote,.checkout-meta,.pricing-note,.centre-note,.hero-fine,.service-disclosure,.translation-note) {
+  font-size: 16px;
+  line-height: 1.9;
+}
+body.ltu-typography :is(.cloud-result,.feedback,.notebook-row) p {
+  line-height: 1.95;
+  margin-block: .85em;
+}
+body.ltu-typography .cloud-result h3 {
+  font-size: clamp(24px,2.4vw,30px);
+  margin-block: 1.6em .65em;
+}
+body.ltu-typography .cloud-result h4 { font-size: 22px; }
+body.ltu-typography .centre-hero-copy h1 { font-size: clamp(28px,3vw,42px); }
+body.ltu-typography .hero-promise { font-family: var(--ltu-display); font-weight: 600; letter-spacing: .025em; }
+body.ltu-typography .course-intro h1 { font-size: clamp(34px,4vw,52px); }
+body.ltu-typography .section-title p { font-size: 17px; }
+body.ltu-typography .library-arrival-copy>.arrival-note { font-size: 19px; line-height: 1.95; }
+body.ltu-typography .topnav button { font-size: 16px; }
+body.ltu-typography .language-bar a { font: 500 14px/1.6 var(--ltu-text) !important; }
+body.ltu-typography :lang(en):is(h1,h2,h3,h4),
+body.ltu-typography:lang(en) :is(h1,h2,h3,h4) { letter-spacing: -.015em; line-height: 1.25; }
+@media (max-width: 760px) {
+  body.ltu-typography { font-size: 18px; line-height: 1.85; }
+  body.ltu-typography :is(button,.btn,.button) { font-size: 16px; }
+  body.ltu-typography :is(input,select,textarea) { font-size: 18px; }
+  body.ltu-typography :is(.reading,.passage,.compare,.model-answer) { font-size: 20px; }
+  body.ltu-typography .course-intro h1 { font-size: 34px; line-height: 1.5; }
+  body.ltu-typography .hero-promise { font-size: 32px; line-height: 1.6; }
+  body.ltu-typography .eyebrow { font-size: 12px; letter-spacing: .12em; }
+  body.ltu-typography .cloud-result h4 { font-size: 21px; }
+}
