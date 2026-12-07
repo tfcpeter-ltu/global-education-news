@@ -74,6 +74,14 @@ body.ltu-typography .cloud-result h3 {
   margin-block: 1.6em .65em;
 }
 body.ltu-typography .cloud-result h4 { font-size: 22px; }
+body.ltu-typography :is(.cloud-login,.cloud-material) { min-width: 0; }
+body.ltu-typography :is(.cloud-login,.cloud-material)>* { min-width: 0; }
+body.ltu-typography :is(.cloud-login,.cloud-material) :is(input,select,textarea) {
+  box-sizing: border-box;
+  max-width: 100%;
+  min-width: 0;
+}
+body.ltu-typography .cloud-consent span { min-width: 0; overflow-wrap: anywhere; }
 body.ltu-typography .centre-hero-copy h1 { font-size: clamp(28px,3vw,42px); }
 body.ltu-typography .hero-promise { font-family: var(--ltu-display); font-weight: 600; letter-spacing: .025em; }
 body.ltu-typography .course-intro h1 { font-size: clamp(34px,4vw,52px); }
@@ -93,3 +101,4 @@ body.ltu-typography:lang(en) :is(h1,h2,h3,h4) { letter-spacing: -.015em; line-he
   body.ltu-typography .eyebrow { font-size: 12px; letter-spacing: .12em; }
   body.ltu-typography .cloud-result h4 { font-size: 21px; }
 }
+
