@@ -54,7 +54,28 @@
       "test-ielts-membership.cjs",
       "test-ielts-review-ui.cjs"
     ],
-    "browser": "pending production deployment; local preview connection timed out"
+    "browser": {
+      "production_home_title": true,
+      "hero_image_loaded": {
+        "width": 1536,
+        "height": 1024
+      },
+      "mobile_horizontal_overflow": false,
+      "reading_diagnostic_questions": 6,
+      "listening_dialogues": 10,
+      "writing_editor": true,
+      "speaking_workspace": true,
+      "existing_vocabulary_notes_loaded": 19,
+      "regular_member_admin_denied": true,
+      "peter_admin_role_confirmed_in_database": true,
+      "peter_browser_password_login": "not performed; existing credentials remain user controlled"
+    },
+    "ci": {
+      "commit": "eb06a09ed4ae458c37edbfd0fcbee87db6bc633f",
+      "run": 47757423491,
+      "build": "success",
+      "deploy": "success"
+    }
   },
   "fees": {
     "api_calls_for_development": 0,
