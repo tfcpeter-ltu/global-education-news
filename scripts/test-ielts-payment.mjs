@@ -37,4 +37,29 @@ for(const months of [1,2,3]){
  h=handler({member:{...member,starts_at:new Date(NOW+1000).toISOString()}});const future=await (await h(req('access',{auth:true}))).json();assert(Object.values(future.features).every(x=>x===false));
  const signed=notice({Amt:PLANS[months].price});h=handler();assert.equal((await h(req('notify',{body:new URLSearchParams(signed).toString(),origin:'https://core.newebpay.com'}))).status,200);assert.equal(JSON.parse(calls[0].body).p_amount,PLANS[months].price);
 }
-console.log('PASS: all 13 feature flags for each paid tier, expired/future denial and correctly signed notifications for all three amounts');
+console.log('PASS: all 12 feature flags for each paid tier, expired/future denial and correctly signed notifications for all three amounts');
+
+// Exercise the actual checkout script without any network or gateway submission.
+const {default:vm}=await import('node:vm');
+for(const tier of [1,2,3]){
+ const nodes=new Map(),storage=new Map([['studyNavigatorMemberSession',JSON.stringify({access_token:'fixture-only'})]]);
+ function el(){return {value:'1',checked:false,disabled:false,textContent:'',children:[],append(x){this.children.push(x)},replaceChildren(){this.children=[]}}}
+ const doc={getElementById(id){if(!nodes.has(id))nodes.set(id,el());return nodes.get(id)},createElement:el,body:{append(){throw Error('unexpected gateway form')}}};
+ const member={active:true,environment:'production',plan_months:tier,starts_at:new Date(NOW-1000).toISOString(),ends_at:new Date(NOW+86400000).toISOString()};
+ const featureKeys={reading_training:1,writing_coach:1,listening_shadowing:1,speaking_practice:1,study_plan:1,personal_review:2,topic_vocabulary:2,spaced_review:2,topic_radar:3,revision_plan:3,summary_export:3,long_review:3};
+ const context=vm.createContext({document:doc,localStorage:{getItem:k=>storage.get(k)??null,setItem:(k,v)=>storage.set(k,v),removeItem:k=>storage.delete(k)},URLSearchParams,AbortSignal,Date,crypto:{randomUUID:()=>rid},setTimeout(){throw Error('no pending order expected')},clearTimeout(){},location:{search:'?plan='+tier},fetch:async url=>{
+ if(url.endsWith('/auth/v1/user'))return Response.json({id:uid,email:'fixture@example.com',email_confirmed_at:'2026-01-01'});
+ if(url.endsWith('action=status'))return Response.json({configured:true,checkout_enabled:false});
+ if(url.endsWith('action=access'))return Response.json({access:member,features:Object.fromEntries(Object.entries(featureKeys).map(([k,v])=>[k,tier>=v]))});
+ throw Error('unexpected network route '+url);
+ }});
+ context.window=context;context.BandLabPlanCatalog={getPlan:m=>({price:PLANS[m].price,days:PLANS[m].days})};
+ vm.runInContext(fs.readFileSync('public/ielts-ai-test/checkout.js','utf8'),context);
+ for(let n=0;n<20;n++)await new Promise(resolve=>setImmediate(resolve));
+ assert.equal(doc.getElementById('pay-button').disabled,true);
+ assert.match(doc.getElementById('plan-total').textContent,new RegExp(PLANS[tier].price.toLocaleString('zh-TW')));
+ assert.match(doc.getElementById('membership-info').textContent,new RegExp(tier+' 個月'));
+ const entries=doc.getElementById('membership-features').children;
+ assert.equal(entries.length,12);assert.equal(entries.filter(x=>x.textContent.startsWith('已開通')).length,[0,5,8,12][tier]);
+}
+console.log('PASS: real checkout UI loads all tier entitlements from server, correct totals and disabled production payment; zero external calls');
