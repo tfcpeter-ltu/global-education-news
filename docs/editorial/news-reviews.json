@@ -1844,5 +1844,83 @@
     "taiwanImpact": "Offers concrete contacts, orientation, accommodation and support questions tied to families’ school comparisons.",
     "uncertainty": "Rollout is planned; registration is not yet announced, with no scholarships, accommodation or participation guarantees.",
     "independence": "ENZ supplies programme facts. Separate NZQA guidance independently establishes existing protections; PIE supplies historical announcement context, not an invented separate interview."
+  },
+  "canada-study-permit-pilot-2027-plans-financial-evidence": {
+    "reviewedAt": "2026-12-08",
+    "bodySha256": "6d0c95309cad5ec8877cb3317479bc4d41182930ff401f26a6695a8dc504450a",
+    "primarySource": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+    "independentSource": "https://thepienews.com/canada-plans-2027-pilot-to-speed-up-study-permit-processing/",
+    "newsValue": "Distinguishes a reported 2027 processing proposal from current application requirements.",
+    "background": "Separates institutional admission, immigration decisions and household funding planning.",
+    "development": "Original conference reporting establishes the proposed small initial phase and its unresolved scope.",
+    "perspectives": "Attributes remarks to the IRCC official through PIE, without inventing an interview or claiming an official launch.",
+    "taiwanImpact": "Explains current single-applicant funds, exclusions and questions to ask before paying for study.",
+    "uncertainty": "No participating list, guaranteed times or individual approval probability is asserted.",
+    "independence": "IRCC independently authors current financial rules; PIE reports conference remarks. The official page is not presented as corroboration of a launched pilot."
+  },
+  "sri-lanka-tne-oversight-conditional-2027": {
+    "reviewedAt": "2026-12-08",
+    "bodySha256": "29e154c599b4fbbb37ec461124b7dcf89f9f24ab21b610f0c263e644ccceacb4",
+    "primarySource": "https://www.mohe.gov.lk/images/pdf/cm_english_compressed.pdf",
+    "independentSource": "https://thepienews.com/sri-lanka-plans-tighter-oversight-of-transnational-education/",
+    "newsValue": "New reporting highlights the implementation conditions and student-protection gap in a major TNE host.",
+    "background": "Independent UK offshore student statistics establish scale without conflating students with providers.",
+    "development": "The official progress report describes registration and partnership standards conditional on approvals.",
+    "perspectives": "Official reform arguments and PIE’s analysis of unresolved student transition are attributed separately.",
+    "taiwanImpact": "Explains how Taiwanese families can distinguish awarding body, delivery partner and qualification use.",
+    "uncertainty": "No final approval, universal institutional failure or guaranteed student transition is asserted.",
+    "independence": "Sri Lankan ministry supplies primary policy; UUKi independently compiles HESA statistics; PIE contributes reported remarks and scrutiny of missing protection details."
+  },
+  "vietnam-english-medium-teacher-development-2026": {
+    "reviewedAt": "2026-12-08",
+    "bodySha256": "df4c66fd560cafafebbc99eb920f1dcd6c79f98b4dd8c7989b979b5fa1357573",
+    "primarySource": "https://thanglong.chinhphu.vn/english/ha-noi-to-pilot-english-as-second-language-at-20-educational-institutions-110260807111524253.htm",
+    "independentSource": "https://thepienews.com/vietnams-push-for-english-medium-instruction/",
+    "newsValue": "Uses a new professional analysis to examine implementation of a previously announced reform.",
+    "background": "Explicitly separates the 2025 decision, August 2026 Hanoi pilot and December commentary.",
+    "development": "Twenty institutions and the phased approach establish the concrete local starting point.",
+    "perspectives": "Named bilingual educators distinguish language proficiency, subject pedagogy and curriculum coordination.",
+    "taiwanImpact": "Provides questions for families and teacher-education applicants without claiming employment or admissions benefits.",
+    "uncertainty": "Targets are not achievements; no unpublished teacher-test results or nationwide outcomes are inferred.",
+    "independence": "Hanoi government supplies the primary implementation account; two experienced educators independently analyse pedagogy in PIE Voices, explicitly labelled commentary."
+  },
+  "japan-student-residence-june-2026": {
+    "reviewedAt": "2026-12-08",
+    "bodySha256": "b6a06f8bcd409a961f346c2d0b2567b80f16c0064e55dc82462d965986694f44",
+    "primarySource": "https://www.moj.go.jp/isa/publications/press/13_00070.html",
+    "independentSource": "https://qazinform.com/news/foreign-residents-in-japan-reach-record-428-mln-74f86b",
+    "newsValue": "Rewrites the historical population story to prevent enrolment and nationality misinterpretations.",
+    "background": "Explains the reference date, included resident groups and separate residence-status categories.",
+    "development": "Checks the exact official student count and half-year net change against the reported number.",
+    "perspectives": "Official tabulation and independently edited Kyodo population reporting serve different contextual roles.",
+    "taiwanImpact": "Taiwan nationality totals are explicitly not described as student totals or approval prospects.",
+    "uncertainty": "No enrolment-growth causality, relaxed rules or individual visa probability is inferred.",
+    "independence": "ISA supplies the primary administrative table; Kyodo’s separately authored report, carried by Qazinform, provides wider population context."
+  },
+  "france-bac-2027-registration-regional-deadlines": {
+    "reviewedAt": "2026-12-08",
+    "bodySha256": "ad40b85b8d67b4a12e53900e799b6498faf4fede00e80e3270ba071eae023e10",
+    "primarySource": "https://siec.education.fr/actualites/inscriptions-examens-generaux-technologiques-professionnels-session-2027",
+    "independentSource": "https://www.ac-strasbourg.fr/baccalaureats-general-et-technologique-121754",
+    "newsValue": "Updates an expired registration headline and corrects an unsupported source-publication date.",
+    "background": "Explains academy jurisdiction, candidate category and the two examination stages.",
+    "development": "SIEC now marks closure while preserving both historical windows; Strasbourg confirms different arrangements.",
+    "perspectives": "Commercial guidance is clearly labelled and is not treated as an independent government announcement.",
+    "taiwanImpact": "Taiwanese and overseas families are told to establish their own jurisdiction rather than assume Paris.",
+    "uncertainty": "No late-registration route, transfer right or universal Taiwan admissions requirement is promised.",
+    "independence": "SIEC and Strasbourg separately author rules for different jurisdictions; the external comparison is secondary, not falsely independent corroboration of the same notice."
+  },
+  "france-apprenticeship-tax-unallocated-balance-2027": {
+    "reviewedAt": "2026-12-08",
+    "bodySha256": "30c1936de1e57266f60d92ac6bc0f547412738ddba7e8ae086200e43251ef7af",
+    "primarySource": "https://www.assemblee-nationale.fr/dyn/opendata/RAPPANR5L17B3291-tII-v1.html",
+    "independentSource": "https://franceuniversites.fr/actualite/taxe-dapprentissage-france-universites-et-les-representants-de-lenseignement-superieur-sopposent-a-son-detournement-dans-le-plf-2027/",
+    "newsValue": "Clarifies an important historical funding dispute without claiming a new legislative outcome.",
+    "background": "Explains employer contributions, unallocated balances and the institutional allocation process.",
+    "development": "The original Article 42 explanation establishes the proposed recipient and EUR129m ceiling.",
+    "perspectives": "Government rationale and the independently authored stakeholder opposition are attributed separately.",
+    "taiwanImpact": "Prevents families confusing institutional funding with tuition, individual awards or confirmed course cuts.",
+    "uncertainty": "The rewrite explicitly does not establish final enactment or actual disbursement.",
+    "independence": "National Assembly is the primary legislative source; five higher-education bodies provide their own opposing argument, not a copied government release."
   }
 }
