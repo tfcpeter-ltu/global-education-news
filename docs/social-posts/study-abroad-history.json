@@ -1688,6 +1688,38 @@
       "country": "Japan",
       "schoolName": "University of Tsukuba",
       "storyAngle": "English undergraduate versus Japan-Expert and transfer routes"
+    },
+    {
+      "date": "2026-12-08",
+      "actualPublicationDate": "2026-12-08",
+      "status": "published",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1144310981678432",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02huP3oXoDUpkKWbbY89R1p2WTr6ioyENJsPYpyYLc3Q3YFNaSEuHdfywXo6aUHmeBl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgqwZngjwrZ",
+          "publicUrl": "https://www.instagram.com/p/DgqwZngjwrZ/"
+        },
+        {
+          "network": "threads",
+          "id": "DgqwdJgk34Y",
+          "publicUrl": "https://www.threads.com/@us26423/post/DgqwdJgk34Y"
+        },
+        {
+          "network": "linkedin",
+          "id": "7535869835906514945",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535869835906514945/"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-08/study-abroad.json",
+      "CTA": "免費加入會員",
+      "country": "Finland",
+      "schoolName": "University of Helsinki",
+      "storyAngle": "Application fee versus tuition and historical relocation"
     }
   ]
 }

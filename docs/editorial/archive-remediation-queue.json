@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 119,
+  "remaining": 116,
   "items": [
     {
       "path": "src/pages/news/us-cu-denver-hyderabad-2027-plan.md",
@@ -19,24 +19,6 @@
       "path": "src/pages/news/memorial-international-enrolment-measures-2026.md",
       "date": "\"2026-10-26T05:11:51.822053+08:00\"",
       "bodyCjk": 286,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/japan-student-residence-june-2026.md",
-      "date": "\"2026-10-24T05:12:53.459607+08:00\"",
-      "bodyCjk": 255,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/france-apprenticeship-tax-unallocated-balance-2027.md",
-      "date": "\"2026-10-22T05:03:31.584436+08:00\"",
-      "bodyCjk": 264,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/france-bac-2027-registration-regional-deadlines.md",
-      "date": "\"2026-10-22T05:03:31.584436+08:00\"",
-      "bodyCjk": 251,
       "needsEditorialReview": true
     },
     {
@@ -718,7 +700,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-07T11:30:58.462138+08:00",
+  "updatedAt": "2026-12-08T09:07:26.362300+08:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -906,30 +888,42 @@
       "commit": "3c3bfd717652b1b922d31a018802acbfe1cebda9",
       "verifiedAt": "2026-12-07T03:30:19.077583+00:00",
       "liveEvidence": "docs/daily-checks/2026-12-07/live-http-seo.json"
+    },
+    {
+      "date": "2026-12-08",
+      "count": 3,
+      "slugs": [
+        "japan-student-residence-june-2026",
+        "france-bac-2027-registration-regional-deadlines",
+        "france-apprenticeship-tax-unallocated-balance-2027"
+      ],
+      "commit": "98f87c524a688d199be82235eb67e6f7be5958ce",
+      "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
     }
   ],
   "lastBatch": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "count": 3,
     "slugs": [
-      "australia-mixagent-student-feedback-2026",
-      "india-gen-z-study-abroad-intentions-2026",
-      "new-zealand-schools-international-support-2027"
+      "japan-student-residence-june-2026",
+      "france-bac-2027-registration-regional-deadlines",
+      "france-apprenticeship-tax-unallocated-balance-2027"
     ],
-    "commit": "3c3bfd717652b1b922d31a018802acbfe1cebda9",
-    "verifiedAt": "2026-12-07T03:30:19.077583+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-07/live-http-seo.json"
+    "commit": "98f87c524a688d199be82235eb67e6f7be5958ce",
+    "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
   },
   "lastCompleted": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "count": 3,
     "slugs": [
-      "australia-mixagent-student-feedback-2026",
-      "india-gen-z-study-abroad-intentions-2026",
-      "new-zealand-schools-international-support-2027"
+      "japan-student-residence-june-2026",
+      "france-bac-2027-registration-regional-deadlines",
+      "france-apprenticeship-tax-unallocated-balance-2027"
     ],
-    "commit": "3c3bfd717652b1b922d31a018802acbfe1cebda9",
-    "verifiedAt": "2026-12-07T03:30:19.077583+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-07/live-http-seo.json"
+    "commit": "98f87c524a688d199be82235eb67e6f7be5958ce",
+    "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
   }
 }
