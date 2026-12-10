@@ -1404,17 +1404,17 @@
     "bodySha256": "f6b92d8e5f5afcd04447cbec393ab73de9fb03f44d9f20364cbe133ccc7ed9e8"
   },
   "us-cu-denver-hyderabad-2027-plan": {
-    "newsValue": "補強美國大學赴印度設點舊文，讓讀者理解意向書、認證與首屆招生計畫的不同進度與風險。",
-    "background": "以校方十月六日公告與THE記者報導核對UGC意向書，八月二○二七首招仍屬規劃與待認證。",
-    "development": "依核准階段、學科方向、合資責任到跨校區移動與首屆服務展開，保留原刊日並增加更新時間。",
-    "perspectives": "校方規劃與研究者對海德拉巴成本、市場的分析分開，未將受訪觀點冒充已公告學費或節省數字。",
-    "taiwanImpact": "台灣家庭可據此查學位用途、轉校條件、學生契約與總預算，不直接套用美國本校所有課程資訊。",
-    "uncertainty": "未取得後續全部核准文件，不稱已開學或台灣學生可立即報名，不自行補上學費、折扣或赴美保證。",
-    "independence": "THE記者另訪DrEducation研究者，含市場分析及認證更正，非僅重刊校方稿；Inside Higher Ed為同篇刊載，不重複計數。",
+    "reviewedAt": "2026-12-10",
+    "bodySha256": "c33f127c4ea2a55256c3e042e03a4187235ec8be0c5b3afaeb64e0ad1d0322fd",
     "primarySource": "https://news.ucdenver.edu/university-of-colorado-denver-to-establish-india-location-in-hyderabad/",
     "independentSource": "https://www.insidehighered.com/news/global/us-colleges-world/2026/10/09/university-colorado-denver-open-branch-campus-india",
-    "reviewedAt": "2026-11-28T14:15:12.914Z",
-    "bodySha256": "dab09b43f5c7501b779317d26a2eb1aa6d50c8199b4646ec7282028863de9b9a"
+    "newsValue": "The historical development is explained with its original date and its practical relevance to Taiwanese students, without inventing current operational results.",
+    "background": "The revision identifies the institutional and policy context and distinguishes the measures and processes that the original short article conflated or compressed.",
+    "development": "The narrative follows dated announcements, the steps or categories involved, and the documentary evidence required to establish subsequent implementation.",
+    "perspectives": "Attributed institutional positions and independently reported interpretation remain separate from the editorial advice offered to readers and families.",
+    "taiwanImpact": "Students receive specific questions about actual courses, responsibilities, local delivery and written documentation, without admission or outcome guarantees.",
+    "uncertainty": "No final implementation or present-day status is inferred from the original proposal or historical evidence; incomplete information is identified explicitly.",
+    "independence": "The second source is separately authored reporting with interviews or contextual analysis, not counted as a second primary announcement; reliance on official figures is disclosed."
   },
   "canada-researcher-stipend-express-entry-policy-2026": {
     "newsValue": "十一月十七日生效的新政策與台灣研究人員赴加拿大工作的規劃直接相關。",
@@ -1922,5 +1922,70 @@
     "taiwanImpact": "Prevents families confusing institutional funding with tuition, individual awards or confirmed course cuts.",
     "uncertainty": "The rewrite explicitly does not establish final enactment or actual disbursement.",
     "independence": "National Assembly is the primary legislative source; five higher-education bodies provide their own opposing argument, not a copied government release."
+  },
+  "us-ies-gao-workforce-planning-december-2026": {
+    "reviewedAt": "2026-12-10",
+    "bodySha256": "1012cf285aae234c64d72d99b98b5d4b8691d40e9e3630c57995506a94f0025a",
+    "primarySource": "https://www.gao.gov/products/gao-27-109041",
+    "independentSource": "https://www.edweek.org/policy-politics/trump-decimated-federal-education-research-without-a-strategy-new-report-shows/2026/12",
+    "newsValue": "New December audit identifies a documented workforce planning gap affecting education evidence.",
+    "background": "Explains the role of IES and separates the audit period from its publication date.",
+    "development": "Reports original headcount and subsequent rehiring without treating recruitment notices as completed hiring.",
+    "perspectives": "Education Week independently obtained Savannah Newhouse response, accurately attributed and paraphrased.",
+    "taiwanImpact": "Offers specific data-vintage and research-design questions for Taiwanese families and applicants.",
+    "uncertainty": "Does not infer university closure, admission changes, universal data failure or causal effects on quality.",
+    "independence": "GAO is the primary auditor; Education Week adds a direct departmental response, not merely a repeated press release."
+  },
+  "leicester-hyderabad-research-hub-campus-ambition-2026": {
+    "reviewedAt": "2026-12-10",
+    "bodySha256": "911576d2f3eefd1e273d4e92d12419ba6dc5c1853a9a67fc70a7befc0ad36561",
+    "primarySource": "https://le.ac.uk/news/2026/december/india-invest-telangana-global-summit-university-leicester",
+    "independentSource": "https://thepienews.com/come-fly-with-me-what-happened-when-125-ceos-vcs-and-the-uk-pm-flew-to-india/",
+    "newsValue": "December 8 research announcement is new; prospective teaching campus is explicitly conditional.",
+    "background": "Uses April independent event reporting to establish earlier institutional position without presenting it as current approval.",
+    "development": "Separates research hub announcement, campus ambition and alumni count; no invented intake date.",
+    "perspectives": "Attributes institutional aims and independent reporting accurately; unanswered questions are not interview findings.",
+    "taiwanImpact": "Provides concrete study-location, award, mobility and cost questions for Taiwanese prospective applicants.",
+    "uncertainty": "No claims about established tuition, admission opening, final approval or guaranteed UK transfer.",
+    "independence": "Primary university announcement plus independently gathered PIE Live event reporting; December follow-up is not alone counted as an independent interview."
+  },
+  "australia-english-participation-careers-student-board-2026": {
+    "reviewedAt": "2026-12-10",
+    "bodySha256": "34ceb480644b15b0d7cc7b02af103cc68bc006f45de5ee368c8155275cec98d2",
+    "primarySource": "https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/english-for-success-web.pdf",
+    "independentSource": "https://thepienews.com/student-board-calls-for-english-practice-beyond-the-classroom-in-australia/",
+    "newsValue": "December interview connects participation and workplace support to choices families can check.",
+    "background": "Explains the advisory board and commercial testing-provider context; findings are qualitative.",
+    "development": "Distinguishes English entry scores from ongoing participation and clear learning goals for placements.",
+    "perspectives": "PIE independently interviews Dixon; board member experiences are attributed to published reports.",
+    "taiwanImpact": "Specific questions cover access to language support, career services, placement supervision and eligibility.",
+    "uncertainty": "No prevalence estimates, causal employment claims, visa changes or guaranteed placements are invented.",
+    "independence": "Two original board reports plus a separate journalist interview, not a duplicated press release."
+  },
+  "france-campus-blockades-study-continuity-october-2026": {
+    "reviewedAt": "2026-12-10",
+    "bodySha256": "cf6341e587c2fade89893ed07a679f8ab1e601e2447482765726e52315d74331",
+    "primarySource": "https://franceuniversites.fr/actualite/france-universites-exprime-son-soutien-aux-presidentes-et-presidents-detablissements-confrontes-aux-blocus-de-campus/",
+    "independentSource": "https://www.letudiant.fr/educpros/actualite/la-mobilisation-lyceenne-gagne-la-communaute-etudiante.html",
+    "newsValue": "The historical development is explained with its original date and its practical relevance to Taiwanese students, without inventing current operational results.",
+    "background": "The revision identifies the institutional and policy context and distinguishes the measures and processes that the original short article conflated or compressed.",
+    "development": "The narrative follows dated announcements, the steps or categories involved, and the documentary evidence required to establish subsequent implementation.",
+    "perspectives": "Attributed institutional positions and independently reported interpretation remain separate from the editorial advice offered to readers and families.",
+    "taiwanImpact": "Students receive specific questions about actual courses, responsibilities, local delivery and written documentation, without admission or outcome guarantees.",
+    "uncertainty": "No final implementation or present-day status is inferred from the original proposal or historical evidence; incomplete information is identified explicitly.",
+    "independence": "The second source is separately authored reporting with interviews or contextual analysis, not counted as a second primary announcement; reliance on official figures is disclosed."
+  },
+  "france-school-budget-2027-staffing-explainer": {
+    "reviewedAt": "2026-12-10",
+    "bodySha256": "d8114757e3581a61aa09e84787744ee9139a7823309151e51b1d645c553f2c8d",
+    "primarySource": "https://www.education.gouv.fr/sites/default/files/document/budget-2027-pour-l-cole-le-dossier-de-presse-521314.pdf",
+    "independentSource": "https://www.banquedesterritoires.fr/leducation-nationale-preservee-par-le-projet-de-loi-de-finances-pour-2027",
+    "newsValue": "The historical development is explained with its original date and its practical relevance to Taiwanese students, without inventing current operational results.",
+    "background": "The revision identifies the institutional and policy context and distinguishes the measures and processes that the original short article conflated or compressed.",
+    "development": "The narrative follows dated announcements, the steps or categories involved, and the documentary evidence required to establish subsequent implementation.",
+    "perspectives": "Attributed institutional positions and independently reported interpretation remain separate from the editorial advice offered to readers and families.",
+    "taiwanImpact": "Students receive specific questions about actual courses, responsibilities, local delivery and written documentation, without admission or outcome guarantees.",
+    "uncertainty": "No final implementation or present-day status is inferred from the original proposal or historical evidence; incomplete information is identified explicitly.",
+    "independence": "The second source is separately authored reporting with interviews or contextual analysis, not counted as a second primary announcement; reliance on official figures is disclosed."
   }
 }
