@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "plannedPublishDate": "2026-12-11",
   "copyVersion": "2026-12-11-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "taiwan-universities",
   "category": "taiwan-universities",
   "topic": "想實作，也想出國？先做一份探索清單",
@@ -18,10 +18,61 @@
   "socialImage": "public/images/social/2026-12-11/taiwan-universities.jpg",
   "imageAlt": "想實作，也想出國？先做一份探索清單",
   "verifiedAt": "2026-12-11T05:38:33.033526+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "id": "7536914781601980416",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536914781601980416/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:08:48.899Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "Peter Chen",
+      "verifiedAt": "2026-12-10T22:09:08.658Z",
+      "mediaVerifiedAt": "2026-12-10T22:09:08.658Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/taiwan-linkedin-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "id": "DgyMQ5hk1DU",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyMQ5hk1DU",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:08:30.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:09:08.658Z",
+      "mediaVerifiedAt": "2026-12-10T22:09:08.658Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/taiwan-threads-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "id": "DgyMQ_uE5ls",
+      "nativeId": "18477436372141205",
+      "publicUrl": "https://www.instagram.com/p/DgyMQ_uE5ls/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:08:31.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:09:38.086Z",
+      "mediaVerifiedAt": "2026-12-10T22:09:38.086Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/taiwan-instagram-public.jpg"
+    }
+  ],
   "sources": [
     "https://globalednews.com/taiwan-universities/"
   ],
   "evidence": "Native embedded interface: checked hands-on and international boxes, clicked generate, read resulting six department cards and source/missing-data reminder.",
-  "backgroundImage": "public/images/daily/2026-12-11/taiwan.jpg"
+  "backgroundImage": "public/images/daily/2026-12-11/taiwan.jpg",
+  "publicationVerifiedAt": "2026-12-11T06:14:37.973427+08:00"
 }

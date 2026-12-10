@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "plannedPublishDate": "2026-12-11",
   "copyVersion": "2026-12-11-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "news",
   "category": "news",
   "topic": "紐西蘭留學回升：先分清數字與預算",
@@ -18,10 +18,89 @@
   "socialImage": "public/images/social/2026-12-11/news.jpg",
   "imageAlt": "紐西蘭留學回升：先分清數字與預算",
   "verifiedAt": "2026-12-11T05:38:33.033526+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "news",
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "id": "1147467254696138",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid09qeKoEEZDveEEBugeF3ALDtxRXL9WgFMMGSXAKHa2uc1L5qQBXjKc9WmK76hPR1jl",
+      "publishedAt": "2026-12-11T05:52:00+08:00",
+      "photoId": "1147466761362854",
+      "photoAttachedAt": "2026-12-10T21:51:42.620Z",
+      "photoReadyEvidence": "Native composer shows 1080 x 1350 photo, Edit photo and Remove photo; upload progress cleared.",
+      "copyAddedAt": "2026-12-10T21:51:50.792Z",
+      "submittedAt": "2026-12-10T21:52:07.843Z",
+      "verifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "LTUOSSDTaiwan",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaEvidence": "Native public post and photo viewer show complete news card",
+      "photoAttachments": [
+        {
+          "id": "1147466761362854",
+          "url": "https://www.facebook.com/photo/?fbid=1147466761362854"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/news-facebook-photo.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "id": "DgyKZOKE7oe",
+      "publicUrl": "https://www.instagram.com/p/DgyKZOKE7oe/",
+      "publishedAt": "2026-12-11T05:52:00+08:00",
+      "verifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "status": "PUBLISHED",
+      "id": "7536910913606529025",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536910913606529025/",
+      "publishedAt": "2026-12-10T21:53:43.062Z",
+      "verifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "Peter Chen"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "id": "DgyKxBPEz6z",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyKxBPEz6z",
+      "publishedAt": "2026-12-10T21:55:42.788Z",
+      "verifiedAt": "2026-12-10T21:56:28.296Z",
+      "mediaVerifiedAt": "2026-12-10T21:56:28.296Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "mediaEvidence": "docs/daily-checks/2026-12-11/news-threads-public.jpg"
+    }
+  ],
   "backgroundImage": "public/images/daily/2026-12-11/new-zealand.jpg",
   "sources": [
     "https://www.scoop.co.nz/stories/ED2612/S00007/international-student-enrolments-top-91000-as-education-exports-pass-5-billion.htm",
     "https://www.newstalkzb.co.nz/on-air/mike-hosking-breakfast/audio/david-downs-education-nz-ceo-on-more-than-91-thousand-international-students-enrolling-between-january-and-august/"
-  ]
+  ],
+  "publicationVerifiedAt": "2026-12-11T06:14:37.973427+08:00"
 }

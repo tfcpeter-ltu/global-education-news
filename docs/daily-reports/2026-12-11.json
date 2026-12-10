@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "startedAt": "2026-12-11T05:06:45.1034399+08:00",
-  "status": "in-progress",
-  "currentPhase": "COMMIT_DEPLOY",
+  "status": "completed",
+  "currentPhase": "COMPLETE",
   "baselineCommit": "51a23eecfc6a773321cebc193d78cc91b0437913",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -337,7 +337,23 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "new-zealand-enrolments-january-august-exports-september-2026",
+      "url": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "verifiedAt": "2026-12-11T05:51:05.887041+08:00"
+    },
+    {
+      "slug": "england-nao-provider-failure-student-protection-2026",
+      "url": "https://globalednews.com/news/england-nao-provider-failure-student-protection-2026/",
+      "verifiedAt": "2026-12-11T05:51:05.887041+08:00"
+    },
+    {
+      "slug": "australia-international-education-strategic-framework-december-2026",
+      "url": "https://globalednews.com/news/australia-international-education-strategic-framework-december-2026/",
+      "verifiedAt": "2026-12-11T05:51:05.887041+08:00"
+    }
+  ],
   "scholarshipChecks": [
     {
       "slug": "2026-12-emimep-masters-2027",
@@ -355,8 +371,9 @@
       "isNew": true,
       "baselineAbsent": true,
       "updateSummary": "2027–2029已開放；相關學士、四週實務或研究經驗及英文證明，3月12日巴黎時間截止。",
-      "status": "prepared-not-published",
-      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence."
+      "status": "published-verified",
+      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence.",
+      "publishedVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
     },
     {
       "slug": "2026-12-steps-masters-2027",
@@ -375,8 +392,9 @@
       "isNew": true,
       "baselineAbsent": true,
       "updateSummary": "2027年9月入學已開放，當期公告1月8日截止；工程學士與英文B2為基本條件。",
-      "status": "prepared-not-published",
-      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence."
+      "status": "published-verified",
+      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence.",
+      "publishedVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
     },
     {
       "slug": "2026-12-grenfin-masters-2027",
@@ -395,8 +413,9 @@
       "isNew": true,
       "baselineAbsent": true,
       "updateSummary": "2027入學申請至1月7日11:00 CET；數理、經濟、統計、資訊或工程背景及英文B2。",
-      "status": "prepared-not-published",
-      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence."
+      "status": "published-verified",
+      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence.",
+      "publishedVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
     }
   ],
   "scholarshipAdditions": [
@@ -416,8 +435,9 @@
       "isNew": true,
       "baselineAbsent": true,
       "updateSummary": "2027–2029已開放；相關學士、四週實務或研究經驗及英文證明，3月12日巴黎時間截止。",
-      "status": "prepared-not-published",
-      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence."
+      "status": "published-verified",
+      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence.",
+      "publishedVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
     },
     {
       "slug": "2026-12-steps-masters-2027",
@@ -436,8 +456,9 @@
       "isNew": true,
       "baselineAbsent": true,
       "updateSummary": "2027年9月入學已開放，當期公告1月8日截止；工程學士與英文B2為基本條件。",
-      "status": "prepared-not-published",
-      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence."
+      "status": "published-verified",
+      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence.",
+      "publishedVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
     },
     {
       "slug": "2026-12-grenfin-masters-2027",
@@ -456,17 +477,335 @@
       "isNew": true,
       "baselineAbsent": true,
       "updateSummary": "2027入學申請至1月7日11:00 CET；數理、經濟、統計、資訊或工程背景及英文B2。",
-      "status": "prepared-not-published",
-      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence."
+      "status": "published-verified",
+      "independence": "Programme determines current call; European Commission independently establishes Taiwan country classification and general funding restrictions. Partner corroboration is not counted as independent programme evidence.",
+      "publishedVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
     }
   ],
-  "socialPosts": [],
-  "gaps": [
-    "Deployment and live acceptance pending",
-    "15 established social posts plus one new Facebook page post pending",
-    "Radar live-count screenshot and cover pending",
-    "Historical rewrites await deployment/readback before queue removal"
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "facebook",
+      "status": "PUBLISHED",
+      "id": "1147467254696138",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid09qeKoEEZDveEEBugeF3ALDtxRXL9WgFMMGSXAKHa2uc1L5qQBXjKc9WmK76hPR1jl",
+      "publishedAt": "2026-12-11T05:52:00+08:00",
+      "photoId": "1147466761362854",
+      "photoAttachedAt": "2026-12-10T21:51:42.620Z",
+      "photoReadyEvidence": "Native composer shows 1080 x 1350 photo, Edit photo and Remove photo; upload progress cleared.",
+      "copyAddedAt": "2026-12-10T21:51:50.792Z",
+      "submittedAt": "2026-12-10T21:52:07.843Z",
+      "verifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "LTUOSSDTaiwan",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaEvidence": "Native public post and photo viewer show complete news card",
+      "photoAttachments": [
+        {
+          "id": "1147466761362854",
+          "url": "https://www.facebook.com/photo/?fbid=1147466761362854"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/news-facebook-photo.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "id": "DgyKZOKE7oe",
+      "publicUrl": "https://www.instagram.com/p/DgyKZOKE7oe/",
+      "publishedAt": "2026-12-11T05:52:00+08:00",
+      "verifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "status": "PUBLISHED",
+      "id": "7536910913606529025",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536910913606529025/",
+      "publishedAt": "2026-12-10T21:53:43.062Z",
+      "verifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaVerifiedAt": "2026-12-10T21:54:32.258Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "Peter Chen"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "id": "DgyKxBPEz6z",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyKxBPEz6z",
+      "publishedAt": "2026-12-10T21:55:42.788Z",
+      "verifiedAt": "2026-12-10T21:56:28.296Z",
+      "mediaVerifiedAt": "2026-12-10T21:56:28.296Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "mediaEvidence": "docs/daily-checks/2026-12-11/news-threads-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "facebook",
+      "id": "1147470538029143",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid031oruCQVSsAwAUQGw3p7CvVgG3mEKYmTS3QkrwmkP5BREPLGs8cXWS7fAZgKqVrsTl",
+      "photoId": "1147470058029191",
+      "publishedAt": "2026-12-11T05:57:00+08:00",
+      "status": "PUBLISHED",
+      "photoAttachedAt": "2026-12-10T21:57:09.164Z",
+      "photoReadyEvidence": "1080 x 1350 radar card upload completed with edit/remove controls",
+      "copyAddedAt": "2026-12-10T21:57:09.723Z",
+      "submittedAt": "2026-12-10T21:57:36.306Z",
+      "verifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaVerifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "LTUOSSDTaiwan",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaEvidence": "Native public photo viewer verifies complete 334 radar card and same-date copy",
+      "photoAttachments": [
+        {
+          "id": "1147470058029191",
+          "url": "https://www.facebook.com/photo/?fbid=1147470058029191"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/scholarship-facebook-photo.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "id": "DgyLBRKk7pU",
+      "publicUrl": "https://www.instagram.com/p/DgyLBRKk7pU/",
+      "publishedAt": "2026-12-11T05:57:00+08:00",
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaVerifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "id": "DgyLOpjE1pD",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLOpjE1pD",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T21:59:27Z",
+      "expectedReplies": 4,
+      "verifiedAt": "2026-12-10T22:01:00.379Z",
+      "mediaVerifiedAt": "2026-12-10T22:01:00.379Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "topic": "獎學金",
+      "replies": [
+        {
+          "id": "DgyLPTUE3X2",
+          "parentId": "DgyLOpjE1pD",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLPTUE3X2",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:33Z",
+          "copy": "【12/11新增｜跨國微波與光子學碩士】EMIMEP：法國、德國、義大利、西班牙合作，獎學金含免學費及每月1,400歐元、24個月。須相關學士、至少四週實務或研究經驗及英文證明；3/12 23:59巴黎截止（台北3/13 06:59）。\nhttps://globalednews.com/scholarships/items/2026-12-emimep-masters-2027/"
+        },
+        {
+          "id": "DgyLPyoE3n2",
+          "parentId": "DgyLPTUE3X2",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLPyoE3n2",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:37Z",
+          "copy": "【12/11新增｜電力系統跨國碩士】STEPS：西班牙、德國、義大利、葡萄牙合作；完整獎學金含學費與每月1,400歐元、24個月，也有僅免學費名額。須工程學士及英文B2；當期公告2027/1/8截止，精確時間請依系統確認。\nhttps://globalednews.com/scholarships/items/2026-12-steps-masters-2027/"
+        },
+        {
+          "id": "DgyLQWrk_ni",
+          "parentId": "DgyLPyoE3n2",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLQWrk_ni",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:41Z",
+          "copy": "【12/11新增｜能源與金融跨域碩士】GrEnFIn：義大利、德國、法國合作，部分路線含英國；完整獎學金免學費及每月1,400歐元、兩年。須相關數理、經濟、資訊或工程學士及英文B2；1/7 11:00 CET截止（台北18:00）。\nhttps://globalednews.com/scholarships/items/2026-12-grenfin-masters-2027/"
+        },
+        {
+          "id": "DgyLQ3UE-j3",
+          "parentId": "DgyLQWrk_ni",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLQ3UE-j3",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:45Z",
+          "copy": "最新環球教育新聞：紐西蘭前八月國際學生增9%；選校先分清註冊數、教育產值與自己的費用。\nhttps://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/\n\n追蹤環球教育新聞，收藏與分享給正在準備留學的人。\n免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。\nhttps://globalednews.com/newsletter/"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "id": "7536912620524773377",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536912620524773377/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:00:24.532Z",
+      "verifiedAt": "2026-12-10T22:01:11.042Z",
+      "mediaVerifiedAt": "2026-12-10T22:01:11.042Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "Peter Chen",
+      "mediaEvidence": "docs/daily-checks/2026-12-11/scholarship-linkedin-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "id": "7536913317743919104",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536913317743919104/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:03:01.159Z",
+      "verifiedAt": "2026-12-10T22:06:13.798Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:13.798Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-linkedin-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "id": "1147473778028819",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0WRdyzzkZ66QWFFyuUZtXZ8a6nmqknxeyo51rA4qurvRcezuJBAYhiKgRSzjrBm6Nl",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-11T06:02:00+08:00",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "LTUOSSDTaiwan",
+      "verifiedAt": "2026-12-10T22:06:56.697Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-facebook-photo.jpg",
+      "photoAttachedAt": "2026-12-10T22:02:08.996Z",
+      "photoReadyEvidence": "1080 x 1350 Glasgow photograph card ready; edit/remove controls and no upload progress",
+      "copyAddedAt": "2026-12-10T22:02:09.541Z",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "photoAttachments": [
+        {
+          "id": "1147473338028863",
+          "url": "https://www.facebook.com/photo/?fbid=1147473338028863"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/diy-facebook-photo.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "id": "DgyLlU3E_Aq",
+      "publicUrl": "https://www.instagram.com/p/DgyLlU3E_Aq/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:02:33.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:06:56.697Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-instagram-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "id": "DgyLo4QkzTk",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLo4QkzTk",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:03:02.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:06:56.697Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-threads-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "id": "7536914781601980416",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536914781601980416/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:08:48.899Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "Peter Chen",
+      "verifiedAt": "2026-12-10T22:09:08.658Z",
+      "mediaVerifiedAt": "2026-12-10T22:09:08.658Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/taiwan-linkedin-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "id": "DgyMQ5hk1DU",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyMQ5hk1DU",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:08:30.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:09:08.658Z",
+      "mediaVerifiedAt": "2026-12-10T22:09:08.658Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/taiwan-threads-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "id": "DgyMQ_uE5ls",
+      "nativeId": "18477436372141205",
+      "publicUrl": "https://www.instagram.com/p/DgyMQ_uE5ls/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:08:31.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:09:38.086Z",
+      "mediaVerifiedAt": "2026-12-10T22:09:38.086Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/taiwan-instagram-public.jpg"
+    }
   ],
+  "gaps": [],
   "manualActions": [],
   "newsPrepared": [
     "new-zealand-enrolments-january-august-exports-september-2026",
@@ -571,5 +910,139 @@
     "moderate": 5,
     "low": 2,
     "note": "No audit exception changed or extended; performed during initial preflight."
+  },
+  "deployment": {
+    "commit": "e7685d077e20152ac1676658164b6b1501bba9bb",
+    "status": "success",
+    "verifiedAt": "2026-12-11T05:51:05.887041+08:00",
+    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/48654577138"
+  },
+  "archiveRemediation": {
+    "status": "complete",
+    "commit": "e7685d077e20152ac1676658164b6b1501bba9bb",
+    "liveEvidence": "docs/daily-checks/2026-12-11/live-acceptance.json",
+    "articles": [
+      {
+        "slug": "france-student-residence-continuity-2026",
+        "url": "https://globalednews.com/news/france-student-residence-continuity-2026/",
+        "englishUrl": "https://globalednews.com/en/news/france-student-residence-continuity-2026/",
+        "verifiedAt": "2026-12-11T05:51:05.887041+08:00",
+        "originalPublishedAt": "2026-10-21T05:08:05.547551+08:00",
+        "updatedAt": "2026-12-11T05:35:00+08:00"
+      },
+      {
+        "slug": "france-universities-billion-euro-appeal-2027",
+        "url": "https://globalednews.com/news/france-universities-billion-euro-appeal-2027/",
+        "englishUrl": "https://globalednews.com/en/news/france-universities-billion-euro-appeal-2027/",
+        "verifiedAt": "2026-12-11T05:51:05.887041+08:00",
+        "originalPublishedAt": "2026-10-21T05:08:05.547551+08:00",
+        "updatedAt": "2026-12-11T05:35:00+08:00"
+      },
+      {
+        "slug": "france-non-eu-tuition-2026-27-explainer",
+        "url": "https://globalednews.com/news/france-non-eu-tuition-2026-27-explainer/",
+        "englishUrl": "https://globalednews.com/en/news/france-non-eu-tuition-2026-27-explainer/",
+        "verifiedAt": "2026-12-11T05:51:05.887041+08:00",
+        "originalPublishedAt": "2026-10-20T05:14:35.745593+08:00",
+        "updatedAt": "2026-12-11T05:35:00+08:00"
+      }
+    ]
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-11T05:51:05.887041+08:00",
+    "evidence": "docs/daily-checks/2026-12-11/live-acceptance.json",
+    "radarTotal": 334,
+    "scholarshipFilters": "EMIMEP + masters + open -> 1; clear -> 334; show more -> 51 visible articles",
+    "weeklyRss": true,
+    "mobileIssue": {
+      "discoveredAt": "2026-12-10T22:10:51.153Z",
+      "requestedViewport": {
+        "width": 390,
+        "height": 844
+      },
+      "observedViewport": {
+        "width": 950,
+        "height": 570,
+        "scrollWidth": 935
+      },
+      "attempts": [
+        "documented viewport.set; dimensions unchanged",
+        "fresh Chrome tab; dimensions unchanged",
+        "native Chrome window could not capture accessibility state",
+        "in-app browser unavailable"
+      ],
+      "status": "RESOLVED",
+      "resolution": "Viewport override applies to selected Chrome tab. Selected tab identified, navigated to public site, actual dimensions and UI verified; initial repeated desktop captures not used as mobile evidence.",
+      "resolvedAt": "2026-12-10T22:14:03.663Z"
+    },
+    "mobileVerifiedAt": "2026-12-10T22:14:03.663Z",
+    "mobileEvidence": {
+      "viewport": {
+        "width": 390,
+        "height": 844,
+        "clientWidth": 375,
+        "scrollWidth": 375
+      },
+      "pages": [
+        "https://globalednews.com/",
+        "https://globalednews.com/scholarships/",
+        "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/"
+      ],
+      "checks": [
+        "search Enter EMIMEP + masters + open yields 1",
+        "zero search yields 0 with explanatory status",
+        "clear filters restores 334",
+        "load more 27 to 51 article elements (24 to 48 results plus 3 featured)",
+        "home and article titles/photos readable without horizontal overflow"
+      ],
+      "screenshots": [
+        "docs/daily-checks/2026-12-11/home-mobile.jpg",
+        "docs/daily-checks/2026-12-11/radar-mobile-result.jpg",
+        "docs/daily-checks/2026-12-11/news-mobile.jpg"
+      ]
+    }
+  },
+  "newFacebookPagePost": {
+    "campaign": "new-facebook-page",
+    "network": "facebook",
+    "pageId": "61595164194381",
+    "id": "122130306945505473",
+    "publicUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid02h334donR289QKD5fvtKUxiHgk5bcRm25Lni5wUS12w6KTjRDcRPessxQ7gdDE2GLl&id=61595164194381",
+    "photoId": "122130306753505473",
+    "publishedAt": "2026-12-11T05:56:00+08:00",
+    "status": "PUBLISHED",
+    "photoAttachedAt": "2026-12-10T21:55:57.055Z",
+    "photoReadyEvidence": "Native composer shows 1080 x 1350 image with edit/remove controls, upload completed.",
+    "copyAddedAt": "2026-12-10T21:55:57.193Z",
+    "verifiedAt": "2026-12-10T21:58:07.507Z",
+    "mediaVerifiedAt": "2026-12-10T21:58:07.507Z",
+    "mediaStatus": "VERIFIED",
+    "imageCount": 1,
+    "articleUrl": "https://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/",
+    "copyVersion": "2026-12-11-v1",
+    "account": "環球國際教育新聞網",
+    "mediaKind": "uploaded-photo",
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-10T21:58:07.507Z",
+    "mediaEvidence": "Native public post and photo viewer show complete news card",
+    "photoAttachments": [
+      {
+        "id": "122130306753505473",
+        "url": "https://www.facebook.com/photo/?fbid=122130306753505473"
+      }
+    ],
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/new-facebook-photo.jpg"
+  },
+  "socialPublicationCompletedAt": "2026-12-10T22:09:38.086Z",
+  "updatedAt": "2026-12-11T06:14:37.973427+08:00",
+  "completedAt": "2026-12-11T06:14:37.973427+08:00",
+  "verification": {
+    "status": "COMPLETE",
+    "verifiedAt": "2026-12-11T06:14:37.973427+08:00",
+    "command": "node scripts/verify-daily-delivery.mjs 2026-12-11",
+    "evidence": "docs/daily-checks/2026-12-11/daily-verification.log"
   }
 }

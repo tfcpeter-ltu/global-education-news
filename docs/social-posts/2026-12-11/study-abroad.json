@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "plannedPublishDate": "2026-12-11",
   "copyVersion": "2026-12-11-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "study-abroad",
   "category": "study-abroad",
   "topic": "想讀蘇格蘭大學？從校園追問課程",
@@ -18,7 +18,82 @@
   "socialImage": "public/images/social/2026-12-11/study-abroad.jpg",
   "imageAlt": "想讀蘇格蘭大學？從校園追問課程",
   "verifiedAt": "2026-12-11T05:38:33.033526+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "id": "7536913317743919104",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536913317743919104/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:03:01.159Z",
+      "verifiedAt": "2026-12-10T22:06:13.798Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:13.798Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-linkedin-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "id": "1147473778028819",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0WRdyzzkZ66QWFFyuUZtXZ8a6nmqknxeyo51rA4qurvRcezuJBAYhiKgRSzjrBm6Nl",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-11T06:02:00+08:00",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "LTUOSSDTaiwan",
+      "verifiedAt": "2026-12-10T22:06:56.697Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-facebook-photo.jpg",
+      "photoAttachedAt": "2026-12-10T22:02:08.996Z",
+      "photoReadyEvidence": "1080 x 1350 Glasgow photograph card ready; edit/remove controls and no upload progress",
+      "copyAddedAt": "2026-12-10T22:02:09.541Z",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "photoAttachments": [
+        {
+          "id": "1147473338028863",
+          "url": "https://www.facebook.com/photo/?fbid=1147473338028863"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/diy-facebook-photo.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "id": "DgyLlU3E_Aq",
+      "publicUrl": "https://www.instagram.com/p/DgyLlU3E_Aq/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:02:33.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:06:56.697Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-instagram-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "id": "DgyLo4QkzTk",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLo4QkzTk",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:03:02.000Z",
+      "mediaStatus": "VERIFIED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-10T22:06:56.697Z",
+      "mediaVerifiedAt": "2026-12-10T22:06:56.697Z",
+      "imageCount": 1,
+      "mediaEvidence": "docs/daily-checks/2026-12-11/diy-threads-public.jpg"
+    }
+  ],
   "country": "United Kingdom",
   "schoolName": "University of Glasgow",
   "storyAngle": "1870 relocation and phased campus construction as prompts for checking teaching locations",
@@ -26,5 +101,6 @@
     "https://www.gla.ac.uk/myglasgow/policy/regulations-current/general/history/",
     "https://portal.historicenvironment.scot/apex/f?p=1505:300:::::VIEWTYPE,VIEWREF:designation,LB32913"
   ],
-  "backgroundImage": "public/images/daily/2026-12-11/diy.jpg"
+  "backgroundImage": "public/images/daily/2026-12-11/diy.jpg",
+  "publicationVerifiedAt": "2026-12-11T06:14:37.973427+08:00"
 }

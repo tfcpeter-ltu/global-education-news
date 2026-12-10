@@ -2,7 +2,7 @@
   "date": "2026-12-11",
   "plannedPublishDate": "2026-12-11",
   "copyVersion": "2026-12-11-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "scholarship",
   "category": "scholarship",
   "topic": "台灣學生國際獎學金雷達｜334筆資料",
@@ -18,7 +18,129 @@
   "socialImage": "public/images/social/2026-12-11/scholarship.jpg",
   "imageAlt": "台灣學生國際獎學金雷達｜334筆資料",
   "verifiedAt": "2026-12-11T05:38:33.033526+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "scholarship",
+      "network": "facebook",
+      "id": "1147470538029143",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid031oruCQVSsAwAUQGw3p7CvVgG3mEKYmTS3QkrwmkP5BREPLGs8cXWS7fAZgKqVrsTl",
+      "photoId": "1147470058029191",
+      "publishedAt": "2026-12-11T05:57:00+08:00",
+      "status": "PUBLISHED",
+      "photoAttachedAt": "2026-12-10T21:57:09.164Z",
+      "photoReadyEvidence": "1080 x 1350 radar card upload completed with edit/remove controls",
+      "copyAddedAt": "2026-12-10T21:57:09.723Z",
+      "submittedAt": "2026-12-10T21:57:36.306Z",
+      "verifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaVerifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "LTUOSSDTaiwan",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaEvidence": "Native public photo viewer verifies complete 334 radar card and same-date copy",
+      "photoAttachments": [
+        {
+          "id": "1147470058029191",
+          "url": "https://www.facebook.com/photo/?fbid=1147470058029191"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-11/scholarship-facebook-photo.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "id": "DgyLBRKk7pU",
+      "publicUrl": "https://www.instagram.com/p/DgyLBRKk7pU/",
+      "publishedAt": "2026-12-11T05:57:00+08:00",
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaVerifiedAt": "2026-12-10T22:00:24.532Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "id": "DgyLOpjE1pD",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLOpjE1pD",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T21:59:27Z",
+      "expectedReplies": 4,
+      "verifiedAt": "2026-12-10T22:01:00.379Z",
+      "mediaVerifiedAt": "2026-12-10T22:01:00.379Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "ltuossdtw",
+      "topic": "獎學金",
+      "replies": [
+        {
+          "id": "DgyLPTUE3X2",
+          "parentId": "DgyLOpjE1pD",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLPTUE3X2",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:33Z",
+          "copy": "【12/11新增｜跨國微波與光子學碩士】EMIMEP：法國、德國、義大利、西班牙合作，獎學金含免學費及每月1,400歐元、24個月。須相關學士、至少四週實務或研究經驗及英文證明；3/12 23:59巴黎截止（台北3/13 06:59）。\nhttps://globalednews.com/scholarships/items/2026-12-emimep-masters-2027/"
+        },
+        {
+          "id": "DgyLPyoE3n2",
+          "parentId": "DgyLPTUE3X2",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLPyoE3n2",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:37Z",
+          "copy": "【12/11新增｜電力系統跨國碩士】STEPS：西班牙、德國、義大利、葡萄牙合作；完整獎學金含學費與每月1,400歐元、24個月，也有僅免學費名額。須工程學士及英文B2；當期公告2027/1/8截止，精確時間請依系統確認。\nhttps://globalednews.com/scholarships/items/2026-12-steps-masters-2027/"
+        },
+        {
+          "id": "DgyLQWrk_ni",
+          "parentId": "DgyLPyoE3n2",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLQWrk_ni",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:41Z",
+          "copy": "【12/11新增｜能源與金融跨域碩士】GrEnFIn：義大利、德國、法國合作，部分路線含英國；完整獎學金免學費及每月1,400歐元、兩年。須相關數理、經濟、資訊或工程學士及英文B2；1/7 11:00 CET截止（台北18:00）。\nhttps://globalednews.com/scholarships/items/2026-12-grenfin-masters-2027/"
+        },
+        {
+          "id": "DgyLQ3UE-j3",
+          "parentId": "DgyLQWrk_ni",
+          "rootId": "DgyLOpjE1pD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLQ3UE-j3",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-10T22:01:00.379Z",
+          "publishedAt": "2026-12-10T21:59:45Z",
+          "copy": "最新環球教育新聞：紐西蘭前八月國際學生增9%；選校先分清註冊數、教育產值與自己的費用。\nhttps://globalednews.com/news/new-zealand-enrolments-january-august-exports-september-2026/\n\n追蹤環球教育新聞，收藏與分享給正在準備留學的人。\n免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。\nhttps://globalednews.com/newsletter/"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "id": "7536912620524773377",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536912620524773377/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-10T22:00:24.532Z",
+      "verifiedAt": "2026-12-10T22:01:11.042Z",
+      "mediaVerifiedAt": "2026-12-10T22:01:11.042Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-11-v1",
+      "account": "Peter Chen",
+      "mediaEvidence": "docs/daily-checks/2026-12-11/scholarship-linkedin-public.jpg"
+    }
+  ],
   "threadsReplies": [
     "【12/11新增｜跨國微波與光子學碩士】EMIMEP：法國、德國、義大利、西班牙合作，獎學金含免學費及每月1,400歐元、24個月。須相關學士、至少四週實務或研究經驗及英文證明；3/12 23:59巴黎截止（台北3/13 06:59）。\nhttps://globalednews.com/scholarships/items/2026-12-emimep-masters-2027/",
     "【12/11新增｜電力系統跨國碩士】STEPS：西班牙、德國、義大利、葡萄牙合作；完整獎學金含學費與每月1,400歐元、24個月，也有僅免學費名額。須工程學士及英文B2；當期公告2027/1/8截止，精確時間請依系統確認。\nhttps://globalednews.com/scholarships/items/2026-12-steps-masters-2027/",
@@ -27,7 +149,7 @@
   ],
   "threadsTopic": "獎學金",
   "radarTotal": 334,
-  "radarTotalStatus": "pending-live-verification",
+  "radarTotalStatus": "verified-live",
   "sources": [
     "https://globalednews.com/scholarships/"
   ],
@@ -35,5 +157,8 @@
     "2026-12-emimep-masters-2027",
     "2026-12-steps-masters-2027",
     "2026-12-grenfin-masters-2027"
-  ]
+  ],
+  "radarVerifiedAt": "2026-12-10T21:49:41.805Z",
+  "radarEvidence": "docs/daily-checks/2026-12-11/radar-live-desktop.jpg",
+  "publicationVerifiedAt": "2026-12-11T06:14:37.973427+08:00"
 }
