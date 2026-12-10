@@ -1,6 +1,6 @@
 {
   "date": "2026-12-09",
-  "published": 8,
+  "published": 10,
   "target": 10,
   "records": [
     {
@@ -83,13 +83,25 @@
       "date": "2026-12-09",
       "topic": "01-agricultural-campus",
       "platform": "X",
-      "account": "@PeterChen8964",
-      "status": "blocked_wrong_account",
+      "account": "@PeterCh67766837",
+      "status": "published_verified",
       "observedAccount": "@PeterCh41666186",
-      "body": "對農業與生命科學有興趣？先看學習空間長什麼樣。\n留遊學Vlog：給台灣學生與家長的準備筆記。看原片與導讀、收藏下次要問的問題：\nhttps://globalednews.com/vlog/\n免費會員：https://globalednews.com/newsletter/",
+      "body": "想讀農業或生命科學，先觀察學習空間。\nDalhousie 2025農業校區官方導覽：農場、研究場域、教室與住宿，幫你列出選校問題。\n看原片與導讀：https://globalednews.com/vlog/\n免費會員：https://globalednews.com/newsletter/",
       "image": "deliveries/vlog-promotion-2026-12-09/01-agricultural-campus.jpg",
-      "published": false,
-      "requiredAction": "Sign in to the authorized @PeterChen8964 account; no posts sent to the other account."
+      "published": true,
+      "previousStatus": "blocked_wrong_account",
+      "url": "https://x.com/PeterCh67766837/status/2130827076983042065",
+      "id": "2130827076983042065",
+      "publishedDate": "2026-12-10",
+      "verifiedAt": "2026-12-10T08:50:00+08:00",
+      "accountAuthorization": "User explicitly instructed use the currently signed-in X account on 2026-12-10; refreshed UI showed @PeterCh67766837.",
+      "readback": {
+        "publicUrl": true,
+        "account": true,
+        "body": true,
+        "visibleImage": true,
+        "nativeUI": true
+      }
     },
     {
       "date": "2026-12-09",
@@ -171,18 +183,31 @@
       "date": "2026-12-09",
       "topic": "02-word-context",
       "platform": "X",
-      "account": "@PeterChen8964",
-      "status": "blocked_wrong_account",
+      "account": "@PeterCh67766837",
+      "status": "published_verified",
       "observedAccount": "@PeterCh41666186",
-      "body": "英文生字只記中文意思，之後還用得出來嗎？\n留遊學Vlog：給台灣學生與家長的準備筆記。看原片與導讀、收藏下次要問的問題：\nhttps://globalednews.com/vlog/\n免費會員：https://globalednews.com/newsletter/",
+      "body": "英文生字不只記中文：一起記下情境與待確認問題。\nLTU 2027行前短片為商業關聯及AI情境配音，非實拍、見證或固定課程；入班依年齡、英文程度與校方安排。\n原片與導讀：https://globalednews.com/vlog/\n免費會員：https://globalednews.com/newsletter/",
       "image": "deliveries/vlog-promotion-2026-12-09/02-word-context.jpg",
-      "published": false,
-      "requiredAction": "Sign in to the authorized @PeterChen8964 account; no posts sent to the other account."
+      "published": true,
+      "previousStatus": "blocked_wrong_account",
+      "url": "https://x.com/PeterCh67766837/status/2130827221053095999",
+      "id": "2130827221053095999",
+      "publishedDate": "2026-12-10",
+      "verifiedAt": "2026-12-10T08:50:00+08:00",
+      "accountAuthorization": "User explicitly instructed use the currently signed-in X account on 2026-12-10; refreshed UI showed @PeterCh67766837.",
+      "readback": {
+        "publicUrl": true,
+        "account": true,
+        "body": true,
+        "visibleImage": true,
+        "nativeUI": true
+      }
     }
   ],
   "selectionReasons": [
     "Agricultural campus spaces help students formulate concrete discipline and living questions; official 2025 tour clearly dated.",
     "Vocabulary-in-context preparation is practical for students and parents; LTU commercial and AI-scenario disclosures preserved."
   ],
-  "cloudSyncVerified": false
+  "cloudSyncVerified": false,
+  "completedOn": "2026-12-10"
 }
