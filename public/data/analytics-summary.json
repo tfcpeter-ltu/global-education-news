@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-09T12:42:50.116Z",
+  "updatedAt": "2026-12-10T15:20:40.202Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 16
+      "views": 18
     },
     {
       "title": "日本大學生就職內定率73%：赴日選校不能把全國數字當個人保證｜環球教育新聞網 Global Education News",
@@ -34,62 +34,62 @@
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 231,
-      "share": 34.7
+      "sessions": 262,
+      "share": 36.5
     },
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 226,
-      "share": 33.9
+      "sessions": 223,
+      "share": 31.1
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 92,
-      "share": 13.8
+      "sessions": 113,
+      "share": 15.8
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 43,
-      "share": 6.5
+      "sessions": 37,
+      "share": 5.2
     },
     {
-      "name": "英國",
-      "mapName": "United Kingdom",
-      "sessions": 10,
-      "share": 1.5
+      "name": "瑞典",
+      "mapName": "Sweden",
+      "sessions": 14,
+      "share": 2
     },
     {
       "name": "印度",
       "mapName": "India",
       "sessions": 9,
-      "share": 1.4
+      "share": 1.3
     },
     {
-      "name": "瑞典",
-      "mapName": "Sweden",
-      "sessions": 9,
-      "share": 1.4
+      "name": "英國",
+      "mapName": "United Kingdom",
+      "sessions": 8,
+      "share": 1.1
     },
     {
       "name": "Brazil",
       "mapName": "Brazil",
-      "sessions": 6,
-      "share": 0.9
+      "sessions": 5,
+      "share": 0.7
     },
     {
       "name": "愛爾蘭",
       "mapName": "Ireland",
-      "sessions": 4,
-      "share": 0.6
+      "sessions": 5,
+      "share": 0.7
     },
     {
       "name": "Morocco",
       "mapName": "Morocco",
       "sessions": 3,
-      "share": 0.5
+      "share": 0.4
     }
   ]
 }
