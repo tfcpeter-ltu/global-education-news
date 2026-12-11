@@ -1,7 +1,24 @@
 {
   "source": "308 unique videos, original recommendations preserved; six new IDs metadata/status/embed/thumbnail verified",
   "built": "Source and built Vlog passed;1142 bilingual page pairs passed",
-  "transcripts": "York authored/unspecified native transcript read, study spaces/Student Hub/library supported. Lund auto-generated transcript read, personal impressions and academic/social life; transcript misspells Lund as London, not copied into summary. Ottawa native transcript initially ad_playing. Other caption HTTP responses empty; summaries restricted to official descriptions.",
+  "transcripts": "Native transcripts retrieved and read for all five external videos: York, Ottawa (French/English), Tsukuba (sparse music/English), Tasmania, Lund (auto captions misspell Lund as London; not copied). LTU has no caption track; official description used. Summaries remain bounded, dates preserved, old Ottawa contest explicitly over.",
   "selection": "Editorial selections using lifetime public views and age, not global ranking. Five external countries plus LTU proposal.",
-  "date": "2026-12-11"
+  "date": "2026-12-11",
+  "officialIdentitySources": [
+    {
+      "institution": "University of York",
+      "url": "https://www.york.ac.uk/study/undergraduate/visits/campus-tours/",
+      "evidence": "Official page embeds exact030tVbNxQOQ video."
+    },
+    {
+      "institution": "Lund University",
+      "url": "https://www.lunduniversity.lu.se/index.php/study/study-lund-university",
+      "evidence": "Official university page links Tim’s existing student story."
+    },
+    {
+      "institution": "uOttawa Future",
+      "url": "https://www.youtube.com/channel/UCKInB_cb1eTyDeuWmzw5mCw",
+      "evidence": "Recruitment channel links official uottawa.ca admissions and housing; institution brochures identify channel."
+    }
+  ]
 }
