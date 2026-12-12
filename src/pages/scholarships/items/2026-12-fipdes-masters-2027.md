@@ -6,6 +6,7 @@ date: "2026-12-12T11:32:12.373617+08:00"
 author: "LTU Global Education News 編輯部"
 category: "國際獎學金"
 topic: "europe"
+searchAliases: "FIPDes Food Innovation and Product Design"
 tags: ["europe", "scholarship"]
 image: "/images/daily/2026-12-12/fipdes.jpg"
 imageCredit: "AgroParisTech21 / CC BY-SA 4.0"

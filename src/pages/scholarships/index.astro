@@ -105,7 +105,7 @@ const statusClass = (status = '') => status.includes('開放中') ? 'open' : sta
         <p id="empty-results" role="status" hidden>找不到符合條件的獎學金，請改用其他關鍵字或清除篩選。</p>
         <div class="catalog-grid" id="catalog-grid">
           {scholarships.map((item: any, index: number) => {
-            const searchText = [item.title, item.description, item.country, item.level, item.funding, item.status, item.sourceType, item.category].filter(Boolean).join(' ').toLowerCase();
+            const searchText = [item.title, item.description, item.searchAliases, item.country, item.level, item.funding, item.status, item.sourceType, item.category].filter(Boolean).join(' ').toLowerCase();
             return (
               <article
                 class="catalog-card"
