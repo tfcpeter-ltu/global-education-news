@@ -12,24 +12,28 @@ for english in (dist/'en').rglob('*.html'):
  # third-party or private regions.
  for node in en.xpath('//text()[not(ancestor::script) and not(ancestor::style) and not(ancestor::code) and not(ancestor::pre) and not(ancestor::textarea) and not(ancestor::svg) and not(ancestor::*[@translate="no"]) and not(ancestor::*[contains(concat(" ",normalize-space(@class)," ")," notranslate ")])]'):
   if re.search(r'[\u3400-\u9fff]',str(node)):failures.append(str(english)+' visible Chinese '+str(node).strip()[:80])
- for locale,lang in [('zh','zh-Hant'),('zh-hans','zh-Hans'),('ko','ko'),('en','en')]:
+ for locale,lang in [('zh','zh-Hant'),('zh-hans','zh-Hans'),('ko','ko'),('en','en'),('ja','ja'),('vi','vi')]:
   rel=original.relative_to(dist)
   local=zh if locale=='zh' else en if locale=='en' else html.parse(str(dist/locale/rel))
   switches=local.xpath('//div[@class="language-bar"]//nav/a')
-  assert [a.get('data-language') for a in switches]==['zh','zh-hans','en','ko'], rel
+  assert [a.get('data-language') for a in switches]==['zh','zh-hans','en','ko','ja','vi'], rel
   assert [a.get('data-language') for a in switches if a.get('aria-current')=='page']==[locale],rel
   for switch in switches:
    code=switch.get('data-language')
    target=dist/unquote(urlsplit(switch.get('href')).path).lstrip('/')
    if target.is_dir():target=target/'index.html'
    assert target==(dist if code=='zh' else dist/code)/rel,(target,rel)
-  if locale in ('zh-hans','ko'):
+  if locale in ('zh-hans','ko','ja','vi'):
    assert local.getroot().get('lang')==lang,rel
    assert [a.get('value') for a in local.xpath('//option')]==[a.get('value',a.text_content()) for a in zh.xpath('//option')],rel
-   assert len(local.xpath('//link[@hreflang]'))==5,rel
+   assert len(local.xpath('//link[@hreflang]'))==7,rel
    assert not local.xpath('//a[starts-with(@href,"/news/") and not(@data-language="zh")]'),rel
+   if locale in ('ja','vi'):
+    assert '▁' not in local.getroot().text_content(),rel
+    if rel.as_posix()=='taiwan-universities/index.html':
+     assert local.xpath('//iframe[contains(@src,"lang='+locale+'")]'),rel
    if rel.as_posix()=='index.html':
-    assert ('국제 교육 뉴스' if locale=='ko' else '国际教育新闻') in local.getroot().text_content(),rel
+    assert {'ko':'국제 교육 뉴스','zh-hans':'国际教育新闻','ja':'国際教育ニュース','vi':'Tin giáo dục quốc tế'}[locale] in local.getroot().text_content(),rel
  for doc in [en,zh]:
   if len(doc.xpath('//a[@data-language="en"]'))!=1:failures.append(str(english)+' switch')
   if len(doc.xpath('//link[@hreflang="en"]'))!=1:failures.append(str(english)+' hreflang')
@@ -49,4 +53,4 @@ for name in ['sitemap.xml','english-sitemap.xml']:
  etree.parse(str(dist/name))
 assert count>400, count
 assert not failures,'\n'.join(failures[:40])
-print(f'PASS: {count} four-language page groups, language links, internal English URLs, unchanged option values, JSON-LD and XML sitemaps')
+print(f'PASS: {count} six-language page groups, language links, internal English URLs, unchanged option values, JSON-LD and XML sitemaps')

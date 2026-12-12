@@ -37,7 +37,7 @@ def schema_strings(v):
   for x in v:schema_strings(x)
  elif isinstance(v,dict):
   for x in v.values():schema_strings(x)
-files=sorted(p for p in DIST.rglob('*.html') if p.relative_to(DIST).parts[0] not in ('en','ko','zh-hans'))
+files=sorted(p for p in DIST.rglob('*.html') if p.relative_to(DIST).parts[0] not in ('en','ko','zh-hans','ja','vi'))
 docs=[]
 for p in files:
  doc=html.document_fromstring(p.read_bytes())
@@ -104,7 +104,7 @@ def tr(s,locale):
  key=norm(s)
  if not CJK.search(key):return s
  translated=editions[locale].get(key)
- if not translated and locale=='ko':translated=cache.get(key)
+ if not translated and locale in ('ko','ja','vi'):translated=cache.get(key)
  if not translated:raise ValueError('Untranslated static string: '+key[:150])
  # Older machine-generated cache entries used U+2047 as a placeholder for
  # punctuation and symbols. Never expose that broken glyph in English pages.
@@ -125,8 +125,8 @@ def local_link(value,original,locale):
  if u.netloc!='globalednews.com':return value
  if u.path in routes:return urlunsplit(('','','/'+locale+u.path,u.query,u.fragment))
  return urlunsplit(('','',u.path,u.query,u.fragment))
-LANG={'zh':'zh-Hant','zh-hans':'zh-Hans','en':'en','ko':'ko'}
-OG={'en':'en_US','zh-hans':'zh_CN','ko':'ko_KR'}
+LANG={'zh':'zh-Hant','zh-hans':'zh-Hans','en':'en','ko':'ko','ja':'ja','vi':'vi'}
+OG={'en':'en_US','zh-hans':'zh_CN','ko':'ko_KR','ja':'ja_JP','vi':'vi_VN'}
 def schema_translate(v,original,locale):
  if isinstance(v,str):
   if v in ('zh-Hant-TW','zh-TW','zh-Hant'):return LANG[locale]
@@ -138,10 +138,10 @@ def schema_translate(v,original,locale):
  return v
 def decorate(doc,original,locale):
  head=doc.find('head');body=doc.find('body')
- labels={'zh':'Traditional Chinese' if locale=='en' else '繁體中文','zh-hans':'简体中文','en':'English','ko':'한국어'}
+ labels={'zh':'Traditional Chinese' if locale=='en' else '繁體中文','zh-hans':'简体中文','en':'English','ko':'한국어','ja':'日本語','vi':'Tiếng Việt'}
  bar=html.fragment_fromstring('<div class="language-bar" translate="no"><div class="language-inner"><nav aria-label="Language"></nav></div></div>')
  nav=bar.find('.//nav')
- nav.set('aria-label',{'zh':'閱讀語言','zh-hans':'阅读语言','en':'Language','ko':'언어 선택'}[locale])
+ nav.set('aria-label',{'zh':'閱讀語言','zh-hans':'阅读语言','en':'Language','ko':'언어 선택','ja':'言語を選択','vi':'Chọn ngôn ngữ'}[locale])
  for code,lang in LANG.items():
   route=('' if code=='zh' else '/'+code)+original
   etree.SubElement(head,'link',rel='alternate',hreflang=lang,href=SITE+route)
@@ -152,8 +152,15 @@ def decorate(doc,original,locale):
  etree.SubElement(head,'link',rel='stylesheet',href='/bilingual.css?v='+asset_version)
  etree.SubElement(head,'script',src='/bilingual.js?v='+asset_version,defer='defer')
  body.insert(0,bar)
- if locale=='ko':
-  notice=html.fragment_fromstring('<aside class="translation-note" translate="no">자동 번역된 페이지입니다. 지원 자격과 마감일은 공식 자료를 확인하세요. <a data-language="zh" href="'+original+'">원문 보기</a></aside>')
+ if locale in ('ko','ja','vi'):
+  info,label={
+   'ko':('자동 번역된 페이지입니다. 지원 자격과 마감일은 공식 자료를 확인하세요.','원문 보기'),
+   'ja':('このページは自動翻訳です。応募資格や締切は公式情報をご確認ください。','繁体字の原文を読む'),
+   'vi':('Trang này được dịch tự động. Vui lòng kiểm tra điều kiện và hạn nộp trên trang chính thức.','Đọc bản gốc tiếng Trung phồn thể')
+  }[locale]
+  notice=etree.Element('aside',{'class':'translation-note','translate':'no'})
+  notice.text=info+' '
+  etree.SubElement(notice,'a',{'data-language':'zh','href':original}).text=label
   main=doc.find('.//main');(main if main is not None else body).insert(0 if main is not None else 1,notice)
  if locale=='en':
   notice=html.fragment_fromstring('<aside class="translation-note" translate="no">English translation · This edition uses automated translation. For exact eligibility, deadlines and policy wording, consult the linked official sources. <a data-language="zh" href="'+original+'">Read the Chinese original</a>.</aside>')
@@ -173,7 +180,7 @@ def render_page(p,doc,original,locale):
  for el,a,s in list(texts(doc)):
   value=tr(s,locale)
   # Chinese inline emphasis needs no word separators; English does.
-  if locale!='zh-hans' and a in ['text','tail'] and CJK.search(s):value=' '+value.strip()+' '
+  if locale not in ('zh-hans','ja') and a in ['text','tail'] and CJK.search(s):value=' '+value.strip()+' '
   if a in ['text','tail']:setattr(el,a,value)
   else:el.set(a,value)
  for el in doc.xpath('//script[@type="application/ld+json"]'):
@@ -221,5 +228,5 @@ for name in ['sitemap-index.xml','sitemap.xml']:
  index=DIST/name
  if index.exists():
   tree=etree.parse(str(index));node=etree.SubElement(tree.getroot(),'{'+namespace+'}sitemap');etree.SubElement(node,'{'+namespace+'}loc').text=SITE+'/english-sitemap.xml';tree.write(str(index),encoding='utf-8',xml_declaration=True)
-report={'pages':len(docs),'translationStrings':len(cache),'newStrings':len(missing),'engine':'Argos/OpenNMT zh-en 1.9 / CTranslate2','englishPrefix':'/en/','translatedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
+report={'pages':len(docs),'translationStrings':len(cache),'newStrings':len(missing),'engine':'Argos/OpenNMT zh-en 1.9 / CTranslate2','englishPrefix':'/en/','languages':list(LANG),'translatedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 (ROOT/'.bilingual/build-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report),flush=True)

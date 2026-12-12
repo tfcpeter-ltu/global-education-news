@@ -103,7 +103,9 @@ const languages = [
   ['zh','zh-Hant','繁體中文','照片來源與授權','照片按原授權調整為 1200 × 630，供社群分享。','原始來源'],
   ['zh-hans','zh-Hans','简体中文','照片来源与授权','照片按原授权调整为 1200 × 630，供社群分享。','原始来源'],
   ['en','en','English','Photo sources and licenses','Photographs are resized and cropped to 1200 × 630 for sharing. Adaptations retain the original photo license.','Original source'],
-  ['ko','ko','한국어','사진 출처 및 라이선스','공유용 사진은 원본 라이선스를 유지하며 1200 × 630 크기로 조정하고 자른 것입니다.','원본 출처']
+  ['ko','ko','한국어','사진 출처 및 라이선스','공유용 사진은 원본 라이선스를 유지하며 1200 × 630 크기로 조정하고 자른 것입니다.','원본 출처'],
+  ['ja','ja','日本語','写真の出典とライセンス','共有用の画像は元のライセンスを維持し、1200 × 630 に調整してトリミングしています。','出典'],
+  ['vi','vi','Tiếng Việt','Nguồn ảnh và giấy phép','Ảnh chia sẻ được điều chỉnh và cắt thành 1200 × 630, giữ nguyên giấy phép gốc.','Nguồn gốc']
 ];
 for (const [code,lang,,title,note,sourceLabel] of languages) {
   const folder = path.join(root,code==='zh'?'':code,'image-credits');

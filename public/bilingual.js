@@ -1,6 +1,6 @@
 (() => {
   const version = new URL(document.currentScript.src).search;
-  const locale = location.pathname.match(/^\/(en|ko|zh-hans)\//)?.[1] || 'zh';
+  const locale = location.pathname.match(/^\/(en|ko|zh-hans|ja|vi)\//)?.[1] || 'zh';
   const english = locale === 'en';
   const korean = locale === 'ko';
   const storageKey = 'globalednews-language';
@@ -37,7 +37,15 @@
       if (!chinese.test(value)) return value;
       const key = normalize(value);
       const clean = translated => String(translated).replaceAll('\u2047', '·');
-      const patterns = korean ? [
+      const patterns = locale === 'ja' ? [
+        [/^免費版開放 (\d+) 間大學。$/, '無料版では$1校の情報を閲覧できます。'],
+        [/^註冊後可再解鎖 (\d+) 間，搜尋完整 (\d+) 間大學，並雲端保存查詢與規劃結果。$/, '登録するとさらに$1校が追加され、全$2校の検索とプランのクラウド保存ができます。'],
+        [/^找到 (\d+) 間資料庫中的大學。先收藏真正願意深入研究的學校，再到「我的選校」追蹤申請進度。$/, '$1校が見つかりました。気になる大学を保存し、志望校リストから出願状況を確認できます。']
+      ] : locale === 'vi' ? [
+        [/^免費版開放 (\d+) 間大學。$/, 'Bản miễn phí có thông tin về $1 trường đại học.'],
+        [/^註冊後可再解鎖 (\d+) 間，搜尋完整 (\d+) 間大學，並雲端保存查詢與規劃結果。$/, 'Đăng ký để xem thêm $1 trường, tìm kiếm trong toàn bộ $2 trường và lưu kết quả cùng kế hoạch trên đám mây.'],
+        [/^找到 (\d+) 間資料庫中的大學。先收藏真正願意深入研究的學校，再到「我的選校」追蹤申請進度。$/, 'Tìm thấy $1 trường đại học. Lưu các trường bạn quan tâm và theo dõi hồ sơ ở mục Trường đã chọn.']
+      ] : korean ? [
         [/^免費版開放 (\d+) 間大學。$/, '무료 버전에서 대학 $1곳을 확인할 수 있습니다.'],
         [/^註冊後可再解鎖 (\d+) 間，搜尋完整 (\d+) 間大學，並雲端保存查詢與規劃結果。$/, '무료로 가입하면 $1곳을 추가로 확인하고 전체 $2개 대학을 검색하며 검색 결과와 계획을 저장할 수 있습니다.'],
         [/^找到 (\d+) 間資料庫中的大學。先收藏真正願意深入研究的學校，再到「我的選校」追蹤申請進度。$/, '대학 $1곳을 찾았습니다. 관심 대학을 저장하고 지원 진행 상황을 확인하세요.']
@@ -50,7 +58,8 @@
       const exact = dictionary[key];
       if (exact) return value.replace(value.trim(), clean(exact));
       // Template fragments (e.g. a live count) retain their numeric values.
-      if (!english && !korean) return value.replace(/[\u3400-\u9fff]+/g, part => dictionary[part] || [...part].map(c => dictionary[c] || c).join(''));
+      if (locale === 'ja' && /[ぁ-ヿ]/.test(value)) return value;
+      if (locale === 'zh-hans') return value.replace(/[\u3400-\u9fff]+/g, part => dictionary[part] || [...part].map(c => dictionary[c] || c).join(''));
       return value.replace(/[\u3400-\u9fff]+/g, part => dictionary[part] ? ' ' + clean(dictionary[part]) + ' ' : part);
     };
     const localizeLink = el => {

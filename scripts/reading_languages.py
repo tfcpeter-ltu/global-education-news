@@ -11,9 +11,11 @@ from zipfile import ZipFile
 from opencc import OpenCC
 
 ROOT = Path(__file__).resolve().parents[1]
-MODEL = ROOT / ".bilingual/model/en_ko"
-ARCHIVE_SHA = "e03d8e65e6d44525ec5808c3409fcf8728c76c2c76925372b6d3dc3278de17fc"
-CACHE = ROOT / ".bilingual/ko.json"
+MODELS = {
+    "ko": ("en_ko", "translate-en_ko-1_1", "e03d8e65e6d44525ec5808c3409fcf8728c76c2c76925372b6d3dc3278de17fc"),
+    "ja": ("en_ja", "translate-en_ja-1_1", "16300cc4eaa85320520cabcf433b63d01be40ef6966251de72043a083408f716"),
+    "vi": ("translate-en_vi-1_9", "translate-en_vi-1_9", "86957101aa4099aa9a1a7492e41987d938d3cf0fdaf4fb684c0797a9d567dd16"),
+}
 
 
 def sentences(value):
@@ -29,31 +31,33 @@ def sentences(value):
             yield sentence
 
 
-def translate_missing(strings, cache):
+def translate_missing(strings, cache, locale):
+    directory, package, checksum = MODELS[locale]
+    model = ROOT / ".bilingual/model" / directory
     import ctranslate2
     import sentencepiece
-    if not (MODEL / "model/model.bin").exists():
-        MODEL.parent.mkdir(parents=True, exist_ok=True)
-        archive = MODEL.parent / "en-ko.zip"
+    if not (model / "model/model.bin").exists():
+        model.parent.mkdir(parents=True, exist_ok=True)
+        archive = model.parent / f"en-{locale}.zip"
         errors = []
         for host in ("https://data.argosopentech.com/argospm/v1/", "https://argos-net.com/v1/"):
             try:
-                request = Request(host + "translate-en_ko-1_1.argosmodel",
+                request = Request(host + package + ".argosmodel",
                                   headers={"User-Agent": "GlobalEducationNews-BilingualBuild/1.0"})
                 with urlopen(request, timeout=90) as response:
                     archive.write_bytes(response.read())
-                if hashlib.sha256(archive.read_bytes()).hexdigest() != ARCHIVE_SHA:
-                    raise ValueError("Unexpected Korean model checksum")
+                if hashlib.sha256(archive.read_bytes()).hexdigest() != checksum:
+                    raise ValueError(f"Unexpected {locale} model checksum")
                 break
             except (OSError, ValueError) as error:
                 errors.append(str(error))
         else:
-            print("::warning::Korean model unavailable. New phrases retain the English edition: " + "; ".join(errors))
+            print(f"::warning::{locale} model unavailable. New phrases retain the English edition: " + "; ".join(errors))
             return
         with ZipFile(archive) as files:
-            files.extractall(MODEL.parent)
-    encoder = sentencepiece.SentencePieceProcessor(model_proto=(MODEL / "sentencepiece.model").read_bytes())
-    translator = ctranslate2.Translator(os.path.relpath(MODEL / "model"), compute_type="int8",
+            files.extractall(model.parent)
+    encoder = sentencepiece.SentencePieceProcessor(model_proto=(model / "sentencepiece.model").read_bytes())
+    translator = ctranslate2.Translator(os.path.relpath(model / "model"), compute_type="int8",
                                         inter_threads=min(4, os.cpu_count() or 1), intra_threads=1)
     for start in range(0, len(strings), 256):
         batch = strings[start:start + 256]
@@ -63,22 +67,28 @@ def translate_missing(strings, cache):
         for text, result in zip(batch, results):
             cache[text] = encoder.decode(result.hypotheses[0]).strip()
         if start % 4096 == 0:
-            print("KO", start, "/", len(strings), flush=True)
-    CACHE.write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
+            print(locale, start, "/", len(strings), flush=True)
+    if os.environ.get(f"UPDATE_{locale.upper()}_SEED") != "1":
+        (ROOT / f".bilingual/{locale}.json").write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
 
 
 def dictionaries(english, wanted):
-    overrides = json.loads((ROOT / "src/data/i18n/ko-overrides.json").read_text(encoding="utf-8"))
     simplified = OpenCC("t2s")
     # OpenCC handles character variants without rewriting Taiwan-specific terminology.
     hans = {s: simplified.convert(s) for s in wanted}
     for char in set("".join(wanted)):
         if "\u3400" <= char <= "\u9fff":
             hans.setdefault(char, simplified.convert(char))
-    cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    return {"zh-hans": hans, **{code: edition(english, wanted, code) for code in MODELS}}
+
+
+def edition(english, wanted, locale):
+    overrides = json.loads((ROOT / f"src/data/i18n/{locale}-overrides.json").read_text(encoding="utf-8"))
+    path = ROOT / f".bilingual/{locale}.json"
+    cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     # Seed only sentences extracted from the public English edition. A changed
     # sentence automatically misses the cache and gets a new translation.
-    seed = ROOT / "src/data/i18n/ko-sentences.json.gz"
+    seed = ROOT / f"src/data/i18n/{locale}-sentences.json.gz"
     if seed.exists():
         with gzip.open(seed, "rt", encoding="utf-8") as fp:
             cache.update(json.load(fp))
@@ -86,18 +96,22 @@ def dictionaries(english, wanted):
     missing = sorted({v for group in segments.values() for v in group if v not in cache
                       and re.search("[A-Za-z]{2}", v) and not v.startswith("https://")}, key=len)
     if missing:
-        translate_missing(missing, cache)
-    if os.environ.get("UPDATE_KO_SEED") == "1":
+        translate_missing(missing, cache, locale)
+    if os.environ.get(f"UPDATE_{locale.upper()}_SEED") == "1":
         subset = {v: cache[v] for group in segments.values() for v in group if v in cache}
         seed.write_bytes(gzip.compress(json.dumps(subset, sort_keys=True, ensure_ascii=False).encode(), mtime=0))
 
     def render(v):
         result = cache.get(v, v).replace("⁇", "·")
+        if locale == "vi":
+            result = " ".join(result.replace("▁", " ").split())
+        if locale == "ja":
+            result = result.replace("。.", "。").replace("、,", "、")
         # Avoid repeating model output or publishing changed amounts and dates.
         if not result or re.search(r"(.{3,60}?)\1{3}", result) or re.findall(r"\d+", v) != re.findall(r"\d+", result):
             return v
         return result
 
-    korean = {s: " ".join(render(v) for v in group) for s, group in segments.items()}
-    korean.update(overrides)
-    return {"zh-hans": hans, "ko": korean}
+    translated = {s: " ".join(render(v) for v in group) for s, group in segments.items()}
+    translated.update(overrides)
+    return translated
