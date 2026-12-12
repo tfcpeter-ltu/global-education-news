@@ -62,7 +62,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:55:11.000Z"
     },
     {
       "campaign": "study-abroad",
@@ -99,7 +100,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:55:27.764000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-linkedin-full-photo.jpg"
     }
   ],
   "facebookCopy": "孩子第一次住海外宿舍，別只看漂亮的建築。\n耶魯的住宿學院，和新生第一年住的地方可能不同。\n\n耶魯多數大一學生住在 Old Campus，二年級再搬進所屬住宿學院；Silliman、Timothy Dwight、Benjamin Franklin及Pauli Murray四個學院，新生就住在學院內。學院歸屬和第一年實際住處，原來可以不同。\n\n老校區的 Connecticut Hall 在1752年完成外部工程，1753年開始部分使用。看懂校園故事後，選校時也可以多查一步：大一住哪裡、餐廳在哪、步行到課堂多久？\n\n從「留學 DIY 導航」查美國學校與官方入口：\nhttps://globalednews.com/study-abroad/\n\n免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。\nhttps://globalednews.com/newsletter/",

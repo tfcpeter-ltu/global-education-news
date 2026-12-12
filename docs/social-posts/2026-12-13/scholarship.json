@@ -93,7 +93,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:52:32.276000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-linkedin-full-photo.jpg"
     },
     {
       "campaign": "scholarship",
@@ -110,7 +111,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 2,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:18.000Z"
         },
         {
           "id": "Dg3UHxVkxUj",
@@ -119,7 +121,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 3,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:22.000Z"
         },
         {
           "id": "Dg3UIReEzs4",
@@ -128,7 +131,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 4,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:26.000Z"
         },
         {
           "id": "Dg3UIySkzWB",
@@ -137,7 +141,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 5,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:30.000Z"
         }
       ],
       "id": "Dg3UGryE55I",
@@ -150,7 +155,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:53:13.000Z"
     }
   ],
   "totalPrepared": 340,

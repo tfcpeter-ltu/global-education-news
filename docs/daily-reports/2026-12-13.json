@@ -670,7 +670,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:47:38.000Z"
     },
     {
       "campaign": "news",
@@ -707,7 +708,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:48:01.947000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/news-linkedin-full-photo.jpg"
     },
     {
       "campaign": "scholarship",
@@ -776,7 +778,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:52:32.276000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-linkedin-full-photo.jpg"
     },
     {
       "campaign": "scholarship",
@@ -793,7 +796,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 2,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:18.000Z"
         },
         {
           "id": "Dg3UHxVkxUj",
@@ -802,7 +806,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 3,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:22.000Z"
         },
         {
           "id": "Dg3UIReEzs4",
@@ -811,7 +816,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 4,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:26.000Z"
         },
         {
           "id": "Dg3UIySkzWB",
@@ -820,7 +826,8 @@
           "rootId": "Dg3UGryE55I",
           "position": 5,
           "verifiedAt": "2026-12-12T21:54:43.407Z",
-          "status": "PUBLISHED"
+          "status": "PUBLISHED",
+          "publishedAt": "2026-12-12T21:53:30.000Z"
         }
       ],
       "id": "Dg3UGryE55I",
@@ -833,7 +840,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:53:13.000Z"
     },
     {
       "campaign": "study-abroad",
@@ -883,7 +891,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:55:11.000Z"
     },
     {
       "campaign": "study-abroad",
@@ -920,7 +929,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:55:27.764000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-linkedin-full-photo.jpg"
     },
     {
       "campaign": "taiwan-universities",
@@ -938,7 +948,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/taiwan-universities-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:57:15.000Z"
     },
     {
       "campaign": "taiwan-universities",
@@ -957,7 +968,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/taiwan-universities-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:57:29.601000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/taiwan-linkedin-full-photo.jpg"
     },
     {
       "campaign": "taiwan-universities",
@@ -1180,19 +1192,21 @@
   ],
   "scholarshipTotalVerified": 340,
   "deployment": {
-    "commit": "a837278239a511f8130bd4b29c2f5d6b25442341",
+    "commit": "1da7395e3514259596c10bda557699ca72b55f43",
     "status": "success",
-    "verifiedAt": "2026-12-12T21:51:09.218017+00:00",
-    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/49029645293"
+    "verifiedAt": "2026-12-12T22:06:09.535639+00:00",
+    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/49031792362",
+    "contentCommit": "a837278239a511f8130bd4b29c2f5d6b25442341"
   },
   "acceptance": {
     "desktop": true,
     "mobile": true,
     "seo": true,
-    "verifiedAt": "2026-12-12T21:51:09.218017+00:00",
+    "verifiedAt": "2026-12-12T22:06:09.535639+00:00",
     "evidence": "docs/daily-checks/2026-12-13/live-acceptance.json",
     "details": "25 live pages/feeds, 18 bilingual article routes, photos/canonical/OG/schema/sitemaps/weekly RSS passed. Homepage and radar mobile 375px scrollWidth=clientWidth. Search M3EP+masters+open=1, zero hint and reset340 passed.",
-    "searchDetails": "Desktop M3EP+masters+open=1, nonexistent0 with hint, reset340, load-more48 plus3daily picks; mobile GLOBE Enter=1."
+    "searchDetails": "Desktop M3EP+masters+open=1, nonexistent0 with hint, reset340, load-more48 plus3daily picks; mobile GLOBE Enter=1.",
+    "extraEvidence": "docs/daily-checks/2026-12-13/extra-ui-acceptance.json"
   },
   "newFacebookPagePost": {
     "pageId": "61595164194381",
@@ -1202,8 +1216,16 @@
   "establishedSocialCompletedAt": "2026-12-12T22:00:06.484479+00:00",
   "verification": {
     "status": "INCOMPLETE",
-    "checkedAt": "2026-12-12T22:01:14.960853+00:00",
+    "checkedAt": "2026-12-12T22:06:49.120203+00:00",
     "evidence": "docs/daily-checks/2026-12-13/verify-daily-delivery.txt",
-    "onlyMissing": "New Facebook page post; exact account deselection blocked by automatic approval review."
-  }
+    "onlyMissing": "New Facebook page post; exact account deselection blocked by automatic approval review.",
+    "exitCode": 1
+  },
+  "weeklyNewsletter": {
+    "status": "existing-schedule-preserved",
+    "feedVerified": true,
+    "newScholarshipsIncluded": 3,
+    "notes": "Existing Monday 08:00 Asia/Taipei Brevo RSS campaign preserved. Sunday maintenance did not create or resend a campaign."
+  },
+  "lastUpdatedAt": "2026-12-12T22:06:49.120203+00:00"
 }

@@ -62,7 +62,8 @@
       "copyVersion": "2026-12-13-v1",
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-threads-public.jpg",
-      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+      "timeEvidence": "Native public DOM time datetime attribute read back.",
+      "publishedAt": "2026-12-12T21:47:38.000Z"
     },
     {
       "campaign": "news",
@@ -99,7 +100,8 @@
       "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
       "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-linkedin-public.jpg",
       "publishedAt": "2026-12-12T21:48:01.947000+00:00",
-      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time.",
+      "fullPhotoScreenshot": "docs/daily-checks/2026-12-13/news-linkedin-full-photo.jpg"
     }
   ],
   "facebookCopy": "準備去加拿大讀大學，語言條件可能需要重排。\n湖首大學年底關閉英語中心，已拿條件式錄取也要確認下一步。\n\n加拿大湖首大學英語語言中心將於12月31日關閉，2027年起不再以校內學術英語課程作為入學途徑。已持有條件式錄取通知的學生，仍須依校方要求完成語言條件；IELTS考試服務則繼續。\n\n準備2027年入學，可先核對接受的檢定、英語授課背景證明或認可加拿大合作機構，再安排時間與費用。\n完整變動與官方來源：\nhttps://globalednews.com/news/lakehead-english-centre-closes-2027-pathways/\n\n免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。\nhttps://globalednews.com/newsletter/\n\nRyan Hodnett／CC BY-SA 4.0\nhttps://globalednews.com/images/daily/2026-12-13/credits.html#lakehead",

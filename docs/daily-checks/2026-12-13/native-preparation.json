@@ -20,7 +20,8 @@
     "postId": "Dg3TdyFE5xM",
     "url": "https://www.threads.com/@ltuossdtw/post/Dg3TdyFE5xM",
     "verifiedAt": "2026-12-12T21:48:02.669Z",
-    "imageVisible": true
+    "imageVisible": true,
+    "publishedAt": "2026-12-12T21:47:38.000Z"
   },
   "newsInstagram": {
     "campaign": "news",
@@ -91,7 +92,8 @@
         "rootId": "Dg3UGryE55I",
         "position": 2,
         "verifiedAt": "2026-12-12T21:54:43.407Z",
-        "status": "PUBLISHED"
+        "status": "PUBLISHED",
+        "publishedAt": "2026-12-12T21:53:18.000Z"
       },
       {
         "id": "Dg3UHxVkxUj",
@@ -100,7 +102,8 @@
         "rootId": "Dg3UGryE55I",
         "position": 3,
         "verifiedAt": "2026-12-12T21:54:43.407Z",
-        "status": "PUBLISHED"
+        "status": "PUBLISHED",
+        "publishedAt": "2026-12-12T21:53:22.000Z"
       },
       {
         "id": "Dg3UIReEzs4",
@@ -109,7 +112,8 @@
         "rootId": "Dg3UGryE55I",
         "position": 4,
         "verifiedAt": "2026-12-12T21:54:43.407Z",
-        "status": "PUBLISHED"
+        "status": "PUBLISHED",
+        "publishedAt": "2026-12-12T21:53:26.000Z"
       },
       {
         "id": "Dg3UIySkzWB",
@@ -118,9 +122,11 @@
         "rootId": "Dg3UGryE55I",
         "position": 5,
         "verifiedAt": "2026-12-12T21:54:43.407Z",
-        "status": "PUBLISHED"
+        "status": "PUBLISHED",
+        "publishedAt": "2026-12-12T21:53:30.000Z"
       }
-    ]
+    ],
+    "publishedAt": "2026-12-12T21:53:13.000Z"
   },
   "diyFB": {
     "campaign": "study-abroad",
@@ -143,7 +149,8 @@
     "postId": "Dg3UVL6kwKd",
     "url": "https://www.threads.com/@ltuossdtw/post/Dg3UVL6kwKd",
     "verifiedAt": "2026-12-12T21:56:07.283Z",
-    "imageVisible": true
+    "imageVisible": true,
+    "publishedAt": "2026-12-12T21:55:11.000Z"
   },
   "diyInstagram": {
     "campaign": "study-abroad",
@@ -171,7 +178,8 @@
     "postId": "Dg3UkQyEwyT",
     "url": "https://www.threads.com/@ltuossdtw/post/Dg3UkQyEwyT",
     "verifiedAt": "2026-12-12T21:57:54.434Z",
-    "imageVisible": true
+    "imageVisible": true,
+    "publishedAt": "2026-12-12T21:57:15.000Z"
   },
   "taiwanLinkedIn": {
     "campaign": "taiwan-universities",
@@ -189,6 +197,7 @@
     "postId": "Dg3Us3sA5Ai",
     "url": "https://www.instagram.com/ltuossdtw/p/Dg3Us3sA5Ai/",
     "verifiedAt": "2026-12-12T21:59:20.920Z",
-    "imageVisible": true
+    "imageVisible": true,
+    "publishedAt": "2026-12-12T21:58:29.000Z"
   }
 }

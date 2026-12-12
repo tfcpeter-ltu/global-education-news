@@ -1,0 +1,306 @@
+- navigation:
+  - link "Threads":
+    - /url: /
+    - img "Threads"
+  - button "更多":
+    - img "更多"
+  - link "首頁":
+    - /url: /
+    - generic: 首頁
+  - link "搜尋 搜尋":
+    - /url: /search
+    - img "搜尋"
+    - generic: 搜尋
+  - link "訊息 訊息":
+    - /url: /messages/
+    - img "訊息"
+    - generic: 訊息
+  - link "通知 動態":
+    - /url: /activity
+    - img "通知"
+    - generic: 動態
+  - link "個人檔案 個人檔案":
+    - /url: /@ltuossdtw
+    - img "個人檔案"
+    - generic: 個人檔案
+  - link "洞察報告 洞察報告":
+    - /url: /insights/
+    - img "洞察報告"
+    - generic: 洞察報告
+  - generic: 其他動態消息
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - button "新串文":
+    - generic: 新串文
+- button "返回":
+  - img "返回"
+- link "直欄標題":
+  - /url: /@ltuossdtw/post/Dg3UIySkzWB
+  - heading "串文" [level=1]:
+    - generic: 串文
+- generic: 1 次瀏覽
+- button "更多":
+  - img "更多"
+- region "直欄內文":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "12分鐘前":
+    - /url: /@ltuossdtw/post/Dg3UGryE55I
+    - time:
+      - generic "12分鐘前": 12分鐘
+  - button "更多":
+    - img "更多"
+  - generic: 台灣學生國際獎學金雷達 想找能減輕學費與生活費的機會，卻常錯過資格和截止日？
+  - text: Global Education News｜環球教育新聞提供免費開放、具公益性質的資訊整理。可依國家、學位、申請狀態查找，對照補助、資格、期限與官方來源。12月13日收錄340筆獎學金資料，包含不同申請狀態，並非全部開放。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2F&e=AUBLRZVuwfIZKnd20QQt1Q5kzxTvcyeudavLirIoqd7Pqyhi000eWoD_CXCkwyQ_hStJ_GhiKI4Rqd2Ne0vwZXybC9d5mB3UKQqh5t1KeE6lX888eI_lsiv9WMmgmCshz3y0ek0
+  - text: 下方接今日新增項目、教育新聞與免費會員週報。
+  - generic: "1"
+  - generic: /
+  - generic: "5"
+  - link "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 12, 2026. 可能是海報和文字的圖像.":
+    - /url: /@ltuossdtw/post/Dg3UGryE55I/media
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 12, 2026. 可能是海報和文字的圖像."
+  - button "讚":
+    - img "讚"
+  - button "已回覆 4":
+    - img "已回覆"
+    - generic: "4"
+  - button "轉發":
+    - img "轉發"
+  - button "分享 2":
+    - img "分享"
+    - generic: "2"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "12分鐘前":
+    - /url: /@ltuossdtw/post/Dg3UHRUE9to
+    - time:
+      - generic "12分鐘前": 12分鐘
+  - button "更多":
+    - img "更多"
+  - text: 2/5｜2026-12-13 最新獎學金 環境政策與經濟學碩士 M3EP 丹麥等歐洲多國／碩士。免學費，每月1,400歐元，最長24個月。需60 ECTS經濟或政治學背景及英語證明；非EU/EEA組至2027年1月16日台北06:59。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-m3ep-masters-2027%2F&e=AUBLRZVuwfIZKnd20QQt1Q5kzxTvcyeudavLirIoqd7Pqyhi000eWoD_CXCkwyQ_hStJ_GhiKI4Rqd2Ne0vwZXybC9d5mB3UKQqh5t1KeE6lX888eI_lsiv9WMmgmCshz3y0ek0
+  - generic: "2"
+  - generic: /
+  - generic: "5"
+  - link "環境政策與經濟跨國碩士獎學金，先核對大學修課｜國際獎學金雷達 globalednews.com 環境政策與經濟跨國碩士獎學金，先核對大學修課｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-m3ep-masters-2027%2F&e=AUCbfXggVHGoY73xCEX_eq7bENXAM3Wt5x6d5nnUvJlmCkMxunJEQptdv98tNCz9gF2liwdm4NfWRbcqtzi3wZVL-XUhCjcm43bv7s-VWOu0_QEeuQkM2CIPjEoWQKF0a9culg8
+    - img "環境政策與經濟跨國碩士獎學金，先核對大學修課｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 環境政策與經濟跨國碩士獎學金，先核對大學修課｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "12分鐘前":
+    - /url: /@ltuossdtw/post/Dg3UHxVkxUj
+    - time:
+      - generic "12分鐘前": 12分鐘
+  - button "更多":
+    - img "更多"
+  - text: 3/5｜2026-12-13 最新獎學金 全球變遷生物多樣性碩士 GLOBE 西班牙等歐洲多國／碩士。免參與費，每月1,400歐元，最長24個月。需相關學士及B2英語，普通英語授課證明不能替代檢定；2027年1月4日截止，官網未列時分。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-globe-masters-2027%2F&e=AUBLRZVuwfIZKnd20QQt1Q5kzxTvcyeudavLirIoqd7Pqyhi000eWoD_CXCkwyQ_hStJ_GhiKI4Rqd2Ne0vwZXybC9d5mB3UKQqh5t1KeE6lX888eI_lsiv9WMmgmCshz3y0ek0
+  - generic: "3"
+  - generic: /
+  - generic: "5"
+  - link "生態與保育跨國碩士獎學金，第一階段英語須先達標｜國際獎學金雷達 globalednews.com 生態與保育跨國碩士獎學金，第一階段英語須先達標｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-globe-masters-2027%2F&e=AUDJuB4oFiudbLmZshg_7ZkHd9C5mqIZra3v_nnjAUqs5TX6_53M17CJAhR8yrB31VImvVgv_6hcInrQJyJe7GzILvJCp8qZJLCa9Lj8zuXLdCvKr0du3_6hVGGmk9qD3qQ26Rk
+    - img "生態與保育跨國碩士獎學金，第一階段英語須先達標｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 生態與保育跨國碩士獎學金，第一階段英語須先達標｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "12分鐘前":
+    - /url: /@ltuossdtw/post/Dg3UIReEzs4
+    - time:
+      - generic "12分鐘前": 12分鐘
+  - button "更多":
+    - img "更多"
+  - text: 4/5｜2026-12-13 最新獎學金 儲能材料碩士 i-MESC 波蘭、法國等歐洲多國／碩士。EMJM免學費，每月1,400歐元，最長24個月；產業補助另有條件，不能相加。需相關理工學士及B2英語；暫列2027年1月26日台北19時截止，應屆生留意6月1日證書期限。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-imesc-masters-2027%2F&e=AUBLRZVuwfIZKnd20QQt1Q5kzxTvcyeudavLirIoqd7Pqyhi000eWoD_CXCkwyQ_hStJ_GhiKI4Rqd2Ne0vwZXybC9d5mB3UKQqh5t1KeE6lX888eI_lsiv9WMmgmCshz3y0ek0
+  - generic: "4"
+  - generic: /
+  - generic: "5"
+  - link "儲能材料跨國碩士獎學金，EMJM與產業補助分開看｜國際獎學金雷達 globalednews.com 儲能材料跨國碩士獎學金，EMJM與產業補助分開看｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-imesc-masters-2027%2F&e=AUCOccnDJ5Glj7Ta4RLnwsEvXzpsyA8po8HaMLKytHZ1NhJ34z1Pf47040bbAAjGtZvr1DvOts2rB4GTtuq56uaEeKWN7gCfxuDaWV9myPxP__jsMAJVOLHkuZMgb2e2j5tUCHs
+    - img "儲能材料跨國碩士獎學金，EMJM與產業補助分開看｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 儲能材料跨國碩士獎學金，EMJM與產業補助分開看｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "12分鐘前":
+    - /url: /@ltuossdtw/post/Dg3UIySkzWB
+    - time:
+      - generic "12分鐘前": 12分鐘
+  - button "更多":
+    - img "更多"
+  - text: 5/5｜最新環球教育新聞 加拿大湖首大學英語中心年底關閉，2027申請如何確認替代語言途徑？
+  - link "globalednews.com/news…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Flakehead-english-centre-closes-2027-pathways%2F&e=AUBLRZVuwfIZKnd20QQt1Q5kzxTvcyeudavLirIoqd7Pqyhi000eWoD_CXCkwyQ_hStJ_GhiKI4Rqd2Ne0vwZXybC9d5mB3UKQqh5t1KeE6lX888eI_lsiv9WMmgmCshz3y0ek0
+  - text: 追蹤環球教育新聞，分享給正在準備的同學與家長。 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUBLRZVuwfIZKnd20QQt1Q5kzxTvcyeudavLirIoqd7Pqyhi000eWoD_CXCkwyQ_hStJ_GhiKI4Rqd2Ne0vwZXybC9d5mB3UKQqh5t1KeE6lX888eI_lsiv9WMmgmCshz3y0ek0
+  - generic: "5"
+  - generic: /
+  - generic: "5"
+  - link "Global Education Weekly｜國際教育週報 globalednews.com Global Education Weekly｜國際教育週報":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUC3gQCe7jFUXrr9R6sQFaDALqtl5fNie2OAUOZmwixcy09ssV-lB5093Vkm-9aWJxyIVlrk1EEddaOdicw34p_FgtDCLctXBVc1nPDPqXmWtM6YamHbbYVsjFpo-GbK7WZsPac
+    - img "Global Education Weekly｜國際教育週報"
+    - generic: globalednews.com
+    - generic: Global Education Weekly｜國際教育週報
+  - button "讚":
+    - img "讚"
+  - button "回覆":
+    - img "回覆"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - generic: 尚無回覆
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+  - status "載入中……"
+- img "搜尋"
+- searchbox "搜尋"
+- button "進階搜尋":
+  - img "進階搜尋"
+- region "洞察報告":
+  - link "洞察報告":
+    - /url: /insights/post/Dg3UIySkzWB
+    - generic: 洞察報告
+  - button "只有你能看到此內容":
+    - img "只有你能看到此內容"
+  - generic: 瀏覽次數
+  - generic: "1"
+  - generic: 較低
+  - generic: 瀏覽人數
+  - generic: "0"
+  - generic: 個人檔案瀏覽次數
+  - generic: "0"
+  - generic: 一般
+  - generic: 追蹤次數
+  - generic: "0"
+  - generic: 一般
+  - generic: 長期瀏覽次數
+  - button "只有你能看到此內容":
+    - img "只有你能看到此內容"
+  - button "篩選觀看者：全部":
+    - generic: 全部
+  - button "自發佈起":
+    - generic: 自發佈起
+  - generic: 這則貼文
+  - generic: 你的一般貼文
+  - link "查看所有洞察報告":
+    - /url: /insights/post/Dg3UIySkzWB
+    - generic: 查看所有洞察報告
+- contentinfo:
+  - list:
+    - generic: © 2026
+    - link "《Threads 使用條款》":
+      - /url: https://help.instagram.com/769983657850450
+    - link "《隱私政策》":
+      - /url: https://help.instagram.com/515230437301944
+    - link "《Cookie 政策》":
+      - /url: https://help.instagram.com/1896641480634370/
+- button
