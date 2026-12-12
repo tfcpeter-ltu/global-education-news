@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "plannedPublishDate": "2026-12-12",
   "copyVersion": "2026-12-12-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "study-abroad",
   "category": "study-abroad",
   "topic": "雪梨大學的禮堂曾用音樂慶祝開幕",
@@ -18,7 +18,92 @@
   "socialImage": "public/images/social/2026-12-12/study-abroad.jpg",
   "imageAlt": "雪梨大學的禮堂曾用音樂慶祝開幕",
   "verifiedAt": "2026-12-12T11:35:25.516178+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E6%8A%8A%E6%A0%A1%E5%9C%92%E5%8F%83%E8%A8%AA%E8%AE%8A%E6%88%90%E5%AD%B8%E7%94%9F%E8%83%BD%E7%94%A8%E7%9A%84%E9%81%B8%E6%A0%A1%E8%B3%87%E6%96%99-%E4%BB%A5%E9%9B%AA%E6%A2%A8%E5%A4%A7%E5%AD%B8%E7%82%BA%E4%BE%8B%E5%85%B8%E7%A6%AE%E5%A0%B4%E5%9C%B0%E8%88%87%E6%97%A5%E5%B8%B8%E5%8F%AF%E7%94%A8%E7%A9%BA%E9%96%93%E5%80%BC%E5%BE%97%E5%88%86%E9%96%8B%E6%9F%A5-share-7537415411252858880-OaFK/",
+      "id": "7537415411252858880",
+      "submittedAt": "2026-12-12T07:17:48.536Z",
+      "publishedAt": "2026-12-12T07:17:52.449Z",
+      "verifiedAt": "2026-12-12T07:18:39.378Z",
+      "mediaEvidence": "Peter Chen native public post with matching text and 615 x 768 image. Time from share ID, checked against relative time.",
+      "relativeTime": "剛剛",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:18:39.378Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "photoAttachedAt": "2026-12-12T07:08:27.051Z",
+      "photoReadyEvidence": "Meta 1080 x 1350 with edit and remove photo buttons before adding copy.",
+      "copyAddedAt": "2026-12-12T07:08:39.390Z",
+      "submittedAt": "2026-12-12T07:09:03.783Z",
+      "id": "1148923437883853",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1148923437883853",
+      "photoId": "1148923041217226",
+      "publishedAt": "2026-12-12T15:09:00+08:00",
+      "verifiedAt": "2026-12-12T07:11:24.308Z",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-12/study-abroad-facebook-photo.jpg",
+      "mediaEvidence": "Public Facebook dialog: matching headline and linked 512 x 640 photo. Original 1080 x 1350 verified at linked Facebook photo permalink. Screenshot includes public photo only.",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-12T07:11:24.308Z",
+      "photoAttachments": [
+        {
+          "id": "1148923041217226",
+          "url": "https://www.facebook.com/photo/?fbid=1148923041217226"
+        }
+      ],
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:11:24.308Z",
+      "photoReadbackAt": "2026-12-12T15:21:38+08:00"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:09:03.783Z",
+      "id": "Dg1u7OAjw58",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg1u7OAjw58/",
+      "publishedAt": "2026-12-12T15:09:00+08:00",
+      "verifiedAt": "2026-12-12T07:11:24.607Z",
+      "mediaEvidence": "Public Instagram post matched full caption and 1080 x 1350 photo.",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:11:24.607Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:15:39.599Z",
+      "id": "Dg1vrX0kwZi",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vrX0kwZi",
+      "publishedAt": "2026-12-12T07:15:40.000Z",
+      "verifiedAt": "2026-12-12T07:17:27.554Z",
+      "mediaEvidence": "Public Threads post matched heading and native 344 x 430 image https://www.threads.com/@ltuossdtw/post/Dg1vrX0kwZi/media",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:17:27.554Z"
+    }
+  ],
   "photo": {
     "source": "https://commons.wikimedia.org/wiki/File:The_Quadrangle_in_the_University_of_Sydney.jpg",
     "original": "https://upload.wikimedia.org/wikipedia/commons/b/bd/The_Quadrangle_in_the_University_of_Sydney.jpg",
@@ -32,5 +117,7 @@
   "sources": [
     "https://www.sydney.edu.au/engage/visit/places-of-interest.html",
     "https://dictionaryofsydney.org/building/great_hall"
-  ]
+  ],
+  "publicationVerifiedAt": "2026-12-12T15:22:31.323792+08:00",
+  "storyAngle": "雪梨大學大禮堂的 1859 年開幕音樂節，與學生現今日常練團場地如何查證。"
 }

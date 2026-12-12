@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "plannedPublishDate": "2026-12-12",
   "copyVersion": "2026-12-12-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "taiwan-universities",
   "category": "taiwan-universities",
   "topic": "化學與應用化學，課表差在哪裡？",
@@ -18,7 +18,60 @@
   "socialImage": "public/images/social/2026-12-12/taiwan-universities.jpg",
   "imageAlt": "化學與應用化學，課表差在哪裡？",
   "verifiedAt": "2026-12-12T11:35:25.516178+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E9%99%AA%E5%AD%B8%E7%94%9F%E6%AF%94%E8%BC%83%E5%8C%96%E5%AD%B8%E8%88%87%E6%87%89%E7%94%A8%E5%8C%96%E5%AD%B8%E5%8F%AF%E4%BB%A5%E5%85%88%E8%AB%8B%E4%BB%96%E6%89%BE%E5%87%BA%E5%85%A9%E9%96%80%E6%83%B3%E4%BF%AE%E7%9A%84%E8%AA%B2-%E5%86%8D%E7%9C%8B%E9%80%99%E5%85%A9%E9%96%80%E8%AA%B2%E6%98%AF%E5%90%A6%E4%BA%BA%E4%BA%BA%E9%83%BD%E8%A6%81%E4%BF%AE-share-7537415631428763648-2zA4/",
+      "id": "7537415631428763648",
+      "submittedAt": "2026-12-12T07:18:41.168Z",
+      "publishedAt": "2026-12-12T07:18:44.943Z",
+      "verifiedAt": "2026-12-12T07:19:06.040Z",
+      "mediaEvidence": "Peter Chen native public post with matching text and 615 x 768 image. Time from share ID, checked against relative time.",
+      "relativeTime": "剛剛",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:19:06.040Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:10:59.149Z",
+      "id": "Dg1vJW6Dylg",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg1vJW6Dylg/",
+      "publishedAt": "2026-12-12T15:11:00+08:00",
+      "verifiedAt": "2026-12-12T07:12:53.113Z",
+      "mediaEvidence": "Public Instagram post matched full caption and 1080 x 1350 photo.",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:12:53.113Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:16:20.115Z",
+      "id": "Dg1vwSeE0lf",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vwSeE0lf",
+      "publishedAt": "2026-12-12T07:16:20.000Z",
+      "verifiedAt": "2026-12-12T07:17:27.517Z",
+      "mediaEvidence": "Public Threads post matched heading and native 344 x 430 image https://www.threads.com/@ltuossdtw/post/Dg1vwSeE0lf/media",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:17:27.517Z"
+    }
+  ],
   "photo": {
     "source": "https://commons.wikimedia.org/wiki/File:The_banyan_in_NCKU.jpg",
     "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/The_banyan_in_NCKU.jpg",
@@ -29,5 +82,6 @@
   },
   "sources": [
     "https://globalednews.com/taiwan-universities/"
-  ]
+  ],
+  "publicationVerifiedAt": "2026-12-12T15:22:31.323792+08:00"
 }

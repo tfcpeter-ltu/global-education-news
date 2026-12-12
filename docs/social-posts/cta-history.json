@@ -162,6 +162,35 @@
       ],
       "contentPath": "docs/social-posts/2026-12-11/news.json",
       "CTA": "免費加入會員"
+    },
+    {
+      "date": "2026-12-12",
+      "actualPublicationDate": "2026-12-12",
+      "status": "published",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1148897977886399",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1148897977886399"
+        },
+        {
+          "network": "instagram",
+          "id": "Dg1qkjWj0fQ",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg1qkjWj0fQ/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7537414535591243777",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537414535591243777/"
+        },
+        {
+          "network": "threads",
+          "id": "Dg1vaL1E5Pp",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vaL1E5Pp"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-12/news.json",
+      "CTA": "免費加入會員"
     }
   ]
 }

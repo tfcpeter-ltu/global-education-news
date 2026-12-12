@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 110,
+  "remaining": 107,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -16,27 +16,9 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/france-parcoursup-2026-results-transparency.md",
-      "date": "\"2026-10-20T05:14:35.745593+08:00\"",
-      "bodyCjk": 290,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/france-teacher-exams-2027-registration-transition.md",
       "date": "\"2026-10-20T05:14:35.745593+08:00\"",
       "bodyCjk": 245,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/france-lycee-teacher-replacement-consultation-october-2026.md",
-      "date": "\"2026-10-19T10:47:57.240295+08:00\"",
-      "bodyCjk": 342,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/england-v-levels-2027-qualification-transition.md",
-      "date": "\"2026-10-19T10:45:06.991177+08:00\"",
-      "bodyCjk": 235,
       "needsEditorialReview": true
     },
     {
@@ -890,5 +872,5 @@
     "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
     "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
   },
-  "lastVerifiedAt": "2026-12-11T05:51:05.887041+08:00"
+  "lastVerifiedAt": "2026-12-12T11:46:44.469241+08:00"
 }

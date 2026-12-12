@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "plannedPublishDate": "2026-12-12",
   "copyVersion": "2026-12-12-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "scholarship",
   "category": "scholarship",
   "topic": "台灣學生國際獎學金雷達｜337筆資料",
@@ -18,7 +18,127 @@
   "socialImage": "public/images/social/2026-12-12/scholarship.jpg",
   "imageAlt": "台灣學生國際獎學金雷達｜337筆資料",
   "verifiedAt": "2026-12-12T11:35:25.516178+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E8%BC%94%E5%B0%8E%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E7%9A%84%E8%80%81%E5%B8%AB%E5%92%8C%E5%AE%B6%E9%95%B7%E6%83%B3%E6%AF%94%E8%BC%83%E6%B5%B7%E5%A4%96%E5%AD%B8%E8%B2%BB%E8%A3%9C%E5%8A%A9%E7%94%9F%E6%B4%BB%E8%B2%BB%E5%92%8C%E6%88%AA%E6%AD%A2%E6%97%A5-share-7537414809722441729-1VzQ/",
+      "id": "7537414809722441729",
+      "submittedAt": "2026-12-12T07:15:25.329Z",
+      "publishedAt": "2026-12-12T07:15:29.033Z",
+      "verifiedAt": "2026-12-12T07:17:48.252Z",
+      "mediaEvidence": "Peter Chen native public post with matching text and 615 x 768 image. Time from share ID, checked against relative time.",
+      "relativeTime": "1 分",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:17:48.252Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "photoAttachedAt": "2026-12-12T07:07:31.954Z",
+      "photoReadyEvidence": "Meta 1080 x 1350 with edit and remove photo buttons before adding copy.",
+      "copyAddedAt": "2026-12-12T07:07:47.402Z",
+      "submittedAt": "2026-12-12T07:08:03.184Z",
+      "id": "1148922794550584",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1148922794550584",
+      "photoId": "1148922387883958",
+      "publishedAt": "2026-12-12T15:08:00+08:00",
+      "verifiedAt": "2026-12-12T07:11:20.594Z",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-12/scholarship-facebook-photo.jpg",
+      "mediaEvidence": "Public Facebook dialog: matching headline and linked 512 x 640 photo. Original 1080 x 1350 verified at linked Facebook photo permalink. Screenshot includes public photo only.",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-12T07:11:20.594Z",
+      "photoAttachments": [
+        {
+          "id": "1148922387883958",
+          "url": "https://www.facebook.com/photo/?fbid=1148922387883958"
+        }
+      ],
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:11:20.594Z",
+      "photoReadbackAt": "2026-12-12T15:21:38+08:00"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:08:03.184Z",
+      "id": "Dg1uz4RDzOO",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg1uz4RDzOO/",
+      "publishedAt": "2026-12-12T15:08:00+08:00",
+      "verifiedAt": "2026-12-12T07:11:20.910Z",
+      "mediaEvidence": "Public Instagram post matched full caption and 1080 x 1350 photo.",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:11:20.910Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:14:39.839Z",
+      "id": "Dg1vkEzk5lc",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vkEzk5lc",
+      "publishedAt": "2026-12-12T07:14:40.000Z",
+      "verifiedAt": "2026-12-12T07:15:55.888Z",
+      "mediaEvidence": "Public Threads post matched heading and native 344 x 430 image https://www.threads.com/@ltuossdtw/post/Dg1vkEzk5lc/media",
+      "topic": "獎學金",
+      "replies": [
+        {
+          "id": "Dg1vk0lk5wF",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vk0lk5wF",
+          "publishedAt": "2026-12-12T07:14:46.000Z",
+          "verifiedAt": "2026-12-12T07:15:55.908Z",
+          "status": "PUBLISHED",
+          "heading": "2026-12-12 最新獎學金消息"
+        },
+        {
+          "id": "Dg1vlRrk9wU",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vlRrk9wU",
+          "publishedAt": "2026-12-12T07:14:50.000Z",
+          "verifiedAt": "2026-12-12T07:15:55.908Z",
+          "status": "PUBLISHED",
+          "heading": "西班牙等歐洲多國｜海洋生物科技碩士 EU-CONEXUS"
+        },
+        {
+          "id": "Dg1vlqNk5wi",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vlqNk5wi",
+          "publishedAt": "2026-12-12T07:14:53.000Z",
+          "verifiedAt": "2026-12-12T07:15:55.908Z",
+          "status": "PUBLISHED",
+          "heading": "比利時等歐洲多國｜智慧城市與社區碩士 SMACCs"
+        },
+        {
+          "id": "Dg1vmGck0ul",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vmGck0ul",
+          "publishedAt": "2026-12-12T07:14:57.000Z",
+          "verifiedAt": "2026-12-12T07:15:55.908Z",
+          "status": "PUBLISHED",
+          "heading": "最新環球教育新聞"
+        }
+      ],
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:15:55.888Z"
+    }
+  ],
   "threadsReplies": [
     "2026-12-12 最新獎學金消息\n法國等歐洲多國｜食品創新與產品設計碩士 FIPDes\n免學費及必要保險，每月1,400歐元，最長24個月。食品、工程及營養等背景先對先修課。2027年1月25日台北21時前申請。\nhttps://globalednews.com/scholarships/items/2026-12-fipdes-masters-2027/",
     "西班牙等歐洲多國｜海洋生物科技碩士 EU-CONEXUS\n免學費，每月1,400歐元，約23個月按日計算。需相關學士及學士論文，獎學金輪次至2027年1月31日。\nhttps://globalednews.com/scholarships/items/2026-12-marine-masters-2027/",
@@ -27,10 +147,13 @@
   ],
   "threadsTopic": "獎學金",
   "radarTotal": 337,
-  "radarTotalStatus": "pending-live",
+  "radarTotalStatus": "verified-live",
   "sources": [
     "https://globalednews.com/scholarships/items/2026-12-fipdes-masters-2027/",
     "https://globalednews.com/scholarships/items/2026-12-marine-masters-2027/",
     "https://globalednews.com/scholarships/items/2026-12-smaccs-masters-2027/"
-  ]
+  ],
+  "radarVerifiedAt": "2026-12-12T03:47:16.016Z",
+  "radarEvidence": "docs/daily-checks/2026-12-12/radar-live-desktop.jpg",
+  "publicationVerifiedAt": "2026-12-12T15:22:31.323792+08:00"
 }

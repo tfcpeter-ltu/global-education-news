@@ -2,7 +2,7 @@
   "date": "2026-12-12",
   "plannedPublishDate": "2026-12-12",
   "copyVersion": "2026-12-12-v1",
-  "status": "prepared",
+  "status": "published",
   "campaign": "news",
   "category": "news",
   "topic": "赴美讀法律，認證變動影響誰？",
@@ -18,7 +18,92 @@
   "socialImage": "public/images/social/2026-12-12/news.jpg",
   "imageAlt": "赴美讀法律，認證變動影響誰？",
   "verifiedAt": "2026-12-12T11:35:25.516178+08:00",
-  "publishedPosts": [],
+  "publishedPosts": [
+    {
+      "campaign": "news",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "photoAttachedAt": "2026-12-12T06:30:08.595Z",
+      "copyAddedAt": "2026-12-12T06:30:27.190Z",
+      "photoReadyEvidence": "Native 1080 x 1350 thumbnail and edit and remove photo buttons before copy.",
+      "submittedAt": "2026-12-12T06:31:01.595Z",
+      "id": "1148897977886399",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1148897977886399",
+      "photoId": "1148897354553128",
+      "verifiedAt": "2026-12-12T06:32:21.162Z",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-12/news-facebook-photo.jpg",
+      "mediaEvidence": "Public Facebook dialog verified, matching title, linked native 512 x 640 photo. Original 1080 x 1350 verified at linked Facebook photo permalink. Screenshot includes public photo only.",
+      "publishedAt": "2026-12-12T14:31:00+08:00",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-12T06:32:21.162Z",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-12T06:32:21.162Z",
+      "photoAttachments": [
+        {
+          "id": "1148897354553128",
+          "url": "https://www.facebook.com/photo/?fbid=1148897354553128"
+        }
+      ],
+      "articleUrl": "https://globalednews.com/news/us-law-school-aba-recognition-appeal-december-2026/",
+      "copyVersion": "2026-12-12-v1",
+      "photoReadbackAt": "2026-12-12T15:21:38+08:00"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T06:31:01.595Z",
+      "id": "Dg1qkjWj0fQ",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg1qkjWj0fQ/",
+      "verifiedAt": "2026-12-12T06:32:38.664Z",
+      "mediaEvidence": "Full public Instagram caption matched and 1080 x 1350 image loaded.",
+      "publishedAt": "2026-12-12T14:31:00+08:00",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-12T06:32:38.664Z",
+      "articleUrl": "https://globalednews.com/news/us-law-school-aba-recognition-appeal-december-2026/",
+      "copyVersion": "2026-12-12-v1"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:share:7537414535591243777/",
+      "id": "7537414535591243777",
+      "submittedAt": "2026-12-12T07:14:19.791Z",
+      "publishedAt": "2026-12-12T07:14:23.675Z",
+      "verifiedAt": "2026-12-12T07:15:55.932Z",
+      "mediaEvidence": "Public post by Peter Chen, matching text and 615 x 768 image. Time derived from LinkedIn share ID and verified against visible relative time.",
+      "relativeTime": "剛剛",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/us-law-school-aba-recognition-appeal-december-2026/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:15:55.932Z"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "submittedAt": "2026-12-12T07:13:18.409Z",
+      "id": "Dg1vaL1E5Pp",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vaL1E5Pp",
+      "publishedAt": "2026-12-12T07:13:19.000Z",
+      "verifiedAt": "2026-12-12T07:14:40.506Z",
+      "mediaEvidence": "Public Threads post matched heading and native 344 x 430 image https://www.threads.com/@ltuossdtw/post/Dg1vaL1E5Pp/media",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/us-law-school-aba-recognition-appeal-december-2026/",
+      "copyVersion": "2026-12-12-v1",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T07:14:40.506Z"
+    }
+  ],
   "photo": {
     "source": "https://commons.wikimedia.org/wiki/File:GULC_south_quad.jpg",
     "original": "https://upload.wikimedia.org/wikipedia/commons/a/a2/GULC_south_quad.jpg?utm_source=commons.wikimedia.org&amp;utm_campaign=index&amp;utm_content=original",
@@ -33,5 +118,6 @@
     "https://www.axios.com/2026/12/11/trump-aba-law-school-impact",
     "https://www.law.cornell.edu/cfr/text/34/602.37",
     "https://www.lsac.org/future-law-school-accreditation-what-you-need-know"
-  ]
+  ],
+  "publicationVerifiedAt": "2026-12-12T15:22:31.323792+08:00"
 }
