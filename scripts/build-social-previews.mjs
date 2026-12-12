@@ -90,8 +90,15 @@ for (const job of jobs) {
   html = html.replace(/<meta\b[^>]*(?:property|name)=["'](?:og:image(?::[\w]+)?|twitter:image(?::[\w]+)?)["'][^>]*>/gi, '');
   const tags = `<meta property="og:image" content="${image}"><meta property="og:image:secure_url" content="${image}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${escape(job.title)}"><meta name="twitter:image" content="${image}"><meta name="twitter:image:alt" content="${escape(job.title)}"><meta name="social-preview-kind" content="photograph">`;
   html = html.replace(/<\/head>/i, tags + '</head>');
-  const prefix = html.includes('<html lang="ko"') ? '/ko' : html.includes('<html lang="zh-Hans"') ? '/zh-hans' : html.includes('<html lang="en"') ? '/en' : '';
-  const creditLabel = prefix === '/ko' ? '사진 출처 및 라이선스 · 공유용으로 자름' : prefix === '/zh-hans' ? '照片来源与授权 · 分享用裁剪' : 'Photo source &amp; license · cropped for sharing';
+  const locale = html.match(/<html\b[^>]*\blang=["'](zh-Hans|ja|vi|ko|en)["']/i)?.[1].toLowerCase();
+  const prefix = locale ? '/' + locale : '';
+  const creditLabel = ({
+    ja: '写真の出典とライセンス · 共有用にトリミング',
+    vi: 'Nguồn ảnh và giấy phép · Ảnh được cắt để chia sẻ',
+    ko: '사진 출처 및 라이선스 · 공유용으로 자름',
+    'zh-hans': '照片来源与授权 · 分享用裁剪',
+    en: 'Photo source &amp; license · cropped for sharing',
+  })[locale] || '照片來源與授權 · 分享用裁切';
   html = html.replace(/<\/body>/i, `<p style="text-align:center;font-size:12px;padding:12px"><a href="${prefix}/image-credits/#${image.split('/').pop()}">${creditLabel}</a></p></body>`);
   await fs.writeFile(job.file, html);
 }

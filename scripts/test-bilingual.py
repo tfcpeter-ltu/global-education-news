@@ -30,6 +30,8 @@ for english in (dist/'en').rglob('*.html'):
    assert not local.xpath('//a[starts-with(@href,"/news/") and not(@data-language="zh")]'),rel
    if locale in ('ja','vi'):
     assert '▁' not in local.getroot().text_content(),rel
+    for credit in local.xpath('//a[contains(@href,"/image-credits/#")]'):
+     assert credit.get('href').startswith('/'+locale+'/image-credits/#'),rel
     if rel.as_posix()=='taiwan-universities/index.html':
      assert local.xpath('//iframe[contains(@src,"lang='+locale+'")]'),rel
    if rel.as_posix()=='index.html':
