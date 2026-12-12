@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-12",
+  "baseline": "2e904075cea7b79f5976db30e6dcb013245214b9",
+  "contentCommit": "d21ac17512204b98a2dd15f076cabf3187fbf7c4",
+  "deploymentRun": "48929552612",
+  "deployment": "success",
+  "jobs": {
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success"
+  },
+  "added": 6,
+  "total": 314,
+  "validation": {
+    "source": true,
+    "built": true,
+    "bilingualPageGroups": 1149,
+    "liveChinese": true,
+    "liveEnglish": true,
+    "thumbnails": 6,
+    "search": "Glasgow2019 plus official filter yields1",
+    "player": "Glasgow embedded playing0:01/3:48",
+    "returnHome": "English back-to-home navigated /en/",
+    "desktop": true,
+    "mobile": "Viewport override requested390x844 but extension screenshot stayed desktop; narrow layout not independently verified."
+  },
+  "social": {
+    "published": 10,
+    "target": 10
+  },
+  "missing": [],
+  "cloudSyncVerified": false
+}

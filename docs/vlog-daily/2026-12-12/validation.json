@@ -12,5 +12,19 @@
     "Threads": "@ltuossdtw",
     "X": "@PeterChenUKTW"
   },
-  "xAuthorization": "Latest user instruction: use already logged-in account; native account menu confirms @PeterChenUKTW selected."
+  "xAuthorization": "Latest user instruction: use already logged-in account; native account menu confirms @PeterChenUKTW selected.",
+  "built": "PASS source and built Vlog314; PASS1149 four-language page groups after a fresh build. Initial repeated locale rendering caused local test failure; clean Astro build and single locale pass resolved it. CI build/bilingual/video checks all succeeded.",
+  "live": {
+    "source": true,
+    "built": true,
+    "bilingualPageGroups": 1149,
+    "liveChinese": true,
+    "liveEnglish": true,
+    "thumbnails": 6,
+    "search": "Glasgow2019 plus official filter yields1",
+    "player": "Glasgow embedded playing0:01/3:48",
+    "returnHome": "English back-to-home navigated /en/",
+    "desktop": true,
+    "mobile": "Viewport override requested390x844 but extension screenshot stayed desktop; narrow layout not independently verified."
+  }
 }
