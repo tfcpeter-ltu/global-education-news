@@ -1,10 +1,11 @@
 """Offline reading editions. Only public copy extracted at build time enters the models."""
+import gzip
 import hashlib
 import json
 import os
 from pathlib import Path
 import re
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 from zipfile import ZipFile
 
 from opencc import OpenCC
@@ -34,10 +35,21 @@ def translate_missing(strings, cache):
     if not (MODEL / "model/model.bin").exists():
         MODEL.parent.mkdir(parents=True, exist_ok=True)
         archive = MODEL.parent / "en-ko.zip"
-        with urlopen("https://argos-net.com/v1/translate-en_ko-1_1.argosmodel", timeout=90) as response:
-            archive.write_bytes(response.read())
-        if hashlib.sha256(archive.read_bytes()).hexdigest() != ARCHIVE_SHA:
-            raise ValueError("Unexpected Korean model checksum")
+        errors = []
+        for host in ("https://data.argosopentech.com/argospm/v1/", "https://argos-net.com/v1/"):
+            try:
+                request = Request(host + "translate-en_ko-1_1.argosmodel",
+                                  headers={"User-Agent": "GlobalEducationNews-BilingualBuild/1.0"})
+                with urlopen(request, timeout=90) as response:
+                    archive.write_bytes(response.read())
+                if hashlib.sha256(archive.read_bytes()).hexdigest() != ARCHIVE_SHA:
+                    raise ValueError("Unexpected Korean model checksum")
+                break
+            except (OSError, ValueError) as error:
+                errors.append(str(error))
+        else:
+            print("::warning::Korean model unavailable. New phrases retain the English edition: " + "; ".join(errors))
+            return
         with ZipFile(archive) as files:
             files.extractall(MODEL.parent)
     encoder = sentencepiece.SentencePieceProcessor(model_proto=(MODEL / "sentencepiece.model").read_bytes())
@@ -64,11 +76,20 @@ def dictionaries(english, wanted):
         if "\u3400" <= char <= "\u9fff":
             hans.setdefault(char, simplified.convert(char))
     cache = json.loads(CACHE.read_text(encoding="utf-8")) if CACHE.exists() else {}
+    # Seed only sentences extracted from the public English edition. A changed
+    # sentence automatically misses the cache and gets a new translation.
+    seed = ROOT / "src/data/i18n/ko-sentences.json.gz"
+    if seed.exists():
+        with gzip.open(seed, "rt", encoding="utf-8") as fp:
+            cache.update(json.load(fp))
     segments = {s: list(sentences(english[s])) for s in wanted if s not in overrides}
     missing = sorted({v for group in segments.values() for v in group if v not in cache
                       and re.search("[A-Za-z]{2}", v) and not v.startswith("https://")}, key=len)
     if missing:
         translate_missing(missing, cache)
+    if os.environ.get("UPDATE_KO_SEED") == "1":
+        subset = {v: cache[v] for group in segments.values() for v in group if v in cache}
+        seed.write_bytes(gzip.compress(json.dumps(subset, sort_keys=True, ensure_ascii=False).encode(), mtime=0))
 
     def render(v):
         result = cache.get(v, v).replace("⁇", "·")
