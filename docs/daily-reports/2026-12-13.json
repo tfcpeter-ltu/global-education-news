@@ -1,8 +1,8 @@
 {
   "date": "2026-12-13",
   "startedAt": "2026-12-13T05:04:11.9197962+08:00",
-  "status": "in-progress",
-  "currentPhase": "COMMIT_DEPLOY",
+  "status": "blocked",
+  "currentPhase": "VERIFY",
   "baselineCommit": "c8f913605018f7dcfaba894a3050f0a0aa648995",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -343,7 +343,78 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "lakehead-english-centre-closes-2027-pathways",
+      "title": "加拿大湖首大學年底關閉英語中心，2027申請須改查語言達標途徑",
+      "url": "https://globalednews.com/news/lakehead-english-centre-closes-2027-pathways/",
+      "publishedPath": "src/pages/news/lakehead-english-centre-closes-2027-pathways.md",
+      "sources": [
+        {
+          "label": "Lakehead University: closure notice and admission alternatives",
+          "url": "https://www.lakeheadu.ca/international/english-language-centre"
+        },
+        {
+          "label": "The PIE News: university and Languages Canada interviews, 10 December",
+          "url": "https://thepienews.com/lakehead-university-english-language-centre-set-to-close/"
+        }
+      ],
+      "preparedAt": "2026-12-13T05:19:53.985213+08:00",
+      "verifiedAt": "2026-12-12T21:51:09.218017+00:00"
+    },
+    {
+      "slug": "tsukuba-2027-tuition-residence-waiver-december",
+      "title": "筑波大學公布2027留學生繳費細節，校內升學也要重算學費",
+      "url": "https://globalednews.com/news/tsukuba-2027-tuition-residence-waiver-december/",
+      "publishedPath": "src/pages/news/tsukuba-2027-tuition-residence-waiver-december.md",
+      "sources": [
+        {
+          "label": "Tsukuba: regular-student tuition notice dated 4 December",
+          "url": "https://ac.tsukuba.ac.jp/wp/wp-content/uploads/2026/12/Notification-Regarding-Revised-Tuition-Payments-for-International-Students-Regular-Students.pdf"
+        },
+        {
+          "label": "JAPAN Forward: independent editorial, licensed teaching copy",
+          "url": "https://material.human.sankei.co.jp/news/2026/pdf/jfnews_202601_2.pdf"
+        },
+        {
+          "label": "Tsukuba admissions: notice posted 10 December",
+          "url": "https://ac.tsukuba.ac.jp/news/13686/"
+        },
+        {
+          "label": "Tsukuba: current tuition exemption limits",
+          "url": "https://www.tsukuba.ac.jp/en/admissions/financial-exemption/"
+        },
+        {
+          "label": "Tsukuba: earlier English announcement, March 2026",
+          "url": "https://www.tsukuba.ac.jp/en/news/20260324175132.html"
+        }
+      ],
+      "preparedAt": "2026-12-13T05:19:53.985213+08:00",
+      "verifiedAt": "2026-12-12T21:51:09.218017+00:00"
+    },
+    {
+      "slug": "germany-study-visa-2025-missions-taiwan-context",
+      "title": "德國留學簽證統計：土耳其館處處理量超過中國，台灣學生該看什麼？",
+      "url": "https://globalednews.com/news/germany-study-visa-2025-missions-taiwan-context/",
+      "publishedPath": "src/pages/news/germany-study-visa-2025-missions-taiwan-context.md",
+      "sources": [
+        {
+          "label": "German Federal Foreign Office: 2025 national visas processed by mission",
+          "url": "https://www.auswaertiges-amt.de/resource/blob/2756162/ec04907290341d48d55566e631f9d533/statistik-2025-nationale-visa-data.pdf"
+        },
+        {
+          "label": "The PIE News: signed interviews with Turkish and Chinese agents, 9 December",
+          "url": "https://thepienews.com/turkiye-overtakes-china-in-german-study-visa-applications/"
+        },
+        {
+          "label": "DAAD: tuition exceptions, semester contributions and living costs",
+          "url": "https://www.daad.de/en/studying-in-germany/living-in-germany/finances/"
+        }
+      ],
+      "preparedAt": "2026-12-13T05:19:53.985213+08:00",
+      "verifiedAt": "2026-12-12T21:51:09.218017+00:00"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2026-12-m3ep-masters-2027",
@@ -377,7 +448,8 @@
           "url": "https://m3ep.eu/%E2%8F%B3-applications-open-this-sunday/"
         }
       ],
-      "updateSummary": "至少60 ECTS經濟或政治課程；非歐盟申請於2027年1月16日台北06:59截止。"
+      "updateSummary": "至少60 ECTS經濟或政治課程；非歐盟申請於2027年1月16日台北06:59截止。",
+      "publishedVerifiedAt": "2026-12-12T21:51:09.218017+00:00"
     },
     {
       "slug": "2026-12-globe-masters-2027",
@@ -403,7 +475,8 @@
           "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
         }
       ],
-      "updateSummary": "相關學士與B2英語者可申請；2027年1月4日截止，不接受台灣學校授課語言證明替代。"
+      "updateSummary": "相關學士與B2英語者可申請；2027年1月4日截止，不接受台灣學校授課語言證明替代。",
+      "publishedVerifiedAt": "2026-12-12T21:51:09.218017+00:00"
     },
     {
       "slug": "2026-12-imesc-masters-2027",
@@ -441,7 +514,8 @@
           "url": "https://i-mesc.eu/the-course/fees"
         }
       ],
-      "updateSummary": "相關理工學士可申請；暫列2027年1月26日台北19時截止，應屆生留意6月畢業證書期限。"
+      "updateSummary": "相關理工學士可申請；暫列2027年1月26日台北19時截止，應屆生留意6月畢業證書期限。",
+      "publishedVerifiedAt": "2026-12-12T21:51:09.218017+00:00"
     }
   ],
   "scholarshipChecks": [
@@ -477,7 +551,8 @@
           "url": "https://m3ep.eu/%E2%8F%B3-applications-open-this-sunday/"
         }
       ],
-      "updateSummary": "至少60 ECTS經濟或政治課程；非歐盟申請於2027年1月16日台北06:59截止。"
+      "updateSummary": "至少60 ECTS經濟或政治課程；非歐盟申請於2027年1月16日台北06:59截止。",
+      "publishedVerifiedAt": "2026-12-12T21:51:09.218017+00:00"
     },
     {
       "slug": "2026-12-globe-masters-2027",
@@ -503,7 +578,8 @@
           "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
         }
       ],
-      "updateSummary": "相關學士與B2英語者可申請；2027年1月4日截止，不接受台灣學校授課語言證明替代。"
+      "updateSummary": "相關學士與B2英語者可申請；2027年1月4日截止，不接受台灣學校授課語言證明替代。",
+      "publishedVerifiedAt": "2026-12-12T21:51:09.218017+00:00"
     },
     {
       "slug": "2026-12-imesc-masters-2027",
@@ -541,13 +617,370 @@
           "url": "https://i-mesc.eu/the-course/fees"
         }
       ],
-      "updateSummary": "相關理工學士可申請；暫列2027年1月26日台北19時截止，應屆生留意6月畢業證書期限。"
+      "updateSummary": "相關理工學士可申請；暫列2027年1月26日台北19時截止，應屆生留意6月畢業證書期限。",
+      "publishedVerifiedAt": "2026-12-12T21:51:09.218017+00:00"
     }
   ],
-  "socialPosts": [],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "photoAttachedAt": "2026-12-12T21:37:39.567Z",
+      "photoReadyEvidence": "Native 1080 x 1350 thumbnail with edit/remove buttons before text.",
+      "copyAddedAt": "2026-12-12T21:38:04.687Z",
+      "submittedAt": "2026-12-12T21:47:30.815Z",
+      "verifiedAt": "2026-12-12T21:48:52.049Z",
+      "imageVisible": true,
+      "publishedAt": "2026-12-13T05:47:00+08:00",
+      "id": "1149612454481618",
+      "publicUrl": "https://www.facebook.com/photo/?fbid=1149612454481618",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:48:52.049Z",
+      "articleUrl": "https://globalednews.com/news/lakehead-english-centre-closes-2027-pathways/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-facebook-public.jpg",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-12T21:48:52.049Z",
+      "photoId": "1149612454481618",
+      "photoAttachments": [
+        {
+          "id": "1149612454481618",
+          "url": "https://www.facebook.com/photo/?fbid=1149612454481618"
+        }
+      ]
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:48:02.669Z",
+      "imageVisible": true,
+      "id": "Dg3TdyFE5xM",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg3TdyFE5xM",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:48:02.669Z",
+      "articleUrl": "https://globalednews.com/news/lakehead-english-centre-closes-2027-pathways/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-threads-public.jpg",
+      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:49:02.308Z",
+      "imageVisible": true,
+      "publishedAt": "2026-12-12T21:47:33.000Z",
+      "id": "Dg3TdGmEweG",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg3TdGmEweG/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:49:02.308Z",
+      "articleUrl": "https://globalednews.com/news/lakehead-english-centre-closes-2027-pathways/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-instagram-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "peter-chen-26a754228",
+      "verifiedAt": "2026-12-12T21:50:21.846Z",
+      "imageVisible": true,
+      "id": "7537634393759285249",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8D%94%E5%8A%A9%E5%AD%B8%E7%94%9F%E8%A6%8F%E5%8A%83%E5%8A%A0%E6%8B%BF%E5%A4%A7%E5%85%A5%E5%AD%B8%E5%85%88%E6%9B%B4%E6%96%B0%E8%AA%9E%E8%A8%80%E9%8A%9C%E6%8E%A5%E6%B8%85%E5%96%AE-%E6%B9%96%E9%A6%96%E5%A4%A7%E5%AD%B82027%E5%B9%B4%E8%B5%B7%E4%B8%8D%E5%86%8D%E6%8E%A5%E5%8F%97%E6%A0%A1%E5%85%A7aep-share-7537634393759285249-v_1D/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:50:21.846Z",
+      "articleUrl": "https://globalednews.com/news/lakehead-english-centre-closes-2027-pathways/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/news-linkedin-public.jpg",
+      "publishedAt": "2026-12-12T21:48:01.947000+00:00",
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+    },
+    {
+      "campaign": "scholarship",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "photoAttachedAt": "2026-12-12T21:52:28.237Z",
+      "photoReadyEvidence": "Native 1080 x 1350 thumbnail with edit/remove controls before text.",
+      "copyAddedAt": "2026-12-12T21:52:28.334Z",
+      "submittedAt": "2026-12-12T21:52:39.733Z",
+      "verifiedAt": "2026-12-12T21:54:01.441Z",
+      "imageVisible": true,
+      "publishedAt": "2026-12-13T05:52:00+08:00",
+      "id": "1149621417814055",
+      "publicUrl": "https://www.facebook.com/photo/?fbid=1149621417814055",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:54:01.441Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-facebook-public.jpg",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-12T21:54:01.441Z",
+      "photoId": "1149621417814055",
+      "photoAttachments": [
+        {
+          "id": "1149621417814055",
+          "url": "https://www.facebook.com/photo/?fbid=1149621417814055"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:54:01.443Z",
+      "imageVisible": true,
+      "publishedAt": "2026-12-12T21:52:42.000Z",
+      "id": "Dg3UC0GE-Jy",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg3UC0GE-Jy/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:54:01.443Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-instagram-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "verifiedAt": "2026-12-12T21:54:01.445Z",
+      "imageVisible": true,
+      "id": "7537635527601184768",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%83%B3%E6%89%BE%E8%83%BD%E6%B8%9B%E8%BC%95%E5%AD%B8%E8%B2%BB%E8%88%87%E7%94%9F%E6%B4%BB%E8%B2%BB%E7%9A%84%E6%A9%9F%E6%9C%83%E5%8D%BB%E5%B8%B8%E9%8C%AF%E9%81%8E%E8%B3%87%E6%A0%BC%E5%92%8C%E6%88%AA%E6%AD%A2%E6%97%A5-global-share-7537635527601184768-ZnpW/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:54:01.445Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-linkedin-public.jpg",
+      "publishedAt": "2026-12-12T21:52:32.276000+00:00",
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:54:43.407Z",
+      "imageVisible": true,
+      "nativeTopic": "獎學金",
+      "children": [
+        {
+          "id": "Dg3UHRUE9to",
+          "url": "https://www.threads.com/@ltuossdtw/post/Dg3UHRUE9to",
+          "parentId": "Dg3UGryE55I",
+          "rootId": "Dg3UGryE55I",
+          "position": 2,
+          "verifiedAt": "2026-12-12T21:54:43.407Z",
+          "status": "PUBLISHED"
+        },
+        {
+          "id": "Dg3UHxVkxUj",
+          "url": "https://www.threads.com/@ltuossdtw/post/Dg3UHxVkxUj",
+          "parentId": "Dg3UHRUE9to",
+          "rootId": "Dg3UGryE55I",
+          "position": 3,
+          "verifiedAt": "2026-12-12T21:54:43.407Z",
+          "status": "PUBLISHED"
+        },
+        {
+          "id": "Dg3UIReEzs4",
+          "url": "https://www.threads.com/@ltuossdtw/post/Dg3UIReEzs4",
+          "parentId": "Dg3UHxVkxUj",
+          "rootId": "Dg3UGryE55I",
+          "position": 4,
+          "verifiedAt": "2026-12-12T21:54:43.407Z",
+          "status": "PUBLISHED"
+        },
+        {
+          "id": "Dg3UIySkzWB",
+          "url": "https://www.threads.com/@ltuossdtw/post/Dg3UIySkzWB",
+          "parentId": "Dg3UIReEzs4",
+          "rootId": "Dg3UGryE55I",
+          "position": 5,
+          "verifiedAt": "2026-12-12T21:54:43.407Z",
+          "status": "PUBLISHED"
+        }
+      ],
+      "id": "Dg3UGryE55I",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg3UGryE55I",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:54:43.407Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/scholarship-threads-public.jpg",
+      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "photoAttachedAt": "2026-12-12T21:54:58.302Z",
+      "photoReadyEvidence": "Native 1080 x 1350 image thumbnail and edit/remove buttons before copy.",
+      "copyAddedAt": "2026-12-12T21:55:10.957Z",
+      "submittedAt": "2026-12-12T21:55:23.780Z",
+      "verifiedAt": "2026-12-12T21:56:24.225Z",
+      "imageVisible": true,
+      "publishedAt": "2026-12-13T05:55:00+08:00",
+      "id": "1149623171147213",
+      "publicUrl": "https://www.facebook.com/photo/?fbid=1149623171147213",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:56:24.225Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-facebook-public.jpg",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-12T21:56:24.225Z",
+      "photoId": "1149623171147213",
+      "photoAttachments": [
+        {
+          "id": "1149623171147213",
+          "url": "https://www.facebook.com/photo/?fbid=1149623171147213"
+        }
+      ]
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:56:07.283Z",
+      "imageVisible": true,
+      "id": "Dg3UVL6kwKd",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg3UVL6kwKd",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:56:07.283Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-threads-public.jpg",
+      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:56:24.228Z",
+      "imageVisible": true,
+      "publishedAt": "2026-12-12T21:55:26.000Z",
+      "id": "Dg3UW3tE6ya",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg3UW3tE6ya/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:56:24.228Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-instagram-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "verifiedAt": "2026-12-12T21:56:24.232Z",
+      "imageVisible": true,
+      "id": "7537636263651106817",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E9%99%AA%E5%AD%B8%E7%94%9F%E9%81%B8%E6%B5%B7%E5%A4%96%E5%A4%A7%E5%AD%B8%E5%8F%AF%E4%BB%A5%E6%8A%8A%E4%BD%8F%E5%AE%BF%E5%9C%B0%E9%BB%9E%E5%95%8F%E5%BE%97%E6%9B%B4%E5%85%B7%E9%AB%94-%E8%80%B6%E9%AD%AF%E7%9A%84%E6%96%B0%E7%94%9F%E4%BD%8F%E5%AE%BF%E5%88%B6%E5%BA%A6%E6%98%AF%E4%B8%80%E5%80%8B%E5%A5%BD%E4%BE%8B%E5%AD%90-share-7537636263651106817-Jh7f/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:56:24.232Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/study-abroad-linkedin-public.jpg",
+      "publishedAt": "2026-12-12T21:55:27.764000+00:00",
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:57:54.434Z",
+      "imageVisible": true,
+      "id": "Dg3UkQyEwyT",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg3UkQyEwyT",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:57:54.434Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/taiwan-universities-threads-public.jpg",
+      "timeEvidence": "Native public permalink showed seconds or one minute during readback; verifiedAt is observation time."
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "verifiedAt": "2026-12-12T21:58:26.371Z",
+      "imageVisible": true,
+      "id": "7537636774672711680",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%B9%AB%E5%AD%B8%E7%94%9F%E6%AF%94%E8%BC%83%E4%BA%A4%E6%8F%9B%E6%A9%9F%E6%9C%83%E5%85%88%E6%8A%8A%E5%85%A9%E6%89%80%E5%AD%B8%E6%A0%A1%E7%9A%84%E6%99%82%E7%A8%8B%E5%88%86%E9%96%8B-%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E7%AC%AC%E4%B8%80%E6%A2%AF%E6%AC%A1%E6%A0%A1%E5%85%A7%E7%94%84%E9%81%B8%E8%87%B32027%E5%B9%B4-share-7537636774672711680-JRjQ/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:58:26.371Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/taiwan-universities-linkedin-public.jpg",
+      "publishedAt": "2026-12-12T21:57:29.601000+00:00",
+      "timeEvidence": "LinkedIn share ID timestamp checked against native relative time."
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "verifiedAt": "2026-12-12T21:59:20.920Z",
+      "imageVisible": true,
+      "id": "Dg3Us3sA5Ai",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg3Us3sA5Ai/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-12T21:59:20.920Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-13-v1",
+      "mediaEvidence": "Native public caption, correct account and uploaded image read back; public screenshot saved.",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-13/taiwan-universities-instagram-public.jpg",
+      "publishedAt": "2026-12-12T21:58:29.000Z"
+    }
+  ],
   "peterImports": [],
   "gaps": [
-    "Research and publication pending"
+    "New Facebook page 61595164194381: automatic approval rejection of deselection; explicit authorization pending."
   ],
   "preflight": {
     "checkedAt": "2026-12-13T05:04:11.9197962+08:00",
@@ -633,7 +1066,7 @@
   ],
   "scholarshipTotalPrepared": 340,
   "archiveRemediation": {
-    "status": "prepared",
+    "status": "complete",
     "articles": [
       {
         "slug": "france-teacher-exams-2027-registration-transition",
@@ -641,7 +1074,8 @@
         "englishUrl": "https://globalednews.com/en/news/france-teacher-exams-2027-registration-transition/",
         "originalPublishedAt": "2026-10-20T05:14:35.745593+08:00",
         "updatedAt": "2026-12-13T05:24:39.918616+08:00",
-        "status": "prepared"
+        "status": "complete",
+        "verifiedAt": "2026-12-12T21:51:09.218017+00:00"
       },
       {
         "slug": "australia-opening-doors-university-funding-bill-2026",
@@ -649,7 +1083,8 @@
         "englishUrl": "https://globalednews.com/en/news/australia-opening-doors-university-funding-bill-2026/",
         "originalPublishedAt": "2026-10-18T07:39:50.711083+08:00",
         "updatedAt": "2026-12-13T05:24:39.918616+08:00",
-        "status": "prepared"
+        "status": "complete",
+        "verifiedAt": "2026-12-12T21:51:09.218017+00:00"
       },
       {
         "slug": "liverpool-bengaluru-campus-opening-2026",
@@ -657,7 +1092,8 @@
         "englishUrl": "https://globalednews.com/en/news/liverpool-bengaluru-campus-opening-2026/",
         "originalPublishedAt": "2026-10-17T05:07:45.10587+08:00",
         "updatedAt": "2026-12-13T05:24:39.918616+08:00",
-        "status": "prepared"
+        "status": "complete",
+        "verifiedAt": "2026-12-12T21:51:09.218017+00:00"
       }
     ],
     "remainingBefore": 107,
@@ -671,7 +1107,9 @@
         "slug": "memorial-international-enrolment-measures-2026",
         "reason": "Independent CBC source unavailable; retained for later authorized review"
       }
-    ]
+    ],
+    "commit": "a837278239a511f8130bd4b29c2f5d6b25442341",
+    "liveEvidence": "docs/daily-checks/2026-12-13/live-acceptance.json"
   },
   "sourceRestrictions": [
     {
@@ -739,5 +1177,33 @@
   },
   "externalBlockers": [
     "New Facebook page: automatic review rejected deselecting currently selected unrelated peter.chen72 Instagram. Exact approval pending; other 15 posts and website unaffected."
-  ]
+  ],
+  "scholarshipTotalVerified": 340,
+  "deployment": {
+    "commit": "a837278239a511f8130bd4b29c2f5d6b25442341",
+    "status": "success",
+    "verifiedAt": "2026-12-12T21:51:09.218017+00:00",
+    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/49029645293"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-12T21:51:09.218017+00:00",
+    "evidence": "docs/daily-checks/2026-12-13/live-acceptance.json",
+    "details": "25 live pages/feeds, 18 bilingual article routes, photos/canonical/OG/schema/sitemaps/weekly RSS passed. Homepage and radar mobile 375px scrollWidth=clientWidth. Search M3EP+masters+open=1, zero hint and reset340 passed.",
+    "searchDetails": "Desktop M3EP+masters+open=1, nonexistent0 with hint, reset340, load-more48 plus3daily picks; mobile GLOBE Enter=1."
+  },
+  "newFacebookPagePost": {
+    "pageId": "61595164194381",
+    "status": "BLOCKED",
+    "reason": "Automatic review rejected exact deselection of already-selected unrelated peter.chen72 Instagram. Await explicit authorization; no workaround."
+  },
+  "establishedSocialCompletedAt": "2026-12-12T22:00:06.484479+00:00",
+  "verification": {
+    "status": "INCOMPLETE",
+    "checkedAt": "2026-12-12T22:01:14.960853+00:00",
+    "evidence": "docs/daily-checks/2026-12-13/verify-daily-delivery.txt",
+    "onlyMissing": "New Facebook page post; exact account deselection blocked by automatic approval review."
+  }
 }
