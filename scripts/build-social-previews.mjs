@@ -90,12 +90,29 @@ for (const job of jobs) {
   html = html.replace(/<meta\b[^>]*(?:property|name)=["'](?:og:image(?::[\w]+)?|twitter:image(?::[\w]+)?)["'][^>]*>/gi, '');
   const tags = `<meta property="og:image" content="${image}"><meta property="og:image:secure_url" content="${image}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${escape(job.title)}"><meta name="twitter:image" content="${image}"><meta name="twitter:image:alt" content="${escape(job.title)}"><meta name="social-preview-kind" content="photograph">`;
   html = html.replace(/<\/head>/i, tags + '</head>');
-  html = html.replace(/<\/body>/i, `<p style="text-align:center;font-size:12px;padding:12px"><a href="/image-credits/#${image.split('/').pop()}">Photo source &amp; license · cropped for sharing</a></p></body>`);
+  const prefix = html.includes('<html lang="ko"') ? '/ko' : html.includes('<html lang="zh-Hans"') ? '/zh-hans' : html.includes('<html lang="en"') ? '/en' : '';
+  const creditLabel = prefix === '/ko' ? '사진 출처 및 라이선스 · 공유용으로 자름' : prefix === '/zh-hans' ? '照片来源与授权 · 分享用裁剪' : 'Photo source &amp; license · cropped for sharing';
+  html = html.replace(/<\/body>/i, `<p style="text-align:center;font-size:12px;padding:12px"><a href="${prefix}/image-credits/#${image.split('/').pop()}">${creditLabel}</a></p></body>`);
   await fs.writeFile(job.file, html);
 }
 if (!jobs.length) throw new Error('No shareable HTML pages found');
 if (prepare) await fs.writeFile(path.join(cacheDir, 'sources.json'), JSON.stringify(Object.fromEntries([...photos].map(([source, url]) => [url.split('/').pop(), source])), null, 2) + '\n');
 const credits = JSON.parse(await fs.readFile(path.join(cacheDir, 'credits.json'), 'utf8'));
 await fs.mkdir(path.join(root, 'image-credits'), { recursive: true });
-await fs.writeFile(path.join(root, 'image-credits/index.html'), `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><title>Photo sources and licenses</title></head><body style="font:16px/1.6 sans-serif;max-width:900px;margin:40px auto;padding:16px"><h1>Photo sources and licenses</h1><p>Photographs are resized and cropped to 1200 × 630 for sharing. Adaptations retain the original photo license.</p>${Object.entries(credits).map(([file, credit]) => `<section id="${file}"><h2>${file}</h2><p>${escape(credit.artist || credit.credit || '')}</p><p><a href="${escape(credit.source)}">Original source</a> · ${credit.licenseUrl ? `<a href="${escape(credit.licenseUrl)}">${escape(credit.license)}</a>` : escape(credit.license || 'See original article credit')}</p></section>`).join('')}</body></html>`);
+const languages = [
+  ['zh','zh-Hant','繁體中文','照片來源與授權','照片按原授權調整為 1200 × 630，供社群分享。','原始來源'],
+  ['zh-hans','zh-Hans','简体中文','照片来源与授权','照片按原授权调整为 1200 × 630，供社群分享。','原始来源'],
+  ['en','en','English','Photo sources and licenses','Photographs are resized and cropped to 1200 × 630 for sharing. Adaptations retain the original photo license.','Original source'],
+  ['ko','ko','한국어','사진 출처 및 라이선스','공유용 사진은 원본 라이선스를 유지하며 1200 × 630 크기로 조정하고 자른 것입니다.','원본 출처']
+];
+for (const [code,lang,,title,note,sourceLabel] of languages) {
+  const folder = path.join(root,code==='zh'?'':code,'image-credits');
+  await fs.mkdir(folder,{recursive:true});
+  const url = id => (id === 'zh' ? '' : '/' + id) + '/image-credits/';
+  const alternates = languages.map(([id,tag]) => `<link rel="alternate" hreflang="${tag}" href="${origin}${url(id)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${origin}/image-credits/">`;
+  const links = languages.map(([id,tag,label]) => `<a href="${url(id)}" data-language="${id}" lang="${tag}"${code===id?' aria-current="page"':''}>${code==='en' && id==='zh'?'Traditional Chinese':label}</a>`).join('');
+  const bar = `<div class="language-bar" translate="no"><div class="language-inner"><nav aria-label="Language">${links}</nav></div></div>`;
+  const page = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">${alternates}<meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><link rel="stylesheet" href="/bilingual.css"><script defer src="/bilingual.js"></script><title>${title}</title></head><body style="font:16px/1.6 sans-serif;max-width:900px;margin:40px auto;padding:16px">${bar}<h1>${title}</h1><p>${note}</p>${Object.entries(credits).map(([file, credit]) => `<section id="${file}"><h2>${file}</h2><p translate="no">${escape(credit.artist || credit.credit || '')}</p><p><a href="${escape(credit.source)}">${sourceLabel}</a> · ${credit.licenseUrl ? `<a href="${escape(credit.licenseUrl)}">${escape(credit.license)}</a>` : escape(credit.license || 'See original article credit')}</p></section>`).join('')}</body></html>`;
+  await fs.writeFile(path.join(folder,'index.html'), page);
+}
 console.log(`Verified ${jobs.length} photo previews from ${photos.size} original images; no text-only cards.`);

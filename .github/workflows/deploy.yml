@@ -54,6 +54,15 @@ jobs:
         with:
           path: .bilingual/model
           key: argos-zh-en-1.9
+      - name: Cache Korean translation model and sentence translations
+        uses: actions/cache@v4
+        with:
+          path: |
+            .bilingual/model/en_ko
+            .bilingual/ko.json
+          key: argos-en-ko-1.1-v1-${{ hashFiles('src/data/i18n/*.json') }}
+          restore-keys: |
+            argos-en-ko-1.1-v1-
       - name: Install Chinese fonts for share cards
         timeout-minutes: 6
         run: |
@@ -134,5 +143,3 @@ jobs:
           name: indexnow-submission
       - name: Notify search engines after live deployment
         run: node scripts/indexnow.mjs submit
-
-

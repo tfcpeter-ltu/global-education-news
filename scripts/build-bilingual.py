@@ -1,8 +1,10 @@
-"""Build self-hosted English HTML from Chinese originals; cached offline translations.
+"""Build self-hosted reading editions from Chinese originals; cached offline translations.
 Never translate program identifiers, form values, URLs, stored member data or source files.
 """
 import os, re, json, hashlib, pathlib, urllib.request, zipfile, time, sys
 from lxml import html, etree
+from copy import deepcopy
+from reading_languages import dictionaries
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'; CACHE=ROOT/'src/data/i18n/en.json'; OVERRIDES=ROOT/'src/data/i18n/en-overrides.json'; AD_OVERRIDES=ROOT/'src/data/i18n/advertise-overrides.json'
 CJK=re.compile(r'[\u3400-\u9fff]'); SKIP={'script','style','code','pre','textarea','svg'}
@@ -35,7 +37,7 @@ def schema_strings(v):
   for x in v:schema_strings(x)
  elif isinstance(v,dict):
   for x in v.values():schema_strings(x)
-files=sorted(p for p in DIST.rglob('*.html') if 'en' not in p.relative_to(DIST).parts)
+files=sorted(p for p in DIST.rglob('*.html') if p.relative_to(DIST).parts[0] not in ('en','ko','zh-hans'))
 docs=[]
 for p in files:
  doc=html.document_fromstring(p.read_bytes())
@@ -55,6 +57,10 @@ for s in dynamic:
  for v in re.split(r'<[^>]*>|\$\{[^}]*\}',s):
   if CJK.search(v):collect(v)
  for v in re.findall(r'[\u3400-\u9fff]{2,}',s):collect(v)
+cache['交換生活']='Exchange student life'
+for s in wanted:
+ if re.fullmatch(r'\d{4}年\d+月\d+日 · Curated & Verified',s):
+  cache[s]=re.sub(r'(\d+)年(\d+)月(\d+)日',r'\1-\2-\3',s)
 missing=sorted(wanted-cache.keys(),key=lambda s:(len(s),s))
 print(f'{len(files)} pages; {len(wanted)} distinct strings; {len(missing)} new translations',flush=True)
 if '--extract' in sys.argv:
@@ -92,11 +98,13 @@ if missing:
  for s in missing:cache[s]=' '.join(cache.get(norm(p),norm(p)) for p in parts(s))
  cache.update(overrides);CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 if '--translate-only' in sys.argv:sys.exit()
-asset_version=hashlib.sha256((json.dumps(cache,ensure_ascii=False,sort_keys=True)+(ROOT/'public/bilingual.js').read_text(encoding='utf-8')+(ROOT/'public/bilingual.css').read_text(encoding='utf-8')).encode()).hexdigest()[:12]
-def tr(s):
+editions={'en':cache, **dictionaries(cache,wanted)}
+asset_version=hashlib.sha256((json.dumps(editions,ensure_ascii=False,sort_keys=True)+(ROOT/'public/bilingual.js').read_text(encoding='utf-8')+(ROOT/'public/bilingual.css').read_text(encoding='utf-8')).encode()).hexdigest()[:12]
+def tr(s,locale):
  key=norm(s)
  if not CJK.search(key):return s
- translated=cache.get(key)
+ translated=editions[locale].get(key)
+ if not translated and locale=='ko':translated=cache.get(key)
  if not translated:raise ValueError('Untranslated static string: '+key[:150])
  # Older machine-generated cache entries used U+2047 as a placeholder for
  # punctuation and symbols. Never expose that broken glyph in English pages.
@@ -107,32 +115,47 @@ def page_url(p):
  return '/'+(rel[:-10] if rel.endswith('index.html') else rel)
 routes={page_url(p) for p,_ in docs}; routes.update('/'+p.relative_to(DIST).as_posix() for p,_ in docs)
 routes.update(r.rstrip('/') for r in list(routes) if r!='/')
-def english_link(value,original):
+def local_link(value,original,locale):
  from urllib.parse import urljoin,urlsplit,urlunsplit
  if not value or value.startswith(('mailto:','tel:','javascript:','data:')):return value
- if value.startswith('#'):return '/en'+original+value
+ if value.startswith('#'):return '/'+locale+original+value
  u=urlsplit(urljoin(SITE+original,value))
+ if u.netloc in ('studyabmag.globalednews.com','taiwan-university-review.cfb5f6a8-a379-4cbf-98d4-1752fdaecae0.chatgpt.site'):
+  return urlunsplit(('https',u.netloc,u.path or '/', (u.query+'&' if u.query and u.query!='lang=zh' else '')+'lang='+locale,u.fragment))
  if u.netloc!='globalednews.com':return value
- if u.path in routes:return urlunsplit(('','','/en'+u.path,u.query,u.fragment))
+ if u.path in routes:return urlunsplit(('','','/'+locale+u.path,u.query,u.fragment))
  return urlunsplit(('','',u.path,u.query,u.fragment))
-def schema_translate(v,original):
+LANG={'zh':'zh-Hant','zh-hans':'zh-Hans','en':'en','ko':'ko'}
+OG={'en':'en_US','zh-hans':'zh_CN','ko':'ko_KR'}
+def schema_translate(v,original,locale):
  if isinstance(v,str):
-  if v=='zh-Hant-TW' or v=='zh-TW':return 'en'
+  if v in ('zh-Hant-TW','zh-TW','zh-Hant'):return LANG[locale]
   if v.startswith(SITE):
-   link=english_link(v,original);return SITE+link if link.startswith('/') else link
-  return tr(v) if CJK.search(v) else v
- if isinstance(v,list):return [schema_translate(x,original) for x in v]
- if isinstance(v,dict):return {k:schema_translate(x,original) for k,x in v.items()}
+   link=local_link(v,original,locale);return SITE+link if link.startswith('/') else link
+  return tr(v,locale) if CJK.search(v) else v
+ if isinstance(v,list):return [schema_translate(x,original,locale) for x in v]
+ if isinstance(v,dict):return {k:schema_translate(x,original,locale) for k,x in v.items()}
  return v
-def decorate(doc,original,is_en):
- head=doc.find('head');body=doc.find('body');zh=SITE+original;en=SITE+'/en'+original
- for lang,url in [('zh-Hant',zh),('en',en),('x-default',zh)]:etree.SubElement(head,'link',rel='alternate',hreflang=lang,href=url)
+def decorate(doc,original,locale):
+ head=doc.find('head');body=doc.find('body')
+ labels={'zh':'Traditional Chinese' if locale=='en' else '繁體中文','zh-hans':'简体中文','en':'English','ko':'한국어'}
+ bar=html.fragment_fromstring('<div class="language-bar" translate="no"><div class="language-inner"><nav aria-label="Language"></nav></div></div>')
+ nav=bar.find('.//nav')
+ nav.set('aria-label',{'zh':'閱讀語言','zh-hans':'阅读语言','en':'Language','ko':'언어 선택'}[locale])
+ for code,lang in LANG.items():
+  route=('' if code=='zh' else '/'+code)+original
+  etree.SubElement(head,'link',rel='alternate',hreflang=lang,href=SITE+route)
+  link=etree.SubElement(nav,'a',href=route,lang=lang,**{'data-language':code})
+  link.text=labels[code]
+  if code==locale:link.set('aria-current','page')
+ etree.SubElement(head,'link',rel='alternate',hreflang='x-default',href=SITE+original)
  etree.SubElement(head,'link',rel='stylesheet',href='/bilingual.css?v='+asset_version)
  etree.SubElement(head,'script',src='/bilingual.js?v='+asset_version,defer='defer')
- chinese_label='Traditional Chinese' if is_en else '繁體中文'
- bar=html.fragment_fromstring('<div class="language-bar" translate="no"><div class="language-inner"><span class="language-label">'+('Choose your language' if is_en else '選擇閱讀語言')+'</span><nav aria-label="Language"><a data-language="zh" href="'+original+'" lang="zh-Hant"'+(' aria-current="page"' if not is_en else '')+'>'+chinese_label+'</a><a data-language="en" href="/en'+original+'" lang="en"'+(' aria-current="page"' if is_en else '')+'>English</a></nav></div></div>')
  body.insert(0,bar)
- if is_en:
+ if locale=='ko':
+  notice=html.fragment_fromstring('<aside class="translation-note" translate="no">자동 번역된 페이지입니다. 지원 자격과 마감일은 공식 자료를 확인하세요. <a data-language="zh" href="'+original+'">원문 보기</a></aside>')
+  main=doc.find('.//main');(main if main is not None else body).insert(0 if main is not None else 1,notice)
+ if locale=='en':
   notice=html.fragment_fromstring('<aside class="translation-note" translate="no">English translation · This edition uses automated translation. For exact eligibility, deadlines and policy wording, consult the linked official sources. <a data-language="zh" href="'+original+'">Read the Chinese original</a>.</aside>')
   if original in ['/ielts-ai-test/','/ielts-ai-test/index.html']:
    notice.text='English edition · Homepage copy and teaching examples have been edited in English. See linked official sources for test information. '
@@ -145,20 +168,16 @@ def decorate(doc,original,is_en):
     iframe.getparent().replace(iframe,link)
     continue
    note=html.fragment_fromstring('<p class="translation-note" translate="no">Embedded external service: its language is controlled by the provider.</p>');iframe.addprevious(note)
-for p,doc in docs:
- original=page_url(p)
- # Chinese output gets only the accessible switch, no editorial changes.
- zh=html.document_fromstring(etree.tostring(doc,encoding='utf-8',method='html'));decorate(zh,original,False)
- p.write_bytes(etree.tostring(zh,encoding='utf-8',method='html',doctype='<!DOCTYPE html>'))
+def render_page(p,doc,original,locale):
  for option in doc.xpath('//option[not(@value)]'):option.set('value',option.text_content())
  for el,a,s in list(texts(doc)):
-  value=tr(s)
+  value=tr(s,locale)
   # Chinese inline emphasis needs no word separators; English does.
-  if a in ['text','tail'] and CJK.search(s):value=' '+value.strip()+' '
+  if locale!='zh-hans' and a in ['text','tail'] and CJK.search(s):value=' '+value.strip()+' '
   if a in ['text','tail']:setattr(el,a,value)
   else:el.set(a,value)
  for el in doc.xpath('//script[@type="application/ld+json"]'):
-  try:el.text=json.dumps(schema_translate(json.loads(el.text or '{}'),original),ensure_ascii=False).replace('</','<\\/')
+  try:el.text=json.dumps(schema_translate(json.loads(el.text or '{}'),original,locale),ensure_ascii=False).replace('</','<\\/')
   except ValueError:pass
  for el in doc.iter():
   if not isinstance(el.tag,str):continue
@@ -166,21 +185,32 @@ for p,doc in docs:
    val=el.get(attr)
    if not val:continue
    # Only navigation URLs change locale; assets keep original paths.
-   if (el.tag in ['a','form'] and attr in ['href','action']):el.set(attr,english_link(val,original))
+   if (el.tag in ['a','form'] and attr in ['href','action']) or (el.tag=='iframe' and attr=='src' and val.startswith('https://taiwan-university-review.')):el.set(attr,local_link(val,original,locale))
    elif not val.startswith(('http:','https:','//','#','data:','mailto:')):
     from urllib.parse import urljoin
     el.set(attr,urljoin(original,val))
   if el.get('data-search'):el.set('data-search',el.get('data-search')+' '+norm(' '.join(el.itertext())).lower())
- doc.set('lang','en')
+ doc.set('lang',LANG[locale])
  # Existing application fetches continue resolving against their original assets.
  base=etree.Element('base',href=original);doc.find('head').insert(0,base)
- if not doc.xpath('//link[@rel="canonical"]'):etree.SubElement(doc.find('head'),'link',rel='canonical',href=SITE+'/en'+original)
- for el in doc.xpath('//link[@rel="canonical"]'):el.set('href',SITE+'/en'+original)
- for el in doc.xpath('//meta[@property="og:url"]'):el.set('content',SITE+'/en'+original)
- for el in doc.xpath('//meta[@property="og:locale"]'):el.set('content','en_US')
- decorate(doc,original,True)
- dest=DIST/'en'/p.relative_to(DIST);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(etree.tostring(doc,encoding='utf-8',method='html',doctype='<!DOCTYPE html>'))
-(DIST/'bilingual-dictionary.json').write_text(json.dumps(cache,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
+ if not doc.xpath('//link[@rel="canonical"]'):etree.SubElement(doc.find('head'),'link',rel='canonical',href=SITE+'/'+locale+original)
+ for el in doc.xpath('//link[@rel="canonical"]'):el.set('href',SITE+'/'+locale+original)
+ for el in doc.xpath('//meta[@property="og:url"]'):el.set('content',SITE+'/'+locale+original)
+ for el in doc.xpath('//meta[@property="og:locale"]'):el.set('content',OG[locale])
+ decorate(doc,original,locale)
+ dest=DIST/locale/p.relative_to(DIST);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(etree.tostring(doc,encoding='utf-8',method='html',doctype='<!DOCTYPE html>'))
+for p,doc in docs:
+ original=page_url(p)
+ for external in doc.xpath('//iframe[starts-with(@src,"https://taiwan-university-review.")] | //a[starts-with(@href,"https://studyabmag.globalednews.com/")]'):
+  attr='src' if external.tag=='iframe' else 'href'
+  if '?' not in external.get(attr):external.set(attr,external.get(attr)+'?lang=zh')
+ for locale in editions:
+  render_page(p,deepcopy(doc),original,locale)
+ decorate(doc,original,'zh')
+ p.write_bytes(etree.tostring(doc,encoding='utf-8',method='html',doctype='<!DOCTYPE html>'))
+for locale,dictionary in editions.items():
+ filename='bilingual-dictionary.json' if locale=='en' else locale+'-dictionary.json'
+ (DIST/filename).write_text(json.dumps(dictionary,ensure_ascii=False,separators=(',',':')),encoding='utf-8')
 (DIST/'bilingual-routes.json').write_text(json.dumps(sorted(routes)),encoding='utf-8')
 namespace='http://www.sitemaps.org/schemas/sitemap/0.9';urlset=etree.Element('urlset',nsmap={None:namespace})
 for p,doc in docs:
