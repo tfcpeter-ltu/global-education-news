@@ -23,7 +23,10 @@ assert.equal(endedVideoIndex(3,10,false),3);
 for(const group of ['study','tour']){const queue=videos.filter(v=>vlogGroup(v)===group);assert.ok(queue.length);assert.equal(nextVideoIndex(queue.length-1,queue.length),0);assert.equal(nextVideoIndex(0,queue.length,-1),queue.length-1);assert.equal(endedVideoIndex(queue.length-1,queue.length,true),0);}
 if(process.argv.includes('--built')){
   for(const route of ['vlog/index.html','en/vlog/index.html']){
-    const html=fs.readFileSync(new URL(`../dist/${route}`,import.meta.url),'utf8');
+    let html=fs.readFileSync(new URL(`../dist/${route}`,import.meta.url),'utf8');
+    assert.ok((html.match(/class="video-card"/g)??[]).length<=32,'Limit initial video list');
+    html=html.replace(/data-src="([^"]+\/vlog\/(?:study|tour)\.json)"/g,(_,path)=>
+      JSON.parse(fs.readFileSync(new URL('../dist'+path,import.meta.url),'utf8')));
     assert.equal((html.match(/class="video-card"/g)??[]).length,videos.length,'Each video belongs to one playback queue');
     assert.equal((html.match(/data-player="study"/g)??[]).length,1);assert.equal((html.match(/data-player="tour"/g)??[]).length,1);
     const studyStart=html.indexOf('data-group="study"'),tourStart=html.indexOf('data-group="tour"');

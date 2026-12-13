@@ -128,7 +128,7 @@ const statusClass = (status = '') => status.includes('開放中') ? 'open' : sta
                   <div><dt>補助</dt><dd>{item.funding}</dd></div>
                   <div><dt>截止</dt><dd>{item.deadline}</dd></div>
                 </dl>
-                <p class="review-dates">時程盤點：{item.statusReviewDate ?? '未記錄'}<br/>資格查核紀錄：{item.url.includes('/catalog-') ? '種子資料，待實際查核' : item.verificationDate ?? '未記錄'}</p>
+                <p class="review-dates">時程盤點：{item.statusReviewDate ?? '未記錄'}<br/>{item.url.includes('/catalog-') ? '申請資格尚未核實，請查閱主辦單位最新公告。' : '資格查核日期：' + (item.verificationDate ?? '請參閱官方公告')}</p>
                 <div class="catalog-bottom"><span>台灣資格請見個別條件</span><a href={item.url}>詳情 →</a></div>
               </article>
             );

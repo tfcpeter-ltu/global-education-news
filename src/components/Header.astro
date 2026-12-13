@@ -6,24 +6,15 @@ const isScholarshipRadar = Astro.url.pathname === '/scholarships/' || Astro.url.
 ---
 {isScholarshipRadar && <link rel="stylesheet" href={link('scholarship-royal.css?v=20260916-stacked')} />}
 <header class="site-header">
-  <div class="utility">
-    <div class="container utility-inner">
-      <span>環球教育新聞網 · TAIWAN EDITION · EST. 2026</span>
-      <span>INTERNATIONAL EDUCATION · UNIVERSITIES · POLICY · GLOBAL MOBILITY</span>
-    </div>
-  </div>
-
   <div class="container masthead bilingual-masthead version-c-masthead">
-    <div class="masthead-side masthead-left">International Education<br />Journalism &amp; Analysis</div>
+
     <a class="brand bilingual-brand version-c-brand" href={link()} aria-label="Global Education News 環球教育新聞網 首頁">
       <div class="brand-title-stack">
         <div class="brand-en-primary">Global Education News</div>
         <div class="brand-zh-secondary">環球教育新聞網</div>
       </div>
-      <div class="brand-subtitle">國內外國際教育新聞・大學科系選擇與申請・獎學金雷達<br />深度探討文章-Peter 的國際教育講座</div>
-      <div class="brand-subtitle-en">EDUCATION NEWS · UNIVERSITIES & ADMISSIONS · SCHOLARSHIPS · PETER’S INSIGHTS</div>
-    </a>
-    <div class="masthead-side masthead-right">Taiwan · Asia<br />Global Perspective</div>
+      </a>
+    <div class="reader-tools"><a href="/search/">⌕ 站內搜尋</a><a class="reader-line" href="https://lin.ee/4QqTZ2S">LINE 升學諮詢</a></div>
   </div>
 
   <div class="masthead-rule container" aria-hidden="true"><span></span></div>

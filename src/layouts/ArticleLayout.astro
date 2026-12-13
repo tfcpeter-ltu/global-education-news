@@ -114,6 +114,7 @@ const fmtTime = (value?: Date) => value ? new Intl.DateTimeFormat('zh-TW', { hou
       </figure>
       {disclosure && <p class="disclosure"><strong>利益揭露：</strong>{disclosure}</p>}
       <div class="article-body"><slot /></div>
+      <aside class="reader-help"><div><strong>想討論海外升學規劃？</strong><p>由 LTU OSSD 台加高中雙聯學制提供課程與升學諮詢。簽證資格請向官方機關確認。</p></div><a class="reader-line" href="https://lin.ee/4QqTZ2S">LINE 升學諮詢</a></aside>
       {sources.length > 0 && (
         <aside class="source-box">
           <strong>官方資料與消息來源</strong>

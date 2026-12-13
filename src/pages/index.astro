@@ -121,12 +121,12 @@ const heroFollowups = internationalStories.filter((story: any) => story.url !== 
 const latest = internationalStories.slice(0, 6);
 ---
 <BaseLayout pageType="CollectionPage">
-  <HomeFloatingAd />
+
   <div class="container">
     <section class="home-education-intro" aria-labelledby="home-education-heading">
       <h1 id="home-education-heading">國際教育新聞與全球升學情報</h1>
       <p>追蹤全球教育政策、大學招生與留學資訊，從最新消息找到制度解析、申請準備與獎學金。</p>
-      <EducationLinks compact />
+
     </section>
     {lead ? (
       <section class="hero visual-hero">
@@ -309,6 +309,8 @@ const latest = internationalStories.slice(0, 6);
       cards.forEach((card, index) => { card.hidden = !visible.has(index); });
     })();
   </script>
+  <div class="container"><EducationLinks compact /></div>
+  <HomeFloatingAd />
 </BaseLayout>
 
 <style>

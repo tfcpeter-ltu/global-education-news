@@ -30,6 +30,7 @@ const groups = [
           {group.id==='tour' && <div class="tour-note"><strong>遊學短影音，從這裡開始</strong><p>英國唐頓女王學院、加拿大皇冠高中，以及暑期學校與營隊。LTU 關聯課程介紹；含 AI 旁白或情境示意的影片均在簡介標示。</p></div>}
           <div class="library-heading"><h3>{group.id==='study'?'留學影片庫':'遊學影片庫'}</h3><a href={group.id==='study'?'/study-abroad/':'https://www.ossdtw.com/'} target={group.id==='tour'?'_blank':undefined} rel={group.id==='tour'?'noopener noreferrer':undefined}>{group.id==='study'?'留學導航 ↗':'LTU 課程資訊 ↗'}</a></div>
           <div class="video-grid">{group.videos.map(v=><VlogCard video={v} />)}</div>
+          <button class="reader-more" type="button" data-more-videos hidden>載入其餘影片</button>
           <div class="column-empty" data-empty={group.id} hidden><h3>目前沒有符合的影片</h3><p>試試其他關鍵字，或切換影片分類。</p></div>
         </section>)}
       </div>
@@ -41,6 +42,7 @@ const groups = [
 <script>
   import { nextVideoIndex, endedVideoIndex } from '../../lib/vlog-playlist.mjs';
   const page = document.querySelector<HTMLElement>('.vlog-page')!;
+  const loaders: Array<() => Promise<void>> = [];
   const cards = Array.from(page.querySelectorAll<HTMLElement>('.video-card'));
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   const win = window as any;
@@ -106,7 +108,35 @@ const groups = [
     root.querySelector('.poster-play')!.addEventListener('click',()=>void play(queue[current]));
     action('previous').addEventListener('click',()=>void play(queue[nextVideoIndex(current,queue.length,-1)]));
     action('next').addEventListener('click',()=>void play(queue[nextVideoIndex(current,queue.length)]));
-    queue.forEach(card=>card.querySelector('button')!.addEventListener('click',()=>void play(card,true)));
+    const grid = column.querySelector<HTMLElement>('.video-grid')!;
+    const more = column.querySelector<HTMLButtonElement>('[data-more-videos]')!;
+    grid.addEventListener('click', event => {
+      const card = (event.target as Element).closest<HTMLElement>('.card-play')?.closest<HTMLElement>('.video-card');
+      if (card) void play(card,true);
+    });
+    let loadingMore: Promise<void> | undefined;
+    async function load(){
+      if (!more.dataset.src) return;
+      if (loadingMore) return loadingMore;
+      more.disabled=true;
+      loadingMore=fetch(more.dataset.src).then(res=>{
+        if(!res.ok) throw Error();
+        return res.json();
+      }).then(markup=>{
+        grid.insertAdjacentHTML('beforeend',markup);
+        const extra=Array.from(grid.querySelectorAll<HTMLElement>('.video-card')).slice(queue.length);
+        queue.push(...extra);
+        if(group==='study') slides.push(...extra.filter(c=>c.dataset.featured==='true'));
+        more.hidden=true;
+        delete more.dataset.src;
+      }).catch(()=>{
+        more.textContent='↻ '+more.textContent!.replace(/^↻ /,'');
+        throw Error('Video list unavailable');
+      }).finally(()=>{more.disabled=false;loadingMore=undefined;});
+      return loadingMore;
+    }
+    loaders.push(load);
+    more.onclick=()=>{void load().then(()=>{if(query.value||filter!=='all') search()}).catch(()=>{})};
     function updateToggle(){action('carousel').setAttribute('aria-pressed',String(paused));role('pause-label').hidden=paused;role('resume-label').hidden=!paused;}
     updateToggle();action('carousel').addEventListener('click',()=>{paused=!paused;updateToggle();});
     root.addEventListener('mouseenter',()=>hovering=true);root.addEventListener('mouseleave',()=>hovering=false);
@@ -118,7 +148,9 @@ const groups = [
     if(card)void controllers.find(c=>c.group===card.closest<HTMLElement>('[data-group]')!.dataset.group)?.play(card,true);
   }));
   let filter='all';const query=page.querySelector<HTMLInputElement>('#vlog-query')!;
-  function search(){
+  async function search(){
+    try { await Promise.all(loaders.map(load=>load())); }
+    catch { return; }
     const term=query.value.trim().toLocaleLowerCase();let total=0;const counts:Record<string,number>={};
     page.dataset.searching=String(Boolean(term)||filter!=='all');
     page.querySelectorAll<HTMLElement>('[data-group]').forEach(column=>{

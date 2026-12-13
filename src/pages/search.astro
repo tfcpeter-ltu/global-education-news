@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="站內搜尋｜環球教育新聞網" description="搜尋新聞、獎學金與升學專題的標題和摘要。">
+  <section class="reader-search container">
+    <h1>站內搜尋</h1>
+    <form role="search">
+      <input type="search" name="q" aria-label="搜尋標題與摘要" placeholder="搜尋新聞、獎學金、學校或國家" required />
+      <button type="submit">搜尋</button>
+    </form>
+    <p role="status"><span id="matches"></span> <span>筆結果</span></p>
+    <p id="search-error" hidden>目前無法讀取索引，請重新整理後再試。</p>
+    <ol></ol>
+    <button type="button" class="reader-more" hidden>顯示更多結果</button>
+  </section>
+</BaseLayout>
+<script>
+  const area = document.querySelector<HTMLElement>('.reader-search')!;
+  const input = area.querySelector('input')!;
+  const list = area.querySelector('ol')!;
+  const more = area.querySelector<HTMLButtonElement>('.reader-more')!;
+  const normalize = (s:string) => s.normalize('NFKC').toLowerCase().replaceAll('臺','台');
+  let results:string[][] = [], offset=0;
+  function append(){
+    for(const [path,title,summary] of results.slice(offset,offset+20)){
+      const li=document.createElement('li'), link=document.createElement('a'), p=document.createElement('p');
+      link.href=path; link.textContent=title; p.textContent=summary;
+      li.append(link,p); list.append(li);
+    }
+    offset+=20; more.hidden=offset>=results.length;
+  }
+  more.onclick=append;
+  input.value=new URLSearchParams(location.search).get('q') || '';
+  area.querySelector('form')!.onsubmit=e=>{
+    e.preventDefault();
+    const url=new URL(location.href); url.searchParams.set('q',input.value); history.replaceState(null,'',url);
+  };
+  const prefix=location.pathname.replace(/\/search\/?$/, '');
+  fetch(prefix+'/reader-index.json').then(r=>r.json()).then((rows:string[][])=>{
+    function render(){
+      const terms=normalize(input.value.trim()).split(/\s+/).filter(Boolean);
+      results=terms.length?rows.filter(([path,title,desc])=>terms.every(t=>normalize(title+' '+desc+' '+path).includes(t)))
+        .sort((a,b)=>Number(normalize(b[1]).includes(terms[0]))-Number(normalize(a[1]).includes(terms[0]))):[];
+      area.querySelector('#matches')!.textContent=String(results.length);
+      list.replaceChildren(); offset=0; append();
+    }
+    input.oninput=render; render();
+  }).catch(()=>{area.querySelector<HTMLElement>('#search-error')!.hidden=false});
+</script>
+<style>
+.reader-search{max-width:820px;padding:2rem 1rem 5rem}
+form{display:flex;gap:.5rem}
+input{flex:1;min-width:0;padding:.8rem;font-size:1rem;border:1px solid #8795a1}
+button{background:#15344b;color:white;padding:.7rem 1rem;border:none;cursor:pointer}
+ol{padding:0;list-style:none}
+ol :global(li){border-top:1px solid #dcd6ca;padding:1rem 0}
+ol :global(li a){color:#173953;font-size:1.15rem;font-weight:bold}
+</style>

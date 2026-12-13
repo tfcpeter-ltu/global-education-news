@@ -4,6 +4,7 @@ Never translate program identifiers, form values, URLs, stored member data or so
 import os, re, json, hashlib, pathlib, urllib.request, zipfile, time, sys
 from lxml import html, etree
 from copy import deepcopy
+import reader
 from reading_languages import dictionaries
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 DIST=ROOT/'dist'; CACHE=ROOT/'src/data/i18n/en.json'; OVERRIDES=ROOT/'src/data/i18n/en-overrides.json'; AD_OVERRIDES=ROOT/'src/data/i18n/advertise-overrides.json'
@@ -205,6 +206,7 @@ def render_page(p,doc,original,locale):
  for el in doc.xpath('//meta[@property="og:url"]'):el.set('content',SITE+'/'+locale+original)
  for el in doc.xpath('//meta[@property="og:locale"]'):el.set('content',OG[locale])
  decorate(doc,original,locale)
+ reader.prepare(DIST,doc,original,locale)
  dest=DIST/locale/p.relative_to(DIST);dest.parent.mkdir(parents=True,exist_ok=True);dest.write_bytes(etree.tostring(doc,encoding='utf-8',method='html',doctype='<!DOCTYPE html>'))
 for p,doc in docs:
  original=page_url(p)
@@ -214,6 +216,7 @@ for p,doc in docs:
  for locale in editions:
   render_page(p,deepcopy(doc),original,locale)
  decorate(doc,original,'zh')
+ reader.prepare(DIST,doc,original,'zh')
  p.write_bytes(etree.tostring(doc,encoding='utf-8',method='html',doctype='<!DOCTYPE html>'))
 for locale,dictionary in editions.items():
  filename='bilingual-dictionary.json' if locale=='en' else locale+'-dictionary.json'
@@ -230,3 +233,5 @@ for name in ['sitemap-index.xml','sitemap.xml']:
   tree=etree.parse(str(index));node=etree.SubElement(tree.getroot(),'{'+namespace+'}sitemap');etree.SubElement(node,'{'+namespace+'}loc').text=SITE+'/english-sitemap.xml';tree.write(str(index),encoding='utf-8',xml_declaration=True)
 report={'pages':len(docs),'translationStrings':len(cache),'newStrings':len(missing),'engine':'Argos/OpenNMT zh-en 1.9 / CTranslate2','englishPrefix':'/en/','languages':list(LANG),'translatedAt':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime())}
 (ROOT/'.bilingual/build-report.json').write_text(json.dumps(report,indent=2),encoding='utf-8');print(json.dumps(report),flush=True)
+
+reader.finish(DIST)

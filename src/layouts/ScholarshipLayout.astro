@@ -68,7 +68,7 @@ const titleText = `${title}｜國際獎學金雷達`;
         {published && <span>發布：{fmtDate(published)}</span>}
         {modified && updated && <span>更新：{fmtDate(modified)}</span>}
         {evidence.statusReviewDate && <span>時程盤點：{evidence.statusReviewDate}</span>}
-        {slug.startsWith('catalog-') ? <span>資格查核紀錄：種子資料，待實際查核</span> : <span>資格查核紀錄：{verificationDate ?? '未記錄'}</span>}
+        {slug.startsWith('catalog-') ? <span>申請資格尚未核實，請查閱主辦單位最新公告。</span> : <span>資格查核紀錄：{verificationDate ?? '未記錄'}</span>}
       </div>
 
       <div class="article-body"><slot /></div>

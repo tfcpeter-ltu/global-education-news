@@ -52,9 +52,25 @@ const newsOgImage = `${base}images/news-og.jpg`;
           );
         })}
       </div>
+      <button type="button" class="reader-more" id="more-news" hidden>更多新聞</button>
       <AdPlacement placement="N2" format="card" />
     </div>
   </section>
   <link rel="stylesheet" href="/ads/home-floating.css?v=20260925-n1" />
   <script is:inline src="/ads/section-floating.js?v=20260925-n1"></script>
+  <script>
+    const more = document.querySelector<HTMLButtonElement>('#more-news')!;
+    more.addEventListener('click', async () => {
+      more.disabled = true;
+      try {
+        const response = await fetch(more.dataset.next!);
+        if (!response.ok) throw Error();
+        const {markup,next} = await response.json();
+        more.previousElementSibling!.insertAdjacentHTML('beforeend',markup);
+        more.hidden = !next;
+        more.dataset.next = next;
+      } catch { more.textContent = '↻ ' + more.textContent!.replace(/^↻ /,''); }
+      finally { more.disabled = false; }
+    });
+  </script>
 </BaseLayout>
