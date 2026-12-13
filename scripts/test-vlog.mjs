@@ -25,7 +25,7 @@ if(process.argv.includes('--built')){
   for(const route of ['vlog/index.html','en/vlog/index.html']){
     let html=fs.readFileSync(new URL(`../dist/${route}`,import.meta.url),'utf8');
     assert.ok((html.match(/class="video-card"/g)??[]).length<=32,'Limit initial video list');
-    html=html.replace(/data-src="([^"]+\/vlog\/(?:study|tour)\.json)"/g,(_,path)=>
+    html=html.replace(/data-src="([^"]*\/vlog\/(?:study|tour)\.json)"/g,(_,path)=>
       JSON.parse(fs.readFileSync(new URL('../dist'+path,import.meta.url),'utf8')));
     assert.equal((html.match(/class="video-card"/g)??[]).length,videos.length,'Each video belongs to one playback queue');
     assert.equal((html.match(/data-player="study"/g)??[]).length,1);assert.equal((html.match(/data-player="tour"/g)??[]).length,1);
