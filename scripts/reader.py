@@ -47,7 +47,10 @@ def prepare(root, doc, route, locale):
                 button.attrib.pop('hidden', None)
                 button.set('data-src', f'{prefix}/vlog/{group}.json')
                 dump(folder / 'vlog' / (group + '.json'), extract(rest))
-    if route == '/search/' or doc.xpath('//meta[@name="robots" and contains(@content,"noindex")]'):
+    if route == '/search/':
+        assert doc.xpath('//script[@src="/reader-search.js"]') and (root / 'reader-search.js').is_file()
+        return
+    if doc.xpath('//meta[@name="robots" and contains(@content,"noindex")]'):
         return
     title = ' '.join(doc.xpath('//main//h1[1]//text()') or doc.xpath('//title/text()'))
     description = ''.join(doc.xpath('//meta[@name="description"]/@content'))

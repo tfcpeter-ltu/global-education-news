@@ -14,12 +14,12 @@ const isScholarshipRadar = Astro.url.pathname === '/scholarships/' || Astro.url.
         <div class="brand-zh-secondary">環球教育新聞網</div>
       </div>
       </a>
-    <div class="reader-tools"><a href="/search/">⌕ 站內搜尋</a><a class="reader-line" href="https://lin.ee/4QqTZ2S">LINE 升學諮詢</a></div>
+    <div class="reader-tools"><button hidden type="button" aria-controls="reader-navigation" aria-expanded="false" class="reader-menu">☰ 選單</button><a href="/search/">⌕ 站內搜尋</a><a class="reader-line" href="https://lin.ee/4QqTZ2S">LINE 升學諮詢</a></div>
   </div>
 
   <div class="masthead-rule container" aria-hidden="true"><span></span></div>
 
-  <nav class="nav" aria-label="主要導覽">
+  <nav id="reader-navigation" class="nav" aria-label="主要導覽">
     <div class="container">
       <details class="overseas-menu home-menu"><summary class="bilingual-nav" aria-label="首頁 Home"><span>首頁 <span aria-hidden="true">▾</span></span><small>Home</small></summary><div class="overseas-options"><a href={link()}>首頁總覽</a><a href={link('international-education/')}>國際教育總覽</a><a href={link('news/')}>國際教育新聞</a><a href="https://www.ltuedu.net/bookstore/">LTU 網路書局</a></div></details>
       <a class="bilingual-nav journal-nav" href="https://studyabmag.globalednews.com/" aria-label="留遊學交換誌 Study Abroad Magazine"><span>留遊學交換誌</span><small>Study Abroad Magazine</small></a>
@@ -81,6 +81,11 @@ const isScholarshipRadar = Astro.url.pathname === '/scholarships/' || Astro.url.
 </header>
 
 <script>
+  const toggle = document.querySelector<HTMLButtonElement>('.reader-menu')!;
+  toggle.hidden = false;
+  toggle.addEventListener('click', () => {
+    toggle.setAttribute('aria-expanded', String(toggle.getAttribute('aria-expanded') !== 'true'));
+  });
   document.querySelectorAll<HTMLDetailsElement>('.overseas-menu').forEach((menu) => {
     document.addEventListener('click', (event) => {
       if (event.target instanceof Node && !menu.contains(event.target)) menu.open = false;

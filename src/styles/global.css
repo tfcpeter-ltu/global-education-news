@@ -228,3 +228,12 @@ body .vlog-page .back-home{display:none}
  body .site-header .nav .bilingual-nav{font-size:.84rem}
  .reader-tools a{padding:7px 12px}
 }
+
+.reader-menu{display:none}
+@media(max-width:680px){
+  .reader-menu:not([hidden]){display:block;background:transparent;color:#16354d;border:0;padding:8px;font:600 .9rem Arial,sans-serif;cursor:pointer}
+  .site-header:has(.reader-menu:not([hidden])[aria-expanded="false"]) #reader-navigation{display:none}
+  .reader-tools{justify-content:center;gap:6px}
+  body .language-bar .language-inner nav{display:flex!important;overflow-x:auto;flex-wrap:nowrap!important;justify-content:flex-start!important}
+  body .language-bar .language-inner nav a{flex:1 0 auto;min-height:36px!important;padding:6px 9px!important;font-size:12px!important}
+}
