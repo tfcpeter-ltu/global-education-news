@@ -44,10 +44,14 @@ export const GET: APIRoute = () => {
   const lastBuild = new Date().toUTCString();
   const latestDate = items[0]?.date ? new Date(items[0].date).toUTCString() : lastBuild;
 
-  let xmlItems = items.map((item: any) => {
+  let xmlItems = items.map((item: any, index: number) => {
     const photo = getStoryImageInfo(item);
     const image = absoluteImage(photo.url);
-    const description = `<p>${esc(item.description ?? '')}</p>`;
+    // Keep the reading recommendation inside the lead item so it never displaces a scholarship.
+    const reading = index === 0
+      ? '<hr /><p><strong>延伸閱讀｜<a href="https://www.ltuedu.net/bookstore/">LTU 網路書局</a></strong></p><p>選大學，除了排名還能看什麼？和孩子一起翻閱《我是如何選擇英國大學的》書介，或從美國、加拿大大學申請年鑑的書目開始，找出想進一步了解的學校。</p>'
+      : '';
+    const description = `<p>${esc(item.description ?? '')}</p>${reading}`;
     return `
     <item>
       <title>${esc(item.title)}</title>

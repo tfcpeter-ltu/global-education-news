@@ -18,6 +18,9 @@ GLOBAL EDUCATION WEEKLY
 國際教育週報
 Global Education News｜Taiwan Edition
 
+### LTU 網路書局
+每期首篇摘要後保留 RSS 內的延伸閱讀區與 https://www.ltuedu.net/bookstore/ 連結。預覽確認顯示一次，不另占新聞或獎學金名額。
+
 ### Opening note
 本週精選台灣與全球最值得關注的國際教育新聞、大學招生、留學政策與教育趨勢，另附台灣國際獎學金本週新增項目的摘要及連結。以下內容均可點擊標題閱讀完整文章與來源。
 
