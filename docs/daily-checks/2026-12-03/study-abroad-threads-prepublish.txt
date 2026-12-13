@@ -1,0 +1,41 @@
+
+  - button "取消":
+    - generic: 取消
+  - heading "新串文" [level=1]:
+    - generic: 新串文
+  - button "草稿":
+  - button "更多":
+  - img "ltuossdtw的大頭貼照"
+  - generic: ltuossdtw
+  - searchbox "社群或主題"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph:
+      - text: 拿到荷蘭大學錄取，住宿就有著落嗎？
+      - text: 代爾夫特理工提醒：付住宿服務費，仍不保證有房。
+      - text: 住宿服務費於資料上傳住宿入口後不能退；房租另計。先查申請流程與退款階段，同時準備替代房源。
+      - text: 留學DIY：https://globalednews.com/study-abroad/
+      - text: 免費會員週報：https://globalednews.com/newsletter/
+      - text: 照片：Nol Aders / CC BY-SA 3.0
+      - link "https://globalednews.com/images/daily/2026-12-03/credits.html#delft":
+        - /url: https://globalednews.com/images/daily/2026-12-03/credits.html#delft
+  - img "圖像"
+  - button "移除":
+    - img "移除"
+  - button "附加動作":
+  - button "選擇「讚」特效":
+    - img "選擇「讚」特效"
+  - button "新增表情符號":
+    - img "新增表情符號"
+  - button "加上貼圖":
+    - img "加上貼圖"
+  - button "新增地點":
+    - img "新增地點"
+  - img "ltuossdtw的大頭貼照"
+  - button "新增到串文":
+    - generic: 新增到串文
+  - button "發佈":
+    - generic: 發佈
+  - button "貼文選項":
+    - generic: 貼文選項
+  - button "Threads 朋友":
+    - generic: Threads 朋友

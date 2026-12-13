@@ -1,0 +1,57 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+- dialog "廣告選項":
+  - button "關閉":
+  - figure
+  - button "Peter Chen":
+    - paragraph: Peter Chen
+  - button "向所有人公開":
+    - paragraph: 向所有人公開
+  - button "回應：所有人":
+    - paragraph: 回應：所有人
+  - button "新增合作者":
+    - paragraph: 新增合作者
+  - status
+  - textbox [active]:
+    - paragraph: 台灣學生國際獎學金雷達
+    - paragraph: 協助升學輔導與家庭選校，把補助條件連回原始公告。
+    - paragraph: Global Education News｜環球教育新聞提供免費開放、具公益性質的資訊整理。目前收錄319筆獎學金資料，可依國家、學位與申請狀態查找，了解補助、資格、期限與官方來源。收錄總量包含不同申請狀態，不代表全部開放。
+    - paragraph: https://globalednews.com/scholarships/
+    - paragraph: 2026-12-04最新獎學金①
+    - paragraph: 歐洲材料工程碩士AMASE：全額獎學金每月€1,400、最多24個月，另依規則免學費。台灣學生可申請，須符合相關學士與各校語言要求；部分科系即使例外錄取仍無獎學金資格，須查完整排除清單。瑞典Luleå作為第一所學校者2027/1/15截止，其餘第一校2/15截止；移動安排與居住國會影響津貼資格。
+    - paragraph: https://globalednews.com/scholarships/items/2026-11-amase-materials-masters-2027/
+    - paragraph: 最新獎學金②
+    - paragraph: 土壤與全球變遷碩士IMSOGLO：每月€1,400、最多24個月，獲獎者免課程參與費。須有相關學士、自然科學學分與英文資格；台灣等非EEA申請者，學位須於2027/2/28截止前完成。申請系統要勾選獎學金，錄取不等於自動獲獎。
+    - paragraph: https://globalednews.com/scholarships/items/2026-11-imsoglo-soils-global-change-2027/
+    - paragraph: 最新獎學金③
+    - paragraph: 國際人道援助碩士NOHA：每月€1,400、最多24個月，獲獎者免強制參與費。台灣學生可依一般名額競爭，須具相關學士與語言資格；不同第一校另有法文或西文要求。台北2026/12/16 07:59截止，應提早完成；曾獲同類Erasmus Mundus資助者須查排除規定。
+    - paragraph: https://globalednews.com/scholarships/items/2026-11-noha-humanitarian-action-2027/
+    - paragraph: 最新環球教育新聞
+    - paragraph: 英國LSI/IH Portsmouth停辦，整理接續課程支援與付款證明查核，協助學生與家庭確認下一步。
+    - paragraph: https://globalednews.com/news/lsi-ih-portsmouth-closure-student-support-2026/
+    - paragraph: 追蹤環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+    - paragraph: https://globalednews.com/newsletter/
+  - button:
+    - figure
+  - button "Edit":
+  - button "Close":
+  - button "校對":
+    - generic: 校對
+  - button "顯示表情符號選擇工具":
+  - link "已排定":
+    - /url: https://www.linkedin.com/sharing/compose
+  - button "發表":
+    - generic: 發表
+  - heading "0 則通知" [level=2]

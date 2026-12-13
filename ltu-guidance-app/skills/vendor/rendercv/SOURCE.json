@@ -1,0 +1,11 @@
+{
+  "repository": "rendercv/rendercv",
+  "commit": "1d4b87bc427e4cf61c0ef49623c971b0e2224708",
+  "retrieved": "2026-12-05",
+  "files": {
+    "schema.json": "schema.json",
+    "LICENSE": "LICENSE",
+    "sample.yaml": "src/rendercv/schema/sample_content.yaml",
+    "entries.yaml": "docs/user_guide/sample_entries.yaml"
+  }
+}

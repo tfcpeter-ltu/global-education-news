@@ -1,0 +1,1821 @@
+{
+  "schemaVersion": 1,
+  "campaign": "study-abroad",
+  "timezone": "Asia/Taipei",
+  "createdAt": "2026-09-15",
+  "entries": [
+    {
+      "date": "2026-09-15",
+      "country": "canada",
+      "schoolName": "University of Waterloo",
+      "storyAngle": "1957-coop-launch",
+      "CTA": "追蹤",
+      "contentPath": "docs/social-posts/2026-09-15/study-abroad--canada--waterloo--launch.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "network": "facebook",
+          "id": "pfbid02wnYEV8xW7ZZQaTY5hQ8ZcbDSUJiojbioe9kRf7uU8VsjEdgBbNEpJeTVehjUrdS6l",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02wnYEV8xW7ZZQaTY5hQ8ZcbDSUJiojbioe9kRf7uU8VsjEdgBbNEpJeTVehjUrdS6l",
+          "status": "PUBLISHED",
+          "method": "direct-browser",
+          "verifiedAt": "2026-09-15 05:27:55 UTC",
+          "publishedTimePrecision": "observed-only",
+          "imageCount": 2,
+          "crosspost": false
+        },
+        {
+          "network": "threads",
+          "id": "DdS87uKE1lZ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DdS87uKE1lZ",
+          "status": "PUBLISHED",
+          "method": "direct-browser",
+          "verifiedAt": "2026-09-15 05:27:55 UTC",
+          "publishedTimePrecision": "observed-only",
+          "imageCount": 2,
+          "crosspost": false
+        },
+        {
+          "network": "instagram",
+          "id": "DdS9RLsk5v2",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DdS9RLsk5v2/",
+          "status": "PUBLISHED",
+          "method": "direct-browser",
+          "verifiedAt": "2026-09-15 05:27:55 UTC",
+          "publishedTimePrecision": "observed-only",
+          "imageCount": 2,
+          "crosspost": false
+        }
+      ]
+    },
+    {
+      "date": "2026-09-16",
+      "country": "uk",
+      "schoolName": "University of Cambridge",
+      "storyAngle": "1209-history",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-09-16/study-abroad--uk--cambridge--history.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "id": "DdVj1iKk3yw",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DdVj1iKk3yw",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-16T05:51:22.380Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "id": "pfbid0g5ctrNthhMkEHt2DUAPQy5PgZJU9sGAqRMGxZP3UeZYHhtYFKgiPVPk8qkP232Mpl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0g5ctrNthhMkEHt2DUAPQy5PgZJU9sGAqRMGxZP3UeZYHhtYFKgiPVPk8qkP232Mpl",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-16T05:52:58.449Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "id": "7505866309402808321",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7505866309402808321/",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-16T05:55:18.333Z",
+          "imageMode": "two-website-screenshots"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "id": "DdVlg1Ak-Fz",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DdVlg1Ak-Fz/",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-16T05:59:32.757Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-18",
+      "country": "japan",
+      "schoolName": "Kyoto University",
+      "storyAngle": "1897-history-and-official-course-check",
+      "contentPath": "docs/social-posts/2026-09-18/study-abroad--japan--kyoto--history.json",
+      "CTA": "免費加入會員",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "status": "PUBLISHED",
+          "id": "DdZ1aLYE3Mf",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DdZ1aLYE3Mf",
+          "publishedAt": "2026-09-17T21:32:50.000Z",
+          "verifiedAt": "2026-09-17T21:34:20.876Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "version": 1
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "status": "PUBLISHED",
+          "id": "DdZ170rkyav",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DdZ170rkyav/",
+          "publishedAt": "2026-09-17T21:37:26.000Z",
+          "verifiedAt": "2026-09-17T21:39:50.741Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "version": 1
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "status": "PUBLISHED",
+          "id": "pfbid02QsXfLgH5Vvc4jsxQmW2VQgFaH5cXHn719XpSen81reJSxa1HpCvo5zXtVMAPpVaWl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02QsXfLgH5Vvc4jsxQmW2VQgFaH5cXHn719XpSen81reJSxa1HpCvo5zXtVMAPpVaWl",
+          "observedAt": "2026-09-17T21:40:15.113Z",
+          "verifiedAt": "2026-09-17T21:40:15.114Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "version": 1,
+          "imageCount": 2,
+          "screenshotAddedAt": "2026-09-17T22:18:41.774Z",
+          "screenshotPhotoId": "1064027049706826"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "id": "7506472380643328000",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7506472380643328000/",
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "version": 1,
+          "observedAt": "2026-09-17T22:02:12.886Z",
+          "verifiedAt": "2026-09-17T22:02:12.886Z",
+          "imageMode": "uploaded licensed Kyoto campus photo"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-19",
+      "country": "australia",
+      "schoolName": "University of Melbourne",
+      "storyAngle": "1853-history-and-course-verification",
+      "contentPath": "docs/social-posts/2026-09-19/study-abroad--australia--melbourne.json",
+      "campaign": "study-abroad",
+      "CTA": "免費加入會員",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "id": "Ddd5DaEE86w",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Ddd5DaEE86w",
+          "version": 1,
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-19T11:22:21.630Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-19T11:22:21.630Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "id": "pfbid02Z5U6UNh71sgieS9beGiB3dT6AZGibU5JwVFJeWw1QhSaMTFJ33eDjKm8uEpdzXLQl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02Z5U6UNh71sgieS9beGiB3dT6AZGibU5JwVFJeWw1QhSaMTFJ33eDjKm8uEpdzXLQl",
+          "version": 1,
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-19T11:27:10.913Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-19T11:27:10.913Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "id": "Ddd51yEk0Vw",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Ddd51yEk0Vw/",
+          "version": 1,
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-19T11:29:17.525Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-19T11:29:17.525Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "id": "7507038377070759936",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7507038377070759936/",
+          "version": 1,
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-09-19T11:30:45.559Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-19T11:30:45.559Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-21",
+      "campaign": "study-abroad",
+      "country": "新加坡",
+      "schoolName": "Singapore University of Technology and Design",
+      "storyAngle": "從歷史畢業專題看跨領域設計",
+      "topic": "singapore",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-09-21/study-abroad--singapore--sutd--capstone.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "version": 1,
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/university-detail.html?school=Singapore%20University%20of%20Technology%20and%20Design&major=AI",
+          "attemptedAt": "2026-09-21T11:57:25.670Z",
+          "id": "7507769963118657537",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7507769963118657537/",
+          "verifiedAt": "2026-09-21T11:57:50.760Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "version": 1,
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/university-detail.html?school=Singapore%20University%20of%20Technology%20and%20Design&major=AI",
+          "attemptedAt": "2026-09-21T11:59:56.119Z",
+          "id": "DdjHBtqkyx6",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DdjHBtqkyx6",
+          "verifiedAt": "2026-09-21T12:00:21.643Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "version": 1,
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/university-detail.html?school=Singapore%20University%20of%20Technology%20and%20Design&major=AI",
+          "attemptedAt": "2026-09-21T12:15:00.375Z",
+          "id": "DdjIv-jkwb_",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DdjIv-jkwb_/",
+          "verifiedAt": "2026-09-21T12:16:01.250Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "version": 1,
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/university-detail.html?school=Singapore%20University%20of%20Technology%20and%20Design&major=AI",
+          "attemptedAt": "2026-09-21T12:30:32.040Z",
+          "id": "pfbid0318cJePsvPB7B4zyPsYCcSp47odsNwCe1qWe6kkjffz647JpU5HGpkzxTdvBXv2bMl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0318cJePsvPB7B4zyPsYCcSp47odsNwCe1qWe6kkjffz647JpU5HGpkzxTdvBXv2bMl",
+          "verifiedAt": "2026-09-21T12:31:01.703Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-22",
+      "campaign": "study-abroad",
+      "country": "荷蘭",
+      "schoolName": "Delft University of Technology",
+      "storyAngle": "1842 皇家學院與工程教育傳統",
+      "topic": "netherlands",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-09-22/study-abroad--netherlands--delft.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "version": 1,
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "status": "PUBLISHED",
+          "attemptedAt": "2026-09-21T21:41:57.364Z",
+          "id": "7507917087625965568",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7507917087625965568/",
+          "verifiedAt": "2026-09-21T21:42:35.952Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "version": 1,
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "status": "PUBLISHED",
+          "attemptedAt": "2026-09-21T21:44:39.219Z",
+          "id": "pfbid0EgpEPr1naUywWq5Nwsc6j4yjvyhvei7q7iZNB5LH2EAnocDRvadHVeJW7SKj2atjl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0EgpEPr1naUywWq5Nwsc6j4yjvyhvei7q7iZNB5LH2EAnocDRvadHVeJW7SKj2atjl",
+          "verifiedAt": "2026-09-21T21:45:32.187Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "version": 1,
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "status": "PUBLISHED",
+          "attemptedAt": "2026-09-21T21:47:31.480Z",
+          "id": "DdkKRkjk-mN",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DdkKRkjk-mN",
+          "verifiedAt": "2026-09-21T21:48:28.630Z"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "version": 1,
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "status": "PUBLISHED",
+          "attemptedAt": "2026-09-21T22:00:38.356Z",
+          "id": "DdkLxznk6hS",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DdkLxznk6hS/",
+          "verifiedAt": "2026-09-21T22:01:33.869Z"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-24",
+      "campaign": "study-abroad",
+      "status": "published",
+      "version": "v1",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-09-24/study-abroad--uk--manchester-history.json",
+      "publishedPosts": [
+        {
+          "date": "2026-09-24",
+          "campaign": "study-abroad",
+          "schoolName": "University of Manchester",
+          "network": "threads",
+          "account": "ltuossdtw",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "createdAt": "2026-09-24T09:07:00+08:00",
+          "dedupe": "Refreshed profile latest Chevening and Dundee. No Manchester in local social/history records; no other study-abroad send today.",
+          "id": "Ddpquo0E6Ij",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Ddpquo0E6Ij",
+          "verifiedAt": "2026-09-24T09:07:35+08:00",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "previewVerified": true
+        },
+        {
+          "date": "2026-09-24",
+          "campaign": "study-abroad",
+          "schoolName": "University of Manchester",
+          "network": "instagram",
+          "account": "ltuossdtw",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "createdAt": "2026-09-24T09:13:00+08:00",
+          "dedupe": "Latest IG profile checked: Chevening, Dundee, HK; no Manchester. No IG send for this campaign today.",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "id": "Ddprv29k59e",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Ddprv29k59e/",
+          "verifiedAt": "2026-09-24T09:16:00+08:00",
+          "threadsSync": false,
+          "previewVerified": true
+        },
+        {
+          "date": "2026-09-24",
+          "campaign": "study-abroad",
+          "schoolName": "University of Manchester",
+          "network": "linkedin",
+          "account": "https://www.linkedin.com/in/peter-chen-26a754228/",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "createdAt": "2026-09-24T09:16:00+08:00",
+          "dedupe": "Profile latest scholarship/news; latest DIY Delft two days ago. No Manchester.",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "id": "7508697739606794242",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7508697739606794242/",
+          "verifiedAt": "2026-09-24T09:24:31+08:00",
+          "previewVerified": true
+        },
+        {
+          "date": "2026-09-24",
+          "campaign": "study-abroad",
+          "schoolName": "University of Manchester",
+          "network": "facebook",
+          "account": "101904929207004",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "createdAt": "2026-09-24T10:51:00+08:00",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "dedupe": "Business Suite published latest Chevening/Dundee/HK; no Manchester FB; schedule empty",
+          "id": "1069342385841959",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1069342385841959",
+          "publishedAt": "2026-09-24T10:52:00+08:00",
+          "verifiedAt": "2026-09-24T10:54:00+08:00",
+          "previewVerified": true
+        }
+      ],
+      "country": "uk",
+      "schoolName": "University of Manchester",
+      "storyAngle": "2004 merger and researching current courses"
+    },
+    {
+      "date": "2026-09-25",
+      "campaign": "study-abroad",
+      "country": "canada",
+      "schoolName": "McGill University",
+      "storyAngle": "1821 charter and current course/city research",
+      "status": "published",
+      "version": "v1",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-09-25/study-abroad--mcgill-history.json",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "version": "v1",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-25T05:56:15.222422+08:00",
+          "status": "PUBLISHED",
+          "id": "Ddr5kKSExxq",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Ddr5kKSExxq",
+          "verifiedAt": "2026-09-25T05:56:15.222422+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "version": "v1",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-25T06:15:58.798574+08:00",
+          "status": "PUBLISHED",
+          "id": "Ddr7v5_k6CX",
+          "publicUrl": "https://www.instagram.com/p/Ddr7v5_k6CX/",
+          "verifiedAt": "2026-09-25T06:15:58.798574+08:00",
+          "threadsSync": false
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "version": "v1",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-25T06:21:28.958836+08:00",
+          "status": "PUBLISHED",
+          "id": "7509013976647790612",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7509013976647790612/",
+          "verifiedAt": "2026-09-25T06:21:28.958836+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "version": "v1",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "observedAt": "2026-09-25T06:40:45.786849+08:00",
+          "status": "PUBLISHED",
+          "id": "pfbid0kQhV98hn6FFLt1RDgMKNpYFSd3EuJcLQ9bByYtzfi1ZJUhU1fh9xUnJS5rSydSv4l",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0kQhV98hn6FFLt1RDgMKNpYFSd3EuJcLQ9bByYtzfi1ZJUhU1fh9xUnJS5rSydSv4l",
+          "verifiedAt": "2026-09-25T06:40:45.786849+08:00"
+        }
+      ]
+    },
+    {
+      "date": "2026-09-26",
+      "campaign": "study-abroad",
+      "country": "australia",
+      "schoolName": "University of Sydney",
+      "storyAngle": "1850 public founding and checking current course requirements",
+      "status": "published",
+      "version": "v1",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-09-26/study-abroad--sydney-history.json",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "status": "PUBLISHED",
+          "intentAt": "2026-09-26T01:34:55.845Z",
+          "copy": "留學 DIY 導航｜海外大學選校與申請規劃\nhttps://globalednews.com/study-abroad/\n\n最新消息｜本日精選\n雪梨大學於1850年創立。校方校史與澳洲國家博物館的歷史時間軸，都能交叉確認這個年份；博物館也說明它是澳洲第一所大學。這是一段校史，不是新的招生政策。\n\n認識一所老牌大學之後，台灣家庭更需要問：孩子想讀的課程，當年度究竟教什麼？需要哪些先修科目與英文條件？校史與校名不能代替這些核對。\n\n今天已實際在留學 DIY 導航找到 University of Sydney，並開啟學校分析頁的官方課程與申請入口。可先用導航整理問題，再回校方核對當年度要求；站內研究判讀不是錄取或就業保證。\n\n追蹤最新消息，點擊免費加入環球教育新聞會員：\nhttps://globalednews.com/newsletter/\n每週一封教育新聞、招生政策與精選觀點，免費且可隨時取消。\n\n圖片：Yumin6048／Wikimedia Commons，CC BY-SA 4.0；平台裁切。\nhttps://commons.wikimedia.org/wiki/File:The_Quadrangle_in_the_University_of_Sydney.jpg\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "id": "pfbid02HKbr5ZpvySCtkqD9XZAUSx2Fe5RiwxAeK1AsfRnYz89UAoZgZb8mksDAHuR1stC2l",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02HKbr5ZpvySCtkqD9XZAUSx2Fe5RiwxAeK1AsfRnYz89UAoZgZb8mksDAHuR1stC2l",
+          "verifiedAt": "2026-09-26T01:36:47.339Z",
+          "proof": "fb-diy-published26.png"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "status": "PUBLISHED",
+          "intentAt": "2026-09-26T01:27:43.848Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "account": "ltuossdtw",
+          "version": 1,
+          "threadsSync": false,
+          "socialImage": "sydney-social26.jpg",
+          "dedupeCheck": "IG最新為本日Clarendon、防詐，其後昨日資料庫/McGill；無Sydney。",
+          "id": "Ddu2rkNkzgE",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Ddu2rkNkzgE/",
+          "verifiedAt": "2026-09-26T01:31:51.790Z",
+          "proof": "ig-diy-published26.png"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "status": "PUBLISHED",
+          "intentAt": "2026-09-26T01:23:38.269Z",
+          "articleUrl": "https://globalednews.com/study-abroad/",
+          "account": "ltuossdtw",
+          "version": 1,
+          "dedupeCheck": "今日最新Clarendon與防詐新聞，後接昨日資料庫；今日紀錄與排程無雪梨主題。",
+          "socialImage": "sydney-social26.jpg",
+          "id": "Ddu2PwkE5ue",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Ddu2PwkE5ue",
+          "verifiedAt": "2026-09-26T01:24:44.170Z",
+          "observedAt": "2026-09-26T01:24:44.170Z",
+          "proofScreenshot": "threads-diy-published26.png"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "status": "PUBLISHED",
+          "intentAt": "2026-09-26T01:31:52.251Z",
+          "copy": "留學 DIY 導航｜海外大學選校與申請規劃\nhttps://globalednews.com/study-abroad/\n\n最新消息｜本日精選\n雪梨大學的1850年創校史，可以成為選校討論的起點。校方校史與澳洲國家博物館的歷史時間軸提供了兩個獨立來源，確認這所澳洲大學的創立年份。\n\n對教育工作者與台灣家長而言，歷史背景的價值在於幫助學生形成研究問題。真正做申請決定時，仍須回到當年度課程、先修要求、英文條件與文件期限，不宜把學校聲望直接轉成適合度或錄取推論。\n\n今天實際操作環球教育新聞的留學 DIY 導航，確認已收錄 University of Sydney，學校頁也提供官方課程及申請入口。歡迎用導航整理比較問題，再逐項回查校方；站內分析不構成錄取或就業保證。\n\n追蹤最新消息，點擊免費加入環球教育新聞會員：\nhttps://globalednews.com/newsletter/\n每週一封教育新聞、招生政策與精選觀點，免費且可隨時取消。\n\n圖片：Yumin6048／Wikimedia Commons，CC BY-SA 4.0；平台裁切。\nhttps://commons.wikimedia.org/wiki/File:The_Quadrangle_in_the_University_of_Sydney.jpg\nhttps://creativecommons.org/licenses/by-sa/4.0/",
+          "id": "7509424503492415489",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7509424503492415489/",
+          "verifiedAt": "2026-09-26T01:32:48.179Z",
+          "proof": "li-diy-published26.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-14",
+      "campaign": "study-abroad",
+      "country": "new-zealand",
+      "schoolName": "Victoria University of Wellington",
+      "storyAngle": "2027 course-specific applications and funding planning",
+      "status": "published",
+      "version": "v1",
+      "contentPath": "docs\\social-posts\\2026-10-14\\study-abroad--wellington-planning.json",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "platform": "facebook",
+          "status": "PUBLISHED",
+          "id": "1088031740639690",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02pdEHeZeXGV4pM2Pt7wmB22Pr6Ao7MRhv1nz1zBhMJRV1VWWXrQTPRjhmABG8dLXTl",
+          "articleUrl": "https://globalednews.com/study-abroad/wellington-2027/",
+          "publishedAt": "2026-10-14T05:34:12.077000+08:00",
+          "verifiedAt": "2026-10-14T05:34:12.077000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-14T05:34:12.077000+08:00",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "Public photo viewer shows Wellington planning card and public audience.",
+          "previewStatus": "VERIFIED",
+          "photoAttachments": [
+            {
+              "id": "1088031350639729",
+              "url": "https://www.facebook.com/photo/?fbid=1088031350639729"
+            }
+          ],
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-14/evidence/facebook-study-abroad-public.jpg",
+          "photoAttachedAt": "2026-10-14T05:33:06.790000+08:00",
+          "photoReadyEvidence": "docs/social-posts/2026-10-14/evidence/facebook-study-abroad-photo-ready.jpg",
+          "copyAddedAt": "2026-10-14T05:33:06.915000+08:00",
+          "previewVerifiedAt": "2026-10-14T05:33:27.426000+08:00",
+          "network": "facebook",
+          "publishedAtBasis": "Observed publication/readback time; platform displayed a relative seconds/minutes timestamp."
+        },
+        {
+          "platform": "threads",
+          "campaign": "study-abroad",
+          "id": "DecyNOhE33z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DecyNOhE33z",
+          "articleUrl": "https://globalednews.com/study-abroad/wellington-2027/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-14T05:34:51.938000+08:00",
+          "verifiedAt": "2026-10-14T05:34:51.938000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-14T05:34:51.938000+08:00",
+          "mediaEvidence": "Public post read back with correct account, caption and visible uploaded photo card.",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-14/evidence/threads-study-abroad-public.jpg",
+          "network": "threads",
+          "publishedAtBasis": "Observed publication/readback time; platform displayed a relative seconds/minutes timestamp."
+        },
+        {
+          "platform": "linkedin",
+          "campaign": "study-abroad",
+          "id": "7515889540931407872",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7515889540931407872/",
+          "articleUrl": "https://globalednews.com/study-abroad/wellington-2027/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-14T05:42:08.992000+08:00",
+          "verifiedAt": "2026-10-14T05:42:08.992000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-14T05:42:08.992000+08:00",
+          "mediaEvidence": "Public post read back with correct account, caption and visible uploaded photo card.",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-14/evidence/linkedin-study-abroad-public.jpg",
+          "network": "linkedin",
+          "publishedAtBasis": "Observed publication/readback time; platform displayed a relative seconds/minutes timestamp."
+        },
+        {
+          "platform": "instagram",
+          "campaign": "study-abroad",
+          "id": "DeczGAOE4A2",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DeczGAOE4A2/",
+          "articleUrl": "https://globalednews.com/study-abroad/wellington-2027/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-14T05:43:11.802000+08:00",
+          "verifiedAt": "2026-10-14T05:43:11.802000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-14T05:43:11.802000+08:00",
+          "mediaEvidence": "Public post read back with correct account, caption and visible uploaded photo card.",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-14/evidence/instagram-study-abroad-public.jpg",
+          "network": "instagram",
+          "publishedAtBasis": "Observed publication/readback time; platform displayed a relative seconds/minutes timestamp."
+        }
+      ]
+    },
+    {
+      "date": "2026-10-15",
+      "topic": "otago-campus-planning",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-10-15/study-abroad--otago-campus-planning.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "articleUrl": "https://globalednews.com/study-abroad/otago-course-campus-scholarship-planning-2027/",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "startedAt": "2026-10-15T05:19:12.927+08:00",
+          "pageId": "101904929207004",
+          "photoAttachedAt": "2026-10-15T05:20:05.401+08:00",
+          "photoReadyEvidence": "docs/social-posts/2026-10-15/evidence/facebook-study-abroad-photo-ready.png",
+          "copyAddedAt": "2026-10-15T05:20:05.503+08:00",
+          "previewVerifiedAt": "2026-10-15T05:20:29.620+08:00",
+          "previewStatus": "VERIFIED",
+          "publishClickedAt": "2026-10-15T05:20:29.620+08:00",
+          "id": "pfbid02hWR65iPXsU53QCjx2xXm3ozap7QrrgMJHPVkQ7ix7G6zdFf6iKyYkWqXyZTeFXjWl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02hWR65iPXsU53QCjx2xXm3ozap7QrrgMJHPVkQ7ix7G6zdFf6iKyYkWqXyZTeFXjWl",
+          "photoAttachments": [
+            {
+              "id": "1088987817210749",
+              "url": "https://www.facebook.com/photo/?fbid=1088987817210749"
+            }
+          ],
+          "publishedAt": "2026-10-15T05:20:49.256+08:00",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-15/evidence/facebook-study-abroad-public.png",
+          "verifiedAt": "2026-10-15T05:21:01.938+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-15T05:21:01.938+08:00",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "Public permalink visually shows correct account, readable photograph card and matching copy.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time also checked.",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "articleUrl": "https://globalednews.com/study-abroad/otago-course-campus-scholarship-planning-2027/",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "startedAt": "2026-10-15T05:21:11.929+08:00",
+          "publishClickedAt": "2026-10-15T05:21:30.271+08:00",
+          "id": "DefVk5qE9U-",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DefVk5qE9U-",
+          "publishedAt": "2026-10-15T05:22:10.624+08:00",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-15/evidence/threads-study-abroad-public.png",
+          "verifiedAt": "2026-10-15T05:22:23.652+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-15T05:22:23.652+08:00",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "Public permalink visually shows correct account, readable photograph card and matching copy.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time also checked.",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "articleUrl": "https://globalednews.com/study-abroad/otago-course-campus-scholarship-planning-2027/",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "startedAt": "2026-10-15T05:21:31.084+08:00",
+          "publishClickedAt": "2026-10-15T05:22:11.918+08:00",
+          "id": "7516247024283869184",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7516247024283869184/",
+          "publishedAt": "2026-10-15T05:22:30.324+08:00",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-15/evidence/linkedin-study-abroad-public.png",
+          "verifiedAt": "2026-10-15T05:22:41.722+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-15T05:22:41.722+08:00",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "Public permalink visually shows correct account, readable photograph card and matching copy.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time also checked.",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "articleUrl": "https://globalednews.com/study-abroad/otago-course-campus-scholarship-planning-2027/",
+          "version": "v1",
+          "status": "PUBLISHED",
+          "startedAt": "2026-10-15T05:22:53.246+08:00",
+          "threadsSync": false,
+          "publishClickedAt": "2026-10-15T05:23:57.966+08:00",
+          "id": "DefV3IJE7zX",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DefV3IJE7zX/",
+          "publishedAt": "2026-10-15T05:25:06.653+08:00",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-15/evidence/instagram-study-abroad-public.png",
+          "verifiedAt": "2026-10-15T05:25:14.028+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-15T05:25:14.028+08:00",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "Public permalink visually shows correct account, readable photograph card and matching copy.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time also checked.",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        }
+      ],
+      "country": "new-zealand",
+      "schoolName": "University of Otago",
+      "storyAngle": "course-and-campus-before-scholarship"
+    },
+    {
+      "date": "2026-10-16",
+      "topic": "lincoln-admission-dates",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-10-16/study-abroad--lincoln-admission-dates.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "pageId": "101904929207004",
+          "articleUrl": "https://globalednews.com/study-abroad/lincoln-new-zealand-admission-scholarship-dates-2027/",
+          "status": "PUBLISHED",
+          "photoAttachedAt": "2026-10-16T05:28:03.686+08:00",
+          "photoReadyEvidence": "docs/social-posts/2026-10-16/evidence/facebook-study-abroad-photo-ready.jpg",
+          "copyAddedAt": "2026-10-16T05:28:03.794+08:00",
+          "previewStatus": "VERIFIED",
+          "previewVerifiedAt": "2026-10-16T05:28:31.437+08:00",
+          "publishClickedAt": "2026-10-16T05:28:31.437+08:00",
+          "id": "pfbid02QGbdwXRvVAkAzX894tz3MDMrPbwkp5exfRBGy4gGYR5z4jgbW21BEYrtHcN48X9tl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02QGbdwXRvVAkAzX894tz3MDMrPbwkp5exfRBGy4gGYR5z4jgbW21BEYrtHcN48X9tl",
+          "photoAttachments": [
+            {
+              "id": "1089988773777320",
+              "url": "https://www.facebook.com/photo/?fbid=1089988773777320"
+            }
+          ],
+          "publishedAt": "2026-10-16T05:28:53.661+08:00",
+          "verifiedAt": "2026-10-16T05:29:10.168+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-16T05:29:10.168+08:00",
+          "mediaEvidence": "Public post read back with matching visible photo, text and account.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time checked.",
+          "publicPhotoScreenshot": "docs/social-posts/2026-10-16/evidence/facebook-study-abroad-public.jpg",
+          "mediaKind": "uploaded-photo",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "account": "https://www.linkedin.com/in/peter-chen-26a754228/",
+          "articleUrl": "https://globalednews.com/study-abroad/lincoln-new-zealand-admission-scholarship-dates-2027/",
+          "status": "PUBLISHED",
+          "publishClickedAt": "2026-10-16T05:28:42.110+08:00",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7516611048515350528/",
+          "id": "7516611048515350528",
+          "publishedAt": "2026-10-16T05:28:54.266+08:00",
+          "verifiedAt": "2026-10-16T05:29:10.241+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-16T05:29:10.241+08:00",
+          "mediaEvidence": "Public post read back with matching visible photo, text and account.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time checked.",
+          "publicScreenshot": "docs/social-posts/2026-10-16/evidence/linkedin-study-abroad-public.jpg",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "account": "ltuossdtw",
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/lincoln-new-zealand-admission-scholarship-dates-2027/",
+          "publishClickedAt": "2026-10-16T05:37:12.981+08:00",
+          "crop": "original",
+          "crosspostThreads": false,
+          "id": "Deh8LGFkwnG",
+          "url": "https://www.instagram.com/ltuossdtw/p/Deh8LGFkwnG/",
+          "publishedAt": "2026-10-16T05:37:33.532+08:00",
+          "verifiedAt": "2026-10-16T05:37:54.587+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-16T05:37:54.587+08:00",
+          "mediaEvidence": "Public post read back with matching visible photo, text and account.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time checked.",
+          "publicScreenshot": "docs/social-posts/2026-10-16/evidence/instagram-study-abroad-public.jpg",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Deh8LGFkwnG/",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "account": "ltuossdtw",
+          "status": "PUBLISHED",
+          "articleUrl": "https://globalednews.com/study-abroad/lincoln-new-zealand-admission-scholarship-dates-2027/",
+          "publishClickedAt": "2026-10-16T05:37:12.981+08:00",
+          "id": "Deh8K2gE5p5",
+          "url": "https://www.threads.com/@ltuossdtw/post/Deh8K2gE5p5",
+          "publishedAt": "2026-10-16T05:37:27.777+08:00",
+          "verifiedAt": "2026-10-16T05:37:43.437+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-16T05:37:43.437+08:00",
+          "mediaEvidence": "Public post read back with matching visible photo, text and account.",
+          "publishedAtBasis": "Observed publication/readback time; platform relative time checked.",
+          "publicScreenshot": "docs/social-posts/2026-10-16/evidence/threads-study-abroad-public.jpg",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Deh8K2gE5p5",
+          "method": "direct-browser",
+          "accountVerified": true,
+          "visibility": "public"
+        }
+      ],
+      "country": "new-zealand",
+      "schoolName": "Lincoln University",
+      "storyAngle": "separate-offshore-admission-and-scholarship-deadlines"
+    },
+    {
+      "date": "2026-10-18",
+      "CTA": "免費加入會員",
+      "status": "published",
+      "campaign": "study-abroad",
+      "topic": "waikato-award-pathways",
+      "country": "new-zealand",
+      "schoolName": "University of Waikato",
+      "storyAngle": "new-entry-versus-prior-NZ-research-eligibility",
+      "contentPath": "docs/social-posts/2026-10-18/study-abroad--waikato-award-pathways.json",
+      "evidence": "docs/social-posts/2026-10-18/publication-log.json",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "pageId": "101904929207004",
+          "articleUrl": "https://globalednews.com/study-abroad/waikato-new-zealand-scholarship-pathways-2027/",
+          "status": "PUBLISHED",
+          "photoAttachedAt": "2026-10-18T07:57:10.295+08:00",
+          "photoReadyEvidence": "docs/daily-checks/2026-10-18/study-abroad-facebook-photo-ready.png",
+          "accountVerified": true,
+          "copyAddedAt": "2026-10-18T07:57:11.299+08:00",
+          "previewStatus": "VERIFIED",
+          "previewVerifiedAt": "2026-10-18T07:57:41.337+08:00",
+          "publishClickedAt": "2026-10-18T07:57:41.337+08:00",
+          "id": "1091953366914194",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0uwrrfTzBdWwNL7aNa6GiJZ2nzQ4jsAfCR1SfkbYTEge9CnyDSezDja99UgwyUTYEl",
+          "photoAttachments": [
+            {
+              "id": "1091953366914194",
+              "url": "https://www.facebook.com/photo/?fbid=1091953366914194"
+            }
+          ],
+          "publishedAt": "2026-10-18T07:57:00+08:00",
+          "publishedAtBasis": "Meta published list minute precision",
+          "verifiedAt": "2026-10-18T07:59:03.570+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-18T07:59:03.570+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-18/study-abroad-facebook-public.png",
+          "visibility": "public",
+          "method": "direct-browser",
+          "mediaKind": "uploaded-photo",
+          "publicPhotoScreenshot": "docs/daily-checks/2026-10-18/study-abroad-facebook-public.png"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "articleUrl": "https://globalednews.com/study-abroad/waikato-new-zealand-scholarship-pathways-2027/",
+          "status": "PUBLISHED",
+          "publishClickedAt": "2026-10-18T07:57:51.385+08:00",
+          "id": "DenV2vBE2tm",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DenV2vBE2tm",
+          "verifiedAt": "2026-10-18T07:59:04.491+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-18T07:59:04.492+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-18/study-abroad-threads-public.png",
+          "visibility": "public",
+          "accountVerified": true,
+          "method": "direct-browser",
+          "publishedAt": "2026-10-18T07:57:52+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "articleUrl": "https://globalednews.com/study-abroad/waikato-new-zealand-scholarship-pathways-2027/",
+          "id": "DenV1rBAQNM",
+          "publicUrl": "https://www.instagram.com/p/DenV1rBAQNM/",
+          "publishedAt": "2026-10-18T07:57:00+08:00",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-10-18T07:59:04.019+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-18T07:59:04.019+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-18/study-abroad-instagram-public.png",
+          "visibility": "public",
+          "accountVerified": true,
+          "method": "direct-browser"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "articleUrl": "https://globalednews.com/study-abroad/waikato-new-zealand-scholarship-pathways-2027/",
+          "status": "PUBLISHED",
+          "publishClickedAt": "2026-10-18T07:59:04.534+08:00",
+          "accountVerified": true,
+          "id": "7517373673087959040",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7517373673087959040/",
+          "publishedAt": "2026-10-18T07:59:04.534+08:00",
+          "publishedAtBasis": "Observed 剛剛 on public post; click timestamp",
+          "verifiedAt": "2026-10-18T07:59:44.465+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-18T07:59:44.465+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-18/study-abroad-linkedin-public.png",
+          "visibility": "public",
+          "method": "direct-browser"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-19",
+      "country": "uk",
+      "schoolName": "Lancaster University",
+      "storyAngle": "2027 admission, scholarship and budget separation",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-10-19/study-abroad--lancaster-2027-planning.json",
+      "status": "published",
+      "lateDelivery": true,
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "id": "1093953410047523",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid04yJmf1tY6Tp1vRZbb6QCfDAdwRr2xbNkdWr73Fxy79CAztVkQZjqNmYSJxv2ixSbl",
+          "articleUrl": "https://globalednews.com/study-abroad/lancaster-uk-2027-admission-scholarship-planning/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-20T10:36:00+08:00",
+          "lateDelivery": true,
+          "verifiedAt": "2026-10-20T10:47:01.146+08:00",
+          "visibility": "public",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "docs/daily-checks/2026-10-19/facebook-diy-public.png",
+          "mediaVerifiedAt": "2026-10-20T10:47:01.146+08:00",
+          "photoAttachedAt": "2026-10-20T10:36:34.123+08:00",
+          "photoReadyEvidence": "docs/daily-checks/2026-10-19/facebook-diy-photo-ready.png",
+          "copyAddedAt": "2026-10-20T10:36:34.291+08:00",
+          "publishAttemptAt": "2026-10-20T10:36:58.199+08:00",
+          "pageId": "101904929207004",
+          "publishedAtPrecision": "minute from Meta",
+          "publicPhotoScreenshot": "docs/daily-checks/2026-10-19/facebook-diy-public.png",
+          "photoAttachments": [
+            {
+              "id": "1093953013380896",
+              "url": "https://www.facebook.com/photo/?fbid=1093953013380896"
+            }
+          ],
+          "previewStatus": "VERIFIED",
+          "previewVerifiedAt": "2026-10-20T10:47:01.145+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "id": "DesxqKyj_ED",
+          "publicUrl": "https://www.instagram.com/p/DesxqKyj_ED/",
+          "articleUrl": "https://globalednews.com/study-abroad/lancaster-uk-2027-admission-scholarship-planning/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-20T10:37:04+08:00",
+          "lateDelivery": true,
+          "verifiedAt": "2026-10-20T10:47:01.146+08:00",
+          "visibility": "public",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "docs/daily-checks/2026-10-19/instagram-diy-public.png",
+          "mediaVerifiedAt": "2026-10-20T10:47:01.146+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "id": "DesxyjigaFz",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DesxyjigaFz",
+          "articleUrl": "https://globalednews.com/study-abroad/lancaster-uk-2027-admission-scholarship-planning/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-20T10:38:10+08:00",
+          "lateDelivery": true,
+          "verifiedAt": "2026-10-20T10:47:01.146+08:00",
+          "visibility": "public",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "docs/daily-checks/2026-10-19/threads-diy-public.png",
+          "mediaVerifiedAt": "2026-10-20T10:47:01.146+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "id": "7518138808987488256",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7518138808987488256/",
+          "articleUrl": "https://globalednews.com/study-abroad/lancaster-uk-2027-admission-scholarship-planning/",
+          "status": "PUBLISHED",
+          "publishedAt": "2026-10-20T10:39:28.427+08:00",
+          "lateDelivery": true,
+          "verifiedAt": "2026-10-20T10:47:01.146+08:00",
+          "visibility": "public",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "docs/daily-checks/2026-10-19/linkedin-diy-public.png",
+          "mediaVerifiedAt": "2026-10-20T10:47:01.146+08:00",
+          "publishedAtBasis": "Observed publish action"
+        }
+      ]
+    },
+    {
+      "date": "2026-10-21",
+      "country": "australia",
+      "schoolName": "Flinders University",
+      "storyAngle": "2027 coursework and 20/25/30 percent award comparison",
+      "CTA": "免費加入會員",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-10-21/publication-log.json",
+      "contentPath": "docs/social-posts/2026-10-21/study-abroad--flinders-course-award-plan.json",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "pageId": "101904929207004",
+          "articleUrl": "https://globalednews.com/study-abroad/flinders-adelaide-2027-awards-course-check/",
+          "status": "PUBLISHED",
+          "accountVerified": true,
+          "imageCount": 1,
+          "visibility": "public",
+          "mediaKind": "uploaded-photo",
+          "photoAttachedAt": "2026-10-21T05:27:26.251+08:00",
+          "photoReadyEvidence": "docs/daily-checks/2026-10-21/study-abroad-facebook-photo-ready.png",
+          "copyAddedAt": "2026-10-21T05:27:27.314+08:00",
+          "publishClickedAt": "2026-10-21T05:27:45.839+08:00",
+          "id": "1094721599970704",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid0XcCCFC1WemtUMMTBvS3YGQPuT9hCuvmmN2KmFRsJysmJLv4Ee4Zdp1HtLaJ7vxfXl",
+          "publishedAt": "2026-10-21T05:27:00+08:00",
+          "photoAttachments": [
+            {
+              "id": "1094721269970737",
+              "url": "https://www.facebook.com/photo/?fbid=1094721269970737"
+            }
+          ],
+          "verifiedAt": "2026-10-21T05:29:11.200+08:00",
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-21T05:29:11.200+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-21/study-abroad-facebook-public.png",
+          "publicPhotoScreenshot": "docs/daily-checks/2026-10-21/study-abroad-facebook-public.png",
+          "previewStatus": "VERIFIED",
+          "previewVerifiedAt": "2026-10-21T05:29:11.200+08:00"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "articleUrl": "https://globalednews.com/study-abroad/flinders-adelaide-2027-awards-course-check/",
+          "status": "PUBLISHED",
+          "accountVerified": true,
+          "imageCount": 1,
+          "visibility": "public",
+          "publishClickedAt": "2026-10-21T05:27:45.839+08:00",
+          "id": "DeuzETBgdtS",
+          "publicUrl": "https://www.instagram.com/p/DeuzETBgdtS/",
+          "publishedAt": "2026-10-21T05:27:00+08:00",
+          "verifiedAt": "2026-10-21T05:29:11.200+08:00",
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-21T05:29:11.200+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-21/study-abroad-instagram-public.png"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "articleUrl": "https://globalednews.com/study-abroad/flinders-adelaide-2027-awards-course-check/",
+          "status": "PUBLISHED",
+          "accountVerified": true,
+          "imageCount": 1,
+          "visibility": "public",
+          "publishClickedAt": "2026-10-21T05:28:06.758+08:00",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DeuzGo2EwNa",
+          "id": "DeuzGo2EwNa",
+          "publishedAt": "2026-10-21T05:28:06.758+08:00",
+          "verifiedAt": "2026-10-21T05:28:51.478+08:00",
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-21T05:28:51.478+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-21/study-abroad-threads-public.png"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "articleUrl": "https://globalednews.com/study-abroad/flinders-adelaide-2027-awards-course-check/",
+          "status": "PUBLISHED",
+          "accountVerified": true,
+          "imageCount": 1,
+          "visibility": "public",
+          "publishClickedAt": "2026-10-21T05:28:38.560+08:00",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7518422982558441472/",
+          "id": "7518422982558441472",
+          "publishedAt": "2026-10-21T05:28:38.560+08:00",
+          "verifiedAt": "2026-10-21T05:29:11.200+08:00",
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-10-21T05:29:11.200+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-10-21/study-abroad-linkedin-public.png"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-10",
+      "topic": "bcu-campus-course-planning",
+      "CTA": "免費加入會員",
+      "contentPath": "docs/social-posts/2026-11-10/study-abroad--bcu-campus-course-planning.json",
+      "status": "published",
+      "publishedPosts": [
+        {
+          "campaign": "study-abroad",
+          "network": "facebook",
+          "pageId": "101904929207004",
+          "account": "LTU OSSD #1加拿大 台加高中雙聯學制",
+          "status": "PUBLISHED",
+          "id": "1114857001290497",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0sfWcdMiZKBjqTyqQJqy84c4uotfonCCgZeAWGLWX9xRhxW1wShFUAKVjkuq16Jtkl",
+          "articleUrl": "https://globalednews.com/study-abroad/birmingham-city-campus-course-budget-planning/",
+          "publishedAt": "2026-11-10T05:40:00+08:00",
+          "verifiedAt": "2026-11-10T05:42:13.220000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-11-10T05:42:13.220000+08:00",
+          "mediaKind": "uploaded-photo",
+          "mediaEvidence": "docs/daily-checks/2026-11-10/facebook-study-abroad-public.png",
+          "publicPhotoScreenshot": "docs/daily-checks/2026-11-10/facebook-study-abroad-public.png",
+          "photoAttachments": [
+            {
+              "id": "1114856601290537",
+              "url": "https://www.facebook.com/photo/?fbid=1114856601290537"
+            }
+          ],
+          "photoAttachedAt": "2026-11-10T05:40:22.887000+08:00",
+          "copyAddedAt": "2026-11-10T05:40:22.982000+08:00",
+          "photoReadyEvidence": "docs/daily-checks/2026-11-10/facebook-study-abroad-photo-ready.png",
+          "previewStatus": "VERIFIED",
+          "previewVerifiedAt": "2026-11-10T05:42:13.220000+08:00",
+          "copyVersion": "2026-11-10-v1"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "threads",
+          "account": "@ltuossdtw",
+          "status": "PUBLISHED",
+          "id": "DfiVFQIgUdi",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DfiVFQIgUdi",
+          "articleUrl": "https://globalednews.com/study-abroad/birmingham-city-campus-course-budget-planning/",
+          "publishedAt": "2026-11-10T05:46:18+08:00",
+          "verifiedAt": "2026-11-10T05:47:42.850000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-11-10T05:47:42.850000+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-11-10/threads-diy-public.png",
+          "copyVersion": "2026-11-10-v1"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "linkedin",
+          "account": "Peter Chen",
+          "status": "PUBLISHED",
+          "id": "7525675647311007745",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7525675647311007745/",
+          "articleUrl": "https://globalednews.com/study-abroad/birmingham-city-campus-course-budget-planning/",
+          "publishedAt": "2026-11-10T05:47:00+08:00",
+          "verifiedAt": "2026-11-10T05:48:53.594000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-11-10T05:48:53.594000+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-11-10/linkedin-diy-public.png",
+          "copyVersion": "2026-11-10-v1",
+          "publishedTimePrecision": "minute"
+        },
+        {
+          "campaign": "study-abroad",
+          "network": "instagram",
+          "account": "@ltuossdtw",
+          "status": "PUBLISHED",
+          "id": "DfiVVyoEmY4",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DfiVVyoEmY4/",
+          "articleUrl": "https://globalednews.com/study-abroad/birmingham-city-campus-course-budget-planning/",
+          "publishedAt": "2026-11-10T05:48:36+08:00",
+          "verifiedAt": "2026-11-10T05:49:31.924000+08:00",
+          "imageCount": 1,
+          "mediaStatus": "VERIFIED",
+          "mediaVerifiedAt": "2026-11-10T05:49:31.924000+08:00",
+          "mediaEvidence": "docs/daily-checks/2026-11-10/instagram-diy-public.png",
+          "copyVersion": "2026-11-10-v1"
+        }
+      ],
+      "country": "uk",
+      "schoolName": "Birmingham City University",
+      "storyAngle": "campus-course-budget-planning"
+    },
+    {
+      "date": "2026-11-12",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-12/publication-log.json",
+      "country": "Japan",
+      "schoolName": "Hiroshima University",
+      "storyAngle": "EJU score submission and intake deadlines",
+      "posts": [
+        {
+          "network": "threads",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DfncEMHkzoB",
+          "id": "DfncEMHkzoB"
+        },
+        {
+          "network": "facebook",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0QfDmKAb4KDytcgEac5hz3JC835sNgBr6qmfkEdy1s2QS7gsHPZJn1uErwDJgj6Qvl",
+          "id": "pfbid0QfDmKAb4KDytcgEac5hz3JC835sNgBr6qmfkEdy1s2QS7gsHPZJn1uErwDJgj6Qvl"
+        },
+        {
+          "network": "instagram",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DfnckLLkxKv/",
+          "id": "DfnckLLkxKv"
+        },
+        {
+          "network": "linkedin",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7526396831170220032/",
+          "id": "7526396831170220032"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-13",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-13/publication-log.json",
+      "country": "Singapore",
+      "schoolName": "NUS, NTU and SMU",
+      "storyAngle": "admission routes by secondary school qualification",
+      "posts": [
+        {
+          "network": "threads",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DfqBERZE6RQ",
+          "id": "DfqBERZE6RQ"
+        },
+        {
+          "network": "instagram",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DfqBuCzk-qr/",
+          "id": "DfqBuCzk-qr"
+        },
+        {
+          "network": "linkedin",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7526760264994672640/",
+          "id": "7526760264994672640"
+        },
+        {
+          "network": "facebook",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0veB39UsYar9cgap35nhaKogcR4SSoLMQrhsjRQM72GkWaXpQi5EEsVBYPLJvNsFfl",
+          "id": "pfbid0veB39UsYar9cgap35nhaKogcR4SSoLMQrhsjRQM72GkWaXpQi5EEsVBYPLJvNsFfl"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-14/publication-log.json",
+      "country": "United States",
+      "schoolName": "Princeton University",
+      "storyAngle": "Preserving classroom writing prompts, feedback and evidence for application essays",
+      "posts": [
+        {
+          "network": "threads",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DfuT93Ak8yo",
+          "id": "DfuT93Ak8yo"
+        },
+        {
+          "network": "linkedin",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7527362125594411008/",
+          "id": "7527362125594411008"
+        },
+        {
+          "network": "facebook",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0YJcdohjM1oLhsyM4nrPZxiVDYEBNWLmg3EVKvNUR5Z4wGu1a4Yg1ZtkpT5iNtrktl",
+          "id": "pfbid0YJcdohjM1oLhsyM4nrPZxiVDYEBNWLmg3EVKvNUR5Z4wGu1a4Yg1ZtkpT5iNtrktl"
+        },
+        {
+          "network": "instagram",
+          "publicUrl": "https://www.instagram.com/p/DfuUrXrI8gc/",
+          "id": "DfuUrXrI8gc"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-17",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-17/publication-log.json",
+      "schoolName": "University of Helsinki",
+      "country": "Finland",
+      "storyAngle": "application form versus attachment deadlines for 2027",
+      "topic": "赫爾辛基碩士申請：申請表與附件有不同期限",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1122013200574877",
+          "publicUrl": "https://www.facebook.com/photo/?fbid=1122012787241585"
+        },
+        {
+          "network": "threads",
+          "id": "Df0r7BEkznU",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Df0r7BEkznU"
+        },
+        {
+          "network": "instagram",
+          "id": "Df0r7T3EwXG",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Df0r7T3EwXG/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7528259129103081472",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7528259129103081472/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-18",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-18/publication-log.json",
+      "schoolName": "Newcastle University",
+      "country": "United Kingdom",
+      "storyAngle": "deferred entry obligations and reapplication",
+      "topic": "英國延後入學，先看懂保留的承諾",
+      "posts": [
+        {
+          "network": "threads",
+          "id": "Df27MRak6AC",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Df27MRak6AC"
+        },
+        {
+          "network": "facebook",
+          "id": "1122883087154555",
+          "publicUrl": "https://www.facebook.com/photo/?fbid=1122882710487926"
+        },
+        {
+          "network": "instagram",
+          "id": "Df27SY8E5-W",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Df27SY8E5-W/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7528574786726232064",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7528574786726232064/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-19",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-19/publication-log.json",
+      "schoolName": "University of British Columbia",
+      "country": "Canada",
+      "storyAngle": "research supervisor response versus formal admission",
+      "topic": "教授回信了，錄取確定了嗎？",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1124475783661952",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid0YWXEaSUV5pd4mqWPS611zaUPX8ATmZqN9LBx3bTZyRcvUBaPLk3e41LmQweXBS3Ll"
+        },
+        {
+          "network": "instagram",
+          "id": "Df7RDodj-lY",
+          "publicUrl": "https://www.instagram.com/p/Df7RDodj-lY/"
+        },
+        {
+          "network": "threads",
+          "id": "Df7RPm6k2RF",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Df7RPm6k2RF"
+        },
+        {
+          "network": "linkedin",
+          "id": "7529185569373995008",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7529185570217041920/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-20",
+      "actualPublicationDate": "2026-11-21",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-20/publication-log.json",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1125793910196806",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid025iMRHr5ZuTisFYkdb2gBdTqL4KFcLgg1tX8WqVaUWwHNNTgSZ5Xb9ouyJrtq9mt2l"
+        },
+        {
+          "network": "instagram",
+          "id": "Df-ee_Cj-9D",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Df-ee_Cj-9D/"
+        },
+        {
+          "network": "threads",
+          "id": "Df-fY6hkwBD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Df-fY6hkwBD"
+        },
+        {
+          "network": "linkedin",
+          "id": "7529635006541914112",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7529635006541914112/"
+        }
+      ],
+      "schoolName": "University of Chicago",
+      "country": "United States",
+      "storyAngle": "Core curriculum and undergraduate course fit",
+      "topic": "選主修前先看共同必修"
+    },
+    {
+      "date": "2026-11-21",
+      "status": "published",
+      "schoolName": "University of Amsterdam",
+      "country": "Netherlands",
+      "storyAngle": "按科系確認校區與教學地址，再比較住宿通勤",
+      "evidence": "docs/social-posts/2026-11-21/publication-log.json",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "pfbid02jYiDz3y9doUuNPBjxsC69drZpfPtnmUTYMLueXEpqrcsh8CtMCFTMzscafm1Dd3cl",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02jYiDz3y9doUuNPBjxsC69drZpfPtnmUTYMLueXEpqrcsh8CtMCFTMzscafm1Dd3cl"
+        },
+        {
+          "network": "instagram",
+          "id": "Df_J2sxoyO1",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Df_J2sxoyO1/"
+        },
+        {
+          "network": "threads",
+          "id": "Df_JuqUk3_m",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Df_JuqUk3_m"
+        },
+        {
+          "network": "linkedin",
+          "id": "7529731864442404864",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7529731864442404864/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-22",
+      "status": "published",
+      "country": "Australia",
+      "schoolName": "University of Melbourne",
+      "storyAngle": "Breadth prerequisites, quotas and Handbook entry-year versus subject-year requirements",
+      "evidence": "docs/social-posts/2026-11-22/publication-log.json",
+      "pendingNetworks": [],
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "pfbid02gxf5SpbutqFBiAjoGT7wUP7djns34Q5k3S6MT2kv1jdc8uDMnRQx6hkKWQ7z1LB8l",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02gxf5SpbutqFBiAjoGT7wUP7djns34Q5k3S6MT2kv1jdc8uDMnRQx6hkKWQ7z1LB8l"
+        },
+        {
+          "network": "instagram",
+          "id": "DgBQq-tE_kN",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DgBQq-tE_kN/"
+        },
+        {
+          "network": "threads",
+          "id": "DgBRzhHkxUc",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgBRzhHkxUc"
+        },
+        {
+          "network": "linkedin",
+          "id": "7530144836528537602",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7530144836528537602/"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "originalBatchDate": "2026-11-25",
+      "status": "published",
+      "country": "Netherlands",
+      "schoolName": "TU Delft",
+      "storyAngle": "Housing service fee does not guarantee a room; fees and refund stages",
+      "evidence": "docs/social-posts/2026-11-25-catchup/publication-log.json",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1133975422711988",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02JerAqhNiDWmtCTh9W5iC1rp1XSEmuLmScHKmS7syoUPFRmLT4uSMQedCt1CkybCvl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgSew7GD5kG",
+          "publicUrl": "https://www.instagram.com/p/DgSew7GD5kG/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7532452270152503296",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532452270152503296/"
+        },
+        {
+          "network": "threads",
+          "id": "DgSe-EpExRC",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgSe-EpExRC"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-29",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-11-29/publication-log.json",
+      "pendingNetworks": [],
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1134489639327233",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid031qAWq5K8a9Lcg8BRwQFYfjzyVBvExbABxKP9uooxJ4hdWzNuNnMbKUXYo8n3nxx8l"
+        },
+        {
+          "network": "instagram",
+          "id": "DgTzxQMj0NB",
+          "publicUrl": "https://www.instagram.com/p/DgTzxQMj0NB/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7532639185967460352",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7532639185967460352/"
+        },
+        {
+          "network": "threads",
+          "id": "DgT3IC9k1AH",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgT3IC9k1AH"
+        }
+      ],
+      "country": "United Kingdom",
+      "schoolName": "University of Edinburgh",
+      "storyAngle": "Outside courses: degree rules, prerequisites, places and adviser registration"
+    },
+    {
+      "date": "2026-12-01",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-12-01/publication-log.json",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "pfbid02nGXSnxso3b7pXayzq48X3PSHPY6rqhm7T1feJV9sappfSyyibBgGm8yMkWoyiSfkl",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid02nGXSnxso3b7pXayzq48X3PSHPY6rqhm7T1feJV9sappfSyyibBgGm8yMkWoyiSfkl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgY3xrjj_R7",
+          "publicUrl": "https://www.instagram.com/p/DgY3xrjj_R7/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7533351474005884928",
+          "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_share-7533351474005884928-0pSn/"
+        },
+        {
+          "network": "threads",
+          "id": "DgY389DE-Nm",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgY389DE-Nm"
+        }
+      ],
+      "country": "Finland",
+      "schoolName": "Aalto University",
+      "storyAngle": "Science and Technology 180 ECTS; minor 20–25 ECTS with prerequisites and approval"
+    },
+    {
+      "date": "2026-12-03",
+      "actualPublicationDate": "2026-12-04",
+      "status": "published",
+      "evidence": "docs/social-posts/2026-12-03/publication-log.json",
+      "posts": [
+        {
+          "network": "threads",
+          "id": "DgguodfE1Mi",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgguodfE1Mi"
+        },
+        {
+          "network": "linkedin",
+          "id": "7534457500364890112",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7534457500364890112/"
+        },
+        {
+          "network": "facebook",
+          "id": "1139800435462820",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02dVAvZtzSKuY1B2sAcG768deyLZDUSLHUaEBkftY2MrPZD2cG6EwzworQjH94EsXBl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgguqsrEyDJ",
+          "publicUrl": "https://www.instagram.com/p/DgguqsrEyDJ/"
+        }
+      ],
+      "country": "Netherlands",
+      "schoolName": "Delft University of Technology",
+      "storyAngle": "Housing service fee is not rent or a room guarantee; refund stage and alternative housing"
+    },
+    {
+      "date": "2026-12-06",
+      "actualPublicationDate": "2026-12-06",
+      "status": "published",
+      "posts": [
+        {
+          "network": "threads",
+          "id": "DglrOXSCNCR",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DglrOXSCNCR"
+        },
+        {
+          "network": "facebook",
+          "id": "1141998848576312",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1141998848576312"
+        },
+        {
+          "network": "linkedin",
+          "id": "7535153281191280640",
+          "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E6%83%B3%E7%94%B3%E8%AB%8B%E7%91%9E%E5%85%B8%E7%A2%A9%E5%A3%AB%E5%85%88%E5%88%A5%E5%8F%AA%E5%AF%AB%E5%8B%95%E6%A9%9F%E4%BF%A1-%E7%83%8F%E6%99%AE%E8%96%A9%E6%8B%892027%E7%A7%8B%E5%AD%A3%E4%B8%80%E8%88%AC%E7%94%B3%E8%AB%8B%E5%85%88%E6%9F%A5%E5%AD%B8%E6%AD%B7%E8%88%87%E8%8B%B1%E6%96%87%E6%96%87%E4%BB%B6-share-7535153281191280640-YD_B/"
+        },
+        {
+          "network": "instagram",
+          "id": "DglrH63jyH-",
+          "publicUrl": "https://www.instagram.com/p/DglrH63jyH-/"
+        }
+      ],
+      "country": "Sweden",
+      "schoolName": "Uppsala University",
+      "storyAngle": "General international master deadline January15 versus IMIM January4; Taiwan credential rules; navigator currently has no Uppsala profile"
+    },
+    {
+      "date": "2026-12-07",
+      "actualPublicationDate": "2026-12-07",
+      "status": "published",
+      "posts": [
+        {
+          "network": "instagram",
+          "id": "DgobCQJj6s_",
+          "publicUrl": "https://www.instagram.com/p/DgobCQJj6s_/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7535540030434574336",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535540030434574336/"
+        },
+        {
+          "network": "facebook",
+          "id": "1143276768448520",
+          "publicUrl": "https://facebook.com/LTUOSSDTaiwan/posts/pfbid0BMtDvorx9eWnse1xrXGAyoCthzUyqeTSX81kXv81LSWviFGGSbBHCQfXc765zWZil"
+        },
+        {
+          "network": "threads",
+          "id": "Dgobo1MiKnB",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dgobo1MiKnB"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-07/study-abroad.json",
+      "CTA": "免費加入會員",
+      "country": "Japan",
+      "schoolName": "University of Tsukuba",
+      "storyAngle": "English undergraduate versus Japan-Expert and transfer routes"
+    },
+    {
+      "date": "2026-12-08",
+      "actualPublicationDate": "2026-12-08",
+      "status": "published",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1144310981678432",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid02huP3oXoDUpkKWbbY89R1p2WTr6ioyENJsPYpyYLc3Q3YFNaSEuHdfywXo6aUHmeBl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgqwZngjwrZ",
+          "publicUrl": "https://www.instagram.com/p/DgqwZngjwrZ/"
+        },
+        {
+          "network": "threads",
+          "id": "DgqwdJgk34Y",
+          "publicUrl": "https://www.threads.com/@us26423/post/DgqwdJgk34Y"
+        },
+        {
+          "network": "linkedin",
+          "id": "7535869835906514945",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7535869835906514945/"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-08/study-abroad.json",
+      "CTA": "免費加入會員",
+      "country": "Finland",
+      "schoolName": "University of Helsinki",
+      "storyAngle": "Application fee versus tuition and historical relocation"
+    },
+    {
+      "date": "2026-12-11",
+      "actualPublicationDate": "2026-12-11",
+      "status": "published",
+      "posts": [
+        {
+          "network": "linkedin",
+          "id": "7536913317743919104",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7536913317743919104/"
+        },
+        {
+          "network": "facebook",
+          "id": "1147473778028819",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0WRdyzzkZ66QWFFyuUZtXZ8a6nmqknxeyo51rA4qurvRcezuJBAYhiKgRSzjrBm6Nl"
+        },
+        {
+          "network": "instagram",
+          "id": "DgyLlU3E_Aq",
+          "publicUrl": "https://www.instagram.com/p/DgyLlU3E_Aq/"
+        },
+        {
+          "network": "threads",
+          "id": "DgyLo4QkzTk",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DgyLo4QkzTk"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-11/study-abroad.json",
+      "CTA": "免費加入會員",
+      "country": "United Kingdom",
+      "schoolName": "University of Glasgow",
+      "storyAngle": "1870 relocation and phased campus construction as prompts for checking teaching locations"
+    },
+    {
+      "date": "2026-12-12",
+      "actualPublicationDate": "2026-12-12",
+      "status": "published",
+      "posts": [
+        {
+          "network": "linkedin",
+          "id": "7537415411252858880",
+          "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E6%8A%8A%E6%A0%A1%E5%9C%92%E5%8F%83%E8%A8%AA%E8%AE%8A%E6%88%90%E5%AD%B8%E7%94%9F%E8%83%BD%E7%94%A8%E7%9A%84%E9%81%B8%E6%A0%A1%E8%B3%87%E6%96%99-%E4%BB%A5%E9%9B%AA%E6%A2%A8%E5%A4%A7%E5%AD%B8%E7%82%BA%E4%BE%8B%E5%85%B8%E7%A6%AE%E5%A0%B4%E5%9C%B0%E8%88%87%E6%97%A5%E5%B8%B8%E5%8F%AF%E7%94%A8%E7%A9%BA%E9%96%93%E5%80%BC%E5%BE%97%E5%88%86%E9%96%8B%E6%9F%A5-share-7537415411252858880-OaFK/"
+        },
+        {
+          "network": "facebook",
+          "id": "1148923437883853",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1148923437883853"
+        },
+        {
+          "network": "instagram",
+          "id": "Dg1u7OAjw58",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg1u7OAjw58/"
+        },
+        {
+          "network": "threads",
+          "id": "Dg1vrX0kwZi",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg1vrX0kwZi"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-12/study-abroad.json",
+      "CTA": "免費加入會員",
+      "country": "Australia",
+      "schoolName": "University of Sydney",
+      "storyAngle": "雪梨大學大禮堂的 1859 年開幕音樂節，與學生現今日常練團場地如何查證。"
+    },
+    {
+      "date": "2026-12-13",
+      "actualPublicationDate": "2026-12-13",
+      "status": "published",
+      "posts": [
+        {
+          "network": "facebook",
+          "id": "1149623171147213",
+          "publicUrl": "https://www.facebook.com/photo/?fbid=1149623171147213"
+        },
+        {
+          "network": "threads",
+          "id": "Dg3UVL6kwKd",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg3UVL6kwKd"
+        },
+        {
+          "network": "instagram",
+          "id": "Dg3UW3tE6ya",
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/Dg3UW3tE6ya/"
+        },
+        {
+          "network": "linkedin",
+          "id": "7537636263651106817",
+          "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E9%99%AA%E5%AD%B8%E7%94%9F%E9%81%B8%E6%B5%B7%E5%A4%96%E5%A4%A7%E5%AD%B8%E5%8F%AF%E4%BB%A5%E6%8A%8A%E4%BD%8F%E5%AE%BF%E5%9C%B0%E9%BB%9E%E5%95%8F%E5%BE%97%E6%9B%B4%E5%85%B7%E9%AB%94-%E8%80%B6%E9%AD%AF%E7%9A%84%E6%96%B0%E7%94%9F%E4%BD%8F%E5%AE%BF%E5%88%B6%E5%BA%A6%E6%98%AF%E4%B8%80%E5%80%8B%E5%A5%BD%E4%BE%8B%E5%AD%90-share-7537636263651106817-Jh7f/"
+        }
+      ],
+      "contentPath": "docs/social-posts/2026-12-13/study-abroad.json",
+      "CTA": "免費加入會員",
+      "country": "United States",
+      "schoolName": "Yale University",
+      "storyAngle": "First-year housing differs from residential college membership; Old Campus and Connecticut Hall history."
+    }
+  ]
+}

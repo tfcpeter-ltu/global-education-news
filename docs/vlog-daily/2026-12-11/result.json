@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-11",
+  "baseline": "03173eaad874f08048aa81a8b9e151d52a245a31",
+  "contentCommit": "495bc4944e346746a13a525f6b094f6956b35cf5",
+  "deploymentRun": "48711081251",
+  "deployment": "success",
+  "added": 6,
+  "total": 308,
+  "validation": {
+    "source": true,
+    "built": true,
+    "bilingualPairs": 1142,
+    "liveChinese": true,
+    "liveEnglish": true,
+    "thumbnails": 6,
+    "search": "Lund2020 yields one official result",
+    "player": "Lund playing0:02/3:53",
+    "returnHome": true
+  },
+  "social": {
+    "published": 10,
+    "target": 10
+  },
+  "missing": [],
+  "cloudSyncVerified": false
+}

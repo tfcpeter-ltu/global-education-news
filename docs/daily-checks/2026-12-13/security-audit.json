@@ -1,0 +1,174 @@
+{
+  "advisories": {
+    "1242877": {
+      "findings": [
+        {
+          "version": "7.2.8",
+          "paths": [
+            ".>astro"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1242877,
+      "title": "Astro: Reflected/Stored XSS via unescaped <script>/<style> tag content in JSX/MDX rendering",
+      "module_name": "astro",
+      "vulnerable_versions": "<7.3.2",
+      "patched_versions": ">=7.3.2",
+      "severity": "moderate",
+      "cwe": "CWE-79",
+      "github_advisory_id": "GHSA-98hj-9722-w3j8",
+      "url": "https://github.com/advisories/GHSA-98hj-9722-w3j8"
+    },
+    "1242878": {
+      "findings": [
+        {
+          "version": "7.2.8",
+          "paths": [
+            ".>astro"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1242878,
+      "title": "Astro: Arbitrary CSS injection in Astro View Transitions",
+      "module_name": "astro",
+      "vulnerable_versions": ">=7.1.0 <=7.3.2",
+      "patched_versions": ">=7.3.3",
+      "severity": "low",
+      "cwe": "CWE-79",
+      "github_advisory_id": "GHSA-mpr7-6m5w-76rw",
+      "url": "https://github.com/advisories/GHSA-mpr7-6m5w-76rw"
+    },
+    "1246685": {
+      "findings": [
+        {
+          "version": "7.2.8",
+          "paths": [
+            ".>astro"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1246685,
+      "title": "Astro: XSS via attribute injection in dynamic tag names",
+      "module_name": "astro",
+      "vulnerable_versions": "<=7.4.4",
+      "patched_versions": ">=7.4.5",
+      "severity": "low",
+      "cwe": "CWE-79, CWE-184",
+      "github_advisory_id": "GHSA-mh32-jxcr-mh9f",
+      "url": "https://github.com/advisories/GHSA-mh32-jxcr-mh9f"
+    },
+    "1246686": {
+      "findings": [
+        {
+          "version": "7.2.8",
+          "paths": [
+            ".>astro"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1246686,
+      "title": "Astro: Image endpoint in @astrojs/node can read files from a case-variant sibling of the output directory on case-sensitive filesystems",
+      "module_name": "astro",
+      "vulnerable_versions": ">=5.14.3 <=7.4.6",
+      "patched_versions": ">=7.4.7",
+      "severity": "moderate",
+      "cwe": "CWE-22, CWE-178",
+      "github_advisory_id": "GHSA-r3h5-4585-7x3w",
+      "url": "https://github.com/advisories/GHSA-r3h5-4585-7x3w"
+    },
+    "1252497": {
+      "findings": [
+        {
+          "version": "7.0.0",
+          "paths": [
+            ".>astro>svgo>css-select>css-what",
+            ".>astro>svgo>css-what"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1252497,
+      "title": "css-what accepts and re-emits raw CSS structural delimiters in selectors (scope-escape / CSS injection in consumers)",
+      "module_name": "css-what",
+      "vulnerable_versions": ">=3.0.0 <8.1.0",
+      "patched_versions": ">=8.1.0",
+      "severity": "moderate",
+      "cwe": "CWE-116",
+      "github_advisory_id": "GHSA-4x64-245j-54h4",
+      "url": "https://github.com/advisories/GHSA-4x64-245j-54h4"
+    },
+    "1252498": {
+      "findings": [
+        {
+          "version": "7.0.0",
+          "paths": [
+            ".>astro>svgo>css-select>css-what",
+            ".>astro>svgo>css-what"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1252498,
+      "title": "css-what: Deeply nested selectors overflow the parser call stack",
+      "module_name": "css-what",
+      "vulnerable_versions": ">=2.0.0 <8.1.0",
+      "patched_versions": ">=8.1.0",
+      "severity": "moderate",
+      "cwe": "CWE-674",
+      "github_advisory_id": "GHSA-2xp8-p559-r942",
+      "url": "https://github.com/advisories/GHSA-2xp8-p559-r942"
+    },
+    "1252499": {
+      "findings": [
+        {
+          "version": "7.0.0",
+          "paths": [
+            ".>astro>svgo>css-select>css-what",
+            ".>astro>svgo>css-what"
+          ],
+          "dev": false,
+          "optional": false,
+          "bundled": false
+        }
+      ],
+      "id": 1252499,
+      "title": "css-what: Serializing deeply nested selector ASTs exhausts the call stack",
+      "module_name": "css-what",
+      "vulnerable_versions": ">=3.0.0 <8.1.0",
+      "patched_versions": ">=8.1.0",
+      "severity": "moderate",
+      "cwe": "CWE-674",
+      "github_advisory_id": "GHSA-9j36-46c5-8qff",
+      "url": "https://github.com/advisories/GHSA-9j36-46c5-8qff"
+    }
+  },
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 2,
+      "moderate": 5,
+      "high": 0,
+      "critical": 0
+    },
+    "dependencies": 186,
+    "devDependencies": 0,
+    "optionalDependencies": 105,
+    "totalDependencies": 291
+  }
+}

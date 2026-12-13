@@ -1,0 +1,23 @@
+[
+  {
+    "handle": "uoftspacesandexperiences",
+    "expectedChannelId": "UCEuy1SinNVA3iF1R9KLmfcA",
+    "matched": true,
+    "status": 200,
+    "verifiedAt": "2026-12-03T03:59:31.800Z"
+  },
+  {
+    "handle": "MonashUniversity",
+    "expectedChannelId": "UCO3krgSinpAjqXE1DU47-cA",
+    "matched": true,
+    "status": 200,
+    "verifiedAt": "2026-12-03T03:59:32.105Z"
+  },
+  {
+    "handle": "CambridgeUniversity",
+    "expectedChannelId": "UCc5vZEM1MLUzCrg_aZIJdeA",
+    "matched": true,
+    "status": 200,
+    "verifiedAt": "2026-12-03T03:59:32.724Z"
+  }
+]

@@ -1,0 +1,368 @@
+{
+  "date": "2026-09-23",
+  "timezone": "Asia/Taipei",
+  "baselineCommit": "0c2e6b4773fb9f8b75c7cfd5d258b1fabeb5e2a9",
+  "status": "partial",
+  "newsPublished": [
+    {
+      "url": "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/",
+      "status": 200,
+      "titleFound": true,
+      "canonical": "<link rel=\"canonical\" href=\"https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/\">",
+      "og": true,
+      "schema": true,
+      "verifiedAt": "2026-09-22T21:22:14.897782+00:00"
+    },
+    {
+      "url": "https://globalednews.com/news/uwa-mumbai-campus-approval-chennai-pending-2026/",
+      "status": 200,
+      "titleFound": true,
+      "canonical": "<link rel=\"canonical\" href=\"https://globalednews.com/news/uwa-mumbai-campus-approval-chennai-pending-2026/\">",
+      "og": true,
+      "schema": true,
+      "verifiedAt": "2026-09-22T21:22:14.897782+00:00"
+    },
+    {
+      "url": "https://globalednews.com/news/idp-blackstone-proposal-rejected-september-2026/",
+      "status": 200,
+      "titleFound": true,
+      "canonical": "<link rel=\"canonical\" href=\"https://globalednews.com/news/idp-blackstone-proposal-rejected-september-2026/\">",
+      "og": true,
+      "schema": true,
+      "verifiedAt": "2026-09-22T21:22:14.897782+00:00"
+    }
+  ],
+  "peterImports": [
+    {
+      "sourceId": "122144492631172155",
+      "url": "https://globalednews.com/peter/pearson-2027-school-nomination-first/",
+      "verifiedAt": "2026-09-23 00:13:00 UTC",
+      "sourceUrl": "https://www.facebook.com/photo/?fbid=122144492631172155&set=a.122101120425172155",
+      "commit": "59aaa99a3e3c6baf3690de24c8cd866965959e5a",
+      "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/35800828994",
+      "imageLoaded": true,
+      "visualAcceptance": "partial; screenshot capture cropped",
+      "englishVerifiedAt": "2026-09-23 00:13:00 UTC",
+      "englishFixCommit": "23cca1ec2c1124778f054eefe94385cb061c0930",
+      "englishFixRun": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/35801034618"
+    }
+  ],
+  "socialPosts": [
+    {
+      "date": "2026-09-23",
+      "campaign": "news",
+      "platform": "threads",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/",
+      "status": "PUBLISHED",
+      "platformPostId": "DdpZ78Vk06F",
+      "platformPostUrl": "https://www.threads.com/@ltuossdtw/post/DdpZ78Vk06F",
+      "verifiedAt": "2026-09-24T06:41:30+08:00",
+      "observedPublishedAt": "2026-09-24T06:40:00+08:00",
+      "timeEvidence": "Observed publish click, 已發佈 toast and 幾秒前 profile item; exact server timestamp unavailable",
+      "imageReady": true,
+      "backfill": true,
+      "network": "threads",
+      "id": "DdpZ78Vk06F",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DdpZ78Vk06F"
+    },
+    {
+      "date": "2026-09-23",
+      "campaign": "news",
+      "platform": "linkedin",
+      "account": "Peter Chen",
+      "articleUrl": "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/",
+      "status": "PUBLISHED",
+      "platformPostId": "7508657930448203776",
+      "platformPostUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7508657930448203776/",
+      "verifiedAt": "2026-09-24T06:47:00+08:00",
+      "observedPublishedAt": "2026-09-24T06:46:00+08:00",
+      "timeEvidence": "Publish success toast and permalink full copy reread; UI 剛剛",
+      "imageReady": true,
+      "backfill": true,
+      "network": "linkedin",
+      "id": "7508657930448203776",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7508657930448203776/"
+    },
+    {
+      "date": "2026-09-23",
+      "campaign": "news",
+      "platform": "instagram",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/",
+      "status": "PUBLISHED",
+      "platformPostId": "Ddpa4BTEyJc",
+      "platformPostUrl": "https://www.instagram.com/p/Ddpa4BTEyJc/",
+      "verifiedAt": "2026-09-23 22:49:44 UTC",
+      "observedPublishedAt": "2026-09-23 22:49:44 UTC",
+      "timeEvidence": "Success dialog; permalink caption read, 41秒前",
+      "imageReady": true,
+      "backfill": true,
+      "threadsSync": false,
+      "network": "instagram",
+      "id": "Ddpa4BTEyJc",
+      "publicUrl": "https://www.instagram.com/p/Ddpa4BTEyJc/"
+    },
+    {
+      "date": "2026-09-23",
+      "campaign": "news",
+      "network": "facebook",
+      "platform": "facebook",
+      "account": "101904929207004",
+      "articleUrl": "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/",
+      "status": "PUBLISHED",
+      "id": "pfbid0fTarsrE5jEfCyDzcqppjXYfzVnmHdosjmEMcTR6znQhuQHccA65pk4QbiEPrcsXWl",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0fTarsrE5jEfCyDzcqppjXYfzVnmHdosjmEMcTR6znQhuQHccA65pk4QbiEPrcsXWl",
+      "verifiedAt": "2026-09-23 22:56:14 UTC",
+      "timeEvidence": "Public permalink full caption and photo reread; UI 剛剛",
+      "backfill": true,
+      "imageReady": true,
+      "publishClicked": true
+    }
+  ],
+  "scholarshipChecks": [
+    {
+      "url": "https://globalednews.com/scholarships/items/2026-09-chevening-delta-climate-2027/",
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-09-22T21:12:33.475739+00:00",
+      "deadline": "2026-10-06T19:00:00+08:00",
+      "sources": [
+        "https://www.deefund.org/newsdetail/1815",
+        "https://www.chevening.org/scholarship/taiwan/",
+        "https://www.chevening.org/resource-hub/guidance/eligibility/"
+      ]
+    }
+  ],
+  "sunmoon": {
+    "url": "https://www.sunmoonnews.com.tw/",
+    "status": "homepage opened; no additional story selected",
+    "verifiedAt": "2026-09-22T21:12:33.475739+00:00"
+  },
+  "notes": [
+    "Three bilingual news articles deployed and HTTP verified.",
+    "Scholarship search Enter, button and zero-results message verified in live browser.",
+    "Desktop and mobile screenshots repeatedly timed out; visual acceptance remains incomplete.",
+    "No social post sent today. No blind retry or duplicate scheduled post created.",
+    "Peter photo asset export failed due to EPERM. Imports remain uncompleted.",
+    "Homepage LTU pool showed three rotating reports; pool contains 12 items.",
+    "08:00 recovery: original image export now works. Current social blocker is specifically Edge file URL upload permission, confirmed by setFiles failure, not old Chrome/IG permission."
+  ],
+  "deployment": {
+    "commit": "a9784cd593d5075260fb03698dc2402e3c2a81c1",
+    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/35785906028",
+    "status": "success",
+    "verifiedAt": "2026-09-22T21:23:30.183266+00:00",
+    "taipeiDateVisible": true
+  },
+  "seoChecks": {
+    "sitemap-0.xml": {
+      "hong-kong-hung-shui-kiu-university-land-2026": true,
+      "uwa-mumbai-campus-approval-chennai-pending-2026": true,
+      "idp-blackstone-proposal-rejected-september-2026": true
+    },
+    "news-sitemap.xml": {
+      "hong-kong-hung-shui-kiu-university-land-2026": true,
+      "uwa-mumbai-campus-approval-chennai-pending-2026": true,
+      "idp-blackstone-proposal-rejected-september-2026": true
+    },
+    "weekly-feed.xml": {
+      "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/": true,
+      "https://globalednews.com/news/uwa-mumbai-campus-approval-chennai-pending-2026/": true,
+      "https://globalednews.com/news/idp-blackstone-proposal-rejected-september-2026/": true
+    }
+  },
+  "dateFix": {
+    "commit": "a9784cd593d5075260fb03698dc2402e3c2a81c1",
+    "runUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/35785906028",
+    "status": "success",
+    "verifiedAt": "2026-09-22T21:23:30.183266+00:00",
+    "taipeiDateVisible": true
+  },
+  "acceptance": {
+    "desktop": false,
+    "mobile": false,
+    "seo": true,
+    "verifiedAt": "2026-09-22T21:23:30.183266+00:00",
+    "limitations": [
+      "Browser screenshot capture timed out repeatedly, including alternative screenshot API. Visual acceptance incomplete."
+    ],
+    "imageLoading": "Three new article images loaded successfully, naturalWidth > 0, checked in live browser.",
+    "scholarshipSearch": {
+      "enter": "Chevening returned 2 results",
+      "button": "zero-match query returned 0 and explanatory message",
+      "status": "passed"
+    }
+  },
+  "platformPreflight": {
+    "metricool": {
+      "brandId": "6323205",
+      "facebook": "101904929207004",
+      "instagram": "ltuossdtw",
+      "threads": "ltuossdtw",
+      "scheduledToday": 0,
+      "quota": "not verified; browser login required"
+    },
+    "threads": {
+      "account": "ltuossdtw",
+      "latestVisible": "previous-day post DdkKerJE4_b; no today post seen"
+    },
+    "linkedin": {
+      "account": "Peter Chen",
+      "profile": "https://www.linkedin.com/in/peter-chen-26a754228/",
+      "latestVisible": "previous-day activity 7507917677143687168"
+    },
+    "verifiedAt": "2026-09-22T21:23:30.183266+00:00"
+  },
+  "peterResearch": [
+    {
+      "sourceId": "122144492631172155",
+      "sourceUrl": "https://www.facebook.com/photo/?fbid=122144492631172155&set=a.122101120425172155",
+      "status": "imported; Chinese live page and original image verified",
+      "officialCrosscheck": "https://future.utoronto.ca/pearson-scholarships",
+      "imageExport": "success"
+    },
+    {
+      "sourceId": "4418228248488367",
+      "status": "Clean reel URL and source page 61585164670358 verified; full text read. Not imported: chronology and unverified quotations require editorial corrections and suitable image.",
+      "sourceUrl": "https://www.facebook.com/reel/4418228248488367/",
+      "officialSourceRead": "https://malala.org/malalas-story",
+      "editorialNotes": "Official story places the foundation establishment in the 2013 section, before December 2014 Nobel recognition. Original Reel wording implies establishment afterwards; correct chronology, omit unverified direct quotations. Nobel facts page returned 403; no new import claimed."
+    }
+  ],
+  "missing": [
+    "2 more verified Peter imports",
+    "11 remaining social posts",
+    "complete desktop and mobile visual acceptance"
+  ],
+  "deliveryVerification": {
+    "command": "node scripts/verify-daily-delivery.mjs 2026-09-23",
+    "exitCode": 1,
+    "result": "INCOMPLETE: fewer than 3 verified Peter imports; 15 social posts; full visual acceptance",
+    "verifiedAt": "2026-09-23T18:01:36+08:00"
+  },
+  "studyAbroadResearch": {
+    "school": "University of St Andrews",
+    "country": "United Kingdom",
+    "status": "Two sources read; social copy prepared; image and live navigation check pending",
+    "officialSourceRead": "https://www.st-andrews.ac.uk/about/history/",
+    "secondSource": "https://www.visitscotland.com/places-to-go/st-andrews/things-to-do?page=1",
+    "imageRequest": {
+      "status": "needed",
+      "reason": "Current browser screenshot and artifact export unavailable; obtain and verify a licensed school image or actual navigation screenshot before publication."
+    }
+  },
+  "recoveryChecks": [
+    {
+      "startedAt": "2026-09-23T06:01:17+08:00",
+      "finishedAt": "2026-09-23T06:58:33+08:00",
+      "baselineCommit": "bf00ff3a968edf9628794a7a4ea90b77bd2c35a6",
+      "status": "partial",
+      "visualEvidence": [
+        "IAB screenshot recovered; 390x844 homepage and Hong Kong article title/image/body visually inspected, no overlapping text observed.",
+        "Desktop capture still clips right side; full desktop acceptance not marked complete."
+      ],
+      "blockers": [
+        "IAB pageAssets.bundle failed EPERM creating browser-use asset directory after approximately 54 minutes.",
+        "Direct download of licensed Wikimedia image returned HTTP 403."
+      ],
+      "deliveryVerification": {
+        "exitCode": 1,
+        "missing": [
+          "Peter imports 3",
+          "social posts 15",
+          "complete live visual acceptance"
+        ]
+      },
+      "postsSent": 0
+    },
+    {
+      "startedAt": "2026-09-23T07:01:18+08:00",
+      "status": "partial",
+      "progress": [
+        "Prepared distinct St Andrews social copy after reading independent VisitScotland source."
+      ],
+      "blockers": [
+        "Native browser image download triggered; saved file path unknown.",
+        "chrome://downloads blocked by browser security policy; no workaround attempted; user asked for downloaded file path."
+      ],
+      "postsSent": 0
+    },
+    {
+      "startedAt": "2026-09-23T08:01:19+08:00",
+      "baselineCommit": "01307c718ddeaec688c072752beee03f09c5d356",
+      "status": "partial",
+      "progress": [
+        "Recovered Edge DOM interaction; Threads @ltuossdtw draft preserved, no post sent.",
+        "Original Peter Pearson post fully reread and image bundled successfully; obsolete artifact export error resolved.",
+        "Published verified Pearson column and manual English body translations. Formal Chinese page and image reread after successful Pages deployment.",
+        "Prepared scholarship copies for four platforms.",
+        "Fixed an automated mistranslation in the shared Peter author label; successful deployment 35801034618, English body and corrected attribution read on production."
+      ],
+      "blockers": [
+        "Actual Edge fileChooser.setFiles returned Not allowed. Browser upload troubleshooting requires enabling Allow access to file URLs for the ChatGPT Edge extension. Chrome's earlier permission does not cover Edge.",
+        "Screenshot captures remain clipped; full visual acceptance not claimed."
+      ],
+      "postsSent": 0
+    },
+    {
+      "startedAt": "2026-09-23T09:00:27+08:00",
+      "baselineCommit": "766e600b9798ed60056dc9863efedb12e91c5dd2",
+      "status": "partial",
+      "progress": [
+        "Confirmed previous report commit CI and Pages deployment succeeded (35801198751).",
+        "Ran daily verification through approved read-only escalated process; exit 1, same 2 Peter/15 social/full visual gaps.",
+        "Read Malala Fund original biography; documented chronology correction needed before import."
+      ],
+      "blockers": [
+        "Browser runtime could not initialize: registered runtime ownership is missing. No platform history or posting actions possible in this recovery.",
+        "Default shell runtime also failed to initialize; approved escalated read-only verification succeeded.",
+        "Formal Peter URLs could not be read through web fallback. Prior successful verification retained, not claimed as fresh."
+      ],
+      "postsSent": 0
+    },
+    {
+      "startedAt": "2026-09-23T12:02:00+08:00",
+      "baselineCommit": "781310b0fa479ef2217282a051e4894a21af233c",
+      "status": "partial",
+      "progress": [
+        "Confirmed previous main workflow build and deployment succeeded (35804599233).",
+        "Re-ran daily delivery verifier; exit 1 with unchanged missing items.",
+        "Saved an editorial draft for Malala, preserving the read original post and requiring image/chronology verification before import."
+      ],
+      "blockers": [
+        "Browser runtime exited on initialization twice. Cannot read platform history, upload or publish through direct UI; no send attempted."
+      ],
+      "postsSent": 0
+    },
+    {
+      "startedAt": "2026-09-23T18:01:36+08:00",
+      "baselineCommit": "9c7f9b8a71ac713049061fa79a972815afa8218d",
+      "status": "partial",
+      "progress": [
+        "Read main: only intervening change was GA4 readership data; no new publication evidence.",
+        "Metricool brand 6323205 still identifies Facebook 101904929207004 and Instagram/Threads ltuossdtw, timezone Asia/Taipei. Today's pending schedule list is empty.",
+        "Daily verifier rerun exit 1; no posts sent."
+      ],
+      "blockers": [
+        "Browser initialization still fails with registered runtime ownership is missing.",
+        "Metricool read tools do not expose current remaining publication allowance or complete direct-platform publication history; empty pending schedule list is not proof of no published posts. No blind schedule created."
+      ],
+      "postsSent": 0
+    },
+    {
+      "startedAt": "2026-09-24T06:01:47+08:00",
+      "status": "partial",
+      "postsSent": 1,
+      "progress": [
+        "Chrome file upload restored; HK news Threads image and full copy published and permalink reread."
+      ],
+      "blockers": []
+    },
+    {
+      "verifiedAt": "2026-09-23 22:56:25 UTC",
+      "postsSent": 4,
+      "progress": "News backfill verified on Threads, LinkedIn, Instagram and Facebook; other campaigns outstanding."
+    }
+  ]
+}

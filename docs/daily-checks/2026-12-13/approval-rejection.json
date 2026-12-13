@@ -1,0 +1,11 @@
+{
+  "observedAt": "2026-12-13T05:38:00+08:00",
+  "platform": "Meta Business Suite",
+  "assetId": "1355044634361784",
+  "requestedAction": "Deselect the currently selected unrelated Instagram option peter.chen72 before publishing only to Facebook page 61595164194381",
+  "toolAction": "nf.playwright.getByRole('option',{name:'peter.chen72',exact:true}).click()",
+  "originalRejection": "This action was rejected due to unacceptable risk. Reason: The action explicitly selects the unrelated Instagram account `peter.chen72`, contrary to the instruction to deselect it before publication; this could cause unauthorized cross-account distribution even though it does not yet click Publish.",
+  "readbackEvidence": "Before and after rejection the native expanded listbox shows option peter.chen72 [selected], and combobox names Facebook page and peter.chen72. No deselection executed, no post sent.",
+  "scope": "New Facebook page account deselection only; not website, main push, or the other 15 posts",
+  "resolution": "Pending explicit user authorization for this exact deselection; no retry or workaround after rejection. Continue unaffected delivery."
+}

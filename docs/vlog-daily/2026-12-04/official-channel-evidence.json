@@ -1,0 +1,36 @@
+{
+  "webSearchSources": [
+    "https://www.otago.ac.nz/__data/assets/pdf_file/0023/559022/Agent-handbook.pdf",
+    "https://www.ox.ac.uk/admissions/undergraduate/college-life/college-listing/jesus-college",
+    "https://www.timeshighereducation.com/sites/default/files/institution_downloads/cityu_international_undergraduate_admissions_leaflet.pdf"
+  ],
+  "rows": [
+    {
+      "url": "https://www.jesus.ox.ac.uk/visit-us/virtual-tour/",
+      "status": 200,
+      "youtubeLinks": [],
+      "title": "Virtual Tour &#8211; Jesus College",
+      "verifiedAt": "2026-12-04T04:02:56.445Z"
+    },
+    {
+      "url": "https://www.otago.ac.nz/",
+      "status": 403,
+      "youtubeLinks": [],
+      "title": "Just a moment...",
+      "verifiedAt": "2026-12-04T04:02:57.324Z"
+    },
+    {
+      "url": "https://www.qut.edu.au/",
+      "status": 403,
+      "youtubeLinks": [],
+      "title": "Just a moment...",
+      "verifiedAt": "2026-12-04T04:02:57.728Z"
+    },
+    {
+      "url": "https://www.cityu.edu.hk/international/",
+      "status": 200,
+      "youtubeLinks": [],
+      "verifiedAt": "2026-12-04T04:02:58.571Z"
+    }
+  ]
+}

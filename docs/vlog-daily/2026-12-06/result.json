@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-06",
+  "baseline": "0d28ce4a389db816e9cbc69953dd3f95e25e433e",
+  "contentCommit": "606809f8f0dae0394c0bed25c43b11bb65ea728f",
+  "deployment": {
+    "runId": 47606221030,
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success",
+    "conclusion": "success"
+  },
+  "videos": {
+    "before": 279,
+    "after": 285,
+    "added": 6,
+    "external": 5,
+    "ltu": 1
+  },
+  "validation": {
+    "sourceTest": "passed285",
+    "builtTest": "passed285",
+    "bilingual": "passed1099pagepairs",
+    "astroPages": 793,
+    "allPriorRecordsUnchanged": true,
+    "liveHttp": "Both routes200,285cards,6daily,all IDs,summaries and thumbnails verified"
+  },
+  "social": {
+    "expected": 10,
+    "publishedVerified": 0,
+    "prepared": 10,
+    "images": 2,
+    "reason": "December1 X manual human-verification takeover remains pending without explicit user return of browser control. No CUA calls today. Other platforms not freshly checked for login."
+  },
+  "limitations": [
+    "No current live browser visual,interactive search/filter or actual embedded playback acceptance while manual takeover remains pending; embed metadata is not playback proof.",
+    "Available captions empty or absent; summaries bounded to official titles and descriptions.",
+    "Tasmania homepage403; no challenge bypass attempted. UVic student channel confirmed by official social directory; Canterbury exact video embedded on official visit page.",
+    "Historic aerial film clearly records summer2016 footage published2017. Lifetime view counts do not establish global popularity or recent velocity."
+  ],
+  "localOneDriveSaved": true,
+  "cloudSyncVerified": false
+}

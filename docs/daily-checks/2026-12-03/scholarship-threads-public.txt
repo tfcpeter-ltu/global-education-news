@@ -1,0 +1,364 @@
+- navigation:
+  - link "Threads":
+    - /url: /
+    - img "Threads"
+  - button "更多":
+    - img "更多"
+  - link "為你推薦":
+    - /url: /
+    - generic: 為你推薦
+  - link "搜尋 搜尋":
+    - /url: /search
+    - img "搜尋"
+    - generic: 搜尋
+  - link "訊息 訊息":
+    - /url: /messages/
+    - img "訊息"
+    - generic: 訊息
+  - link "通知 動態":
+    - /url: /activity
+    - img "通知"
+    - generic: 動態
+  - link "個人檔案 個人檔案":
+    - /url: /@ltuossdtw
+    - img "個人檔案"
+    - generic: 個人檔案
+  - link "洞察報告 洞察報告":
+    - /url: /insights/
+    - img "洞察報告"
+    - generic: 洞察報告
+  - generic: 探索社群
+  - link "台股":
+    - /url: /search?q=%E5%8F%B0%E8%82%A1&serp_type=tags&tag_id=18280855960087606
+    - generic: 台股
+  - link "美食":
+    - /url: /search?q=%E7%BE%8E%E9%A3%9F&serp_type=tags&tag_id=18407468278002529
+    - generic: 美食
+  - link "健身":
+    - /url: /search?q=%E5%81%A5%E8%BA%AB&serp_type=tags&tag_id=18396807922041782
+    - generic: 健身
+  - link "顯示更多":
+    - /url: /communities/
+    - generic: 顯示更多
+  - generic: 其他動態消息
+  - button "編輯動態消息":
+    - generic: 編輯
+  - link "追蹤中":
+    - /url: /following/
+    - generic: 追蹤中
+  - link "已儲存 已儲存":
+    - /url: /saved/
+    - img "已儲存"
+    - generic: 已儲存
+  - link "已說讚 已說讚":
+    - /url: /liked/
+    - img "已說讚"
+    - generic: 已說讚
+  - button "顯示更多":
+    - generic: 顯示更多
+  - button "新串文":
+    - generic: 新串文
+- button "返回":
+  - img "返回"
+- link "直欄標題":
+  - /url: /@ltuossdtw/post/DgguXGSkxrI
+  - heading "串文" [level=1]:
+    - generic: 串文
+- button "通知設定":
+  - img "通知設定"
+- button "更多":
+  - img "更多"
+- region "直欄內文":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DgguXGSkxrI
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - generic: 台灣學生國際獎學金雷達 想找出國補助，卻總在不同學校網站之間反覆查找？
+  - text: Global Education News｜環球教育新聞提供免費開放、具公益性質的資訊整理。目前收錄319筆獎學金資料，可依國家、學位與申請狀態查找，了解補助、資格、期限與官方來源。收錄總量包含不同申請狀態，不代表全部開放。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2F&e=AUAVi1sTl1GfT-ulz7xhXyn56mG6bTOIdukcpF_VWynqcoxQ2kWwHhHXpFOvI-wS63gssv8723UcAVvRrpuvhlfFO-Gp71L9_yVYc-5C-c3GvyJcuTZBjBfx19p7hNYjwxPiJen-TgFvLA4yLfmVaQw
+  - text: 下方接本批新增的3項獎學金、教育新聞與免費會員週報。
+  - generic: "1"
+  - generic: /
+  - generic: "5"
+  - link "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 03, 2026. 可能是海報和文字的圖像.":
+    - /url: /@ltuossdtw/post/DgguXGSkxrI/media
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 03, 2026. 可能是海報和文字的圖像."
+  - button "讚":
+    - img "讚"
+  - button "已回覆 4":
+    - img "已回覆"
+    - generic: "4"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "查看洞察報告":
+    - /url: /insights/post/DgguXGSkxrI
+    - img "查看洞察報告"
+  - button "排序":
+    - img "排序"
+    - generic: 熱門
+    - img "更多"
+  - button "篩選 全部 更多":
+    - img "篩選"
+    - generic: 全部
+    - img "更多"
+  - button "查看動態 查看動態":
+    - text: 查看動態
+    - img "查看動態"
+  - img "ltuossdtw的大頭貼照"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph
+  - generic: 回覆ltuossdtw……
+  - button "附加影音內容":
+  - button "新增 GIF":
+  - button "展開撰寫工具":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DgguX5Lk8uD
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 2026-12-04最新獎學金① 歐洲材料工程碩士AMASE：全額獎學金每月€1,400、最多24個月，另依規則免學費。台灣學生可申請，須符合相關學士與各校語言要求；部分科系不具獎學金資格，完整排除清單見文內。瑞典Luleå作為第一所學校者2027/1/15截止，其餘第一校2/15截止；移動安排與居住國會影響津貼資格。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-11-amase-materials-masters-2027%2F&e=AUAVi1sTl1GfT-ulz7xhXyn56mG6bTOIdukcpF_VWynqcoxQ2kWwHhHXpFOvI-wS63gssv8723UcAVvRrpuvhlfFO-Gp71L9_yVYc-5C-c3GvyJcuTZBjBfx19p7hNYjwxPiJen-TgFvLA4yLfmVaQw
+  - generic: "2"
+  - generic: /
+  - generic: "5"
+  - link "歐洲材料科學碩士AMASE：全額獎每月€1,400，依首站分兩個截止日｜國際獎學金雷達 globalednews.com 歐洲材料科學碩士AMASE：全額獎每月€1,400，依首站分兩個截止日｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-11-amase-materials-masters-2027%2F&e=AUCbPrzl4TD40F696jDYqcwd7LNYsh74vWRaSornfqjug02VrIOoxDrGjbEzBtwKnlHeOU0YvaT6SYwURTjtAWxaCgFKmhUt03b3hrSwCJKvHbtW9-ljz8dg6OYVRyTmS9ibDknqv8zybWzSUGp-US4
+    - img "歐洲材料科學碩士AMASE：全額獎每月€1,400，依首站分兩個截止日｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 歐洲材料科學碩士AMASE：全額獎每月€1,400，依首站分兩個截止日｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DgguYVzk02N
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 最新獎學金② 土壤與全球變遷碩士IMSOGLO：每月€1,400、最多24個月，獲獎者免課程參與費。須有相關學士、自然科學學分與英文資格；台灣等非EEA申請者，學位須於2027/2/28截止前完成。申請系統要勾選獎學金，錄取不等於自動獲獎。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-11-imsoglo-soils-global-change-2027%2F&e=AUAVi1sTl1GfT-ulz7xhXyn56mG6bTOIdukcpF_VWynqcoxQ2kWwHhHXpFOvI-wS63gssv8723UcAVvRrpuvhlfFO-Gp71L9_yVYc-5C-c3GvyJcuTZBjBfx19p7hNYjwxPiJen-TgFvLA4yLfmVaQw
+  - generic: "3"
+  - generic: /
+  - generic: "5"
+  - link "土壤與全球變遷碩士IMSOGLO：每月€1,400，2027年2月28日截止｜國際獎學金雷達 globalednews.com 土壤與全球變遷碩士IMSOGLO：每月€1,400，2027年2月28日截止｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-11-imsoglo-soils-global-change-2027%2F&e=AUDwaH8oB_nS2oI2zVAbYAX922fZZUEhDU3hXHJgSkDa_jKVpXkok9_2fiAVwHFXO5ZwZxdL3TT8gNZR09w8f3xQg0WjTVsfRq15xYQukL6MLjj0_4eOgSfRwtYw8AVcXARw4mrnMUkhBuloqn4vdzo
+    - img "土壤與全球變遷碩士IMSOGLO：每月€1,400，2027年2月28日截止｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 土壤與全球變遷碩士IMSOGLO：每月€1,400，2027年2月28日截止｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DgguY6vE8DN
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 最新獎學金③ 國際人道援助碩士NOHA：每月€1,400、最多24個月，獲獎者免強制參與費。台灣學生可依一般名額競爭，須具相關學士與語言資格；不同第一校另有法文或西文要求。台北2026/12/16 07:59截止，應提早完成；曾獲同類Erasmus Mundus資助者須查排除規定。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-11-noha-humanitarian-action-2027%2F&e=AUAVi1sTl1GfT-ulz7xhXyn56mG6bTOIdukcpF_VWynqcoxQ2kWwHhHXpFOvI-wS63gssv8723UcAVvRrpuvhlfFO-Gp71L9_yVYc-5C-c3GvyJcuTZBjBfx19p7hNYjwxPiJen-TgFvLA4yLfmVaQw
+  - generic: "4"
+  - generic: /
+  - generic: "5"
+  - link "人道救援碩士NOHA：每月€1,400獎學金，台北12月16日早上截止｜國際獎學金雷達 globalednews.com 人道救援碩士NOHA：每月€1,400獎學金，台北12月16日早上截止｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-11-noha-humanitarian-action-2027%2F&e=AUDBqbs7MWQwq1NnYKq1C_LvMVhhxyXqlvccipy0ovIk_n5o1b9OTbFD-pJZwUyQJSW1My_F9rI5Wtt-U8ag_wltUDbit8270UPCQB9PgnmiSw42WMQITrM6pQRX7f2SWUWOQKOXFuTRQAcb_j1zjdk
+    - img "人道救援碩士NOHA：每月€1,400獎學金，台北12月16日早上截止｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 人道救援碩士NOHA：每月€1,400獎學金，台北12月16日早上截止｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DgguZXvk4E4
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 最新環球教育新聞 英國LSI/IH Portsmouth停辦，整理接續課程支援與付款證明查核，協助學生與家庭確認下一步。
+  - link "globalednews.com/news…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Flsi-ih-portsmouth-closure-student-support-2026%2F&e=AUAVi1sTl1GfT-ulz7xhXyn56mG6bTOIdukcpF_VWynqcoxQ2kWwHhHXpFOvI-wS63gssv8723UcAVvRrpuvhlfFO-Gp71L9_yVYc-5C-c3GvyJcuTZBjBfx19p7hNYjwxPiJen-TgFvLA4yLfmVaQw
+  - text: 追蹤環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUAVi1sTl1GfT-ulz7xhXyn56mG6bTOIdukcpF_VWynqcoxQ2kWwHhHXpFOvI-wS63gssv8723UcAVvRrpuvhlfFO-Gp71L9_yVYc-5C-c3GvyJcuTZBjBfx19p7hNYjwxPiJen-TgFvLA4yLfmVaQw
+  - generic: "5"
+  - generic: /
+  - generic: "5"
+  - link "Global Education Weekly｜國際教育週報 globalednews.com Global Education Weekly｜國際教育週報":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUAXUgogZeNmHsAIyjEWAypusJkBfmvqt8ElmGMOV9j-WGZeNdMx3mKyytchviWvYMZsYeb2TLVM4sEGypU-2XxX3neG123VQkHju4qtOkLW_AmMz-DIQP3r9MTNrT0a4f8maFhTI3da8-i45mqaMuQ
+    - img "Global Education Weekly｜國際教育週報"
+    - generic: globalednews.com
+    - generic: Global Education Weekly｜國際教育週報
+  - button "讚":
+    - img "讚"
+  - button "回覆":
+    - img "回覆"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+- img "搜尋"
+- searchbox "搜尋"
+- button "進階搜尋":
+  - img "進階搜尋"
+- generic: 最新趨勢話題
+- button "大家討論的話題，由 AI 整理成摘要":
+  - generic: 大家討論的話題，由 AI 整理成摘要
+- link "政客爽粉專傳遭關閉 政治評論粉專政客爽頁面無預警無法查看，傳出帳號遭封鎖或關閉 883 則貼文":
+  - /url: /search?q=%E6%94%BF%E5%AE%A2%E7%88%BD&serp_type=trends&trend_fbid=1017200648111976
+  - generic: 政客爽粉專傳遭關閉
+  - generic: 政治評論粉專政客爽頁面無預警無法查看，傳出帳號遭封鎖或關閉
+  - generic: 883 則貼文
+- link "NSA警告激勵美台資安股大漲 美國國安局呼籲轉向後量子密碼，帶動美股與台股多檔資安概念股強勁上揚 2 千則貼文":
+  - /url: /search?q=%E8%B3%87%E5%AE%89%E8%82%A1&serp_type=trends&trend_fbid=1072762969111830
+  - generic: NSA警告激勵美台資安股大漲
+  - generic: 美國國安局呼籲轉向後量子密碼，帶動美股與台股多檔資安概念股強勁上揚
+  - generic: 2 千則貼文
+- link "店家與診所澄清老人吃麻糬大賽 針對涉及長者進食安全的吃麻糬大賽言論，被指響應的店家與相關診所陸續發布聲明澄清 959 則貼文":
+  - /url: /search?q=%E8%80%81%E4%BA%BA%E5%90%83%E9%BA%BB%E7%B3%AC%E5%A4%A7%E8%B3%BD&serp_type=trends&trend_fbid=2323920381783480
+  - generic: 店家與診所澄清老人吃麻糬大賽
+  - generic: 針對涉及長者進食安全的吃麻糬大賽言論，被指響應的店家與相關診所陸續發布聲明澄清
+  - generic: 959 則貼文
+- link "顯示更多":
+  - /url: /search
+  - generic: 顯示更多
+- heading "追蹤建議" [level=2]
+- img "yu_hang_cheng的大頭貼照"
+- link "yu_hang_cheng":
+  - /url: /@yu_hang_cheng
+  - generic: yu_hang_cheng
+- generic: Yu Hang Cheng
+- button "追蹤":
+  - generic: 追蹤
+- generic: 關注交通建設🛣️ 半個鐵道迷（捷運迷）🚇
+- generic: 226位粉絲
+- img "t11258864的大頭貼照"
+- link "t11258864":
+  - /url: /@t11258864
+  - generic: t11258864
+- generic: 江育宣
+- button "追蹤":
+  - generic: 追蹤
+- generic: 先跟不小心追蹤到我的朋友聲明一下 在下不是小草.不是藍鳥. 但是堅決反對綠共與禽鳥. 不接受統一(除非中華民國統一中華人民共和國) 言論中有讓您欣賞的部分.我很感謝 但是請不要認為我就是某個族群
+- generic: 1,281位粉絲
+- img "mrhisbro的大頭貼照"
+- link "mrhisbro":
+  - /url: /@mrhisbro
+  - generic: mrhisbro
+- generic: 歷史哥李易修
+- button "追蹤":
+  - generic: 追蹤
+- generic: 歷史哥李易修，Youtuber、廣播節目主持人、時事評論員、台師大歷史碩士！
+- generic: 5 萬位粉絲
+- img "lin_shanyu_的大頭貼照"
+- link "lin_shanyu_":
+  - /url: /@lin_shanyu_
+  - generic: lin_shanyu_
+- generic: Shanyu Lin
+- button "追蹤":
+  - generic: 追蹤
+- generic: 脆上基本都在胡言亂語和發一些廢文（？） 放一些雜七雜八的東西，從興趣～個人生活都有。 構成主要是：LCK偏個別選手推（李氏叔侄）、小動物（自己有養狗）、寶可夢，是個超級夜貓子～～ 喜歡看電影跟打遊戲，也喜歡動畫！影集歐美&日劇看比較多。可以餵食不會咬人。 非常愛講話（=很吵），現生認識我的都懂😂😂
+- generic: 228位粉絲
+- img "edu_worldwide_education的大頭貼照"
+- link "edu_worldwide_education":
+  - /url: /@edu_worldwide_education
+  - generic: edu_worldwide_education
+- img "已驗證"
+- generic: EDU 壹教育留遊學
+- button "追蹤":
+  - generic: 追蹤
+- generic: 專業英美留學代辦 ✨名校申請｜📈低GPA輔導｜💡跨領域協助 👇點擊連結看學長姐成功案例 - 🌐台灣留學公會會員｜BC雅思官方合作
+- generic: 1,234位粉絲
+- contentinfo:
+  - list:
+    - generic: © 2026
+    - link "《Threads 使用條款》":
+      - /url: https://help.instagram.com/769983657850450
+    - link "《隱私政策》":
+      - /url: https://help.instagram.com/515230437301944
+    - link "《Cookie 政策》":
+      - /url: https://help.instagram.com/1896641480634370/
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

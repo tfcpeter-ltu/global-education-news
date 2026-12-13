@@ -1,0 +1,8 @@
+{
+  "checkedAt": "2026-12-02T21:39:14.533368+00:00",
+  "action": "git push origin main",
+  "status": "rejected-before-process-creation",
+  "commit": "9dfc14a82c216d2d351655aaed55acd480db72f1",
+  "reason": "Automatic approval review did not recognize trusted specific authorization for this main push and production deployment. Explicit user confirmation requested; no retry or bypass.",
+  "published": false
+}

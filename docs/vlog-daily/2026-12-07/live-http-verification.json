@@ -1,0 +1,40 @@
+[
+  {
+    "route": "/vlog/",
+    "status": 200,
+    "catalogCount": 290,
+    "today": 5,
+    "allNewIds": true,
+    "allSummaries": true,
+    "homeLink": true
+  },
+  {
+    "route": "/en/vlog/",
+    "status": 200,
+    "catalogCount": 290,
+    "today": 5,
+    "allNewIds": true,
+    "allSummaries": true,
+    "homeLink": true
+  },
+  {
+    "id": "Yq8JHDspgMw",
+    "thumbnailStatus": 200
+  },
+  {
+    "id": "-ref66IgVQ4",
+    "thumbnailStatus": 200
+  },
+  {
+    "id": "E_HX6lhtXY4",
+    "thumbnailStatus": 200
+  },
+  {
+    "id": "Drvzw8o7w1A",
+    "thumbnailStatus": 200
+  },
+  {
+    "id": "OU1XDJsVOTs",
+    "thumbnailStatus": 200
+  }
+]

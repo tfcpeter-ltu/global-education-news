@@ -1,0 +1,9 @@
+{
+  "repository": "jsonresume/jsonresume.org",
+  "commit": "e541e0b9f338110f3163f161c6a04196656ff144",
+  "retrieved": "2026-12-05",
+  "files": {
+    "schema.json": "packages/schema/schema.json",
+    "LICENSE": "packages/schema/LICENSE.md"
+  }
+}

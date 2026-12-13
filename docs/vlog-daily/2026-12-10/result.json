@@ -1,0 +1,15 @@
+{
+  "date": "2026-12-10",
+  "baseline": "90c61c946a5b0657f96c864c33db2b7f1f7aef08",
+  "commit": "ca4d48341e3ba0ba0044782809ff5f68aeceec9d",
+  "runId": 48469443524,
+  "deployment": "success",
+  "added": 6,
+  "total": 302,
+  "validation": "Source and built Vlog passed;1135 bilingual page pairs passed; live Chinese/English 302 cards, six today, all summaries and thumbnails HTTP200; native search Rice + official filter returned one, embedded Rice playing at0:02/5:02; English and back-to-news link verified.",
+  "socialPublished": 10,
+  "socialTarget": 10,
+  "socialAssetsPrepared": true,
+  "missing": [],
+  "cloudSyncVerified": false
+}

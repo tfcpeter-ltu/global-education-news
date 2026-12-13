@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const brevoFormUrl = '/newsletter/forms/news.html';
+const editorialEmail = 'editor.jsti.ltu@gmail.com';
+---
+<BaseLayout title="Global Education Weekly｜國際教育週報" description="免費訂閱 Global Education Weekly，每週收到國際教育新聞、大學招生、留學政策、Peter 精選觀點，以及新增國際獎學金摘要與連結。">
+  <section class="page newsletter-page">
+    <div class="page-shell">
+      <div class="kicker">GLOBAL EDUCATION WEEKLY</div>
+      <h1>免費加入國際教育週報</h1>
+      <p><strong>新聞優先版：</strong>以環球國際教育新聞為主，留遊學交換誌文章故事為輔。原會員維持這個主軸，不必重新加入。</p>
+      <p><a href="/newsletter/journal/"><strong>歡迎成為留遊學交換誌會員 ↗</strong></a>：偏好海外學習故事？選擇故事優先版，兩站共用一份會員名單。</p>
+      <p class="hero-deck">每週一封，整理台灣與全球最值得關注的國際教育新聞、大學招生、留學政策，以及台灣學生可參考的新增國際獎學金摘要與連結。</p>
+
+      <div class="newsletter-paper">
+        <div class="newsletter-edition">THE WEEKLY BRIEFING · TAIWAN EDITION</div>
+        <h2>你每週會收到什麼？</h2>
+        <div class="newsletter-columns">
+          <div><strong>全球新聞</strong><p>台灣、美國、加拿大、英國、澳洲與亞洲的重要教育消息。</p></div>
+          <div><strong>招生與政策</strong><p>大學申請、學生簽證、國際課程與政策變化。</p></div>
+          <div><strong>Peter 精選</strong><p>從新聞之外補充制度背景、趨勢與值得注意的細節。</p></div>
+          <div><strong>台灣國際獎學金｜本週新增</strong><p>彙整本週新收錄項目的補助、申請條件與期限摘要，逐項附上詳情及官方來源連結。</p></div>
+        </div>
+      </div>
+
+      <section class="newsletter-signup-shell" id="subscribe">
+        <div class="kicker">FREE MEMBERSHIP</div>
+        <h2>免費訂閱</h2>
+        <p>輸入 Email 後，Brevo 會寄出確認信。請點擊信中的確認連結，完成雙重確認訂閱。</p>
+        <div class="brevo-frame-wrap">
+          <iframe
+            class="brevo-frame"
+            src={brevoFormUrl}
+            title="訂閱 Global Education Weekly 國際教育週報"
+            loading="eager"
+            scrolling="auto"
+            frameborder="0"
+            referrerpolicy="strict-origin-when-cross-origin"
+          ></iframe>
+        </div>
+        <p class="subscribe-note">每週一封 · 免費訂閱 · 隨時可取消 · 採 Double opt-in 雙重確認</p>
+      </section>
+
+      <h2>隱私與訂閱原則</h2>
+      <p>訂閱資料與內容偏好只用於寄送環球教育新聞 × 留遊學交換誌聯合會員報及必要的訂閱管理通知。我們不出售訂閱者資料；每封電子報都會提供取消訂閱方式。</p>
+      <p><strong>電子報寄件與編輯聯絡：</strong><a href={`mailto:${editorialEmail}`}>{editorialEmail}</a></p>
+    </div>
+  </section>
+</BaseLayout>
+
+<style>
+.newsletter-page .page-shell { width: min(calc(100% - 32px), 900px); }
+.newsletter-paper {
+  margin: 34px 0;
+  padding: 24px 0 28px;
+  border-top: 4px double var(--line-dark);
+  border-bottom: 4px double var(--line-dark);
+}
+.newsletter-edition {
+  margin-bottom: 18px;
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: .65rem;
+  font-weight: 800;
+  letter-spacing: .16em;
+  color: var(--burgundy);
+}
+.newsletter-paper h2 { margin: 0 0 18px; padding: 0; border: 0; }
+.newsletter-columns { display: grid; grid-template-columns: repeat(3, 1fr); border-left: 1px solid var(--line); }
+.newsletter-columns > div { padding: 0 18px; border-right: 1px solid var(--line); }
+.newsletter-columns strong { font-family: Georgia, "Noto Serif TC", serif; font-size: 1.1rem; }
+.newsletter-columns p { color: var(--muted); font-size: .94rem; }
+.newsletter-signup-shell {
+  margin: 42px 0 36px;
+  padding: 28px;
+  border: 1px solid var(--line-dark);
+  background: rgba(255,253,248,.5);
+}
+.newsletter-signup-shell h2 { margin: 7px 0 8px; padding: 0; border: 0; }
+.brevo-frame-wrap {
+  margin-top: 20px;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  background: #fff;
+}
+.brevo-frame {
+  display: block;
+  width: 100%;
+  height: 660px;
+  border: 0;
+  background: #fff;
+}
+.subscribe-note {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-family: Arial, "Noto Sans TC", sans-serif;
+  font-size: .7rem;
+}
+@media (max-width: 700px) {
+  .newsletter-columns { grid-template-columns: 1fr; border-left: 0; }
+  .newsletter-columns > div { padding: 14px 0; border-right: 0; border-bottom: 1px solid var(--line); }
+  .brevo-frame { height: 800px; }
+}
+</style>

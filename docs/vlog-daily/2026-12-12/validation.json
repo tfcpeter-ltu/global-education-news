@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-12",
+  "source": "PASS314 unique IDs;6 new public embeddable videos, thumbnails200, original dates and public lifetime views recorded; Peter recommendations unchanged.",
+  "identity": "Five universities in five countries, including university-operated ELA. ELA official university affiliation read; Glasgow official tour channel/visit link, Copenhagen South Campus official page and SeoulTech official channel identity checked. No generic education channel mislabelled university.",
+  "transcripts": "Native Glasgow and SeoulTech English auto transcripts read and saved; ELA music-only auto captions saved. Remaining3 have no caption tracks. Summaries confined to official descriptions and supported transcript content.",
+  "limitations": "Historic Penn aid claims not presented as current eligibility. SeoulTech title2025 but actual upload2026 distinguished. LTU commercially related AI school-life example, not group footage/testimony. No global popularity rank or current viewing velocity claimed.",
+  "socialSelection": "Glasgow student daily-life tour and SeoulTech institutional identity/innovation: different countries and viewing questions; previous Lund exchange/Ottawa housing topics not repeated.",
+  "socialAccounts": {
+    "Facebook": "101904929207004",
+    "Instagram": "@ltuossdtw",
+    "YouTube": "UCpQEfgKcfpTvhO768DopAuA",
+    "Threads": "@ltuossdtw",
+    "X": "@PeterChenUKTW"
+  },
+  "xAuthorization": "Latest user instruction: use already logged-in account; native account menu confirms @PeterChenUKTW selected.",
+  "built": "PASS source and built Vlog314; PASS1149 four-language page groups after a fresh build. Initial repeated locale rendering caused local test failure; clean Astro build and single locale pass resolved it. CI build/bilingual/video checks all succeeded.",
+  "live": {
+    "source": true,
+    "built": true,
+    "bilingualPageGroups": 1149,
+    "liveChinese": true,
+    "liveEnglish": true,
+    "thumbnails": 6,
+    "search": "Glasgow2019 plus official filter yields1",
+    "player": "Glasgow embedded playing0:01/3:48",
+    "returnHome": "English back-to-home navigated /en/",
+    "desktop": true,
+    "mobile": "Viewport override requested390x844 but extension screenshot stayed desktop; narrow layout not independently verified."
+  }
+}

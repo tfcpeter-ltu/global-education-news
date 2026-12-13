@@ -1,0 +1,12 @@
+{
+  "source": "PASS320",
+  "built": "PASS320",
+  "bilingual": "PASS1157six-language groups",
+  "deployment": "GitHub Pages build and deploy successful",
+  "recovery": "Initial local Japanese-model download stalled. Used script-listed official backup, verified identical SHA-256 for Japanese and Vietnamese models, completed original checks without disabling safeguards.",
+  "officialModelChecksums": {
+    "ja": "16300cc4eaa85320520cabcf433b63d01be40ef6966251de72043a083408f716",
+    "vi": "86957101aa4099aa9a1a7492e41987d938d3cf0fdaf4fb684c0797a9d567dd16"
+  },
+  "social": "10 public URL/body/image/account readbacks verified"
+}

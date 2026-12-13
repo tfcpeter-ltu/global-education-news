@@ -1,0 +1,1624 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration
+- heading "0 則通知" [level=2]
+- generic "略過導覽選單":
+  - button "前往搜尋":
+    - generic: 前往搜尋
+  - button "前往內容":
+    - generic: 前往內容
+  - button "前往側邊欄":
+    - generic: 前往側邊欄
+  - button "前往主要內容":
+    - generic: 前往主要內容
+  - button "前往側邊":
+    - generic: 前往側邊
+  - button "前往頁尾":
+    - generic: 前往頁尾
+  - button "關閉選單":
+- banner:
+  - button "LinkedIn":
+    - img "LinkedIn"
+  - status
+  - search:
+    - textbox "搜尋"
+  - figure
+  - navigation:
+    - list:
+      - button "首頁，1 則新通知":
+        - generic: 首頁
+      - link "我的人脈，0 則新通知":
+        - /url: https://www.linkedin.com/mynetwork
+        - generic: 我的人脈
+      - link "職缺，0 則新通知":
+        - /url: https://www.linkedin.com/jobs/
+        - generic: 職缺
+      - link "訊息，1 則新通知":
+        - /url: https://www.linkedin.com/messaging/
+        - generic: "1"
+        - generic: 訊息
+      - link "通知，24 則新通知":
+        - /url: https://www.linkedin.com/notifications/
+        - generic: "24"
+        - generic: 通知
+      - button "我":
+        - figure
+        - text: 我
+  - navigation:
+    - list:
+      - button "商務功能":
+        - text: 商務功能
+      - link "Learning，0 則新通知":
+        - /url: https://www.linkedin.com/learning/
+        - generic: Learning
+- main:
+  - complementary "側邊欄":
+    - figure:
+    - paragraph: Premium
+    - figure
+    - paragraph: Peter Chen
+    - paragraph: LTU Education Center CEO
+    - paragraph: 關注者
+    - link "33":
+      - /url: https://www.linkedin.com/mynetwork/network-manager/people-follow/followers/
+      - paragraph: "33"
+  - region "主要內容":
+    - heading "全部活動" [level=2]
+    - navigation:
+      - list:
+        - link "動態":
+          - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+          - generic: 動態
+        - link "影片":
+          - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/videos/
+          - generic: 影片
+        - link "圖片":
+          - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/images/
+          - generic: 圖片
+        - link "電子報":
+          - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/newsletter/
+          - generic: 電子報
+        - link "文件":
+          - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/documents/
+          - generic: 文件
+        - link "感受":
+          - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/reactions/
+          - generic: 感受
+    - list:
+      - button "篩選條件：全部":
+        - paragraph:
+          - text: 篩選條件：
+          - strong: 全部
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 3 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 想在2027年出國交換，先把選校與學分排好。
+        - text: 陽明交大第一梯次12月1日開放申請。
+        - text: 陽明交大2027／28學年度出國交換第一梯次，台灣時間12月1日09:00起至2027年1月5日17:00受理。限符合公告的在學學生，校級與院級名額、適用系所及語言要求須分別確認。
+        - text: 先整理成績、語言證明、讀書計畫與志願，再查交換課程能否由母系認列。校內獲提名仍須完成接待校申請；獎學金有另外程序，不能把交換錄取當作自動取得補助。
+        - text: 國內大學資料庫協助比較學校與國際學習機會；其他學校讀者可由各校國際處查看自己的申請時程。
+        - text: 選校與輔導時，請回到原始條件核對自己的情況。
+        - link "開啟 https://lnkd.in/gC-Qb3mY":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gC-Qb3mY
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 6 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7533352473873502210/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 3 天 • 已編輯 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 想把工程、商業或設計放進同一份學習計畫？
+        - text: 芬蘭Aalto的跨領域機會，要先放回學位課表看。
+        - text: 以Aalto科學與科技學士為例，學位共180 ECTS，副修通常20至25 ECTS，實際配置依主修而異。學校建議及早安排，部分副修需要先修、另外申請或核准；副修選擇也可能影響後續碩士路徑。
+        - text: 學生會AYY的治理說明介紹學校、學院及課程決策的制度背景；最新副修學分與申請條件，仍須直接核對2026–28課程規定。
+        - text: 先用留學DIY導航搜尋Aalto，再比較副修課表、開課時間與自己的主修要求，避免把「能跨領域」理解成任何課都能直接計入學位。
+        - text: 選校與輔導時，請回到原始條件核對自己的情況。
+        - link "開啟 https://lnkd.in/gMYyDTPc":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gMYyDTPc
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 3 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7533351474957893633/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 3 天 • 已編輯 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 孩子需要哪些能力，才能持續學習？
+        - text: 本週中英雙語電子報已上線。
+        - text: • 美國：運算思維與電腦科學教育週
+        - text: • 英國：英格蘭新課綱預定時程
+        - text: • 澳洲：高教校園安全資源
+        - text: • 加拿大：社區師資培育與文化連結
+        - text: 另有 LTU OSSD 學分評估指南，以及加拿大 Royal Crown School、英國 Queen’s College Taunton 的 2027 寒假入班體驗。
+        - text: 歡迎訂閱 LinkedIn「環球教育新聞」，並分享給關心國際教育的朋友自行訂閱。
+        - text: What helps children keep learning?
+        - text: This bilingual issue covers computing, England’s planned curriculum timetable, Australian campus-safety resources and community-based teacher education in Canada. LTU OSSD and winter programmes appear separately.
+        - text: Subscribe to this LinkedIn newsletter and invite interested friends to join.
+        - text: "網站免費週報另行登記 / Separate free website subscription:"
+        - link "開啟 https://lnkd.in/geVnhn7d":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/geVnhn7d
+        - link "查看主題標籤：#國際教育":
+          - /url: https://www.linkedin.com/search/results/all/
+          - strong: "#國際教育"
+        - link "查看主題標籤：#globaleducation":
+          - /url: https://www.linkedin.com/search/results/all/
+          - strong: "#GlobalEducation"
+        - link "查看主題標籤：#ossd":
+          - /url: https://www.linkedin.com/search/results/all/
+          - strong: "#OSSD"
+        - button:
+          - generic: … 更多
+      - button "顯示翻譯":
+        - generic: 顯示翻譯
+      - link:
+        - /url: https://www.linkedin.com/pulse/%E5%9B%9B%E5%9C%8B%E6%95%99%E8%82%B2%E9%80%B1%E5%A0%B1%E9%81%8B%E7%AE%97%E6%80%9D%E7%B6%AD%E8%8B%B1%E6%A0%BC%E8%98%AD%E6%96%B0%E8%AA%B2%E7%B6%B1%E8%88%87%E6%A0%A1%E5%9C%92%E6%94%AF%E6%8C%8120261201-peter-chen-hjzwc/
+        - figure:
+          - img "四國教育週報｜運算思維、英格蘭新課綱與校園支持｜2026.12.01"
+      - link "環球教育新聞 四國教育週報｜運算思維、英格蘭新課綱與校園支持｜2026.12.01 Peter Chen":
+        - /url: https://www.linkedin.com/pulse/%E5%9B%9B%E5%9C%8B%E6%95%99%E8%82%B2%E9%80%B1%E5%A0%B1%E9%81%8B%E7%AE%97%E6%80%9D%E7%B6%AD%E8%8B%B1%E6%A0%BC%E8%98%AD%E6%96%B0%E8%AA%B2%E7%B6%B1%E8%88%87%E6%A0%A1%E5%9C%92%E6%94%AF%E6%8C%8120261201-peter-chen-hjzwc/
+        - link "環球教育新聞":
+          - /url: https://www.linkedin.com/newsletters/%E7%92%B0%E7%90%83%E6%95%99%E8%82%B2%E6%96%B0%E8%81%9E-7520816688733331474/
+          - figure
+          - paragraph: 環球教育新聞
+        - paragraph: 四國教育週報｜運算思維、英格蘭新課綱與校園支持｜2026.12.01
+        - paragraph: Peter Chen
+      - button "感受按鈕狀態：無感受":
+        - generic: "1"
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - link "1 個感受":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 463 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7533351381177413632/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 3 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 台灣學生國際獎學金雷達｜免費公益資訊服務
+        - text: 已收錄316筆獎學金資料，陪你比較資格、金額與期限。
+        - link "開啟 https://lnkd.in/gKQVT8iz":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gKQVT8iz
+        - text: 316是收錄總量，並非全數開放；每筆申請狀態與查核日期請見網站。
+        - text: 今天新增三項歐洲聯合碩士資助，台灣學生可依條件參與全球競爭：
+        - text: ① EMMIR移民與跨文化研究：每月€1,400、24個月；台北12月21日06:59截止，須先完成相關學位。
+        - text: ② PlantHealth植物健康：學費全免與每月€1,400，須相關背景及植物健康學分；台北1月1日07:00前截止，應屆生可依規定申請。
+        - text: ③ EMOTION皮膚健康：每月最高€1,400，台北2月1日06:59截止；申請截止前須已完成相關學位。
+        - text: 申請資格與實際資助以各計畫條款為準，沒有保證獲獎。
+        - text: 最新環球教育新聞：英國留學財力門檻上調、澳洲部分境內簽證加收費用、紐西蘭畢業工作簽證新途徑。
+        - link "開啟 https://globalednews.com/":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://globalednews.com/
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 2 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7533350470837514240/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 3 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 英國留學財力門檻上調，台灣學生也要重算預算。
+        - text: 免先附財力證明，不等於免備生活費與學費。
+        - text: 英國學生簽證生活費門檻已調整為倫敦每月1,570英鎊、倫敦以外1,203英鎊，最多計9個月；相當於14,130及10,827英鎊，學費另計。
+        - text: 台灣申請人符合差別證據安排時，通常不用隨申請先交財力文件，但仍須滿足資金規定，並可能被要求補件。若以存款證明，須注意連續28天及文件日期等要求；個別豁免須依自己的情況確認。
+        - text: 準備2027留學的學生與家長，可先分開核算學費、生活費與簽證費，再核對送件日適用規則。
+        - text: 輔導申請時，請把「文件簡化」與「資格豁免」分開說明。
+        - link "開啟 https://lnkd.in/g6bTEi-A":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g6bTEi-A
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 3 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7533348763327840256/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 想在大學期間赴美做研究，現在可以開始找題目。
+        - text: 成大2027年Tufts暑期研究，補助最高8萬元。
+        - text: 成大公告的暑期研究計畫預計選送8名在學大學生，赴美期間為2027年6月28日至8月28日，申請截止2027年2月15日。補助上限為新台幣8萬元，並非保證全額支應旅費與生活費。
+        - text: 申請前要與成大指導教授討論研究，並取得Tufts接待教授同意函；另有成績、英文能力與推薦文件要求。在學資格須符合申請與出訪年度規定，錄取後仍要辦妥出訪程序。
+        - text: 國內大學資料庫可用來比較學校；此機會限符合公告的成大學生，其他學校讀者可循各校國際處找相似計畫。
+        - text: 選校與輔導時，請回到原始條件核對自己的情況。
+        - link "開啟 https://lnkd.in/gC-Qb3mY":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gC-Qb3mY
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 3 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532639609491636224/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 想念數學，也想保留探索其他領域的空間？
+        - text: 愛丁堡的外系選課機會，要和學位規定一起看。
+        - text: 以愛丁堡大學數學系一年級說明為例，每年修讀120學分，通常每學期60學分；可選的外系課仍受學位組合、課程層級、先修與名額限制。
+        - text: 學校建議先用PATH規劃並準備備選課程，再由學生顧問協助正式登記。學生會也提醒，換課有時間與容量限制；修過其他科系的課，不代表自動取得轉系資格。
+        - text: 用留學DIY導航查英國與愛丁堡，再回到學校和學生會資料核對自己的課表。
+        - text: 選校與輔導時，請回到原始條件核對自己的情況。
+        - link "開啟 https://lnkd.in/gMYyDTPc":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gMYyDTPc
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 2 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532639185967460352/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 台灣學生國際獎學金雷達
+        - text: 替學生規劃留學資助，先把補助、申請階段與期限放在一起比較。
+        - text: Global Education News｜環球教育新聞提供免費開放、具公益性質的獎學金資訊整理。目前收錄313筆資料，可依國家、學位及申請狀態查找，了解補助、資格、期限與官方來源。總量包含不同申請狀態，不代表313筆全部開放。
+        - link "開啟 https://lnkd.in/gKQVT8iz":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gKQVT8iz
+        - text: 2026-11-29最新獎學金①
+        - text: 奧地利短期研究：Ernst Mach worldwide每月€1,300、1至9個月，適用符合規定的博士研究生、近期畢業研究者或學術人員；不是完整學位獎學金。須先取得接待同意，12/1 23:59中歐時間截止（台北12/2 06:59）。部分接待單位內部截止更早，請逐一確認。
+        - link "開啟 https://lnkd.in/gnzi9F_f":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gnzi9F_f
+        - text: 最新獎學金②
+        - text: 奧地利應用科學大學交換：每月€1,300、4至10個月，台灣列於適用國家名單。學士至少完成4學期或碩士生，須有接待同意與母校學分認列。2027/2/1 23:59中歐時間截止（台北2/2 06:59）；接待校可有更早期限。
+        - link "開啟 https://lnkd.in/gjVTJtzr":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gjVTJtzr
+        - text: 最新獎學金③
+        - text: 比利時KU Leuven博士：教育部合作甄選5名新生，提供學費與校方博士生活津貼，原則3年、最多4年。須符合台灣戶籍及學歷條件、先找指導教授；教育部12/2中午台北時間截止，校方另於2027/1/14截止，兩邊都要完成。
+        - link "開啟 https://lnkd.in/gQn6qTYh":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gQn6qTYh
+        - text: 給學生與家長的提醒：接待教授同意、學校入學與獎學金送件，可能是不同程序，請分別追蹤。
+        - text: 最新環球教育新聞
+        - text: 英中跨國課程增加，先分清已招生與仍在規劃，避免把簽約當成可申請。
+        - link "開啟 https://lnkd.in/gxvrBJzp":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gxvrBJzp
+        - text: 追蹤環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 5 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532638350927806464/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 跨國課程選擇變多，看到合作簽約就能報名嗎？
+        - text: 準備留學前，先分清「已招生」與「仍在規劃」。
+        - text: 英國與中國11月24日至25日在北京恢復教育峰會。大學各自公布的合作進度並不一樣：部分學士課程已有學生，部分碩士與牙醫課程仍指向2027年。
+        - text: 對台灣學生來說，合作協議不等於課程已開放，也不自動代表你符合招生資格。先查實際授課地點、學位授予者、開班年份，再問台灣身分適用的申請管道與學歷認定。
+        - text: 選校與輔導時，請回到原始條件核對自己的情況。
+        - link "開啟 https://lnkd.in/gxvrBJzp":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gxvrBJzp
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 2 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532637543339671552/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 在加拿大做研究，領津貼的經驗能算工作嗎？
+        - text: 新政策讓部分研究人員有了認列路徑，仍要逐項查資格。
+        - text: 11月17日生效的公共政策，針對符合條件的大學研究或教學工作，處理以津貼支付而非一般薪資的經驗認列。適用職業代碼41200，款項須來自加拿大機構，並須符合指定期間、工作內容及其他移民申請條件。
+        - text: 對台灣研究生與研究人員，實際用途是整理任職、工作職責、支付來源與期間證明。不是所有獎學金、在學研究或自僱都能算，也不是拿津貼就保證取得永久居留。
+        - text: 協助學生規劃時，先把「有收入」與「符合指定工作經驗」分開核對。
+        - link "開啟 https://lnkd.in/g9ic9SdK":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g9ic9SdK
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 4 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532453717959315456/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 看到海外暑期課程公告，就能開始報名嗎？
+        - text: 先分清轉知、開放日期與正式申請條件，安排才不會落空。
+        - text: 政大11月20日轉知英國牛津大學Hertford College三週暑期課程，寫明預計2027年1月開始報名，8月課程日期仍屬暫定。這是規劃線索，不能當成現在已開放，也不是取得牛津學位或交換資格。
+        - text: 比較大學的國際機會時，可以先在國內大學資料庫搜尋完整校名，再查國際處原始公告。把「誰可申請、何時開放、費用包含什麼、能否認列學分」分開記錄；公告未寫清楚的地方，向主辦單位與自己的學校確認。
+        - text: 輔導規劃可先設追蹤日期，再於正式開放時核對當年度條件。
+        - link "開啟 https://lnkd.in/gC-Qb3mY":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gC-Qb3mY
+        - text: 官方公告：
+        - link "開啟 https://lnkd.in/gXqtX4xn":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gXqtX4xn
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - text: 照片：Felix Filnkoessl / CC BY-SA 2.0
+        - link "開啟 https://lnkd.in/gWT5qCwv":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gWT5qCwv
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 9 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532453322960666624/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 拿到荷蘭大學錄取，住宿就有著落嗎？
+        - text: 代爾夫特理工提醒：付住宿服務費，仍不保證有房。
+        - text: 代爾夫特理工大學說明，校方住宿服務能安排的房源有限，不能保證所有申請者都有房，也不保證符合個人偏好。收到錄取後，仍要另行確認住宿資格、付款與入口通知；申請學位和取得房間，是兩件要分別追蹤的事。
+        - text: 學校現行服務費為286歐元，資料上傳至住宿入口後即不能退還。這筆費用不是房租，也不是保證訂房。Nuffic的Study in NL同樣提醒荷蘭住宿短缺，建議抵達前安排住處並查核租屋對象。
+        - text: 先把住宿流程、退款階段與替代房源列進留學預算表；不要只拿到錄取就把住處當作已完成。
+        - text: 輔導時可將錄取、住宿申請與租約確認設為三個獨立檢查點。
+        - link "開啟 https://lnkd.in/gMYyDTPc":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gMYyDTPc
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - text: 照片：Nol Aders / CC BY-SA 3.0
+        - link "開啟 https://lnkd.in/gUxDJdjD":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gUxDJdjD
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 5 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532452270152503296/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 台灣學生國際獎學金雷達
+        - text: 想找留學資助，卻不知道哪些資格與期限適合自己？
+        - text: 環球教育新聞提供免費開放、具公益性質的資訊整理，現已收錄309筆，可依國家、學位與申請狀態查找補助、資格、期限及官方來源。收錄總量不代表全部同時開放。
+        - link "開啟 https://lnkd.in/gKQVT8iz":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gKQVT8iz
+        - text: 11/28新增①｜台灣柏克萊博士獎學金
+        - text: 美國・2027新入學博士，5名，最長4年，支援學費與生活費。須具中華民國國籍並在台設籍等資格，非已就讀博士。教育部12/2中午12時（台北）截止，送件前須完成校方申請；獎學金與博士錄取分別審查。
+        - link "開啟 https://lnkd.in/gFiG9thX":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gFiG9thX
+        - text: 新增②｜劍橋MBA Boustany獎學金
+        - text: 英國・2027秋季MBA，資助75%學費；台灣學生可申請，黎巴嫩裔優先。須取得並接受錄取，依校方Round 4前完成MBA申請；獎學金5/31截止，另有兩個月無薪實習等要求。
+        - link "開啟 https://lnkd.in/gsYK4_Se":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gsYK4_Se
+        - text: 新增③｜劍橋哲學博士Boustany獎學金
+        - text: 英國・2027秋季哲學博士，三年學費、Pembroke住宿與生活支持，各國籍可申請。哲學系入學／資助申請12/8截止；取得錄取後，獎學金3/31截止，另有兩個月無薪實習與轉入Pembroke要求。
+        - link "開啟 https://lnkd.in/gw2s_Gfs":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gw2s_Gfs
+        - text: 最新環球教育新聞
+        - text: 日本大學生內定率73%：統計對象不是台灣留學生專屬，怎麼用來規劃求職？
+        - link "開啟 https://lnkd.in/gQE7FWzx":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gQE7FWzx
+        - text: 歡迎追蹤環球教育新聞。免費加入環球教育新聞會員，每週收到最新國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 5 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532451515257475072/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 想留在日本工作，該怎麼看大學生的錄用率？
+        - text: 官方最新調查為73%，但不能直接當成台灣留學生的錄取機率。
+        - text: 日本文部科學省11月20日公布調查：預計2027年3月畢業、希望就業的大學生，截至10月1日的內定率為73%，較去年同期減少0.4個百分點。
+        - text: 這是受訪求職學生取得公司錄用內定的比例，並非全體畢業生就業率，也沒有單獨列出台灣學生。文科與理科走勢不同，準備求職時還是要看自己的領域、日語需求、企業招募時程及在留資格。
+        - text: 先用數據了解市場，再依目標職缺安排實習、履歷與面試；不要把整體平均當成個人保證。
+        - text: 輔導學生時，先拆解統計母體與個人求職條件。
+        - link "開啟 https://lnkd.in/gQE7FWzx":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gQE7FWzx
+        - text: 免費加入環球教育新聞會員，每週收到最新國際教育新聞、新增獎學金摘要與詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 3 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532450599590580224/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 5 天 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 準備赴英留學，別把簽證減幅當成個人拒簽機率。
+        - text: 先分清學生本人、眷屬與不同統計口徑。
+        - text: 英國最新一年期學生主申請人獲發322,287件簽證，年減23%；含眷屬總數335,801件。統計反映整體件數，不能直接推估特定國籍或個人的獲簽機率。
+        - text: 協助學生比較錄取時，把CAS、簽證、入學日期及退費條款分開確認，讓總體趨勢回到具體申請規劃。
+        - link "開啟 https://lnkd.in/g9BKEjTi":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g9BKEjTi
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 5 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7532442184273264640/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 1 週 • 已編輯 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 孩子會解題，也能說清楚自己的想法嗎？
+        - text: 本週中英教育週報，從課堂技能看到未來升學。
+        - text: • 美國：學生 STEM 研究海報交流
+        - text: • 英國：英格蘭生活理財課綱改革
+        - text: • 澳洲：教學與學習委員會規劃
+        - text: • 加拿大：安省資助多大擴充名額
+        - text: 另有 LTU OSSD 英文要求指南，以及加拿大 Royal Crown School、英國 Queen’s College Taunton 的 2027 寒假體驗。
+        - text: 歡迎訂閱 LinkedIn「環球教育新聞」，並分享給有需要的朋友自行訂閱。
+        - text: Can your child explain an idea clearly?
+        - text: This bilingual issue covers STEM presentations, financial literacy, Australia’s planned teaching commission and University of Toronto capacity expansion. LTU OSSD and winter programmes appear in a separate section.
+        - text: Subscribe to this LinkedIn newsletter and invite interested friends to join.
+        - text: "網站免費週報另行登記 / Separate free website subscription:"
+        - link "開啟 https://lnkd.in/gAPzk3iD":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gAPzk3iD
+        - link "查看主題標籤：#國際教育":
+          - /url: https://www.linkedin.com/search/results/all/
+          - strong: "#國際教育"
+        - link "查看主題標籤：#globaleducation":
+          - /url: https://www.linkedin.com/search/results/all/
+          - strong: "#GlobalEducation"
+        - link "查看主題標籤：#ossd":
+          - /url: https://www.linkedin.com/search/results/all/
+          - strong: "#OSSD"
+        - button:
+          - generic: … 更多
+      - button "顯示翻譯":
+        - generic: 顯示翻譯
+      - link:
+        - /url: https://www.linkedin.com/pulse/%E5%9B%9B%E5%9C%8B%E6%95%99%E8%82%B2%E9%80%B1%E5%A0%B1stem%E8%A1%A8%E9%81%94%E7%90%86%E8%B2%A1%E7%B4%A0%E9%A4%8A%E8%88%87%E5%A4%A7%E5%AD%B8%E6%93%B4%E5%85%8520261124-peter-chen-qjbuc/
+        - figure:
+          - img "四國教育週報｜STEM表達、理財素養與大學擴充｜2026.11.24"
+      - link "環球教育新聞 四國教育週報｜STEM表達、理財素養與大學擴充｜2026.11.24 Peter Chen":
+        - /url: https://www.linkedin.com/pulse/%E5%9B%9B%E5%9C%8B%E6%95%99%E8%82%B2%E9%80%B1%E5%A0%B1stem%E8%A1%A8%E9%81%94%E7%90%86%E8%B2%A1%E7%B4%A0%E9%A4%8A%E8%88%87%E5%A4%A7%E5%AD%B8%E6%93%B4%E5%85%8520261124-peter-chen-qjbuc/
+        - link "環球教育新聞":
+          - /url: https://www.linkedin.com/newsletters/%E7%92%B0%E7%90%83%E6%95%99%E8%82%B2%E6%96%B0%E8%81%9E-7520816688733331474/
+          - figure
+          - paragraph: 環球教育新聞
+        - paragraph: 四國教育週報｜STEM表達、理財素養與大學擴充｜2026.11.24
+        - paragraph: Peter Chen
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 20 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7530797557707546624/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 1 週 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 在清大搜尋「資訊」，兩個結果是一樣的資料嗎？
+        - text: 選校時，先分清楚科系索引與已整理的課程內容。
+        - text: 今天實測國內大學選校選系資料庫，選「國立清華大學」、搜尋「資訊」，得到資訊工程學系與電機資訊學院學士班兩個結果。資工系卡片已有學習方向與來源入口；學院學士班則明確標示，目前僅有教育部114學年度科系目錄，尚不足以判斷特色或就業方向。
+        - text: 找得到科系名稱，是研究的起點。接著確認該系必修、專題、分流制度與招生年度；頁面尚待查核的部分，回到官方課程和招生簡章補齊。不要把「有收錄」讀成「已完成同樣深度的比較」。
+        - text: 陪學生選系，可把已確認的訓練內容與待問校方的問題分成兩欄。
+        - link "開啟 https://lnkd.in/gC-Qb3mY":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gC-Qb3mY
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - text: 照片：Tbatb / CC BY-SA 4.0
+        - link "開啟 https://lnkd.in/gC56bsia":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gC56bsia
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 8 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7530145175528964096/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 1 週 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 到墨爾本大學，跨領域課程想選就能選？
+        - text: 先查先修、名額與課程年份，讓選課計畫真的可行。
+        - text: 墨爾本大學的breadth讓學生在主修領域之外探索其他學科，但課程是否可計入學位、有哪些先修或名額限制，仍須逐項核對。官方Handbook指南也分開提醒：學位規則看入學年度，單科內容看修課當年。
+        - text: 學生媒體Farrago在2017年曾報導，入門經濟課因名額問題撤回部分breadth學生的選課。這是歷史案例，不能當成今年仍發生的事件；它提醒我們，課程清單上的名字，不等於自己一定能選上。規劃時準備替代課，並向學校確認特殊選課要求。
+        - text: 輔導時可請學生把「想修、符合資格、可計入學位」列成三欄，再準備備案。
+        - link "開啟 https://lnkd.in/gMYyDTPc":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gMYyDTPc
+        - text: 官方指南：
+        - link "開啟 https://lnkd.in/gbaY-vq8":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gbaY-vq8
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - text: 照片：Gracchus250 / CC BY-SA 4.0
+        - link "開啟 https://lnkd.in/g_r_EWBA":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g_r_EWBA
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 3 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7530144836528537602/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 1 週 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 台灣學生國際獎學金雷達
+        - text: 想申請海外博士，先比較資助範圍與兩邊的送件期限。
+        - text: 環球教育新聞免費整理各國政府、大學與基金會獎學金，提供具公益性質的資訊服務；今日收錄302筆，可按國家、學位與申請狀態查資格、補助、期限及官方來源。總量包含不同狀態，不代表全部開放。
+        - link "開啟 https://lnkd.in/gKQVT8iz":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gKQVT8iz
+        - text: 2026-11-22 最新①｜台灣哈佛博士獎
+        - text: 美國、5名，限GSAS博士，最長4年學費、必要費用、生活費及醫療保險，須年度審查。非一般專業學院獎學金。須符合台灣設籍、學歷、2027新入學及政府補助排除條件；教育部12/2中午12時（台北）截止，送件前須完成哈佛申請。
+        - link "開啟 https://lnkd.in/gm2ZV7-w":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gm2ZV7-w
+        - text: 新增②｜台灣約翰霍普金斯博士獎
+        - text: 美國、5名，博士學費及依國際學生標準的生活費，原則3年，可由學生及指導教授申請延長至4年。須符合台灣設籍等資格、2027新入學與補助限制。教育部12/2中午12時（台北）截止，送件前須完成校方申請；獲獎不等於錄取。
+        - link "開啟 https://lnkd.in/g9raUnrN":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g9raUnrN
+        - text: 新增③｜台灣洛桑聯邦理工博士獎
+        - text: 瑞士、5名，非臨床博士，最長4年，每年上限CHF64,000，包含雇主16%社會保險支出，並非實領生活費。須台灣設籍等資格，不得同時申請其他教育部合作獎。教育部12/2中午12時截止；校方特別期限2027/2/1，另須安排指導教授。
+        - link "開啟 https://lnkd.in/gd7T__pP":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gd7T__pP
+        - text: 最新環球教育新聞
+        - text: 英國研究所滿意度87%，先看樣本再選校；澳洲追查被撤銷資格的影響，不是一律撤銷學生學歷；加拿大免費資料素養課可自主學習。
+        - link "開啟 https://lnkd.in/ghWqXvnp":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/ghWqXvnp
+        - text: 更多新聞：
+        - link "開啟 https://globalednews.com/":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://globalednews.com/
+        - text: 歡迎追蹤環球教育新聞。免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - text: 歡迎分享給有博士研究計畫的學生。
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 4 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7530144371334385664/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+      - heading "動態消息" [level=2]:
+        - generic: 動態消息
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - figure:
+          - img "查看Peter Chen的個人檔案"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+        - generic "Peter Chen Premium個人檔案 您":
+          - paragraph: Peter Chen
+          - paragraph:
+            - text: • 您
+      - paragraph: LTU Education Center CEO
+      - paragraph:
+        - link "前往我的網站":
+          - /url: https://www.linkedin.com/safety/go/
+      - paragraph:
+        - text: 1 週 •
+        - img "公開度：全球"
+      - link "Peter Chen Premium個人檔案 您":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - button "開啟Peter Chen貼文的控制選單":
+      - paragraph:
+        - text: 英國研究所滿意度87%，能直接拿來選校嗎？
+        - text: 先看誰回答問卷，再比較你要讀的課程。
+        - text: 2026年英國授課型研究所體驗調查，95,083份回覆、105所機構，整體滿意度達87%。但海外與本地學生的評價不同，回覆者組成也不等於全體學生組成。
+        - text: 獨立高教分析指出，非歐盟學生在樣本中占61%，高於其在對應學生人口的48%。這提醒台灣申請者：總平均值得參考，仍要查自己的科系、授課方式、回饋速度與支持服務，不能把全國調查當成單一碩士課程的品質保證。
+        - text: 陪學生比較時，把全國指標、學校資料與課程層級的實際問題分開記錄。
+        - link "開啟 https://lnkd.in/ghWqXvnp":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/ghWqXvnp
+        - text: 免費加入環球教育新聞會員，每週收到國際教育新聞與新增獎學金摘要、詳情連結。
+        - link "開啟 https://lnkd.in/g8qTgA39":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/g8qTgA39
+        - text: 照片：Tim Green from Bradford / CC BY 2.0
+        - link "開啟 https://lnkd.in/gRiK3-4u":
+          - /url: https://www.linkedin.com/safety/go/
+          - strong: https://lnkd.in/gRiK3-4u
+        - button:
+          - generic: … 更多
+      - link:
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+        - figure:
+          - img "查看圖片"
+      - button "感受按鈕狀態：無感受":
+      - button "開啟感受選單":
+      - button "回應":
+      - button "轉發":
+      - link "傳送":
+        - /url: https://www.linkedin.com/in/peter-chen-26a754228/recent-activity/all/
+      - paragraph: 4 次曝光
+      - link "查看分析資料":
+        - /url: https://www.linkedin.com/analytics/post-summary/urn:li:activity:7530030916430204929/
+        - paragraph:
+          - generic: 查看分析資料
+          - text: 查看分析資料
+      - link "宣傳":
+        - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/
+        - generic: 宣傳
+  - complementary "側邊":
+    - iframe:
+      - banner:
+        - link "促銷內容":
+          - /url: https://www.linkedin.com/ads/start
+        - button:
+      - link "廣告圖片：1,395,284,826 Dozens of Jira templates Templates, workflows, and automations help you tackle projects of any size.":
+        - /url: https://www.linkedin.com/li/tscp/sct
+        - img "廣告圖片：1,395,284,826"
+        - heading "Dozens of Jira templates" [level=4]
+        - paragraph: Templates, workflows, and automations help you tackle projects of any size.
+      - link "廣告圖片：1,615,235,123 Stay ahead of the markets Get over 60% off business news that impacts your wallet and your work":
+        - /url: https://www.linkedin.com/li/tscp/sct
+        - img "廣告圖片：1,615,235,123"
+        - heading "Stay ahead of the markets" [level=4]
+        - paragraph: Get over 60% off business news that impacts your wallet and your work
+      - link "廣告圖片：1,572,339,373 40% off Enterprise AI Enterprise AI plans for Claude, Codex, ChatGPT with instant activation.":
+        - /url: https://www.linkedin.com/li/tscp/sct
+        - img "廣告圖片：1,572,339,373"
+        - heading "40% off Enterprise AI" [level=4]
+        - paragraph: Enterprise AI plans for Claude, Codex, ChatGPT with instant activation.
+    - heading "您可能認識" [level=2]
+    - paragraph: 基於您的職稱
+    - link "Jasmin Shao 已驗證 · 2 度 Founding CEO | Cross-Border Strategy & International Education | MBA | Board Member, HTI Group":
+      - /url: https://www.linkedin.com/in/jasminshao/
+      - figure
+      - paragraph:
+        - link "Jasmin Shao 已驗證":
+          - /url: https://www.linkedin.com/in/jasminshao/
+          - text: Jasmin Shao
+          - img "已驗證":
+      - paragraph: · 2 度
+      - paragraph: Founding CEO | Cross-Border Strategy & International Education | MBA | Board Member, HTI Group
+    - button "邀請Jasmin Shao加為好友":
+      - generic: 建立關係
+    - link "歐品妤 · 3 度 + 法律辯論社副社長":
+      - /url: https://www.linkedin.com/in/%E5%93%81%E5%A6%A4-%E6%AD%90-890641450/
+      - figure
+      - paragraph:
+        - link "歐品妤":
+          - /url: https://www.linkedin.com/in/%E5%93%81%E5%A6%A4-%E6%AD%90-890641450/
+      - paragraph: · 3 度 +
+      - paragraph: 法律辯論社副社長
+    - button "邀請歐品妤加為好友":
+      - generic: 建立關係
+    - link "David Mansfield 已驗證 · 2 度 Interim CEO Taipei European School":
+      - /url: https://www.linkedin.com/in/david-mansfield-01670015/
+      - figure
+      - paragraph:
+        - link "David Mansfield 已驗證":
+          - /url: https://www.linkedin.com/in/david-mansfield-01670015/
+          - text: David Mansfield
+          - img "已驗證":
+      - paragraph: · 2 度
+      - paragraph: Interim CEO Taipei European School
+    - button "邀請David Mansfield加為好友":
+      - generic: 建立關係
+    - link "Carey Bartlow · 3 度 + Executive Director at Our Community School":
+      - /url: https://www.linkedin.com/in/carey-bartlow-9296b5451/
+      - figure:
+      - paragraph:
+        - link "Carey Bartlow":
+          - /url: https://www.linkedin.com/in/carey-bartlow-9296b5451/
+      - paragraph: · 3 度 +
+      - paragraph: Executive Director at Our Community School
+    - button "邀請Carey Bartlow加為好友":
+      - generic: 建立關係
+    - link "Daniel Andrew Bloom 已驗證 · 3 度 EdTech, Cross-Cultural Communication, Product Design":
+      - /url: https://www.linkedin.com/in/daniel-andrew-bloom/
+      - figure
+      - paragraph:
+        - link "Daniel Andrew Bloom 已驗證":
+          - /url: https://www.linkedin.com/in/daniel-andrew-bloom/
+          - text: Daniel Andrew Bloom
+          - img "已驗證":
+      - paragraph: · 3 度
+      - paragraph: EdTech, Cross-Cultural Communication, Product Design
+    - button "邀請Daniel Andrew Bloom加為好友":
+      - generic: 建立關係
+    - button "顯示更多":
+      - generic: 顯示更多
+    - iframe:
+      - main "Work With Us Container":
+        - img "Peter"
+        - link "TutorABC":
+          - /url: https://www.linkedin.com/li/tscp/sct
+          - img "TutorABC"
+        - paragraph: Peter，即時掌握TutorABC徵才快訊
+        - paragraph: 獲得第一手徵才資訊和產業消息
+        - link "關注":
+          - /url: https://www.linkedin.com/li/tscp/sct
+        - paragraph: 促銷內容
+        - button "廣告選項":
+          - generic: 廣告選項
+  - generic "頁尾":
+    - navigation:
+      - link "關於":
+        - /url: https://about.linkedin.com/
+        - paragraph: 關於
+      - link "無障礙功能":
+        - /url: https://www.linkedin.com/accessibility/
+        - paragraph: 無障礙功能
+      - link "人才解決方案":
+        - /url: https://business.linkedin.com/talent-solutions
+        - paragraph: 人才解決方案
+      - link "社群指南":
+        - /url: https://www.linkedin.com/legal/professional-community-policies/
+        - paragraph: 社群指南
+      - link "徵才專區":
+        - /url: https://careers.linkedin.com/
+        - paragraph: 徵才專區
+      - link "行銷解決方案":
+        - /url: https://business.linkedin.com/advertise
+        - paragraph: 行銷解決方案
+      - button "隱私權及條款":
+        - paragraph: 隱私權及條款
+      - link "Ad Choices":
+        - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+        - paragraph: Ad Choices
+      - link "廣告":
+        - /url: https://www.linkedin.com/ad/start/
+        - paragraph: 廣告
+      - link "銷售解決方案":
+        - /url: https://business.linkedin.com/sales-solutions
+        - paragraph: 銷售解決方案
+      - link "行動版":
+        - /url: https://mobile.linkedin.com/
+        - paragraph: 行動版
+      - link "小型企業":
+        - /url: https://business.linkedin.com/grow
+        - paragraph: 小型企業
+      - link "說明中心":
+        - /url: https://safety.linkedin.com/
+        - paragraph: 說明中心
+    - paragraph: LinkedIn Corporation © 2026 年
+    - list:
+      - link "有問題嗎？":
+        - /url: https://www.linkedin.com/help/linkedin/
+        - paragraph: 有問題嗎？
+      - paragraph: 前往說明中心。
+      - link "管理帳戶和隱私權":
+        - /url: https://www.linkedin.com/mypreferences/d/
+        - paragraph: 管理帳戶和隱私權
+      - paragraph: 前往設定
+      - link "所獲推薦透明度":
+        - /url: https://www.linkedin.com/help/linkedin/answer/a1339724/
+        - paragraph: 所獲推薦透明度
+      - paragraph: 深入瞭解推薦內容。
+    - paragraph: 選擇語言
+    - combobox "選擇語言":
+      - option "العربية（阿拉伯文）"
+      - option "বাংলা （孟加拉語）"
+      - option "Čeština（捷克文）"
+      - option "Dansk（丹麥文）"
+      - option "Deutsch（德文）"
+      - option "Ελληνικά （希臘文）"
+      - option "English（英文）"
+      - option "Español（西班牙文）"
+      - option "فارسی （波斯文）"
+      - option "Suomi （芬蘭語）"
+      - option "Français（法文）"
+      - option "हिंदी（印度文）"
+      - option "Magyar（匈牙利語）"
+      - option "Bahasa Indonesia（印尼文）"
+      - option "Italiano（義大利文）"
+      - option "עברית （希伯來文）"
+      - option "日本語（日文）"
+      - option "한국어（韓文）"
+      - option "मराठी （馬拉地語）"
+      - option "Bahasa Malaysia（馬來文）"
+      - option "Nederlands（荷蘭文）"
+      - option "Norsk（挪威文）"
+      - option "ਪੰਜਾਬੀ （旁遮普語）"
+      - option "Polski（波蘭文）"
+      - option "Português（葡萄牙文）"
+      - option "Română（羅馬尼亞文）"
+      - option "Русский（俄文）"
+      - option "Svenska（瑞典文）"
+      - option "తెలుగు （泰盧固語）"
+      - option "ภาษาไทย（泰文）"
+      - option "Tagalog（菲律賓文）"
+      - option "Türkçe（土耳其文）"
+      - option "Українська（烏克蘭文）"
+      - option "Tiếng Việt（越南語）"
+      - option "简体中文 (簡體中文)"
+      - option "正體中文 (正體中文)" [selected]
+- complementary:
+  - img "Peter Chen"
+  - generic: 狀態為已上線
+  - button "您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。":
+    - generic: 訊息
+    - generic: 您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。
+  - mark:
+    - generic: "1"
+  - button "開啟選單":
+    - img "開啟選單"
+  - button "撰寫訊息":
+    - generic: 撰寫訊息
+  - button "您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。":
+    - generic: 您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。
+- complementary "能為您的職涯發展、求職等提供協助的 AI 助理"
+- iframe:
+  - region "祝賀訊息":
+    - heading "0 則通知" [level=2]
+    - alert
+  - region
+  - button "前往搜尋":
+    - generic: 前往搜尋
+  - button "前往內容":
+    - generic: 前往內容
+  - button "鍵盤快捷鍵":
+    - generic: 鍵盤快捷鍵
+  - button "關閉選單":
+    - generic: 關閉選單
+  - banner "全域導覽":
+    - link "LinkedIn":
+      - /url: https://www.linkedin.com/feed/
+      - img "LinkedIn":
+    - combobox "搜尋"
+    - navigation "主選單":
+      - list:
+        - link "動態消息 新通知 首頁":
+          - /url: https://www.linkedin.com/feed/
+          - generic: 動態消息 新通知
+          - generic "首頁"
+        - link "我的人脈":
+          - /url: https://www.linkedin.com/mynetwork/
+          - generic "我的人脈"
+        - link "職缺":
+          - /url: https://www.linkedin.com/jobs/
+          - generic "職缺"
+        - link "1 個新通知訊息 訊息":
+          - /url: https://www.linkedin.com/messaging/
+          - generic: "1"
+          - generic: 1 個新通知訊息
+          - generic "訊息"
+        - link "24 個新通知 通知":
+          - /url: https://www.linkedin.com/notifications/
+          - generic: "24"
+          - generic: 24 個新通知
+          - generic "通知"
+        - button "Peter Chen 我":
+          - img "Peter Chen"
+          - text: 我
+        - button "商務功能":
+          - generic "商務功能":
+            - text: 商務功能
+        - link "Learning":
+          - /url: https://www.linkedin.com/learning/
+          - generic "Learning"
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

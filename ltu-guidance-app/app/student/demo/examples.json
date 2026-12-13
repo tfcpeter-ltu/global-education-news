@@ -1,0 +1,56 @@
+[
+  {
+    "key": "PS",
+    "type": "個人陳述",
+    "before": "我原先只想讓圖表好看，後來在閱讀問卷專題中發現，資料是否可靠更重要。這次經驗改變了我對資訊應用的理解，也讓我希望深入學習資訊科學與資料處理。",
+    "after": "During a school project on reading habits, I initially focused on making my charts visually appealing. However, finding two potentially duplicate records made me reconsider my priorities. I decided to check the data before creating the charts and explain its limitations. I realised that even an attractive chart could lead to misleading conclusions if the underlying data was unreliable. This experience encouraged me to explore computer science, particularly data processing and the responsible use of information.",
+    "words": 76,
+    "originalTeacherComment": "轉折清楚，但「改變了理解」仍較抽象；可補一個當時做的決定，替換泛稱，讓讀者看見你的思考。",
+    "teacherConfirmation": "【英文修訂確認｜虛構老師實測】已補上先核對資料再畫圖的實際決定，並說明可靠性如何影響判斷；英文文字修訂確認。 本篇76個英文單字，未超過100；保留修訂前後版本。此為文字回饋，未標記正式送件核准。"
+  },
+  {
+    "key": "CV",
+    "type": "簡歷 CV",
+    "before": "教育：OSSD十二年級，預計2027年6月畢業。\n成績：資料管理90分、電腦科學88分。\n專題：2026年3月至5月，負責四人小組的資料整理與視覺化。\n技能：Google試算表、欄位核對。",
+    "after": "Education\n\n[School name pending]\n\nOSSD, Grade 12\n\nExpected graduation: June 2027\n\nData Management: 90%\n\nComputer Science: 88%\n\nAcademic Project | March–May 2026\n\nLibrary Reading Survey and Data Visualisation\n\nData processing and visualisation contributor within a four-person team.\n\nOrganised 30 survey responses and flagged two potentially duplicate records.\n\nProduced three anonymised charts and a one-page explanation of data limitations.\n\nTechnical Skills\n\nGoogle Sheets, data sorting, record comparison and chart creation.\n\nSupporting Materials\n\nCharts and data limitations report: [Evidence pending]",
+    "words": 78,
+    "originalTeacherComment": "教育年月與角色明確。正式CV還需補學校名稱及技能的作品證據；保持小組中的本人貢獻，不把團隊成果全算給自己。",
+    "teacherConfirmation": "【英文修訂確認｜虛構老師實測】已保留四人團隊中的本人角色、年月、成績及技能來源；英文文字修訂確認。學校名稱與作品證據仍待補，不作正式定稿。 本篇78個英文單字，未超過100；保留修訂前後版本。此為文字回饋，未標記正式送件核准。"
+  },
+  {
+    "key": "ESSAY",
+    "type": "命題文書",
+    "before": "我透過試算表排序及逐列比對，發現兩筆可能重複的紀錄。由於問卷未蒐集個資，我選擇標記並保留資料，改以先核對資料、再製作圖表的方式完成分析。",
+    "after": "While preparing charts for our reading survey, I realised that my approach overlooked data quality. I sorted the responses in Google Sheets and compared them row by row, identifying two potentially duplicate records. Since we had collected no personal information, I could not determine whether they came from the same person. I flagged and retained both records rather than removing them. This decision taught me to distinguish suspicion from evidence and interpret survey results more cautiously.",
+    "words": 76,
+    "originalTeacherComment": "如實保留「可能」及未蒐集個資的限制。建議加一句這項選擇如何改變你的判斷，避免只敘述處理流程。",
+    "teacherConfirmation": "【英文修訂確認｜虛構老師實測】已說明為何不能判定同一人、為何標記保留，並補上區分懷疑與證據的反思；英文文字修訂確認。 本篇76個英文單字，未超過100；保留修訂前後版本。此為文字回饋，未標記正式送件核准。"
+  },
+  {
+    "key": "MOTIVATION",
+    "type": "動機信",
+    "before": "閱讀問卷專題讓我希望深化資料處理能力。我期待透過「資料處理與社會責任」課程及小組專題，學習如何評估資料品質，並探索兼顧準確性與責任的資訊應用方式。",
+    "after": "I want to study computer science because my reading survey project raised questions about handling uncertain data. How can I identify unreliable records while avoiding the removal of valid information? I hope to develop practical skills in data processing, validation and analysis, while understanding the ethical responsibilities involved. Through further study, I would like to explore methods that help people make informed decisions without overlooking the limitations of available information.\n\n[Verified programme details pending]",
+    "words": 74,
+    "originalTeacherComment": "學習需求與課程有連結；此課程為虛構示例，真實申請前須換成官方可查特色，並連到你具體想解決的學習問題。",
+    "teacherConfirmation": "【英文修訂確認｜虛構老師實測】已刪除虛構課程名，改以不誤刪有效資料的具體學習問題連接動機；英文文字修訂確認。正式學校課程連結仍待官方資料核對。 本篇74個英文單字，未超過100；保留修訂前後版本。此為文字回饋，未標記正式送件核准。"
+  },
+  {
+    "key": "LEARNING",
+    "type": "學習歷程",
+    "before": "我整理30份閱讀問卷，完成三張匿名圖表及一頁限制說明。我理解便利樣本、樣本數量及可能重複的紀錄會限制分析結果，未來希望進一步學習資料驗證與抽樣方法。",
+    "after": "Our group investigated students’ reading habits using 30 survey responses. While sorting and comparing records in Google Sheets, I identified two potentially duplicate entries. Without personal information to verify their origins, I flagged and retained them before completing the charts. I also documented the limitations of our convenience sample, its small size and possible duplication. These factors prevented us from generalising our findings to the entire school. My next goal is to learn more effective sampling and data validation methods.",
+    "words": 80,
+    "originalTeacherComment": "有成果與限制，但少了具體修正過程。可寫發現近似紀錄後為何標記保留，取代泛稱的未來希望。",
+    "teacherConfirmation": "【英文修訂確認｜虛構老師實測】已呈現逐列比較、標記保留的修正過程，並明示便利樣本與可能重複的限制；英文文字修訂確認。 本篇80個英文單字，未超過100；保留修訂前後版本。此為文字回饋，未標記正式送件核准。"
+  },
+  {
+    "key": "PORTFOLIO",
+    "type": "作品說明",
+    "before": "圖書館閱讀問卷與資料視覺化為四人小組作品。我負責資料核對及製作閱讀頻率長條圖、偏好類別橫條圖、紙本與數位閱讀堆疊長條圖，並說明資料限制。圖片待補。",
+    "after": "Library Reading Survey and Data Visualisation\n\nPeriod: March–May 2026\nTool: Google Sheets\nRole: Data processing and visualisation contributor within a four-person team.\n\nMy contribution included organising survey responses, checking records and producing three anonymised charts:\n\nReading frequency: bar chart.\n\nPreferred reading categories: horizontal bar chart.\n\nPrint and digital reading: stacked bar chart.\n\nI also prepared a one-page explanation of data limitations, documenting uncertainty within the survey results.\n\n[Chart images pending]\n[Before-and-after revision comparisons pending]\n[Supporting documentation pending]",
+    "words": 77,
+    "originalTeacherComment": "本人角色與三張圖的內容清楚，但尚未提供實際圖像。請補作品圖、日期、工具及修改前後對照；目前仍是作品集文字說明。",
+    "teacherConfirmation": "【英文修訂確認｜虛構老師實測】已補日期、Google Sheets、本人角色及三種圖表；英文作品說明修訂確認。實際圖片、專題修改前後證據及附件仍待補，尚非完整作品集。 本篇77個英文單字，未超過100；保留修訂前後版本。此為文字回饋，未標記正式送件核准。"
+  }
+]

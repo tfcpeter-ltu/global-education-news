@@ -1,0 +1,50 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+- dialog "廣告選項":
+  - button "關閉":
+  - figure
+  - button "Peter Chen":
+    - paragraph: Peter Chen
+  - button "向所有人公開":
+    - paragraph: 向所有人公開
+  - button "回應：所有人":
+    - paragraph: 回應：所有人
+  - button "新增合作者":
+    - paragraph: 新增合作者
+  - status
+  - textbox [active]:
+    - paragraph: 協助學生規劃荷蘭留學時，住宿需要獨立的進度表。
+    - paragraph: 代爾夫特理工的服務費不是訂房保證。
+    - paragraph: 代爾夫特理工大學說明，校方住宿服務能安排的房源有限，不能保證所有申請者都有房，也不保證符合個人偏好。收到錄取後，仍要另行確認住宿資格、付款與入口通知；申請學位和取得房間，是兩件要分別追蹤的事。
+    - paragraph: 校方收取住宿服務費，資料上傳至住宿入口後即不能退還。這筆費用不是房租，也不是保證訂房。Nuffic的Study in NL同樣提醒荷蘭住宿短缺，建議抵達前安排住處並查核租屋對象。
+    - paragraph: 先把住宿流程、退款階段與替代房源列進留學預算表；不要只拿到錄取就把住處當作已完成。
+    - paragraph: 輔導時可將錄取、住宿申請與租約確認設為三個獨立檢查點。
+    - paragraph: https://globalednews.com/study-abroad/
+    - paragraph: 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。
+    - paragraph: https://globalednews.com/newsletter/
+    - paragraph: 照片：Nol Aders / CC BY-SA 3.0
+    - paragraph: https://globalednews.com/images/daily/2026-12-03/credits.html#delft
+  - button:
+    - figure
+  - button "Edit":
+  - button "Close":
+  - button "校對":
+    - generic: 校對
+  - button "顯示表情符號選擇工具":
+  - link "已排定":
+    - /url: https://www.linkedin.com/sharing/compose
+  - button "發表":
+    - generic: 發表
+  - heading "0 則通知" [level=2]

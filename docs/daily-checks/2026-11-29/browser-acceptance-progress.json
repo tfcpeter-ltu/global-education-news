@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-11-29T03:09:18.928Z",
+  "desktop": {
+    "radarSearch": true,
+    "combinedFilter": true,
+    "zero": true,
+    "resetCount": 313,
+    "loadMore": [
+      24,
+      48
+    ],
+    "home": true,
+    "taiwanUniversitySearch": "成功 → 國立成功大學; private filter → zero; clear passed",
+    "diySearch": "Edinburgh + 英國"
+  },
+  "mobile": {
+    "viewportWidth": 390,
+    "scrollWidth": 375,
+    "radarSearch": true,
+    "combinedFilter": true,
+    "zero": true,
+    "resetCount": 313,
+    "loadMore": [
+      24,
+      48
+    ],
+    "home": true,
+    "article": true
+  },
+  "ltu": {
+    "visible": 3,
+    "selectedOriginals": [
+      "https://www.ctee.com.tw/news/20250723702079-431204",
+      "https://udn.com/news/story/6898/9271435",
+      "https://udn.com/news/story/6929/8583109"
+    ],
+    "poolCount": 12
+  },
+  "note": "Chrome viewport override did not change document width; mobile results verified separately using in-app browser."
+}

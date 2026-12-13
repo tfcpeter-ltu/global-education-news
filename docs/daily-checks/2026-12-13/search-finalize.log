@@ -1,0 +1,7 @@
+Traceback (most recent call last):
+  File "C:\Users\User\AppData\Local\Temp\globalednews-20261213\scripts\finalize-search-index.py", line 20, in <module>
+    doc = html.document_fromstring(file.read_bytes())
+  File "C:\Users\User\AppData\Local\Programs\Python\Python314\Lib\site-packages\lxml\html\__init__.py", line 742, in document_fromstring
+    raise etree.ParserError(
+        "Document is empty")
+lxml.etree.ParserError: Document is empty

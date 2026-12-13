@@ -1,0 +1,15 @@
+{
+  "topics": [
+    {
+      "id": "01-campus-visit",
+      "reason": "Practical booking preparation with institution/location disambiguation; rotates from yesterday city-life topic."
+    },
+    {
+      "id": "02-student-perspective",
+      "reason": "International student perspective covers concrete learning/living spaces; Canadian topic rotates from repeated LTU preparation without inventing testimony."
+    }
+  ],
+  "dedup": "Dec1-5 Vlog logs and Oct26 campaign read; earlier dated posts not resent.",
+  "manualTakeover": "December1 X human-verification takeover remains pending without explicit user return of control; no CUA calls today.",
+  "officialIdentitySource": "https://www.uvic.ca/info/social-media/index.php"
+}

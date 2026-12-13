@@ -1,0 +1,17 @@
+LTU學生專屬雲端預覽
+入口：/student。根頁教師登入畫面也有學生入口連結。
+沿用現有Supabase Free方案，沒有付費分支或方案升級。Auth沿用現有服務；預覽新增public.ltu_student_preview_accounts，與正式guidance_students分開。
+學生完成Email驗證後登入，以auth.users.id建立自己的新空白檔案。不以姓名、Email或自填ID認領既有正式學生。正式舊資料沒有開放給學生。
+資料表RLS限制SELECT/INSERT/UPDATE為本人。只授權更新data欄，不授權改owner/version或刪除。版本觸發器與API CAS避免覆寫。
+API不接受其他學生ID讀取，儲存再比對登入者ID；學生不能透過此API建立老師核實、老師審閱、正式送件。教師資料API另外核對教師/管理員資格。
+學生會話使用獨立Supabase SDK storageKey，與原教師端會話分開。API以Supabase Auth伺服器驗證Bearer，不信任前端role/user_metadata。
+以密碼登入，首次註冊需驗證Email。沿用現有寄信設定，未變更全域Auth安全或Email模板。可貼上本專案註冊驗證信的完整連結在學生端兌換，不需改正式站redirect設定。
+資料雲端回存包含個人背景、經歷、候選申請、AI提示詞與成果版本、文書草稿。正文仍由學生自己的ChatGPT產生並貼回；沒有LTU模型API呼叫。
+學生端無老師核准/送件權限；目前沒有把新雲端檔案合併到既有教師名冊。那需要後續明確的管理員綁定流程。
+
+驗收
+單元測試：node --test scripts/test-student-workspace.ts scripts/test-writing.ts scripts/test-ai-application.ts
+雲端整合測試：scripts/test-student-cloud.mjs，指定STUDENT_TEST_ORIGIN為本機或預覽網址。需要本機scripts/.student-test-secrets.json（只含虛構帳號，gitignore，不得放OneDrive）。
+註冊測試工具student-signup-smoke.mjs只建立兩個虛構測試別名，有現有憑證檔即停止，不會覆寫或替用真實學生。
+密碼及登入/驗證憑證不進版控或OneDrive。測試用Email由使用者自有Gmail別名收信，沒有寄給第三人。
+安全advisors未報此新增表RLS缺失；既有Auth洩漏密碼檢查停用提醒仍存在，未為此開通付費功能或修改正式Auth設定。

@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-04",
+  "http": [
+    {
+      "route": "/vlog/",
+      "status": 200,
+      "catalogCount": 273,
+      "today": 6,
+      "allNewIds": true,
+      "allSummaries": true,
+      "homeLink": true
+    },
+    {
+      "route": "/en/vlog/",
+      "status": 200,
+      "catalogCount": 273,
+      "today": 6,
+      "allNewIds": true,
+      "allSummaries": true,
+      "homeLink": true
+    },
+    {
+      "id": "OZ2S5qSE0F8",
+      "thumbnailStatus": 200
+    },
+    {
+      "id": "Q9kQZm955Yw",
+      "thumbnailStatus": 200
+    },
+    {
+      "id": "CZ-Bu3mcufM",
+      "thumbnailStatus": 200
+    },
+    {
+      "id": "r-ksS1FwCmE",
+      "thumbnailStatus": 200
+    },
+    {
+      "id": "R2xB8wJH808",
+      "thumbnailStatus": 200
+    },
+    {
+      "id": "hne-vfqB1VA",
+      "thumbnailStatus": 200
+    }
+  ],
+  "images": "Both original editorial concept cards visually inspected; legible title,three prompts,original logo and site link. No campus photo claim.",
+  "browser": "Not run: manual takeover remains pending; no current interaction or actual playback claim."
+}

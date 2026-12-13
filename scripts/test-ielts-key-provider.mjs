@@ -1,0 +1,14 @@
+import assert from 'node:assert/strict';
+import {createKeyProvider} from '../supabase/functions/ielts-ai-review/secure-key.mjs';
+const pair=await crypto.subtle.generateKey({name:'RSA-OAEP',modulusLength:4096,publicExponent:new Uint8Array([1,0,1]),hash:'SHA-256'},true,['encrypt','decrypt']);
+const privateJwk=await crypto.subtle.exportKey('jwk',pair.privateKey),pub=await crypto.subtle.exportKey('jwk',pair.publicKey);
+const fake='sk-test-only-value';const encrypted=Buffer.from(await crypto.subtle.encrypt({name:'RSA-OAEP'},pair.publicKey,new TextEncoder().encode(fake))).toString('base64url');
+const ctx={exchange_id:'11111111-1111-4111-8111-111111111111',public_jwk:{kty:pub.kty,n:pub.n,e:pub.e},private_jwk:JSON.stringify(privateJwk),encrypted_api_key:null};
+const env=k=>({SUPABASE_URL:'https://test.supabase.co',SUPABASE_SECRET_KEYS:JSON.stringify({default:'sb_secret_test'})}[k]);
+let calls=0;const provider=createKeyProvider({env,now:()=>Date.parse('2026-12-07T00:00:00Z'),fetcher:async(_url,opts)=>{calls++;assert.equal(opts.headers.Authorization,undefined);return Response.json(ctx)}});
+const r=await provider.receiver(new Request('https://test/?setup=receiver'));const output=await r.json();assert.deepEqual(Object.keys(output).sort(),['exchange_id','public_jwk']);assert.deepEqual(Object.keys(output.public_jwk).sort(),['e','kty','n']);assert(!JSON.stringify(output).includes(privateJwk.d));
+ctx.encrypted_api_key=encrypted;assert.equal(await provider.load(),fake);const oldCalls=calls;assert.equal(await provider.load(),fake);assert.equal(calls,oldCalls);
+const configured=await (await provider.receiver(new Request('https://test/?setup=receiver'))).json();assert.deepEqual(configured,{configured:true});
+const blocked=await provider.receiver(new Request('https://test/?setup=receiver',{headers:{Origin:'https://attacker.example'}}));assert.equal(blocked.status,403);
+const expired=createKeyProvider({env,now:()=>Date.parse('2027-01-01T00:00:00Z'),fetcher:async()=>{throw Error('must not call')}});assert.equal((await expired.receiver(new Request('https://test/'))).status,403);
+console.log('PASS: encrypted credential round trip, public-only receiver, no private material in response, configured receiver closure, cache and expiry');

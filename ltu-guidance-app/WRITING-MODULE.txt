@@ -1,0 +1,41 @@
+LTU 文書輔導首版｜2026-11-30
+
+來源：tfcpeter-ltu/global-education-news 的 ltu-guidance-app。
+基準提交：9fd2f8d6394bd74c15380b229de8e226c81ad1d4。
+已透過 Vercel 部署資料確認 students.ossdtw.com 使用同一提交與子專案。
+既有資料：Supabase guidance_students 的 data JSON；既有 version 欄位做並行更新檢查。
+
+新增功能
+1. 學生詳情新增「經歷素材」「文書輔導」，沿用儲存學生紀錄與既有登入、RLS。
+2. 選校與申請顯示該校文書數、可定稿與提交數，按鈕進入對應學校篩選。
+3. 經歷素材卡記錄角色、行動、成果、反思、來源、待追問與內部使用範圍。
+4. 文書任務可關聯申請、引用經歷、保留版本與素材快照，記錄審閱及學生確認。
+5. 伺服器驗證關聯、格式、篇幅審閱條件、舊版不可覆寫與提交鎖定。
+6. 舊客戶端沒有新欄位時保留既有文書資料，避免無聲覆蓋。
+
+新增欄位為 experiences[] 與 writingTasks[]，保存在既有學生data內；不需SQL遷移。
+目前沿用原系統「已核准老師可存取學生」的權限範圍，本次未新增學生登入或逐生指派權限。
+老師可記錄學生面談／視訊確認，不宣稱是學生電子簽署。
+現階段提供文字及連結證據、TXT下載；未新增附件上傳、Word排版或AI生成。
+目前單筆API仍有既有250,000字元限制；大型文書集請拆分／另行規劃儲存，不把此首版當成無限制文件庫。
+
+預覽
+/writing-preview 使用相同分頁元件，但資料完全虛構，僅存 localStorage。
+它不讀寫正式學生資料庫，也不呼叫AI。
+根目錄 / 仍由既有AuthGate保護；正式學生資料儲存需已授權的教師／管理員登入。
+預覽資料可用「重設示範」清除，只影響示範儲存鍵。
+
+開發與驗證
+在 OneDrive 外的工作副本執行，不在同步目錄安裝套件。
+pnpm install --frozen-lockfile（保留專案自己的pnpm-workspace.yaml，不加--ignore-workspace）
+node --test scripts/test-writing.ts
+pnpm exec tsc --noEmit --incremental false
+pnpm build
+pnpm start -- --hostname 127.0.0.1 --port 3187
+本機操作入口：http://127.0.0.1:3187/writing-preview
+
+發佈前注意
+伺服器與前端須一起部署，否則舊API無法執行新增欄位的審閱與版本保護。
+先用虛構案例驗收，再於授權登入後測試新建學生的保存／重新載入；不得拿真實學生欄位做破壞性驗收。
+回退前先匯出有新增文書的學生紀錄；不要用舊快照覆蓋完整學生資料。
+本機源码位於OneDrive不代表雲端同步完成。

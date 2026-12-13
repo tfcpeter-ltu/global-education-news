@@ -1,0 +1,125 @@
+- dialog:
+  - button "關閉":
+  - button "上一頁":
+    - generic: 上一頁
+  - heading "英國語言學校突然停辦，已付的課程怎麼辦？ 先確認學生支援資格，留好付款與報名證明。 樸茨茅斯LSI/IH語言學校11月27日停辦。English UK已啟動學生支援；符合條件者可協調相近課程，但不是原校退款，也不保證地點、時段完全相同。 已繳清費用、在停辦前已開課或原定開課的學生，應備妥課程與付款資料聯絡支援單位。住宿安排須個別確認，未成年學生尤其要先處理安全與監護。本文整理學校公告、English UK條件與獨立報導，協助家庭問對問題。 https://globalednews.com/news/lsi-ih-portsmouth-closure-student-support-2026/ 免費加入環球教育新聞會員，每週收到國際教育新聞、新增獎學金摘要與詳情連結。 https://globalednews.com/newsletter/" [active] [level=3]
+  - img "Facebook"
+  - img "Instagram"
+  - generic: 貼文 · 發佈時間：12月4日 11:10
+  - toolbar:
+    - button "加強推廣":
+      - generic: 加強推廣
+  - tablist:
+    - tab "整體成效" [selected]:
+      - img "Facebook"
+      - img "Instagram"
+      - generic: 整體成效
+    - tab "Facebook":
+      - img "Facebook"
+      - generic: Facebook
+    - tab "Instagram":
+      - img "Instagram"
+      - generic: Instagram
+  - heading "總覽" [level=2]
+  - generic: 瀏覽次數
+  - generic: "0"
+  - generic: 互動次數
+  - generic: "0"
+  - generic: 連結點擊次數
+  - generic: "0"
+  - generic: 追蹤者
+  - generic: "0"
+  - generic: 瀏覽次數
+  - generic: "0"
+  - img "Facebook"
+  - generic: 0 來自 Facebook
+  - img "Instagram"
+  - generic: 0 來自 Instagram
+  - tablist:
+    - tab "總計" [selected]:
+      - generic: 總計
+    - tab "追蹤者":
+      - generic: 追蹤者
+  - heading "無法提供資料" [level=3]
+  - generic: 目前無法提供此資料。
+  - generic: 互動次數
+  - generic: "0"
+  - img "Facebook"
+  - generic: 0 來自 Facebook
+  - img "Instagram"
+  - generic: 0 來自 Instagram
+  - generic: 按讚數和心情數
+  - generic: "0"
+  - generic: 留言數
+  - generic: "0"
+  - generic: 分享次數
+  - generic: "0"
+  - generic: 儲存次數
+  - generic: "0"
+  - heading "動態消息預覽" [level=3]
+  - article:
+    - 'link "LTU OSSD #1加拿大 台加高中雙聯學制"':
+      - /url: https://www.facebook.com/LTUOSSDTaiwan?__cft__[0]=AZimI_G0ubVWCOvJx39XUdghduLZ-CTWLkl2kqPOA9oEGT6xdGfUYvjvpbbetB9-FKZxx9NFYL0f2qnAqcMHCKSOgt3eIBM02uwiw28jS8wXsFYdHCi_-xqk6JCy_ca3nU0UpUwmoUQ&__tn__=%3C%3C%2CP-R
+      - 'img "LTU OSSD #1加拿大 台加高中雙聯學制"'
+      - generic: 上線狀態指標
+      - generic: 在線上
+    - 'heading "LTU OSSD #1加拿大 台加高中雙聯學制" [level=2]':
+      - 'link "LTU OSSD #1加拿大 台加高中雙聯學制"':
+        - /url: https://www.facebook.com/LTUOSSDTaiwan?__cft__[0]=AZimI_G0ubVWCOvJx39XUdghduLZ-CTWLkl2kqPOA9oEGT6xdGfUYvjvpbbetB9-FKZxx9NFYL0f2qnAqcMHCKSOgt3eIBM02uwiw28jS8wXsFYdHCi_-xqk6JCy_ca3nU0UpUwmoUQ&__tn__=-UC%2CP-R
+        - generic: "LTU OSSD #1加拿大 台加高中雙聯學制"
+    - text: 由
+    - link "Peter von Tan":
+      - /url: https://www.facebook.com/peter.chentan.5?__cft__[0]=AZimI_G0ubVWCOvJx39XUdghduLZ-CTWLkl2kqPOA9oEGT6xdGfUYvjvpbbetB9-FKZxx9NFYL0f2qnAqcMHCKSOgt3eIBM02uwiw28jS8wXsFYdHCi_-xqk6JCy_ca3nU0UpUwmoUQ&__tn__=-]%2CP-R
+    - text: 發佈
+    - img "(tooltip)只有此粉絲專頁的管理人員可以看到是誰發佈了內容"
+    - generic: ·
+    - generic: 1分鐘, 約 1 分鐘前
+    - generic: 2026年12月4日 星期五上午11:10
+    - link "1分鐘, 約 1 分鐘前":
+      - /url: https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid031o6LbsT7ovhncvQjw4r2DCLhb1dp4FX12Sz1cjzyx45FN6oaEPanDzsUBeWQH4Nzl?__cft__[0]=AZimI_G0ubVWCOvJx39XUdghduLZ-CTWLkl2kqPOA9oEGT6xdGfUYvjvpbbetB9-FKZxx9NFYL0f2qnAqcMHCKSOgt3eIBM02uwiw28jS8wXsFYdHCi_-xqk6JCy_ca3nU0UpUwmoUQ&__tn__=%2CO%2CP-R
+      - text: 1分鐘
+    - generic: ·
+    - img "分享對象：所有人"
+    - 'button "對LTU OSSD #1加拿大 台加高中雙聯學制的這則貼文採取的動作"':
+    - generic: 英國語言學校突然停辦，已付的課程怎麼辦？
+    - text: 先確認學生支援資格，留好付款與報名證明。……
+    - button "查看更多"
+    - link "可能是文字的圖像":
+      - /url: https://business.facebook.com/photo.php?fbid=1139789032130627&set=a.107747308668143&type=3&__cft__[0]=AZimI_G0ubVWCOvJx39XUdghduLZ-CTWLkl2kqPOA9oEGT6xdGfUYvjvpbbetB9-FKZxx9NFYL0f2qnAqcMHCKSOgt3eIBM02uwiw28jS8wXsFYdHCi_-xqk6JCy_ca3nU0UpUwmoUQ&__tn__=EH-R
+      - img "可能是文字的圖像"
+    - button "加強推廣":
+      - generic: 加強推廣
+    - 'button "對LTU OSSD #1加拿大 台加高中雙聯學制的貼文表示讚"'
+    - 'button "對LTU OSSD #1加拿大 台加高中雙聯學制的貼文傳達心情"':
+    - 'button "回應LTU OSSD #1加拿大 台加高中雙聯學制的貼文"'
+    - 'button "分享LTU OSSD #1加拿大 台加高中雙聯學制的貼文"'
+    - button "切換到其他個人檔案或粉絲專頁":
+    - 'textbox "以 LTU OSSD #1加拿大 台加高中雙聯學制的身分留言"':
+      - paragraph
+    - generic: "以 LTU OSSD #1加拿大 台加高中雙聯學制的身分留言"
+    - list:
+      - button "以虛擬替身貼圖回應"
+      - button "插入表情符號":
+      - button "附加相片或影片"
+      - button "以 GIF 回應"
+      - button "以貼圖回應"
+  - link "在 Facebook 查看貼文":
+    - /url: https://facebook.com/LTUOSSDTaiwan/posts/pfbid031o6LbsT7ovhncvQjw4r2DCLhb1dp4FX12Sz1cjzyx45FN6oaEPanDzsUBeWQH4Nzl
+    - generic: 在 Facebook 查看貼文
+  - generic: ltuossdtw
+  - button "讚"
+  - button "留言"
+  - button "分享"
+  - button "儲存"
+  - text: ltuossdtw
+  - generic: 英國語言學校突然停辦，已付的課程怎麼辦？
+  - text: 先確認學生支援資格，留好付款與報名證明。...
+  - button "more"
+  - link "在 Instagram 查看貼文":
+    - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fwww.instagram.com%2Fp%2FDggtRnnk0pz%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgNicmlkETFsQ1hpRllaODY2bnN0OUtVc3J0YwZhcHBfaWQPNTE0NzcxNTY5MjI4MDYxAAEfMYXFv0zPm01bGBaBXBZAFh7LGOlZn_nNHPxdmISs2ieBdKIFKTgD7PO5sIs_aem_YaUNJ7QnO4S1LsOJ6BRqNA&h=AUDTlvaZNdRn3qhylsvmyS4wVfkHLizYgXcrKS95c39CcFhRg40fwYxmXNuVAO-QPtEjMuQRxIk2psGeBqolOZJt25SL-FzNyWLYnspD3IzhZ8v1AGZXRb-gS-WgG758vetuBA8qNVBKmOS6_VKHaw
+    - generic: 在 Instagram 查看貼文
+  - button "Meta AI 商家助理"
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

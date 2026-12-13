@@ -1,0 +1,48 @@
+[
+  {
+    "url": "https://spacesandexperiences.utoronto.ca/",
+    "status": 200,
+    "verifiedAt": "2026-12-03T03:57:47.978Z",
+    "youtubeLinks": [
+      "https:\\/\\/youtu.be\\/glktjeQ5zkw&quot;,&quot;autoplay&quot;:&quot;yes&quot;,&quot;play_on_mobile&quot;:&quot;yes&quot;,&quot;mute&quot;:&quot;yes&quot;,&quot;loop&quot;:&quot;yes&quot;,&quot;yt_privacy&quot;:&quot;yes&quot;,&quot;video_type&quot;:&quot;youtube&quot;,&quot;controls&quot;:&quot;yes&quot;}",
+      "https://www.youtube.com/@uoftspacesandexperiences"
+    ],
+    "hasKashiwaOffice": false,
+    "title": "Home | Spaces &amp; Experiences at U of T"
+  },
+  {
+    "url": "https://www.u-tokyo.ac.jp/adm/inbound/en/kashiwa.html",
+    "status": 200,
+    "verifiedAt": "2026-12-03T03:57:49.626Z",
+    "youtubeLinks": [
+      "https://youtu.be/OuoxU0wpyGk",
+      "https://www.youtube.com/watch?v=Zc0atMnx7-I",
+      "https://www.youtube.com/embed/jYjLrcozUjM?loop=1&amp;playlist=jYjLrcozUjM",
+      "https://www.youtube.com/embed/1bN6TQMCXa4?loop=1&amp;playlist=1bN6TQMCXa4"
+    ],
+    "hasKashiwaOffice": true,
+    "title": "Information on Kashiwa Campus | Website for International Students"
+  },
+  {
+    "url": "https://www.monash.edu/",
+    "status": 403,
+    "verifiedAt": "2026-12-03T03:57:52.802Z",
+    "youtubeLinks": [],
+    "hasKashiwaOffice": false,
+    "title": "Just a moment..."
+  },
+  {
+    "url": "https://www.cam.ac.uk/",
+    "status": 200,
+    "verifiedAt": "2026-12-03T03:57:56.321Z",
+    "youtubeLinks": [
+      "https://www.cam.ac.uk/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3DhTqZXJNmMqA&amp;max_width=0&amp;max_height=0&amp;hash=1slSi9HXDD5zhvzEBiCeyEGf2RiEx-Wez_m13gKm5cg",
+      "https://www.youtube.com/watch?v=hTqZXJNmMqA",
+      "https://www.cam.ac.uk/media/oembed?url=https%3A//www.youtube.com/watch%3Fv%3DDov1ve8yAd0&amp;max_width=0&amp;max_height=0&amp;hash=FSUaJaob4Oh_nqWqeV60fx1G74Nhvvt4MTp4qAxIUwk",
+      "https://www.youtube.com/watch?v=Dov1ve8yAd0",
+      "https://www.youtube.com/user/CambridgeUniversity"
+    ],
+    "hasKashiwaOffice": false,
+    "title": "University of Cambridge"
+  }
+]

@@ -1,0 +1,6 @@
+import test from 'node:test';import assert from 'node:assert/strict';
+import {summarizeCourses,type CourseObservation} from '../lib/blyth-progress.ts';
+function observation(snapshot:string,score:number|null,progress:number|null,present=true):CourseObservation{return {id:snapshot,course_key:'DEMO1',snapshot,source_time:'2026-12-01T00:00:00Z',data:{key:'DEMO1',title:'DEMO1',code:'DEMO1',snapshot,score,progress,scoreKind:'graded_items_weighted',status:'unconfirmed',statusNote:'',present,assessments:[{title:'Assignment',score}]}};}
+test('課程消失或新快照缺分數時保留歷史分數，不當作完成或零分',()=>{const c=summarizeCourses([observation('202611010900',86,50),observation('202612010900',null,null,false)])[0];assert.equal(c.score,86);assert.equal(c.progress,50);assert.equal(c.scoreAsOf,'202611010900');assert.equal(c.latest.data.status,'unconfirmed');assert.equal(c.latest.data.present,false);assert.equal(c.history.length,2);assert.equal(c.assessments[0].score,86);});
+test('零分與零進度是真實值，不能被舊分數覆蓋',()=>{const c=summarizeCourses([observation('202611010900',86,50),observation('202612010900',0,0)])[0];assert.equal(c.score,0);assert.equal(c.progress,0);});
+test('舊快照晚到仍按來源日期整理，保留分數下修與全部觀測',()=>{const c=summarizeCourses([observation('202612010900',72,90),observation('202611010900',96,50)])[0];assert.equal(c.score,72);assert.equal(c.progress,90);assert.equal(c.history.length,2);});
