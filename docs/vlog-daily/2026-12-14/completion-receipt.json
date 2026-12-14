@@ -1,0 +1,16 @@
+{
+  "contentCommit": "61b7dc7b38f119b9a5f7f44782567e4c41514f05",
+  "deploymentRun": 49210405859,
+  "deploymentConclusion": "success",
+  "recordCommit": "0f7cf33b9db82e1630da22121fe9353218361063",
+  "handoffEvent": "vlog-20261214-batch1-partial-publication",
+  "handoffVerified": true,
+  "verifiedAt": "2026-12-14T04:23:29.232Z",
+  "testResults": [
+    "source PASS326",
+    "built PASS326",
+    "bilingual PASS1157 groups"
+  ],
+  "socialVerifiedCount": 4,
+  "socialUnpublishedOrUnconfirmed": 6
+}
