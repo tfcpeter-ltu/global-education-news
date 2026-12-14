@@ -1,0 +1,26 @@
+{
+  "businessDate": "2026-12-14",
+  "baseline": "6f76b2adb72c8236c29f3c728fa5578ec2a33e01",
+  "contentCommit": "61b7dc7b38f119b9a5f7f44782567e4c41514f05",
+  "deployment": {
+    "run": 49210405859,
+    "status": "success"
+  },
+  "newVideos": 6,
+  "totalVideos": 326,
+  "socialPublished": 4,
+  "socialMissing": 6,
+  "website": {
+    "zh": "https://globalednews.com/vlog/",
+    "en": "https://globalednews.com/en/vlog/",
+    "http": 200,
+    "newIdsAndSummaries": 6,
+    "thumbnails200": 6,
+    "uiSearch": "Official university + TUJ keyword returns 1",
+    "player": "TUJ embedded playback visually observed advancing; other five embed availability checked, not claimed as actual playback",
+    "english": "Six today titles and summaries English; home navigation rendered homepage",
+    "mobile": "Not separately verified"
+  },
+  "blocker": "Meta media upload/publishing errors across MBS, direct FB, IG and Threads. All accounts signed in; no CAPTCHA or extra permission requested.",
+  "cloudSync": "unverified"
+}
