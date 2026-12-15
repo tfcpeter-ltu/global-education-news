@@ -1,18 +1,18 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-14T15:35:35.908Z",
+  "updatedAt": "2026-12-15T20:17:21.748Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 16
+      "views": 11
     },
     {
-      "title": "加拿大研議2027學簽小規模試辦：加速目標不等於核准保證｜環球教育新聞網 Global Education News",
-      "path": "/news/canada-study-permit-pilot-2027-plans-financial-evidence/",
-      "views": 7
+      "title": "北領地說明留學生試辦構想：簽證折扣與留任工作仍是提案｜環球教育新聞網 Global Education News",
+      "path": "/news/northern-territory-student-pilot-proposal-december-2026/",
+      "views": 8
     },
     {
       "title": "美國教育部終止對法學院評鑑機構的認可，已拿到錄取信怎麼辦？｜環球教育新聞網 Global Education News",
@@ -20,9 +20,9 @@
       "views": 7
     },
     {
-      "title": "日本大學生就職內定率73%：赴日選校不能把全國數字當個人保證｜環球教育新聞網 Global Education News",
-      "path": "/news/japan-graduate-job-offers-october-2026/",
-      "views": 5
+      "title": "加拿大湖首大學年底關閉英語中心，2027申請須改查語言達標途徑｜環球教育新聞網 Global Education News",
+      "path": "/news/lakehead-english-centre-closes-2027-pathways/",
+      "views": 6
     },
     {
       "title": "美國教育研究機構縮編近九成：GAO要求補上策略與人力計畫｜環球教育新聞網 Global Education News",
@@ -34,62 +34,62 @@
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 267,
-      "share": 39.4
-    },
-    {
-      "name": "台灣",
-      "mapName": "Taiwan",
-      "sessions": 155,
-      "share": 22.9
+      "sessions": 260,
+      "share": 32
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 91,
-      "share": 13.4
+      "sessions": 150,
+      "share": 18.5
     },
     {
-      "name": "中國",
-      "mapName": "China",
-      "sessions": 58,
-      "share": 8.6
+      "name": "台灣",
+      "mapName": "Taiwan",
+      "sessions": 142,
+      "share": 17.5
     },
     {
       "name": "加拿大",
       "mapName": "Canada",
-      "sessions": 31,
-      "share": 4.6
+      "sessions": 63,
+      "share": 7.7
+    },
+    {
+      "name": "中國",
+      "mapName": "China",
+      "sessions": 52,
+      "share": 6.4
     },
     {
       "name": "愛爾蘭",
       "mapName": "Ireland",
+      "sessions": 13,
+      "share": 1.6
+    },
+    {
+      "name": "印尼",
+      "mapName": "Indonesia",
       "sessions": 12,
-      "share": 1.8
+      "share": 1.5
+    },
+    {
+      "name": "越南",
+      "mapName": "Vietnam",
+      "sessions": 11,
+      "share": 1.4
     },
     {
       "name": "瑞典",
       "mapName": "Sweden",
-      "sessions": 11,
-      "share": 1.6
+      "sessions": 10,
+      "share": 1.2
     },
     {
-      "name": "Pakistan",
-      "mapName": "Pakistan",
-      "sessions": 4,
-      "share": 0.6
-    },
-    {
-      "name": "南韓",
-      "mapName": "South Korea",
-      "sessions": 4,
-      "share": 0.6
-    },
-    {
-      "name": "泰國",
-      "mapName": "Thailand",
-      "sessions": 4,
-      "share": 0.6
+      "name": "Bangladesh",
+      "mapName": "Bangladesh",
+      "sessions": 9,
+      "share": 1.1
     }
   ]
 }
