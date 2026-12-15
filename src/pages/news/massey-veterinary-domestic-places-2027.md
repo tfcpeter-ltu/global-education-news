@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "Massey獸醫本地名額2027年增至140：總量仍175，國際生須重查席次"
-description: "紐西蘭政府10月9日宣布增加15個本地資助名額；Massey說明總量暫不變，台灣學生不能把本地增額當成國際名額同步增加。"
+title: "Massey獸醫2027本地名額增至140，國際名額將由50減至35"
+description: "總量維持175，新增本地資助席次改變國際分配；600萬紐元過渡補助給大學，不是學生獎學金。"
 date: "2026-10-17T05:07:45.105870+08:00"
 author: "LTU Global Education News 編輯部"
 category: "紐西蘭高等教育"
@@ -12,21 +12,36 @@ imageAlt: "Massey大學Manawatū校園2010年空拍資料照，非2026年發布�
 imageCredit: "Massey University / CC BY-SA 4.0; cropped"
 imageSource: "https://commons.wikimedia.org/wiki/File:Massey_University_Manawat%C5%AB_campus_2010.jpg"
 imageLicense: "CC BY-SA 4.0"
-sources:
-  - label: "New Zealand Government | 9 October funding announcement"
-    url: "https://www.beehive.govt.nz/release/additional-domestic-student-places-veterinary-science-massey-university"
-  - label: "Massey University | Capacity breakdown and implementation"
-    url: "https://www.massey.ac.nz/about/news/massey-university-welcomes-government-boost-to-train-more-domestic-veterinarians/"
+sources: [{"label": "New Zealand Government | 9 October funding announcement", "url": "https://www.beehive.govt.nz/release/additional-domestic-student-places-veterinary-science-massey-university"}, {"label": "Massey University | Capacity breakdown and implementation", "url": "https://www.massey.ac.nz/about/news/massey-university-welcomes-government-boost-to-train-more-domestic-veterinarians/"}]
+updated: "2026-12-15T12:03:15.669285+08:00"
 ---
 
-紐西蘭政府10月9日宣布，自2027年起把Massey獸醫學士本地資助名額由125增加至140。校方同日說明增額自2027年7月起安排，現階段每年總名額仍為175。
+準備申請紐西蘭獸醫學位的台灣學生，不能把「增加培訓名額」的標題直接理解成國際生機會擴大。紐西蘭政府2026年10月9日宣布，自2027年起，Massey大學獸醫學士本地資助名額由125增加到140；每年總量目前仍為175，政府並明確指出國際名額將由50降為35。這是同一容量內的分配調整，並非兩類學生同步增額。
 
-## 國際名額不是同步擴張
+## 本地人才政策如何影響國際招生
 
-校方列出的現行分配為本地125、國際50；依175總量扣除140本地名額，剩餘35是本報計算，個別申請仍須核對當屆正式招生規則。2030年後擴充容量的方向，也不是當前已新增的席次。
+政府把這項措施連結到獸醫人力對生物安全、動物福利、食品安全與出口產業的作用。政策著重讓更多本地學生接受訓練，因此評估這項改變時，需要同時看政府希望培養哪類人才，以及大學能容納多少學生。培訓名額增加也不是當年度已新增執業獸醫，從入學、完成訓練到就業，仍存在一段時間。
 
-## 台灣學生的準備重點
+對國際申請人，35個名額是整體招生分配，不能直接算成任何一位台灣學生的錄取機率。要判斷競爭程度，還需要當屆申請人數、資格條件、甄選方式與實際錄取資料。減少名額值得及早納入選校備案，但不能憑席次變動推算特定成績保證錄取，或把所有國際學生視為使用同一申請程序。
 
-編輯建議：申請前分開確認預選課程、專業階段甄選、國際名額及認證要求。名額變化不等於個人錄取機率；請以校方正式答覆和當期簡章安排備案。
+## 補助對象與容量限制
+
+政府另安排600萬紐元補助，分五年提供給大學，用來緩和提高本地比例後的國際學費收入損失。這筆錢不是發給每位學生的獎學金，也不能平均分配後宣稱為個人可領金額。政策支援的是大學調整招生結構的過渡成本；學生自己的學費、生活費與獎助資格，仍須使用當屆正式文件計算。
+
+Massey校方說明，獸醫訓練容量受到認證要求約束，下一次顯著擴充將在目前擴大招生的班級於2029年畢業後、從2030年開始。這提供政府公告之外的執行背景：教學與研究空間的投資，不會自動使每年的合格訓練容量立即增加。台灣家庭也不宜把2030年的擴充方向，當作2027申請季已可使用的額外席次。
+
+校方回顧，上次增加本地獸醫名額是在2023年，新增25席後達到125席，並表示新的教學與研究設施可支援培訓。政府強調本地人力供應，大學則同時處理設施使用與長期規劃；兩者觀點互補，並不等於已證明未來人力短缺一定消失。是否達到政策效果，仍須追蹤學生完成學業與實際投入服務的情形。
+
+## 申請前把四種問題分開
+
+學生可以先確認自己申請的是預選學習、專業階段甄選或其他合格管道，再逐項核對學術要求、名額與截止時間。完成前一階段，不應自行解讀為必然取得後續專業訓練席次；學校名稱相同，也不代表不同入學背景的程序完全一致。這些是申請規劃上的提醒，並非本文替校方宣布新的門檻或考試規則。
+
+若未來希望回台或在第三國從事獸醫工作，學位課程資格與執業資格也需要分開查詢。這則招生消息沒有處理個人證照認定，更沒有提供畢業後簽證承諾。家庭比較方案時，可將學位成本、甄選風險與預計工作地的資格要求放在同一份表格，保留其他學校或入學年度的選項，而非只按照本地增額的新聞標題做決定。
+
+後續最重要的查核點，是2027當屆招生規則如何落實35個國際名額，以及2030擴充計畫是否另有正式決定。學生應保存校方針對本人申請管道的答覆，避免用其他年度簡章或本地資助規定代替。對台灣讀者，清楚區分總容量、本地資助席次、國際名額與學生補助，才是這項政策對選校最直接的意義。
+
+## 資料與報導方法
+
+本頁2026年12月15日重寫，保留10月17日原發布日。重讀政府10月9日公告與Massey執行說明；大學補充認證、設施及歷次擴充背景，並非僅轉貼政府原文。舊稿把35席標為本報推算，本次改依政府明文說明；未自行採訪或另作未查核的錄取推估。
 
 [Photo attribution and adaptation license](/images/daily/2026-10-17/credits.html#massey-news)
