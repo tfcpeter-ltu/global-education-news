@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-15",
+  "baseline": "bfd6b20e998f027d09fcae728c79c014b71db55e",
+  "sourceTest": "passed:332 videos",
+  "astroBuild": "passed",
+  "bilingualBuild": "passed:1164 page groups generated",
+  "builtVlog": "passed:332 videos",
+  "bilingualTest": "passed:1164 six-language page groups, language links, internal English URLs, form values, schema and sitemaps",
+  "prematureTest": "Concurrent check before bilingual generation completed failed; superseded by final sequential check.",
+  "socialDrafts": "Two original image cards and platform-specific copy; no publication before deployment acceptance."
+}
