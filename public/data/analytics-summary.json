@@ -1,13 +1,13 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-15T20:17:21.748Z",
+  "updatedAt": "2026-12-16T12:20:02.235Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 11
+      "views": 12
     },
     {
       "title": "北領地說明留學生試辦構想：簽證折扣與留任工作仍是提案｜環球教育新聞網 Global Education News",
@@ -25,8 +25,8 @@
       "views": 6
     },
     {
-      "title": "美國教育研究機構縮編近九成：GAO要求補上策略與人力計畫｜環球教育新聞網 Global Education News",
-      "path": "/news/us-ies-gao-workforce-planning-december-2026/",
+      "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT｜環球教育新聞網 Global Education News",
+      "path": "/news/princeton-undergraduate-elective-cpt-review-december-2026/",
       "views": 5
     }
   ],
@@ -34,62 +34,62 @@
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 260,
-      "share": 32
+      "sessions": 368,
+      "share": 36.7
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 150,
-      "share": 18.5
+      "sessions": 175,
+      "share": 17.4
     },
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 142,
-      "share": 17.5
+      "sessions": 155,
+      "share": 15.4
     },
     {
       "name": "加拿大",
       "mapName": "Canada",
-      "sessions": 63,
-      "share": 7.7
+      "sessions": 79,
+      "share": 7.9
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 52,
-      "share": 6.4
+      "sessions": 58,
+      "share": 5.8
+    },
+    {
+      "name": "越南",
+      "mapName": "Vietnam",
+      "sessions": 14,
+      "share": 1.4
+    },
+    {
+      "name": "Bangladesh",
+      "mapName": "Bangladesh",
+      "sessions": 13,
+      "share": 1.3
+    },
+    {
+      "name": "印尼",
+      "mapName": "Indonesia",
+      "sessions": 13,
+      "share": 1.3
     },
     {
       "name": "愛爾蘭",
       "mapName": "Ireland",
       "sessions": 13,
-      "share": 1.6
-    },
-    {
-      "name": "印尼",
-      "mapName": "Indonesia",
-      "sessions": 12,
-      "share": 1.5
-    },
-    {
-      "name": "越南",
-      "mapName": "Vietnam",
-      "sessions": 11,
-      "share": 1.4
+      "share": 1.3
     },
     {
       "name": "瑞典",
       "mapName": "Sweden",
-      "sessions": 10,
+      "sessions": 12,
       "share": 1.2
-    },
-    {
-      "name": "Bangladesh",
-      "mapName": "Bangladesh",
-      "sessions": 9,
-      "share": 1.1
     }
   ]
 }
