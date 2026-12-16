@@ -1,0 +1,263 @@
+- navigation:
+  - link "Threads":
+    - /url: /
+    - img "Threads"
+  - link "首頁":
+    - /url: /
+    - img "首頁"
+  - link "搜尋":
+    - /url: /search
+    - img "搜尋"
+  - link "訊息":
+    - /url: /messages/
+    - img "訊息"
+  - link "通知":
+    - /url: /activity
+    - img "通知"
+  - link "個人檔案":
+    - /url: /@ltuossdtw
+    - img "個人檔案"
+  - link "洞察報告":
+    - /url: /insights/
+    - img "洞察報告"
+  - link "台股":
+    - /url: /search?q=%E5%8F%B0%E8%82%A1&serp_type=tags&tag_id=18280855960087606
+    - img "台股"
+  - link "美食":
+    - /url: /search?q=%E7%BE%8E%E9%A3%9F&serp_type=tags&tag_id=18407468278002529
+    - img "美食"
+  - link "健身":
+    - /url: /search?q=%E5%81%A5%E8%BA%AB&serp_type=tags&tag_id=18396807922041782
+    - img "健身"
+  - button "新串文":
+- button "返回":
+  - img "返回"
+- link "直欄標題":
+  - /url: /@ltuossdtw/post/Dg_ZFA_kwXf
+  - heading "串文" [level=1]:
+    - generic: 串文
+- button "通知設定":
+  - img "通知設定"
+- button "更多":
+  - img "更多"
+- region "直欄內文":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "約 1 分鐘前":
+    - /url: /@ltuossdtw/post/Dg_ZFA_kwXf
+    - time:
+      - generic "約 1 分鐘前": 1分鐘
+  - button "更多":
+    - img "更多"
+  - generic: 台灣學生國際獎學金雷達 想找留學補助，卻不知道自己能申請哪一個？
+  - text: 這是 Global Education News｜環球教育新聞提供、免費開放且具公益性質的資訊整理。可依國家、學位及申請狀態查找，對照補助、資格、期限與官方來源。2026/12/16 收錄346筆獎學金資料；總量不代表全部開放申請。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2F&e=AUACgtUJaw007YQUpR0bnV0gC55WBiCW1fAoMw_8vDBbd6tqHlWJIYDKWIf-b6KgcDGT7a620pIBDkYjWligMWjye4Ohj2e5CT4M8WurpEygf_G1VGaH24QSNIQrBfz25tp7e9kUF6kkKyi5es2WOBY
+  - generic: "1"
+  - generic: /
+  - generic: "5"
+  - link "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 15, 2026. 可能是海報和文字的圖像.":
+    - /url: /@ltuossdtw/post/Dg_ZFA_kwXf/media
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 15, 2026. 可能是海報和文字的圖像."
+  - button "讚":
+    - img "讚"
+  - button "已回覆 4":
+    - img "已回覆"
+    - generic: "4"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "查看洞察報告":
+    - /url: /insights/post/Dg_ZFA_kwXf
+    - img "查看洞察報告"
+  - button "排序":
+    - img "排序"
+    - generic: 熱門
+    - img "更多"
+  - button "篩選 全部 更多":
+    - img "篩選"
+    - generic: 全部
+    - img "更多"
+  - button "查看動態 查看動態":
+    - text: 查看動態
+    - img "查看動態"
+  - img "ltuossdtw的大頭貼照"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph
+  - generic: 回覆ltuossdtw……
+  - button "附加影音內容":
+  - button "新增 GIF":
+  - button "展開撰寫工具":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "約 1 分鐘前":
+    - /url: /@ltuossdtw/post/Dg_ZFwJE78r
+    - time:
+      - generic "約 1 分鐘前": 1分鐘
+  - button "更多":
+    - img "更多"
+  - text: 今日新增① 船舶與海洋工程跨國碩士 EMship｜歐洲／碩士 可競逐免學費及每月1,400歐元、最多24個月補助。須相關工程學士與英語資格；Engineering Technology學位及STCW船員訓練不符合所列學位要求。2027/1/31截止，台灣學生符合個別條件可申請。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-emship-masters-2027%2F&e=AUACgtUJaw007YQUpR0bnV0gC55WBiCW1fAoMw_8vDBbd6tqHlWJIYDKWIf-b6KgcDGT7a620pIBDkYjWligMWjye4Ohj2e5CT4M8WurpEygf_G1VGaH24QSNIQrBfz25tp7e9kUF6kkKyi5es2WOBY
+  - generic: "2"
+  - generic: /
+  - generic: "5"
+  - link "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止｜國際獎學金雷達 globalednews.com 船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-emship-masters-2027%2F&e=AUC-ya6xaXuI9f3CipMr6_IF2B05GcZf1hAmvPLriaq_pS7_2HsqmqhHY1g-DihNFqJnexKbBRmDe9r2ukvsJMdtk0_XdiTyl4gafhyJuNRhIIXVdIPRqMFEfttTY-NY3oEmF1U5uApfSozNtxhwdzA
+    - img "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "約 1 分鐘前":
+    - /url: /@ltuossdtw/post/Dg_ZGU3E2by
+    - time:
+      - generic "約 1 分鐘前": 1分鐘
+  - button "更多":
+    - img "更多"
+  - text: 今日新增② 動物育種與基因體 EMABG｜歐洲／碩士 獎學金含學費、保險與每月1,400歐元、最多24個月。須動物科學等相關基礎；台灣應屆生尤其留意：非歐盟申請人須2027/3/15前畢業，不能只以6月預計畢業申請。1/15截止，另核對英語與文件要求。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-emabg-masters-2027%2F&e=AUACgtUJaw007YQUpR0bnV0gC55WBiCW1fAoMw_8vDBbd6tqHlWJIYDKWIf-b6KgcDGT7a620pIBDkYjWligMWjye4Ohj2e5CT4M8WurpEygf_G1VGaH24QSNIQrBfz25tp7e9kUF6kkKyi5es2WOBY
+  - generic: "3"
+  - generic: /
+  - generic: "5"
+  - link "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日｜國際獎學金雷達 globalednews.com 動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-emabg-masters-2027%2F&e=AUCfwsO_x4VOsFyQPY7kgSCBMWVcQouhejMIHzalDc0f3A2fAOlV0k8JHa5tlF8Ln_6-BCogmHuJ0XfKztr9LPN1Nb2UhQIjz9BnGPT62aMuW8wEKt4Y0LyRLOHjKhPM9UCtPve3FyUvlAo9hFdQ2hs
+    - img "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "約 1 分鐘前":
+    - /url: /@ltuossdtw/post/Dg_ZG2FEzAy
+    - time:
+      - generic "約 1 分鐘前": 1分鐘
+  - button "更多":
+    - img "更多"
+  - text: 今日新增③ 資源工程 EMerald｜歐洲／碩士 兩年生活補助合計33,600歐元，參與費另由獎學金支付。須符合工程／地質學位、至少180 ECTS與22.5 ECTS數學等要求；2027/2/28截止。不要把舊年度EIT補助當成本屆名額；動機信明定不得使用AI生成。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-emerald-masters-2027%2F&e=AUACgtUJaw007YQUpR0bnV0gC55WBiCW1fAoMw_8vDBbd6tqHlWJIYDKWIf-b6KgcDGT7a620pIBDkYjWligMWjye4Ohj2e5CT4M8WurpEygf_G1VGaH24QSNIQrBfz25tp7e9kUF6kkKyi5es2WOBY
+  - generic: "4"
+  - generic: /
+  - generic: "5"
+  - link "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止｜國際獎學金雷達 globalednews.com 資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-emerald-masters-2027%2F&e=AUAsXoECl4wmqh7lzFIv_j19JdMYsB-BePxOB78neMFjVpEA9Qzbh433AMpmOJWunJzNH2cX6mb-ytKs2UhsRv8mYD_FKp8cL39wOhiLP2IU8sNYACZiJIQS4J7h441C2CUEMwTctDM_l4BFJ0gBxgk
+    - img "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: 資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/Dg_ZHglE0cJ
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 最新環球教育新聞 美國：普林斯頓暫未恢復學士生選修型CPT；選校時先查自己的課程與授權規則。
+  - link "globalednews.com/news…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Fprinceton-undergraduate-elective-cpt-review-december-2026%2F&e=AUACgtUJaw007YQUpR0bnV0gC55WBiCW1fAoMw_8vDBbd6tqHlWJIYDKWIf-b6KgcDGT7a620pIBDkYjWligMWjye4Ohj2e5CT4M8WurpEygf_G1VGaH24QSNIQrBfz25tp7e9kUF6kkKyi5es2WOBY
+  - text: 追蹤環球教育新聞，免費加入會員，每週收到最新國際教育新聞與新增獎學金摘要、詳情連結：
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUACgtUJaw007YQUpR0bnV0gC55WBiCW1fAoMw_8vDBbd6tqHlWJIYDKWIf-b6KgcDGT7a620pIBDkYjWligMWjye4Ohj2e5CT4M8WurpEygf_G1VGaH24QSNIQrBfz25tp7e9kUF6kkKyi5es2WOBY
+  - generic: "5"
+  - generic: /
+  - generic: "5"
+  - link "Global Education Weekly｜國際教育週報 globalednews.com Global Education Weekly｜國際教育週報":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUBR3oSTXe_Tsvimu3_QT2X39j_t_RpwFWh1H14gifKoZ5gKf0PpMDAX6XEe4raqFoEUg-NteQbJ_LtwmAxwek2-5tH8xYpoLL_NJ5NID1p5_CXilyuqkeJauNz1dIzsS2Y2xkQSHNPf-xij_IGclTY
+    - img "Global Education Weekly｜國際教育週報"
+    - generic: globalednews.com
+    - generic: Global Education Weekly｜國際教育週報
+  - button "讚":
+    - img "讚"
+  - button "回覆":
+    - img "回覆"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+- contentinfo:
+  - list:
+    - generic: © 2026
+    - link "《Threads 使用條款》":
+      - /url: https://help.instagram.com/769983657850450
+    - link "《隱私政策》":
+      - /url: https://help.instagram.com/515230437301944
+    - link "《Cookie 政策》":
+      - /url: https://help.instagram.com/1896641480634370/
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

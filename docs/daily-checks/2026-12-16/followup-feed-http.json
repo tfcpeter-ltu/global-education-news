@@ -1,0 +1,24 @@
+{
+  "verifiedAt": "2026-12-16T01:06:03.906409+00:00",
+  "commit": "ea37f960f5570b5eabec9a1cd8d0c8695cb77b23",
+  "checks": [
+    {
+      "path": "weekly-feed.xml",
+      "httpStatus": 200,
+      "missingNewNews": [],
+      "status": "PASS"
+    },
+    {
+      "path": "news-sitemap.xml",
+      "httpStatus": 200,
+      "missingNewNews": [],
+      "status": "PASS"
+    },
+    {
+      "path": "robots.txt",
+      "httpStatus": 200,
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

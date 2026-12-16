@@ -32,8 +32,110 @@
   ],
   "verifiedAt": "2026-12-16T08:27:00.529931+08:00",
   "plannedPublishDate": "2026-12-16",
-  "status": "prepared-awaiting-live-verification",
-  "publishedPosts": [],
+  "status": "published-partial-facebook-quota",
+  "publishedPosts": [
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_ZGsdAO5J",
+      "publicUrl": "https://www.instagram.com/p/Dg_ZGsdAO5J/",
+      "publishedAt": "2026-12-16T01:10:53.000Z",
+      "submittedAt": "2026-12-16T01:10:48.052Z",
+      "verifiedAt": "2026-12-16T01:12:10.754Z",
+      "mediaVerifiedAt": "2026-12-16T01:12:10.754Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/scholarship-instagram-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_ZFA_kwXf",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZFA_kwXf",
+      "publishedAt": "2026-12-16T01:10:36.000Z",
+      "submittedAt": "2026-12-16T01:10:35.069Z",
+      "verifiedAt": "2026-12-16T01:12:21.686Z",
+      "mediaVerifiedAt": "2026-12-16T01:12:21.686Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/scholarship-threads-public.jpg",
+      "threadSegments": [
+        {
+          "id": "Dg_ZFA_kwXf",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZFA_kwXf",
+          "parentId": null,
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 1,
+          "publishedAt": "2026-12-16T01:10:36.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "台灣學生國際獎學金雷達\n想找留學補助，卻不知道自己能申請哪一個？\n\n這是 Global Education News｜環球教育新聞提供、免費開放且具公益性質的資訊整理。可依國家、學位及申請狀態查找，對照補助、資格、期限與官方來源。2026/12/16 收錄346筆獎學金資料；總量不代表全部開放申請。\nhttps://globalednews.com/scholarships/"
+        },
+        {
+          "id": "Dg_ZFwJE78r",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZFwJE78r",
+          "parentId": "Dg_ZFA_kwXf",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 2,
+          "publishedAt": "2026-12-16T01:10:42.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "今日新增① 船舶與海洋工程跨國碩士 EMship｜歐洲／碩士\n可競逐免學費及每月1,400歐元、最多24個月補助。須相關工程學士與英語資格；Engineering Technology學位及STCW船員訓練不符合所列學位要求。2027/1/31截止，台灣學生符合個別條件可申請。\nhttps://globalednews.com/scholarships/items/2026-12-emship-masters-2027/"
+        },
+        {
+          "id": "Dg_ZGU3E2by",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZGU3E2by",
+          "parentId": "Dg_ZFwJE78r",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 3,
+          "publishedAt": "2026-12-16T01:10:47.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "今日新增② 動物育種與基因體 EMABG｜歐洲／碩士\n獎學金含學費、保險與每月1,400歐元、最多24個月。須動物科學等相關基礎；台灣應屆生尤其留意：非歐盟申請人須2027/3/15前畢業，不能只以6月預計畢業申請。1/15截止，另核對英語與文件要求。\nhttps://globalednews.com/scholarships/items/2026-12-emabg-masters-2027/"
+        },
+        {
+          "id": "Dg_ZG2FEzAy",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZG2FEzAy",
+          "parentId": "Dg_ZGU3E2by",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 4,
+          "publishedAt": "2026-12-16T01:10:51.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "今日新增③ 資源工程 EMerald｜歐洲／碩士\n兩年生活補助合計33,600歐元，參與費另由獎學金支付。須符合工程／地質學位、至少180 ECTS與22.5 ECTS數學等要求；2027/2/28截止。不要把舊年度EIT補助當成本屆名額；動機信明定不得使用AI生成。\nhttps://globalednews.com/scholarships/items/2026-12-emerald-masters-2027/"
+        },
+        {
+          "id": "Dg_ZHglE0cJ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZHglE0cJ",
+          "parentId": "Dg_ZG2FEzAy",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 5,
+          "publishedAt": "2026-12-16T01:10:56.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "最新環球教育新聞\n美國：普林斯頓暫未恢復學士生選修型CPT；選校時先查自己的課程與授權規則。\nhttps://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/\n\n追蹤環球教育新聞，免費加入會員，每週收到最新國際教育新聞與新增獎學金摘要、詳情連結：\nhttps://globalednews.com/newsletter/"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7538773059869212672",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538773059869212672/",
+      "publishedAt": "2026-12-16T01:12:36.908Z",
+      "submittedAt": "2026-12-16T01:12:36.908Z",
+      "publishedAtEvidence": "native 剛剛 plus submission timestamp",
+      "verifiedAt": "2026-12-16T01:13:08.149Z",
+      "mediaVerifiedAt": "2026-12-16T01:13:08.149Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/scholarship-linkedin-public.jpg"
+    }
+  ],
   "threadsSegments": [
     "台灣學生國際獎學金雷達\n想找留學補助，卻不知道自己能申請哪一個？\n\n這是 Global Education News｜環球教育新聞提供、免費開放且具公益性質的資訊整理。可依國家、學位及申請狀態查找，對照補助、資格、期限與官方來源。2026/12/16 收錄346筆獎學金資料；總量不代表全部開放申請。\nhttps://globalednews.com/scholarships/",
     "今日新增① 船舶與海洋工程跨國碩士 EMship｜歐洲／碩士\n可競逐免學費及每月1,400歐元、最多24個月補助。須相關工程學士與英語資格；Engineering Technology學位及STCW船員訓練不符合所列學位要求。2027/1/31截止，台灣學生符合個別條件可申請。\nhttps://globalednews.com/scholarships/items/2026-12-emship-masters-2027/",
@@ -42,5 +144,6 @@
     "最新環球教育新聞\n美國：普林斯頓暫未恢復學士生選修型CPT；選校時先查自己的課程與授權規則。\nhttps://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/\n\n追蹤環球教育新聞，免費加入會員，每週收到最新國際教育新聞與新增獎學金摘要、詳情連結：\nhttps://globalednews.com/newsletter/"
   ],
   "threadsTopic": "獎學金",
-  "totalRequiresLiveVerification": 346
+  "totalRequiresLiveVerification": 346,
+  "liveVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
 }

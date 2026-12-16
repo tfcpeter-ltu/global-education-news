@@ -1,0 +1,149 @@
+- banner:
+  - button [disabled]:
+  - link "Facebook":
+    - /url: /
+  - button:
+  - combobox "搜尋 Facebook"
+  - navigation "Facebook":
+    - list:
+      - link "首頁":
+        - /url: /
+      - link "Reel":
+        - /url: /reel/?s=tab
+      - link "粉絲專頁":
+        - /url: /pages/?category=your_pages&ref=bookmarks
+      - link "企業管理平台主控板":
+        - /url: /professional_dashboard/?ref=tab_bar
+      - link "廣告中心":
+        - /url: /61585164670358/ad_center/
+  - navigation "帳號控制項和設定":
+    - button "Facebook 功能表":
+    - link "Messenger":
+      - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=954919414363863
+      - link "Messenger":
+        - /url: https://business.facebook.com/latest/inbox/all/?nav_ref=manage_page_ap_plus_inbox_message_button&asset_id=954919414363863
+    - button "通知，2則未讀":
+    - button:
+      - generic: 未讀通知數量
+      - generic: "2"
+    - button "帳號，你的個人檔案":
+      - img "你的個人檔案"
+- main:
+  - button "下一張相片":
+  - img "可能是文字的圖像"
+  - link "關閉檢視工具並返回動態消息":
+    - /url: /?__tn__=*F
+  - button "放大":
+  - button "縮小" [disabled]:
+  - button "進入全螢幕模式":
+- complementary:
+  - link "環球國際教育新聞網":
+    - /url: https://www.facebook.com/profile.php?id=61595164194381&__tn__=%3C%3C*F
+    - img "環球國際教育新聞網"
+  - heading "環球國際教育新聞網" [level=2]:
+    - link "環球國際教育新聞網":
+      - /url: https://www.facebook.com/profile.php?id=61595164194381&__tn__=-UC*F
+  - generic: 8分鐘，8分鐘前，查看貼文
+  - generic: 2026年12月15日 星期二下午5:03
+  - link "8分鐘，8分鐘前，查看貼文":
+    - /url: "?__tn__=%2CO*F#?jfg"
+    - generic "8分鐘":
+      - generic: S͏
+      - generic: n͏
+      - generic: s͏
+      - generic: o͏
+      - generic: p͏
+      - generic: o͏
+      - generic: d͏
+      - generic: r͏
+      - generic: t͏
+      - generic: e͏
+      - generic: f͏
+      - generic: 4͏
+      - generic: l͏
+      - generic: t͏
+      - generic: g͏
+      - generic: 0͏
+      - generic: g͏
+      - generic: 2͏
+      - generic: 4͏
+      - generic: 剛͏
+      - generic: l͏
+      - generic: u͏
+      - generic: 3͏
+      - generic: 2͏
+      - generic: l͏
+      - generic: 1͏
+      - generic: i͏
+      - generic: 0͏
+      - generic: u͏
+      - generic: 2͏
+      - generic: 1͏
+      - generic: l͏
+      - generic: 1͏
+      - generic: c͏
+      - generic: 6͏
+      - generic: 0͏
+      - generic: 9͏
+      - generic: 4͏
+      - generic: 1͏
+      - generic: m͏
+      - generic: u͏
+      - generic: 5͏
+      - generic: c͏
+      - generic: 7͏
+      - generic: u͏
+      - generic: 9͏
+      - generic: 0͏
+      - generic: 9͏
+      - generic: 3͏
+      - generic: u͏
+      - generic: u͏
+      - generic: 9͏
+      - generic: 0͏
+      - generic: 剛͏
+      - generic: 0͏
+      - generic: i͏
+      - generic: 5͏
+      - generic: m͏
+      - generic: 1͏
+      - generic: i͏
+  - generic: ·
+  - img "分享對象：所有人"
+  - button "可對此貼文採取的動作":
+  - text: 赴美讀大學前，先問清楚：這個科系的實習能否取得工作授權？
+  - text: 普林斯頓校方在12月14日會議中表示，暫無恢復學士生「選修型CPT」的立即計畫。這不是所有美國大學都禁實習，也不能把別校恢復安排套用到自己的課程。
+  - text: CPT與課程要求、學分設計及國際學生辦公室核准相連。台灣家庭比較學校時，請先問「我的學位、科系及實習形式適用哪條規則」，別把實習收入當成確定的學費來源。
+  - text: 環球教育新聞整理校方規則、獨立校園報導與MIT的最新公告：
+  - link "https://globalednews.com/....../princeton....../":
+    - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Fprinceton-undergraduate-elective-cpt-review-december-2026%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFHTVIwSjJGTXgxd0VqbXdzc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH6IaTSG_Mr7-mzCWkhCgN06j8zMNxhhP42a-X8VjKZEA-fLwY_9gGB7SlOmo_aem_g9jlgek8srOiYn6oHzt3Jg&h=AUAg4gY5s_rJYMm9GiejGrfJBBGw4qSADg0YSKCxiEchg1v_vK2evRcMi99j4zdP1gyapN-Z9DvBPM_NvzK4Ck-Cq_YckSeu3joFEpLq7GoPBT0wpTQD6xe2bSlxzfNZEpcYXLKe0SVqHlGkn4qtahgvAF8zQ-I98g&__tn__=-UK*F
+  - text: 追蹤並免費加入會員，每週收取教育新聞與新增獎學金摘要：
+  - link "https://globalednews.com/newsletter/":
+    - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFHTVIwSjJGTXgxd0VqbXdzc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHxyEocGKAmdIinN4Rg6jVr8rjpjfXFy2YAgdJvW-oRGXqAb55dHYaYZa35iE_aem_lMXfoTG1xYGxs38dnBIEWg&h=AUAksSnim-2AzroQ9ucbRh-Y6IFwqRCCaw6YFYtn9gUZVisse_DZ1kS_U0wkUlRGllnah3290mZDc-WvSJgXqgNu_mLpbepNcehOxtMnjh24oE2ZiekHkKXJcS3hABhZv2aWXpcberKPJxIDggdUobiMbtJP-V6pfQ&__tn__=-UK*F
+  - text: 攝影：Elisa.rolle／CC BY-SA 3.0。授權與原圖：
+  - link "https://globalednews.com/....../2026-12-16/credits.html":
+    - /url: https://l.facebook.com/l.php?u=https%3A%2F%2Fglobalednews.com%2Fimages%2Fdaily%2F2026-12-16%2Fcredits.html%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgFicmlkETFHTVIwSjJGTXgxd0VqbXdzc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH0T3DUNu7kkkkaMn-hF9pJeLiIpSR6M7Yobt7wAf4rLIkNIhZ1fIuzLrTgJR_aem_KKA2fi4vmuNzH_bp4K-hew&h=AUB5JA5l1kZbmYZ4vfnqiVrUN9foCm-A2n9u67DQohXn44tjlybEyExAV8n6P53JtgOH-4lDiikmKa2KR5_Z2dynOmIEcIhh3uL_hcGg_IP-W9ba0kMzaPKwyMm0isbVW0EJDt7PFg77JkMwdsqfdzS7dzkcuRafEQ&__tn__=-UK*F
+  - button "顯示較少"
+  - button "對環球國際教育新聞網的貼文表示讚"
+  - button "對環球國際教育新聞網的貼文傳達心情":
+  - button "回應環球國際教育新聞網的貼文"
+  - button "分享環球國際教育新聞網的貼文"
+  - heading "留言" [level=2]
+  - heading "尚無留言" [level=2]:
+    - generic: 尚無留言
+  - generic: 留言搶頭香。
+  - button "切換到其他個人檔案或粉絲專頁":
+  - textbox "以 Peterの國際教育講座的身分留言":
+    - paragraph
+  - generic: 以 Peterの國際教育講座的身分留言
+  - list:
+    - button "以虛擬替身貼圖回應"
+    - button "插入表情符號":
+    - button "附加相片或影片"
+    - button "以 GIF 回應"
+    - button "以貼圖回應"
+  - button "貼文留言" [disabled]:
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

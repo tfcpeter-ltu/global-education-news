@@ -1,0 +1,887 @@
+- navigation "閱讀語言":
+  - link "繁體中文":
+    - /url: https://globalednews.com/scholarships/
+  - link "简体中文":
+    - /url: https://globalednews.com/zh-hans/scholarships/
+  - link "English":
+    - /url: https://globalednews.com/en/scholarships/
+  - link "한국어":
+    - /url: https://globalednews.com/ko/scholarships/
+  - link "日本語":
+    - /url: https://globalednews.com/ja/scholarships/
+  - link "Tiếng Việt":
+    - /url: https://globalednews.com/vi/scholarships/
+- banner:
+  - generic: 環球教育新聞網 · TAIWAN EDITION · EST. 2026
+  - generic: INTERNATIONAL EDUCATION · UNIVERSITIES · POLICY · GLOBAL MOBILITY
+  - link "⌕ 站內搜尋":
+    - /url: /search/
+  - link "LINE 升學諮詢":
+    - /url: https://lin.ee/4QqTZ2S
+  - text: International Education
+  - text: Journalism & Analysis
+  - link "Global Education News 環球教育新聞網 首頁":
+    - /url: /
+    - generic: Global Education News
+    - generic: 環球教育新聞網
+    - text: 國內外國際教育新聞・大學科系選擇與申請・獎學金雷達
+    - text: 深度探討文章-Peter 的國際教育講座
+    - generic: EDUCATION NEWS · UNIVERSITIES & ADMISSIONS · SCHOLARSHIPS · PETER’S INSIGHTS
+  - text: Taiwan · Asia
+  - text: Global Perspective
+  - navigation "主要導覽":
+    - generic "首頁 Home":
+      - generic: 首頁 ▾
+    - link "留遊學交換誌 Study Abroad Magazine":
+      - /url: https://studyabmag.globalednews.com/?lang=zh
+      - generic: 留遊學交換誌
+    - generic "海外教育 Global Education":
+      - generic: 海外教育 ▾
+    - link "國際獎學金雷達 Scholarship Radar":
+      - /url: /scholarships/
+      - generic: 國際獎學金雷達
+    - link "留學DIY導航 Study Abroad Navigator":
+      - /url: /study-abroad/
+      - generic: 留學DIY導航
+    - link "留遊學Vlog Study Abroad Vlog":
+      - /url: /vlog/
+      - generic: 留遊學Vlog
+    - generic "Peter的國際教育講座 Peter’s Education Talk":
+      - generic: Peter的國際教育講座 ▾
+    - link "免費電子報 Free Newsletter":
+      - /url: /newsletter/
+      - generic: 免費電子報
+    - generic "國內大學選校選系 University Explorer":
+      - generic: 國內大學選校選系 ▾
+  - text: EUROPEAN ACADEMIC EDITION · SCHOLARSHIPS · FELLOWSHIPS · RESEARCH MOBILITY
+- main:
+  - main:
+    - text: OXFORD · PARIS
+    - generic: ✦
+    - generic: ✦
+    - generic: SCHOLARSHIPS FELLOWSHIPS RESEARCH MOBILITY
+    - generic: OXFORD CAMBRIDGE PARIS ZÜRICH
+    - text: ACADEMIC REVIEW
+    - generic: GLOBAL EDUCATION NEWS ◆ EUROPEAN SCHOLARSHIP REVIEW
+    - heading "國際獎學金雷達" [level=1]
+    - paragraph: 346+ 全球獎學金資料庫 ｜ 查核日期與申請狀態逐筆列示
+    - paragraph: 從台灣學生的視角，整理全球獎學金、政府補助、研究資助與國際大學機會。以官方來源、台灣資格與截止日為核心，建立可以長期搜尋與追蹤的國際升學資料庫。
+    - link "▤ 立即查看獎學金":
+      - /url: "#all-opportunities"
+      - generic: ▤
+      - text: 立即查看獎學金
+    - link "台灣官方補助":
+      - /url: "#taiwan-programs"
+    - link "今日精選":
+      - /url: "#today-picks"
+    - generic: TAIPEI
+    - generic: 最近全庫盤點：2026-11-02
+    - paragraph: 全庫盤點涵蓋連結與申請時程，不代表每筆資格、金額都已重新通過雙重查核。待複查與下一輪項目保留供追蹤；「開放中」仍須核對個別資格。
+    - complementary "獎學金雷達統計":
+      - text: ◆
+      - generic: BY THE NUMBERS
+      - generic: ◎
+      - strong: 346+
+      - generic: 全球機會
+      - emphasis: SCHOLARSHIPS
+      - generic: ▥
+      - strong: 58+
+      - generic: 國家與地區
+      - emphasis: COUNTRIES
+      - generic: ◷
+      - strong: "3"
+      - generic: 本日查核精選
+      - emphasis: DAILY SELECTION
+      - generic: ◇
+      - strong: Review
+      - generic: 逐筆標示查核狀態
+      - emphasis: EDITORIAL REVIEW
+      - generic: ACADEMIA
+    - text: EUROPEAN SCHOLARSHIP REVIEW · ANNUAL ACADEMIC EDITION
+    - region "獎學金搜尋與篩選":
+      - generic: SEARCH THE SCHOLARSHIP ARCHIVE
+      - strong: 搜尋全球獎學金資料庫
+      - paragraph: 輸入獎學金名稱、學校、國家或關鍵字，再依學位、補助與申請狀態縮小範圍。
+      - search:
+        - generic: ⌕
+        - generic: SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD
+        - searchbox "SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD"
+        - button "搜尋獎學金"
+        - generic: ◎
+        - combobox "國家":
+          - option "國家／地區" [selected]
+          - option "中國／北京"
+          - option "日本"
+          - option "比利時"
+          - option "比利時及歐洲合作國"
+          - option "加拿大"
+          - option "全球"
+          - option "全球（不含中國大陸及港澳）"
+          - option "全球／依學門"
+          - option "匈牙利／西班牙／葡萄牙／法國"
+          - option "多國"
+          - option "西班牙、義大利、法國及德國"
+          - option "西班牙／法國／葡萄牙"
+          - option "西班牙／德國／義大利／葡萄牙"
+          - option "法國"
+          - option "法國／義大利／西班牙／波蘭"
+          - option "法國／德國／義大利／西班牙"
+          - option "法國／歐洲多國"
+          - option "法國／盧森堡／比利時"
+          - option "芬蘭"
+          - option "芬蘭／歐洲多國"
+          - option "美國"
+          - option "美國／加拿大"
+          - option "英國"
+          - option "英國／威爾斯"
+          - option "英國／蘇格蘭"
+          - option "香港"
+          - option "紐西蘭"
+          - option "荷蘭"
+          - option "荷蘭／瑞典／德國／愛沙尼亞"
+          - option "荷蘭／歐洲多國"
+          - option "奧地利"
+          - option "奧地利／希臘／瑞典或英國"
+          - option "愛爾蘭"
+          - option "新加坡"
+          - option "新南向國家"
+          - option "瑞士"
+          - option "瑞典"
+          - option "義大利"
+          - option "義大利、西班牙及比利時"
+          - option "義大利／奧地利／德國／法國／西班牙"
+          - option "義大利／德國／法國（部分路線含英國倫敦）"
+          - option "德國"
+          - option "德國／歐洲多國"
+          - option "德國及跨國伙伴"
+          - option "歐洲多國"
+          - option "歐洲跨國"
+          - option "歐洲跨國（丹麥等）"
+          - option "歐洲跨國（比利時等）"
+          - option "歐洲跨國（西班牙等）"
+          - option "歐洲跨國（法國、義大利、西班牙）"
+          - option "歐洲跨國（法國等）"
+          - option "歐洲跨國（波蘭、法國等）"
+          - option "歐洲跨國（愛沙尼亞等）"
+          - option "歐盟"
+          - option "歐盟／多國"
+          - option "歐盟／歐洲"
+          - option "澳洲"
+          - option "韓國"
+        - generic: 🎓
+        - combobox "學位":
+          - option "學位層級" [selected]
+          - option "大學"
+          - option "學士"
+          - option "碩士"
+          - option "博士"
+          - option "研究"
+        - generic: ◇
+        - combobox "補助類型":
+          - option "補助類型" [selected]
+          - option "全額"
+          - option "學費"
+          - option "生活費"
+          - option "部分補助"
+        - generic: ♢
+        - combobox "狀態":
+          - option "申請狀態" [selected]
+          - option "開放中"
+          - option "尚未開放"
+          - option "下一輪追蹤"
+          - option "待複查"
+          - option "本輪已截止"
+          - option "限已完成前階段者"
+        - button "↻ 清除篩選"
+    - generic: THE SCHOLARSHIP ARCHIVE
+    - heading "探索全部獎學金" [level=2]
+    - paragraph: Scholarships · Fellowships · Research Funding · International Mobility
+    - strong: "346"
+    - generic: 個符合條件的機會
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國
+      - generic: 開放中
+      - heading "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日" [level=3]:
+        - link "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日":
+          - /url: /scholarships/items/2026-12-emabg-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費／參與費及每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年1月15日（官方未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-16
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-emabg-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國
+      - generic: 開放中
+      - heading "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止" [level=3]:
+        - link "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止":
+          - /url: /scholarships/items/2026-12-emerald-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費／參與費及每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年2月28日（官方未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-16
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-emerald-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國
+      - generic: 開放中
+      - heading "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止" [level=3]:
+        - link "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止":
+          - /url: /scholarships/items/2026-12-emship-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費／參與費及每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年1月31日（官方未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-16
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-emship-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（愛沙尼亞等）
+      - generic: 待複查
+      - heading "EACH分析化學碩士獎學金：台灣已畢業者須在1月5日前申請" [level=3]:
+        - link "EACH分析化學碩士獎學金：台灣已畢業者須在1月5日前申請":
+          - /url: /scholarships/items/2026-12-each-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費／參與費及每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年1月5日（官方未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-15
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-each-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（丹麥等）
+      - generic: 待複查
+      - heading "歐洲新聞碩士獎學金：有新聞實務經驗者可申請兩年補助" [level=3]:
+        - link "歐洲新聞碩士獎學金：有新聞實務經驗者可申請兩年補助":
+          - /url: /scholarships/items/2026-12-journalism-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費／參與費及每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年1月10日13:00 CET（台北同日20:00）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-15
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-journalism-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（法國、義大利、西班牙）
+      - generic: 待複查
+      - heading "醫學影像AI跨國碩士獎學金：MAIA兩年補助與減免方案分開看" [level=3]:
+        - link "醫學影像AI跨國碩士獎學金：MAIA兩年補助與減免方案分開看":
+          - /url: /scholarships/items/2026-12-maia-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費／參與費及每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年2月19日（官方未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-15
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-maia-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（西班牙等）
+      - generic: 待複查
+      - heading "生態與保育跨國碩士獎學金，第一階段英語須先達標" [level=3]:
+        - link "生態與保育跨國碩士獎學金，第一階段英語須先達標":
+          - /url: /scholarships/items/2026-12-globe-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 24個月參與費及每月1,400歐元
+      - term: 截止
+      - definition: 2027年1月4日（官方未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-13
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-globe-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（波蘭、法國等）
+      - generic: 待複查
+      - heading "儲能材料跨國碩士獎學金，EMJM與產業補助分開看" [level=3]:
+        - link "儲能材料跨國碩士獎學金，EMJM與產業補助分開看":
+          - /url: /scholarships/items/2026-12-imesc-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: EMJM免參與費及每月1,400歐元；另有不同產業方案
+      - term: 截止
+      - definition: 2027年1月26日12:00巴黎時間（台北19:00，暫定）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-13
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-imesc-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（丹麥等）
+      - generic: 待複查
+      - heading "環境政策與經濟跨國碩士獎學金，先核對大學修課" [level=3]:
+        - link "環境政策與經濟跨國碩士獎學金，先核對大學修課":
+          - /url: /scholarships/items/2026-12-m3ep-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費；每月1,400歐元，最長24個月
+      - term: 截止
+      - definition: 2027年1月15日23:59 CET（台北1月16日06:59）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-13
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-m3ep-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（法國等）
+      - generic: 待複查
+      - heading "食品創新與產品設計碩士獎學金，食品、工程及營養背景可申請" [level=3]:
+        - link "食品創新與產品設計碩士獎學金，食品、工程及營養背景可申請":
+          - /url: /scholarships/items/2026-12-fipdes-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費及必要保險，每月1,400歐元，最長24個月
+      - term: 截止
+      - definition: 2027年1月25日14:00 CET（台北21:00）前
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-12
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-fipdes-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（西班牙等）
+      - generic: 待複查
+      - heading "海洋生物科技跨國碩士獎學金，申請前先核對學士論文" [level=3]:
+        - link "海洋生物科技跨國碩士獎學金，申請前先核對學士論文":
+          - /url: /scholarships/items/2026-12-marine-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費，每月1,400歐元，約23個月按日計算
+      - term: 截止
+      - definition: 2027年1月31日（獎學金第一輪）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-12
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-marine-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國（比利時等）
+      - generic: 待複查
+      - heading "智慧城市與社區碩士獎學金，理工生可選跨國研修路線" [level=3]:
+        - link "智慧城市與社區碩士獎學金，理工生可選跨國研修路線":
+          - /url: /scholarships/items/2026-12-smaccs-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 免學費，每月1,400歐元，最多24個月
+      - term: 截止
+      - definition: 2027年2月1日（獎學金輪次）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-12
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-smaccs-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 法國／德國／義大利／西班牙
+      - generic: 待複查
+      - heading "微波與光子學跨國碩士：EMIMEP免學費、每月1,400歐元" [level=3]:
+        - link "微波與光子學跨國碩士：EMIMEP免學費、每月1,400歐元":
+          - /url: /scholarships/items/2026-12-emimep-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 獲獎者免學費，每月1,400歐元，最長24個月
+      - term: 截止
+      - definition: 2027年3月12日23:59巴黎時間（台北3月13日06:59）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-11
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-emimep-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 義大利／德國／法國（部分路線含英國倫敦）
+      - generic: 待複查
+      - heading "能源與金融跨域碩士GrEnFIn：免學費與每月1,400歐元" [level=3]:
+        - link "能源與金融跨域碩士GrEnFIn：免學費與每月1,400歐元":
+          - /url: /scholarships/items/2026-12-grenfin-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 獲獎者免參與費用，兩學年每月1,400歐元
+      - term: 截止
+      - definition: 2027年1月7日11:00 CET（台北同日18:00）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-11
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-grenfin-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 西班牙／德國／義大利／葡萄牙
+      - generic: 待複查
+      - heading "電力與永續交通碩士STEPS：全額獎助每月1,400歐元" [level=3]:
+        - link "電力與永續交通碩士STEPS：全額獎助每月1,400歐元":
+          - /url: /scholarships/items/2026-12-steps-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 全額獎助含學費與每月1,400歐元，最長24個月；另有僅免學費類型
+      - term: 截止
+      - definition: 2027年1月8日；當期首頁未列確切時間，請提前完成
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-11
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-steps-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 義大利／奧地利／德國／法國／西班牙
+      - generic: 開放中
+      - heading "數理背景申請InterMaths：18個獎學金名額、每月1,400歐元" [level=3]:
+        - link "數理背景申請InterMaths：18個獎學金名額、每月1,400歐元":
+          - /url: /scholarships/items/2026-12-intermaths-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 獲獎者每月1,400歐元、兩年共33,600歐元，免參與費並含保險
+      - term: 截止
+      - definition: 2027年2月17日13:00 CET（台北20:00）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-10
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-intermaths-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 奧地利／希臘／瑞典或英國
+      - generic: 開放中
+      - heading "環境科學與政策跨國碩士MESPOM：部分學費減免與生活津貼，1月7日歐洲截止" [level=3]:
+        - link "環境科學與政策跨國碩士MESPOM：部分學費減免與生活津貼，1月7日歐洲截止":
+          - /url: /scholarships/items/2026-12-mespom-financial-aid-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 競爭性部分學費減免與生活津貼；金額及名額未統一公布
+      - term: 截止
+      - definition: 2027年1月7日23:59 CET／台北1月8日06:59
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-10
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-mespom-financial-aid-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 匈牙利／西班牙／葡萄牙／法國
+      - generic: 待複查
+      - heading "工程背景可申請RESCO：免學費、每月1,400歐元，二月確切截止日待公告" [level=3]:
+        - link "工程背景可申請RESCO：免學費、每月1,400歐元，二月確切截止日待公告":
+          - /url: /scholarships/items/2026-12-resco-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 獲獎者免學費，另每月1,400歐元生活津貼，共24個月
+      - term: 截止
+      - definition: 2027年2月；確切日、時間及時區尚未公告，請提早送件
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-10
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-resco-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 法國／義大利／西班牙／波蘭
+      - generic: 待複查
+      - heading "材料與物理背景可申請BIOPHAM：每月1,400歐元，須先查科系與學分" [level=3]:
+        - link "材料與物理背景可申請BIOPHAM：每月1,400歐元，須先查科系與學分":
+          - /url: /scholarships/items/2026-12-biopham-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 學費與註冊費減免、保險及獲獎者每月1,400歐元生活津貼
+      - term: 截止
+      - definition: 2027年2月1日23:59布魯塞爾／台北2月2日06:59
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-08
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-biopham-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 德國／歐洲多國
+      - generic: 待複查
+      - heading "語言與翻譯背景可評估EMLex：每月1,400歐元，英德語都須準備" [level=3]:
+        - link "語言與翻譯背景可評估EMLex：每月1,400歐元，英德語都須準備":
+          - /url: /scholarships/items/2026-12-emlex-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 參與費、保險與每月1,400歐元生活津貼，最長24個月
+      - term: 截止
+      - definition: 2027年2月1日（含當日）；未公布精確時區，請提早送件
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-08
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-emlex-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 法國／歐洲多國
+      - generic: 待複查
+      - heading "公共衛生跨國碩士Europubhealth+：每月最高1,400歐元，1月8日截止" [level=3]:
+        - link "公共衛生跨國碩士Europubhealth+：每月最高1,400歐元，1月8日截止":
+          - /url: /scholarships/items/2026-12-europubhealth-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 全額參與費、保險及每月最高1,400歐元生活津貼
+      - term: 截止
+      - definition: 2027年1月8日13:00 CET／台北20:00
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-08
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-europubhealth-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 法國／歐洲多國
+      - generic: 待複查
+      - heading "經濟政策聯合碩士 EPOG：每月1,400歐元，台北1月27日晚間截止" [level=3]:
+        - link "經濟政策聯合碩士 EPOG：每月1,400歐元，台北1月27日晚間截止":
+          - /url: /scholarships/items/2026-12-epog-jm-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 參與費、保險及每月1,400歐元，最長24個月
+      - term: 截止
+      - definition: 2027年1月27日13:00巴黎／20:00台北
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-07
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-epog-jm-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 荷蘭／歐洲多國
+      - generic: 待複查
+      - heading "歐洲文化聯合碩士Euroculture：每月1,400歐元，1月15日前須完成學位" [level=3]:
+        - link "歐洲文化聯合碩士Euroculture：每月1,400歐元，1月15日前須完成學位":
+          - /url: /scholarships/items/2026-12-euroculture-masters-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 參與費、保險及每月1,400歐元，最長24個月
+      - term: 截止
+      - definition: 2027年1月15日；請提早送件
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-07
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-euroculture-masters-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 西班牙／法國／葡萄牙
+      - generic: 待複查
+      - heading "葡萄酒觀光聯合碩士 WINTOUR：每月1,400歐元，先確認學士已畢業" [level=3]:
+        - link "葡萄酒觀光聯合碩士 WINTOUR：每月1,400歐元，先確認學士已畢業":
+          - /url: /scholarships/items/2026-12-wintour-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 參與費、保險及每月1,400歐元，最長24個月
+      - term: 截止
+      - definition: 2026年12月17日23:59 CET／台北12月18日06:59
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-07
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-wintour-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - text: ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE
+    - button "顯示更多獎學金 ＋"
+    - complementary "廣告：獎學金資料庫後":
+      - generic: ADVERTISEMENT · 廣告
+      - generic: GLOBAL EDUCATION NEWS
+      - strong: 大學與國際教育招生合作
+      - paragraph: 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+      - link "洽詢此版位":
+        - /url: /advertise/
+        - text: 洽詢此版位 ↗
+    - generic: EDITOR'S SELECTION
+    - heading "今日精選" [level=2]
+    - generic: 2026年12月16日 · Curated & Verified
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國
+      - generic: 開放中
+      - generic: 國際獎學金
+      - heading "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日" [level=3]:
+        - link "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日":
+          - /url: /scholarships/items/2026-12-emabg-masters-2027
+      - paragraph: 2027年1月15日截止；動物科學相關學士可申請，非歐盟應屆生須3月15日前畢業。
+      - generic: FUNDING · 補助
+      - strong: 免學費／參與費及每月1,400歐元，最多24個月
+      - generic: LEVEL · 學位
+      - strong: 碩士
+      - generic: DEADLINE · 截止
+      - strong: 2027年1月15日（官方未列截止時刻）
+      - generic: ✓ 台灣學生：可申請（須符合下列條件）
+      - link "查看申請重點 →":
+        - /url: /scholarships/items/2026-12-emabg-masters-2027
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國
+      - generic: 開放中
+      - generic: 國際獎學金
+      - heading "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止" [level=3]:
+        - link "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止":
+          - /url: /scholarships/items/2026-12-emerald-masters-2027
+      - paragraph: 2027年2月28日截止；工程與地質背景須符合數學門檻，參與費另由獎學金支付。
+      - generic: FUNDING · 補助
+      - strong: 免學費／參與費及每月1,400歐元，最多24個月
+      - generic: LEVEL · 學位
+      - strong: 碩士
+      - generic: DEADLINE · 截止
+      - strong: 2027年2月28日（官方未列截止時刻）
+      - generic: ✓ 台灣學生：可申請（須符合下列條件）
+      - link "查看申請重點 →":
+        - /url: /scholarships/items/2026-12-emerald-masters-2027
+    - article:
+      - generic: 🌐
+      - text: 歐洲跨國
+      - generic: 開放中
+      - generic: 國際獎學金
+      - heading "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止" [level=3]:
+        - link "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止":
+          - /url: /scholarships/items/2026-12-emship-masters-2027
+      - paragraph: 2027年1月31日截止；相關工程學士可申請，免學費及每月1,400歐元最多24個月。
+      - generic: FUNDING · 補助
+      - strong: 免學費／參與費及每月1,400歐元，最多24個月
+      - generic: LEVEL · 學位
+      - strong: 碩士
+      - generic: DEADLINE · 截止
+      - strong: 2027年1月31日（官方未列截止時刻）
+      - generic: ✓ 台灣學生：可申請（須符合下列條件）
+      - link "查看申請重點 →":
+        - /url: /scholarships/items/2026-12-emship-masters-2027
+    - complementary "廣告：獎學金精選區後":
+      - generic: ADVERTISEMENT · 廣告
+      - generic: GLOBAL EDUCATION NEWS
+      - strong: 大學與國際教育招生合作
+      - paragraph: 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+      - link "洽詢此版位":
+        - /url: /advertise/
+        - text: 洽詢此版位 ↗
+    - generic: MOBILITY
+    - generic: TAIWAN
+    - generic: TAIWAN FUNDING & MOBILITY PROGRAMMES
+    - heading "從台灣出發，走向世界" [level=2]
+    - paragraph: 從教育部學海系列到公費留學與青年海外圓夢，把台灣本地可用的國際資源納入同一套升學與研究規劃。
+    - link "◆ ✈ 學海飛颺":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ✈
+      - text: 學海飛颺
+    - link "◆ ◇ 學海惜珠":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ◇
+      - text: 學海惜珠
+    - link "◆ ▤ 學海築夢":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ▤
+      - text: 學海築夢
+    - link "◆ ✦ 新南向學海築夢":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ✦
+      - text: 新南向學海築夢
+    - link "◆ ↗ 青年百億海外圓夢":
+      - /url: https://twpathfinder.yda.gov.tw/
+      - text: ◆
+      - generic: ↗
+      - text: 青年百億海外圓夢
+    - link "◆ 🎓 留學獎學金":
+      - /url: https://www.scholarship.moe.gov.tw/scholarship
+      - text: ◆
+      - generic: 🎓
+      - text: 留學獎學金
+    - link "◆ ▥ 公費留學":
+      - /url: https://www.scholarship.moe.gov.tw/exam-v2/student/login
+      - text: ◆
+      - generic: ▥
+      - text: 公費留學
+    - generic: EDITORIAL & VERIFICATION STANDARD
+    - heading "獎學金資料庫，也採用新聞編輯室的查核標準。" [level=2]
+    - generic: "01"
+    - paragraph:
+      - strong: Official Source
+      - text: 政府、大學、基金會或主辦單位原始公告。
+    - generic: "02"
+    - paragraph:
+      - strong: Cross-check
+      - text: FAQ、招生頁、官方窗口或可靠來源。
+    - generic: "03"
+    - paragraph:
+      - strong: Taiwan Eligibility
+      - text: 國籍、居住地、學位與申請方式。
+    - generic: "04"
+    - paragraph:
+      - strong: Deadline Tracking
+      - text: 開放、延期、截止與下一年度更新。
+    - text: VERITAS · SCIENTIA · MOBILITAS
+    - text: CAMBRIDGE · ZÜRICH
+- complementary "廣告":
+  - button "關閉廣告": ×
+  - generic: ADVERTISEMENT · 廣告
+  - img "大學招生廣告示意圖"
+  - strong: 國際獎學金廣告版位
+  - paragraph: 向查找獎學金的學生介紹資助機會。
+  - link "了解廣告合作 ↗":
+    - /url: /advertise/
+- contentinfo:
+  - heading "環球教育新聞網 | Global Education News" [level=3]
+  - paragraph: 涵蓋國內外國際教育新聞、大學科系選擇與申請、獎學金雷達，以及深度探討文章-Peter 的國際教育講座。
+  - link "開啟留學DIY導航 Study Abroad Navigator":
+    - /url: /study-abroad/
+    - strong: 留學DIY導航
+    - generic: Study Abroad Navigator
+    - generic: →
+  - paragraph:
+    - link "Global Education Weekly｜免費電子報":
+      - /url: /newsletter/
+      - strong: Global Education Weekly｜免費電子報
+  - paragraph:
+    - link "Peter的國際教育講座":
+      - /url: /peter/
+      - strong: Peter的國際教育講座
+  - paragraph:
+    - link "Facebook 粉絲專頁 ↗":
+      - /url: https://www.facebook.com/profile.php?id=61585164670358
+  - text: © 2026 環球教育新聞網 Global Education News. All rights reserved.
+  - heading "LTU 環球教育新聞網編輯部" [level=3]
+  - paragraph: LTU Global Education News Editorial Desk
+  - paragraph:
+    - link "關於我們 About":
+      - /url: /about/
+  - paragraph:
+    - link "編輯政策 Editorial Policy":
+      - /url: /editorial-policy/
+  - paragraph:
+    - link "更正政策 Corrections":
+      - /url: /corrections/
+  - paragraph:
+    - link "editor.jsti.ltu@gmail.com":
+      - /url: mailto:editor.jsti.ltu@gmail.com
+  - heading "合作與透明度" [level=3]
+  - paragraph:
+    - text: 營運者：布萊斯教育有限公司
+    - text: 統一編號：91023087
+  - paragraph:
+    - link "網站安全與服務識別":
+      - /url: /security/
+  - paragraph:
+    - link "廣告合作 Advertising":
+      - /url: /advertise/
+  - paragraph:
+    - link "聯絡我們 Contact":
+      - /url: /contact/
+  - paragraph:
+    - link "利益揭露 Disclosure":
+      - /url: /disclosure/
+  - paragraph:
+    - link "隱私權政策 Privacy":
+      - /url: /privacy/
+  - generic "網站累積瀏覽統計":
+    - generic: READERSHIP
+    - text: 累積瀏覽
+    - strong: 統計中
+- paragraph:
+  - link "照片來源與授權 · 分享用裁切":
+    - /url: /image-credits/#787ec4d1b3d0dfef97a70780.jpg
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

@@ -1,0 +1,33 @@
+{
+  "campaign": "news-new-facebook-page",
+  "network": "facebook",
+  "account": "61595164194381",
+  "status": "PUBLISHED",
+  "id": "122131654113505473",
+  "photoId": "122131654005505473",
+  "publicUrl": "https://www.facebook.com/photo/?fbid=122131654005505473",
+  "publishedAt": "2026-12-16T09:03:00+08:00",
+  "submittedAt": "2026-12-16T01:03:55.427Z",
+  "verifiedAt": "2026-12-16T01:05:05.893Z",
+  "mediaVerifiedAt": "2026-12-16T01:05:05.893Z",
+  "mediaStatus": "VERIFIED",
+  "imageCount": 1,
+  "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+  "mediaEvidence": "docs/daily-checks/2026-12-16/news-new-facebook-public.jpg",
+  "publicationMethod": "uploaded-photo",
+  "photoUploadedAt": "2026-12-16T01:03:49.736Z",
+  "copyAddedAt": "2026-12-16T01:03:49.907Z",
+  "pageId": "61595164194381",
+  "mediaKind": "uploaded-photo",
+  "photoAttachedAt": "2026-12-16T01:03:49.736Z",
+  "photoReadyEvidence": "Native composer observed 1080 x 1350, Edit photo and Remove photo controls with upload progress gone before copy; recorded during this run before publication.",
+  "publicPhotoScreenshot": "docs/daily-checks/2026-12-16/news-new-facebook-public.jpg",
+  "photoAttachments": [
+    {
+      "id": "122131654005505473",
+      "url": "https://www.facebook.com/photo/?fbid=122131654005505473"
+    }
+  ],
+  "previewStatus": "VERIFIED",
+  "previewVerifiedAt": "2026-12-16T01:05:05.893Z"
+}

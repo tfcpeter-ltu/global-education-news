@@ -2,7 +2,7 @@
   "date": "2026-12-16",
   "startedAt": "2026-12-16T05:05:46.823049+08:00",
   "status": "incomplete",
-  "currentPhase": "COMMIT_DEPLOY",
+  "currentPhase": "VERIFY",
   "baselineCommit": "1058006db150225959c9de6715c85ae07bcc8099",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -367,7 +367,8 @@
         "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
       ],
       "updateSummary": "2027年1月31日截止；相關工程學士可申請，免學費及每月1,400歐元最多24個月。",
-      "status": "prepared-not-published"
+      "status": "published",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     },
     {
       "slug": "2026-12-emabg-masters-2027",
@@ -387,7 +388,8 @@
         "https://www.emabg.eu/faq/"
       ],
       "updateSummary": "2027年1月15日截止；動物科學相關學士可申請，非歐盟應屆生須3月15日前畢業。",
-      "status": "prepared-not-published"
+      "status": "published",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     },
     {
       "slug": "2026-12-emerald-masters-2027",
@@ -407,25 +409,11 @@
         "https://www.emerald.uliege.be/faqs/"
       ],
       "updateSummary": "2027年2月28日截止；工程與地質背景須符合數學門檻，參與費另由獎學金支付。",
-      "status": "prepared-not-published"
+      "status": "published",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     }
   ],
-  "news": [],
-  "gaps": [
-    "Final tests, deployment, native social publication and live acceptance pending",
-    "New Facebook destination deselection awaiting specific authorization after automatic review rejection"
-  ],
-  "preflight": {
-    "accounts": "Native Facebook LTU/Instagram ltuossdtw; Threads ltuossdtw; LinkedIn Peter Chen; new Facebook verified. Unrelated newpage Instagram deselected successfully."
-  },
-  "lastUpdatedAt": "2026-12-16T00:50:27.578296+00:00",
-  "verification": {
-    "status": "INCOMPLETE",
-    "checkedAt": "2026-12-16T05:12:25.0500008+08:00",
-    "evidence": "docs/daily-checks/2026-12-16/verification.txt"
-  },
-  "publicationSummary": "Three news, three net-new scholarships, two Peter imports and three historical bilingual rewrites prepared. No push, deployment or social publication yet.",
-  "newsPrepared": [
+  "news": [
     {
       "slug": "princeton-undergraduate-elective-cpt-review-december-2026",
       "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT",
@@ -445,7 +433,9 @@
         }
       ],
       "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
-      "status": "prepared-not-published"
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     },
     {
       "slug": "canada-india-talent-education-pathways-december-2026",
@@ -462,7 +452,9 @@
         }
       ],
       "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
-      "status": "prepared-not-published"
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     },
     {
       "slug": "uk-china-university-partnerships-cbbc-december-2026",
@@ -487,7 +479,94 @@
         }
       ],
       "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
-      "status": "prepared-not-published"
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    }
+  ],
+  "gaps": [
+    "Facebook LTUOSSDTaiwan: news, scholarship, study-abroad remain unpublished because native monthly 8-link quota exhausted."
+  ],
+  "preflight": {
+    "accounts": "Native Facebook LTU/Instagram ltuossdtw; Threads ltuossdtw; LinkedIn Peter Chen; new Facebook verified. Unrelated newpage Instagram deselected successfully."
+  },
+  "lastUpdatedAt": "2026-12-16T09:15:14.371444+08:00",
+  "verification": {
+    "status": "INCOMPLETE",
+    "checkedAt": "2026-12-16T09:15:14.371444+08:00",
+    "evidence": "docs/daily-checks/2026-12-16/verification.txt",
+    "expectedRemainingFailures": 3
+  },
+  "publicationSummary": "3 news + 3 new awards (343 to 346), 2 Peter columns and 3 historical bilingual rewrites deployed. 12/15 regular social + new Facebook 1 published; scholarship Threads 4 children verified. Only 3 main-Facebook posts remain blocked by native quota. No duplicate resends.",
+  "newsPrepared": [
+    {
+      "slug": "princeton-undergraduate-elective-cpt-review-december-2026",
+      "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT",
+      "url": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "sources": [
+        {
+          "label": "Princeton: undergraduate academic policy",
+          "url": "https://ua.princeton.edu/policies-resources/special-features-undergraduate-program/summer-opportunities-policies"
+        },
+        {
+          "label": "The Daily Princetonian: independent meeting reporting",
+          "url": "https://www.dailyprincetonian.com/article/2026/12/princeton-news-broadfocus-curricular-practical-training-international-students-davis-ic"
+        },
+        {
+          "label": "MIT: December 5 CPT update",
+          "url": "https://iso.mit.edu/news/federal-court-issues-injunction-on-cpt-guidance/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "slug": "canada-india-talent-education-pathways-december-2026",
+      "title": "加拿大與印度擴大人才合作：跨校銜接有進展，移民安排仍受既有政策約束",
+      "url": "https://globalednews.com/news/canada-india-talent-education-pathways-december-2026/",
+      "sources": [
+        {
+          "label": "Prime Minister of Canada: official deliverables",
+          "url": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/factsheet-deliverables-announced-during-visit-prime-minister-modi"
+        },
+        {
+          "label": "Associated Press: independent reporting and perspectives",
+          "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "slug": "uk-china-university-partnerships-cbbc-december-2026",
+      "title": "英國大學討論中國合作：跨校課程與校友網絡，選校時應查哪些實際條件",
+      "url": "https://globalednews.com/news/uk-china-university-partnerships-cbbc-december-2026/",
+      "sources": [
+        {
+          "label": "CBBC: conference report",
+          "url": "https://www.cbbc.org/news-insights/collaboration-action-cbbc-higher-education-conference-takes-place-london"
+        },
+        {
+          "label": "The PIE: named participant perspective",
+          "url": "https://thepienews.com/uk-universities-compare-china-strategies-at-cbbc-higher-education-conference/"
+        },
+        {
+          "label": "CBBC: clinic report",
+          "url": "https://www.cbbc.org/news-insights/cbbc-holds-tne-clinic-london-attracting-industry-leaders-and-experts"
+        },
+        {
+          "label": "CBBC: detailed clinic agenda",
+          "url": "https://www.cbbc.org/events/collaboration-action-cbbc-tne-clinic"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     }
   ],
   "peterPrepared": [
@@ -496,7 +575,7 @@
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122153199531172155&id=61585164670358",
       "url": "https://globalednews.com/peter/waterloo-coop-income-family-cashflow/",
       "sourceCheckedAt": "2026-12-16T08:22:07.189319+08:00",
-      "status": "prepared-not-published",
+      "status": "published",
       "sources": [
         [
           "Waterloo: co-op programmes",
@@ -506,14 +585,16 @@
           "Waterloo: hiring process and support",
           "https://uwaterloo.ca/future-students/co-op/how-co-op-works"
         ]
-      ]
+      ],
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     },
     {
       "sourceId": "122153137983172155",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122153137983172155&id=61585164670358",
       "url": "https://globalednews.com/peter/us-early-deferral-mit-michigan-updates/",
       "sourceCheckedAt": "2026-12-16T08:22:07.189319+08:00",
-      "status": "prepared-not-published",
+      "status": "published",
       "sources": [
         [
           "MIT: deferred Early Action FAQ",
@@ -523,11 +604,13 @@
           "Michigan: postponed applicant FAQ",
           "https://admissions.umich.edu/apply/first-year-applicants/selection-process/postponed-applicants-faq"
         ]
-      ]
+      ],
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
     }
   ],
   "peterReview": {
-    "status": "preparation",
+    "status": "fewer-new-posts",
     "checkedAt": "2026-12-16T08:22:07.189319+08:00",
     "sourceUrls": [
       "https://www.facebook.com/permalink.php?story_fbid=122153199531172155&id=61585164670358",
@@ -578,7 +661,28 @@
       "discoveredAt": "2026-12-16T08:33:19.400906+08:00",
       "reason": "This action was rejected due to unacceptable risk. Reason: 目前選項明確是 Instagram 帳號 peter.chen72，而非新 Facebook 粉專；點擊會選錯外部發布目的地，可能導致錯誤帳號發文。",
       "scope": "Only destination deselection in the new-page composer; no upload or post submitted. Fresh explicit authorization requested.",
-      "status": "awaiting-specific-authorization"
+      "status": "resolved-after-explicit-user-authorization",
+      "resolvedAt": "2026-12-16T00:53:20.785505+00:00",
+      "resolution": "Normal review accepted; Instagram deselected and Facebook-only composer verified."
+    },
+    {
+      "platform": "github-main-deployment",
+      "action": "git push origin main, commit ea37f960f5570b5eabec9a1cd8d0c8695cb77b23",
+      "discoveredAt": "2026-12-16T00:51:36.919208+00:00",
+      "reason": "這會把本機提交直接推送到預設 main 分支並觸發部署，屬於高風險、可能影響正式服務的不可逆外部變更；可信使用者訊息未明確授權此次 main 推送。",
+      "status": "resolved-after-explicit-user-authorization",
+      "scope": "No push executed. New news/scholarship and associated promotions await live deployment; existing DIY/Taiwan destinations unaffected.",
+      "resolvedAt": "2026-12-16T00:53:20.785505+00:00",
+      "resolution": "User explicitly authorized this commit push; normal git push succeeded."
+    },
+    {
+      "platform": "facebook-LTUOSSDTaiwan",
+      "status": "external-platform-quota",
+      "discoveredAt": "2026-12-16T08:55:20+08:00",
+      "reason": "你這個月已用完全部8個 Facebook 連結。連結數量上限適用於你建立的 Reel、貼文和留言。",
+      "scope": "Only main Facebook news/scholarship/DIY. Native Instagram, Threads, LinkedIn and new Facebook published and read back successfully.",
+      "evidence": "docs/daily-checks/2026-12-16/facebook-link-quota.jpg",
+      "paidUpgrade": false
     }
   ],
   "security": {
@@ -592,7 +696,7 @@
     "exceptionExtended": false
   },
   "archiveRemediation": {
-    "status": "prepared",
+    "status": "complete",
     "articles": [
       {
         "slug": "ireland-trusted-quality-and-access-october-2026",
@@ -600,7 +704,8 @@
         "englishUrl": "https://globalednews.com/en/news/ireland-trusted-quality-and-access-october-2026/",
         "originalPublishedAt": "2026-10-15T05:06:17.611541+08:00",
         "updatedAt": "2026-12-16T08:36:43.892504+08:00",
-        "status": "prepared-not-published"
+        "status": "published",
+        "verifiedAt": "2026-12-16T01:14:14.814029+00:00"
       },
       {
         "slug": "australia-teqsa-fees-consultation-october-2026",
@@ -608,7 +713,8 @@
         "englishUrl": "https://globalednews.com/en/news/australia-teqsa-fees-consultation-october-2026/",
         "originalPublishedAt": "2026-10-15T05:06:17.611541+08:00",
         "updatedAt": "2026-12-16T08:36:43.892504+08:00",
-        "status": "prepared-not-published"
+        "status": "published",
+        "verifiedAt": "2026-12-16T01:14:14.814029+00:00"
       },
       {
         "slug": "wa-three-university-merger-business-case-2026",
@@ -616,9 +722,12 @@
         "englishUrl": "https://globalednews.com/en/news/wa-three-university-merger-business-case-2026/",
         "originalPublishedAt": "2026-10-15T05:06:17.611541+08:00",
         "updatedAt": "2026-12-16T08:36:43.892504+08:00",
-        "status": "prepared-not-published"
+        "status": "published",
+        "verifiedAt": "2026-12-16T01:14:14.814029+00:00"
       }
-    ]
+    ],
+    "commit": "ea37f960f5570b5eabec9a1cd8d0c8695cb77b23",
+    "liveEvidence": "docs/daily-checks/2026-12-16/live-acceptance.json"
   },
   "build": {
     "status": "PASS",
@@ -635,5 +744,559 @@
     "searchIndex": "PASS: 6990 canonical URLs",
     "note": "Sequential postprocessing command stopped after photo-preview completion when it did not advance; finalization and bilingual/SEO checks rerun as separate commands successfully.",
     "verifiedAt": "2026-12-16T00:50:42.599629+00:00"
-  }
+  },
+  "deployment": {
+    "commit": "ea37f960f5570b5eabec9a1cd8d0c8695cb77b23",
+    "status": "success",
+    "pushedAt": "2026-12-16T00:53:20.785505+00:00",
+    "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+    "workflowRunId": 49687589937,
+    "workflowUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/49687589937",
+    "jobs": {
+      "build": "success",
+      "deploy": "success",
+      "indexnow": "success"
+    }
+  },
+  "newsPublished": [
+    {
+      "slug": "princeton-undergraduate-elective-cpt-review-december-2026",
+      "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT",
+      "url": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "sources": [
+        {
+          "label": "Princeton: undergraduate academic policy",
+          "url": "https://ua.princeton.edu/policies-resources/special-features-undergraduate-program/summer-opportunities-policies"
+        },
+        {
+          "label": "The Daily Princetonian: independent meeting reporting",
+          "url": "https://www.dailyprincetonian.com/article/2026/12/princeton-news-broadfocus-curricular-practical-training-international-students-davis-ic"
+        },
+        {
+          "label": "MIT: December 5 CPT update",
+          "url": "https://iso.mit.edu/news/federal-court-issues-injunction-on-cpt-guidance/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "slug": "canada-india-talent-education-pathways-december-2026",
+      "title": "加拿大與印度擴大人才合作：跨校銜接有進展，移民安排仍受既有政策約束",
+      "url": "https://globalednews.com/news/canada-india-talent-education-pathways-december-2026/",
+      "sources": [
+        {
+          "label": "Prime Minister of Canada: official deliverables",
+          "url": "https://www.pm.gc.ca/en/news/backgrounders/2026/12/12/factsheet-deliverables-announced-during-visit-prime-minister-modi"
+        },
+        {
+          "label": "Associated Press: independent reporting and perspectives",
+          "url": "https://apnews.com/article/canada-india-modi-trade-0c29d2d0c4c480d482257a476b321ade"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "slug": "uk-china-university-partnerships-cbbc-december-2026",
+      "title": "英國大學討論中國合作：跨校課程與校友網絡，選校時應查哪些實際條件",
+      "url": "https://globalednews.com/news/uk-china-university-partnerships-cbbc-december-2026/",
+      "sources": [
+        {
+          "label": "CBBC: conference report",
+          "url": "https://www.cbbc.org/news-insights/collaboration-action-cbbc-higher-education-conference-takes-place-london"
+        },
+        {
+          "label": "The PIE: named participant perspective",
+          "url": "https://thepienews.com/uk-universities-compare-china-strategies-at-cbbc-higher-education-conference/"
+        },
+        {
+          "label": "CBBC: clinic report",
+          "url": "https://www.cbbc.org/news-insights/cbbc-holds-tne-clinic-london-attracting-industry-leaders-and-experts"
+        },
+        {
+          "label": "CBBC: detailed clinic agenda",
+          "url": "https://www.cbbc.org/events/collaboration-action-cbbc-tne-clinic"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-16T08:15:51.760930+08:00",
+      "status": "published",
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    }
+  ],
+  "scholarshipChecks": [
+    {
+      "slug": "2026-12-emship-masters-2027",
+      "title": "船舶工程跨國碩士獎學金：EMship每月1,400歐元，1月31日截止",
+      "url": "https://globalednews.com/scholarships/items/2026-12-emship-masters-2027/",
+      "publishedPath": "src/pages/scholarships/items/2026-12-emship-masters-2027.md",
+      "isNew": true,
+      "baselineAbsent": true,
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-16T08:15:51.760930+08:00",
+      "sources": [
+        "https://emship.eu/how-to-apply/",
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "https://emship.eu/tuition-fees-scholarships/",
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+      ],
+      "updateSummary": "2027年1月31日截止；相關工程學士可申請，免學費及每月1,400歐元最多24個月。",
+      "status": "published",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "slug": "2026-12-emabg-masters-2027",
+      "title": "動物基因體碩士獎學金：EMABG補助兩年，台灣應屆生須先查畢業日",
+      "url": "https://globalednews.com/scholarships/items/2026-12-emabg-masters-2027/",
+      "publishedPath": "src/pages/scholarships/items/2026-12-emabg-masters-2027.md",
+      "isNew": true,
+      "baselineAbsent": true,
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-16T08:15:51.760930+08:00",
+      "sources": [
+        "https://www.emabg.eu/",
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "https://www.emabg.eu/general-information/emjm/",
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries",
+        "https://www.emabg.eu/faq/"
+      ],
+      "updateSummary": "2027年1月15日截止；動物科學相關學士可申請，非歐盟應屆生須3月15日前畢業。",
+      "status": "published",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "slug": "2026-12-emerald-masters-2027",
+      "title": "資源工程跨國碩士獎學金：EMerald兩年33,600歐元，2月28日截止",
+      "url": "https://globalednews.com/scholarships/items/2026-12-emerald-masters-2027/",
+      "publishedPath": "src/pages/scholarships/items/2026-12-emerald-masters-2027.md",
+      "isNew": true,
+      "baselineAbsent": true,
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-16T08:15:51.760930+08:00",
+      "sources": [
+        "https://www.emerald.uliege.be/apply-3/apply/",
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus",
+        "https://www.emerald.uliege.be/fees-and-scholarships/",
+        "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries",
+        "https://www.emerald.uliege.be/faqs/"
+      ],
+      "updateSummary": "2027年2月28日截止；工程與地質背景須符合數學門檻，參與費另由獎學金支付。",
+      "status": "published",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    }
+  ],
+  "peterImports": [
+    {
+      "sourceId": "122153199531172155",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122153199531172155&id=61585164670358",
+      "url": "https://globalednews.com/peter/waterloo-coop-income-family-cashflow/",
+      "sourceCheckedAt": "2026-12-16T08:22:07.189319+08:00",
+      "status": "published",
+      "sources": [
+        [
+          "Waterloo: co-op programmes",
+          "https://uwaterloo.ca/future-students/co-op"
+        ],
+        [
+          "Waterloo: hiring process and support",
+          "https://uwaterloo.ca/future-students/co-op/how-co-op-works"
+        ]
+      ],
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    },
+    {
+      "sourceId": "122153137983172155",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122153137983172155&id=61585164670358",
+      "url": "https://globalednews.com/peter/us-early-deferral-mit-michigan-updates/",
+      "sourceCheckedAt": "2026-12-16T08:22:07.189319+08:00",
+      "status": "published",
+      "sources": [
+        [
+          "MIT: deferred Early Action FAQ",
+          "https://mitadmissions.org/pages/ea-deferred-faq/"
+        ],
+        [
+          "Michigan: postponed applicant FAQ",
+          "https://admissions.umich.edu/apply/first-year-applicants/selection-process/postponed-applicants-faq"
+        ]
+      ],
+      "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+      "publishedVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
+    }
+  ],
+  "socialPosts": [
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "status": "PUBLISHED",
+      "id": "Dg_XfdQgsFi",
+      "publicUrl": "https://www.instagram.com/p/Dg_XfdQgsFi/",
+      "publishedAt": "2026-12-16T00:56:47.000Z",
+      "submittedAt": "2026-12-16T00:56:44.068Z",
+      "verifiedAt": "2026-12-16T00:58:19.963Z",
+      "mediaVerifiedAt": "2026-12-16T00:58:19.963Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-16-v2-direct-photo-credit",
+      "account": "ltuossdtw",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/study-abroad-instagram-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "id": "Dg_X_wrCEPq",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_X_wrCEPq",
+      "publishedAt": "2026-12-16T01:01:09.000Z",
+      "submittedAt": "2026-12-16T01:01:08.326Z",
+      "verifiedAt": "2026-12-16T01:01:44.700Z",
+      "mediaVerifiedAt": "2026-12-16T01:01:44.700Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-16-v2-direct-photo-credit",
+      "account": "ltuossdtw",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/study-abroad-threads-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7538770443709689856",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538770443709689856/",
+      "submittedAt": "2026-12-16T01:02:14.509Z",
+      "publishedAt": "2026-12-16T01:02:14.509Z",
+      "publishedAtEvidence": "native 剛剛 plus submission timestamp",
+      "verifiedAt": "2026-12-16T01:03:08.157Z",
+      "mediaVerifiedAt": "2026-12-16T01:03:08.157Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/news-linkedin-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_Ycnwg82s",
+      "publicUrl": "https://www.instagram.com/p/Dg_Ycnwg82s/",
+      "publishedAt": "2026-12-16T01:05:07.000Z",
+      "submittedAt": "2026-12-16T01:05:04.344Z",
+      "verifiedAt": "2026-12-16T01:06:13.240Z",
+      "mediaVerifiedAt": "2026-12-16T01:06:13.240Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/news-instagram-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_YhupCCGV",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_YhupCCGV",
+      "publishedAt": "2026-12-16T01:05:47.000Z",
+      "submittedAt": "2026-12-16T01:05:46.504Z",
+      "verifiedAt": "2026-12-16T01:06:45.257Z",
+      "mediaVerifiedAt": "2026-12-16T01:06:45.257Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/news-threads-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_Yq8cCABl",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_Yq8cCABl",
+      "publishedAt": "2026-12-16T01:07:02.000Z",
+      "submittedAt": "2026-12-16T01:07:01.801Z",
+      "verifiedAt": "2026-12-16T01:08:12.871Z",
+      "mediaVerifiedAt": "2026-12-16T01:08:12.871Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/taiwan-threads-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7538771780392353792",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538771780392353792/",
+      "publishedAt": "2026-12-16T01:07:32.328Z",
+      "submittedAt": "2026-12-16T01:07:32.328Z",
+      "publishedAtEvidence": "native relative time plus submission timestamp",
+      "verifiedAt": "2026-12-16T01:09:18.866Z",
+      "mediaVerifiedAt": "2026-12-16T01:09:18.866Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/study-abroad-linkedin-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_Y0xbgDVe",
+      "publicUrl": "https://www.instagram.com/p/Dg_Y0xbgDVe/",
+      "publishedAt": "2026-12-16T01:08:26.000Z",
+      "submittedAt": "2026-12-16T01:08:22.462Z",
+      "verifiedAt": "2026-12-16T01:09:43.798Z",
+      "mediaVerifiedAt": "2026-12-16T01:09:43.798Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/taiwan-instagram-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7538772607152803840",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538772607152803840/",
+      "publishedAt": "2026-12-16T01:10:49.107Z",
+      "submittedAt": "2026-12-16T01:10:49.107Z",
+      "publishedAtEvidence": "native 剛剛 plus submission timestamp",
+      "verifiedAt": "2026-12-16T01:11:48.248Z",
+      "mediaVerifiedAt": "2026-12-16T01:11:48.248Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/taiwan-linkedin-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_ZGsdAO5J",
+      "publicUrl": "https://www.instagram.com/p/Dg_ZGsdAO5J/",
+      "publishedAt": "2026-12-16T01:10:53.000Z",
+      "submittedAt": "2026-12-16T01:10:48.052Z",
+      "verifiedAt": "2026-12-16T01:12:10.754Z",
+      "mediaVerifiedAt": "2026-12-16T01:12:10.754Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/scholarship-instagram-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_ZFA_kwXf",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZFA_kwXf",
+      "publishedAt": "2026-12-16T01:10:36.000Z",
+      "submittedAt": "2026-12-16T01:10:35.069Z",
+      "verifiedAt": "2026-12-16T01:12:21.686Z",
+      "mediaVerifiedAt": "2026-12-16T01:12:21.686Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/scholarship-threads-public.jpg",
+      "threadSegments": [
+        {
+          "id": "Dg_ZFA_kwXf",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZFA_kwXf",
+          "parentId": null,
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 1,
+          "publishedAt": "2026-12-16T01:10:36.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "台灣學生國際獎學金雷達\n想找留學補助，卻不知道自己能申請哪一個？\n\n這是 Global Education News｜環球教育新聞提供、免費開放且具公益性質的資訊整理。可依國家、學位及申請狀態查找，對照補助、資格、期限與官方來源。2026/12/16 收錄346筆獎學金資料；總量不代表全部開放申請。\nhttps://globalednews.com/scholarships/"
+        },
+        {
+          "id": "Dg_ZFwJE78r",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZFwJE78r",
+          "parentId": "Dg_ZFA_kwXf",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 2,
+          "publishedAt": "2026-12-16T01:10:42.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "今日新增① 船舶與海洋工程跨國碩士 EMship｜歐洲／碩士\n可競逐免學費及每月1,400歐元、最多24個月補助。須相關工程學士與英語資格；Engineering Technology學位及STCW船員訓練不符合所列學位要求。2027/1/31截止，台灣學生符合個別條件可申請。\nhttps://globalednews.com/scholarships/items/2026-12-emship-masters-2027/"
+        },
+        {
+          "id": "Dg_ZGU3E2by",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZGU3E2by",
+          "parentId": "Dg_ZFwJE78r",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 3,
+          "publishedAt": "2026-12-16T01:10:47.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "今日新增② 動物育種與基因體 EMABG｜歐洲／碩士\n獎學金含學費、保險與每月1,400歐元、最多24個月。須動物科學等相關基礎；台灣應屆生尤其留意：非歐盟申請人須2027/3/15前畢業，不能只以6月預計畢業申請。1/15截止，另核對英語與文件要求。\nhttps://globalednews.com/scholarships/items/2026-12-emabg-masters-2027/"
+        },
+        {
+          "id": "Dg_ZG2FEzAy",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZG2FEzAy",
+          "parentId": "Dg_ZGU3E2by",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 4,
+          "publishedAt": "2026-12-16T01:10:51.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "今日新增③ 資源工程 EMerald｜歐洲／碩士\n兩年生活補助合計33,600歐元，參與費另由獎學金支付。須符合工程／地質學位、至少180 ECTS與22.5 ECTS數學等要求；2027/2/28截止。不要把舊年度EIT補助當成本屆名額；動機信明定不得使用AI生成。\nhttps://globalednews.com/scholarships/items/2026-12-emerald-masters-2027/"
+        },
+        {
+          "id": "Dg_ZHglE0cJ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_ZHglE0cJ",
+          "parentId": "Dg_ZG2FEzAy",
+          "rootId": "Dg_ZFA_kwXf",
+          "position": 5,
+          "publishedAt": "2026-12-16T01:10:56.000Z",
+          "verifiedAt": "2026-12-16T01:12:21.688Z",
+          "text": "最新環球教育新聞\n美國：普林斯頓暫未恢復學士生選修型CPT；選校時先查自己的課程與授權規則。\nhttps://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/\n\n追蹤環球教育新聞，免費加入會員，每週收到最新國際教育新聞與新增獎學金摘要、詳情連結：\nhttps://globalednews.com/newsletter/"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7538773059869212672",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538773059869212672/",
+      "publishedAt": "2026-12-16T01:12:36.908Z",
+      "submittedAt": "2026-12-16T01:12:36.908Z",
+      "publishedAtEvidence": "native 剛剛 plus submission timestamp",
+      "verifiedAt": "2026-12-16T01:13:08.149Z",
+      "mediaVerifiedAt": "2026-12-16T01:13:08.149Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/scholarship-linkedin-public.jpg"
+    }
+  ],
+  "newFacebookPagePost": {
+    "campaign": "news-new-facebook-page",
+    "network": "facebook",
+    "account": "61595164194381",
+    "status": "PUBLISHED",
+    "id": "122131654113505473",
+    "photoId": "122131654005505473",
+    "publicUrl": "https://www.facebook.com/photo/?fbid=122131654005505473",
+    "publishedAt": "2026-12-16T09:03:00+08:00",
+    "submittedAt": "2026-12-16T01:03:55.427Z",
+    "verifiedAt": "2026-12-16T01:05:05.893Z",
+    "mediaVerifiedAt": "2026-12-16T01:05:05.893Z",
+    "mediaStatus": "VERIFIED",
+    "imageCount": 1,
+    "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+    "mediaEvidence": "docs/daily-checks/2026-12-16/news-new-facebook-public.jpg",
+    "publicationMethod": "uploaded-photo",
+    "photoUploadedAt": "2026-12-16T01:03:49.736Z",
+    "copyAddedAt": "2026-12-16T01:03:49.907Z",
+    "pageId": "61595164194381",
+    "mediaKind": "uploaded-photo",
+    "photoAttachedAt": "2026-12-16T01:03:49.736Z",
+    "photoReadyEvidence": "Native composer observed 1080 x 1350, Edit photo and Remove photo controls with upload progress gone before copy; recorded during this run before publication.",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-16/news-new-facebook-public.jpg",
+    "photoAttachments": [
+      {
+        "id": "122131654005505473",
+        "url": "https://www.facebook.com/photo/?fbid=122131654005505473"
+      }
+    ],
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-16T01:05:05.893Z"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-16T01:14:14.814029+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-16/live-acceptance.json",
+    "uiEvidence": "docs/daily-checks/2026-12-16/postdeploy-ui-review.md",
+    "radarCount": 346,
+    "baselineCount": 343,
+    "pages": 22,
+    "feeds": [
+      {
+        "url": "sitemap-0.xml",
+        "status": "PASS",
+        "http": 200,
+        "expected": 22
+      },
+      {
+        "url": "english-sitemap.xml",
+        "status": "PASS",
+        "http": 200,
+        "expected": 11
+      },
+      {
+        "url": "news-sitemap.xml",
+        "status": "PASS",
+        "http": 200,
+        "expected": 3
+      },
+      {
+        "url": "weekly-feed.xml",
+        "status": "PASS",
+        "http": 200,
+        "expected": 6
+      }
+    ],
+    "notes": "Independent live UI: ZH/EN 346; desktop EMship Enter + Masters + Open; 390x844 mobile EMABG unique result, details link, no horizontal overflow and image loaded. Own live radar raw screenshot saved. Predeployment zero/reset/load-more checks kept separately, not represented as postdeployment."
+  },
+  "threadsCommunityReplies": {
+    "date": "2026-12-16",
+    "account": "ltuossdtw",
+    "checkedAt": "2026-12-16T05:12:25.0500008+08:00",
+    "publishedCount": 0,
+    "searches": {
+      "query": "留學",
+      "sort": "recent",
+      "url": "https://www.threads.com/search?exact_match=false&q=%E7%95%99%E5%AD%B8&serp_type=default&filter=recent"
+    },
+    "reviewed": [
+      {
+        "url": "https://www.threads.com/@1to1immigration.diane/post/Dg-8g6liFME",
+        "reason": "Commercial immigration promotion, not a question"
+      },
+      {
+        "url": "https://www.threads.com/@jean_t.c/post/Dg-8XsOE_WK",
+        "reason": "SOP writing tutorial, not a question"
+      },
+      {
+        "url": "https://www.threads.com/@jean_t.c/post/Dg-8YQ4k1Qh",
+        "reason": "SOP writing tutorial, not a question"
+      }
+    ],
+    "excludedPreviouslyAnswered": "https://www.threads.com/@ivy0_00001/post/DgpEA13kpuS",
+    "replies": [],
+    "scopeNote": "Limited observed recent search sample; no claim that all current questions were exhausted.",
+    "followupSearch": {
+      "checkedAt": "2026-12-16T08:41:29.056982+08:00",
+      "terms": [
+        "留學",
+        "獎學金"
+      ],
+      "sort": "recent",
+      "questionRead": "https://www.threads.com/@b430730/post/Dg9GUInmU5h",
+      "threadContinuationRead": "https://www.threads.com/@b430730/post/Dg9HRG9mRkR",
+      "decision": "Author explicitly asks for real personal experience and says general information already researched. No invented experience or promotional reply posted. Other recent results were commercial, tutorials or award announcements.",
+      "newReplies": 0
+    }
+  },
+  "completedAt": null,
+  "deadlineMet": false,
+  "unaffectedWorkCompletedAt": "2026-12-16T09:15:14.371444+08:00"
 }

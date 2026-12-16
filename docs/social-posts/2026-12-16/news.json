@@ -30,6 +30,57 @@
   ],
   "verifiedAt": "2026-12-16T08:27:00.529931+08:00",
   "plannedPublishDate": "2026-12-16",
-  "status": "prepared-awaiting-live-verification",
-  "publishedPosts": []
+  "status": "published-partial-facebook-quota",
+  "publishedPosts": [
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7538770443709689856",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7538770443709689856/",
+      "submittedAt": "2026-12-16T01:02:14.509Z",
+      "publishedAt": "2026-12-16T01:02:14.509Z",
+      "publishedAtEvidence": "native 剛剛 plus submission timestamp",
+      "verifiedAt": "2026-12-16T01:03:08.157Z",
+      "mediaVerifiedAt": "2026-12-16T01:03:08.157Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/news-linkedin-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_Ycnwg82s",
+      "publicUrl": "https://www.instagram.com/p/Dg_Ycnwg82s/",
+      "publishedAt": "2026-12-16T01:05:07.000Z",
+      "submittedAt": "2026-12-16T01:05:04.344Z",
+      "verifiedAt": "2026-12-16T01:06:13.240Z",
+      "mediaVerifiedAt": "2026-12-16T01:06:13.240Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/news-instagram-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "Dg_YhupCCGV",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dg_YhupCCGV",
+      "publishedAt": "2026-12-16T01:05:47.000Z",
+      "submittedAt": "2026-12-16T01:05:46.504Z",
+      "verifiedAt": "2026-12-16T01:06:45.257Z",
+      "mediaVerifiedAt": "2026-12-16T01:06:45.257Z",
+      "mediaStatus": "VERIFIED",
+      "imageCount": 1,
+      "articleUrl": "https://globalednews.com/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "mediaEvidence": "docs/daily-checks/2026-12-16/news-threads-public.jpg"
+    }
+  ],
+  "liveVerifiedAt": "2026-12-16T01:14:14.814029+00:00"
 }
