@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "加拿大大西洋大學全時國際生減18%：10月快照為13,775人"
-description: "大西洋大學協會10月14日表列四省資料；這是10月1日在學人數，不是新入境學生或全加拿大總量。"
+title: "加拿大大西洋地區國際在學生減18%：省別與學位差距，不能只看總數"
+description: "重讀10月1日大學快照與獨立分析：國際在學生由16,795降至13,775，本科降幅大於研究所，各省與學校情況不同。"
 date: "2026-10-18T07:39:50.711083+08:00"
 author: "LTU Global Education News 編輯部"
 category: "加拿大高等教育"
@@ -12,19 +12,28 @@ imageAlt: "Dalhousie大學Sexton校區招牌資料照"
 imageCredit: "Urban Versis 32 / CC BY-SA 4.0; cropped"
 imageSource: "https://commons.wikimedia.org/wiki/File:Dalhousie_University_Sexton_Campus_Sign.jpg"
 imageLicense: "CC BY-SA 4.0"
-sources: [{"label": "Association of Atlantic Universities | 2026–27 preliminary visa enrolment", "url": "https://atlanticuniversities.ca/wp-content/uploads/2026/10/web_VISA_PreliminaryEnrolments-26-27_Final-Oct.-1426-4.pdf"}, {"label": "ICEF Monitor | Independent analysis, 15 October", "url": "https://monitor.icef.com/2026/10/what-is-happening-with-international-student-numbers-in-canada-so-far-this-year/"}]
+sources: [{"label":"Association of Atlantic Universities: preliminary international enrolment, October 2026","url":"https://atlanticuniversities.ca/wp-content/uploads/2026/10/web_VISA_PreliminaryEnrolments-26-27_Final-Oct.-1426-4.pdf"},{"label":"ICEF Monitor: independent Canadian enrolment analysis, October 15","url":"https://monitor.icef.com/2026/10/what-is-happening-with-international-student-numbers-in-canada-so-far-this-year/"}]
+updated: "2026-12-16T21:29:57.816Z"
 ---
 
-大西洋大學協會2026年10月14日發布的初步表格顯示，10月1日全時持簽證學生共13,775人，前一年為16,795人，減少3,020人、18.0%。ICEF Monitor於10月15日報導這項區域變化。
+加拿大大西洋地區的大學國際學生人數明顯下降，但四省並未以相同速度縮減。大西洋大學協會公布的10月1日初步快照顯示，合計國際在學生由2025年的16,795人降至2026年的13,775人，減少3,020人、約18%。這是一組區域大學的在學人數，並非全加拿大的外國新生入境人數，也不是簽證核發總量。
 
-## 統計涵蓋什麼
+## 本科與研究所，呈現不同壓力
 
-原表包括紐芬蘭與拉布拉多、諾瓦斯科細亞、新不倫瑞克及愛德華王子島四省。大學部由12,469降至9,801，研究所由4,326降至3,974；各層級及學校變動並不一致。
+分學位看，本科國際學生從12,469人降至9,801人，減幅21.4%；研究所則由4,326人降至3,974人，下降8.1%。兩者皆減少，但幅度不同，意味著只使用區域平均值描述所有申請方向，會掩蓋學位層級的差異。這份表格沒有提供個別科系的錄取率，因此不能把在學生減少直接換算成申請變容易。
 
-這是特定日期的全時在學快照，不能與入境人次、簽證核發量或新生人數直接相加。資料仍屬初步統計。
+省別差距同樣重要。新斯科細亞省從7,793人降至5,769人，約減26%；新布朗斯維克省則從4,299人降至4,123人，約減4.1%。愛德華王子島省由1,589人降至1,274人；紐芬蘭與拉布拉多的紀念大學由3,114人降至2,609人。這些變化說明，討論地方校園受到的影響時，需要先確定所指的是哪一省、哪一所學校。
 
-## 對台灣學生的意義
+協會表內的布雷頓角大學從2,531人降至1,388人，減幅約45.2%，遠大於區域平均。這個對照值得關注，卻不能單憑一張表判定下降的完整原因。招生策略、畢業生規模、課程結構與新生流入都可能影響在學存量；若要分辨各項因素，需要學校提供更細的年級、課程與入學資料。
 
-編輯建議：除總人數外，也向目標學校確認課程是否照常開設、實習安排及國際學生服務。區域招生下滑本身不能證明某個課程即將停辦，亦不代表錄取門檻必然降低。
+## 獨立分析把區域數據放回全國脈絡
 
-[Photo attribution and adaptation license](/images/daily/2026-10-18/credits.html#canada)
+ICEF Monitor在10月15日的分析，將大西洋地區數據與加拿大入境、許可及政策變化並列，也報導大學界對分配方式的批評。它引用大西洋大學協會主席Andrew Hakin的疑慮，指區域所受衝擊可能不成比例。這是大學代表對政策的評價，應與官方統計分開閱讀，不能視為已證明每個地方的下降都由同一原因造成。
+
+在閱讀這類比較時，時間點與分母比醒目的百分比更重要。10月在學快照包含仍在讀的舊生，年初至某月的新入境統計只描述期間流量，核發許可也不等於每名獲准者最後完成註冊。把三者放在一起，可以看見教育體系不同環節的變動，卻不能直接相減或當成同一群學生的流失率。
+
+對台灣學生而言，區域人數下降最值得轉化的，是對目標學校支持能力的具體提問。編輯建議向科系確認預計開設的課程、選修是否有最低開課人數，以及國際學生服務如何安排。這些問題需由學校回答；本文沒有證據說上述大學已普遍停課，也不把總體變化描述成每名學生都會遭遇的服務縮減。
+
+預算比較也應回到實際報價。學校所在城市的人口或學生數變少，不代表住宿一定便宜；宿舍名額、租約期間與通勤條件仍需逐項確認。若家庭正比較不同省份，最好以相同修業年限，把學費、居住、交通與可能的寒暑假住宿一起列出，避免用單一地區的新聞代替完整成本調查。
+
+後續值得追蹤的是正式統計有無修訂，以及學校是否公布按學位與課程區分的措施。這次12月17日重寫保留原10月18日發布日，補足數據範圍與分析限制。報導依協會原表及ICEF獨立分析交叉整理，未親自採訪校方；不新增未核實的台灣學生人數、個案遭遇或未來錄取機率。

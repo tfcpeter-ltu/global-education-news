@@ -1,0 +1,5 @@
+1181 pages; 35054 distinct strings; 0 new translations
+::warning::ko model unavailable. New phrases retain the English edition: <urlopen error [Errno 11001] getaddrinfo failed>; <urlopen error [Errno 11001] getaddrinfo failed>
+::warning::ja model unavailable. New phrases retain the English edition: <urlopen error [Errno 11001] getaddrinfo failed>; <urlopen error [Errno 11001] getaddrinfo failed>
+::warning::vi model unavailable. New phrases retain the English edition: <urlopen error [Errno 11001] getaddrinfo failed>; <urlopen error [Errno 11001] getaddrinfo failed>
+{"pages": 1180, "translationStrings": 50508, "newStrings": 0, "engine": "Argos/OpenNMT zh-en 1.9 / CTranslate2", "englishPrefix": "/en/", "languages": ["zh", "zh-hans", "en", "ko", "ja", "vi"], "translatedAt": "2026-12-16T21:35:15Z"}

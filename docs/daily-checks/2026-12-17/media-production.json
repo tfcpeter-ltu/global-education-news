@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-17",
+  "method": "imagegen title layouts with deterministic embedding of original licensed photographs; generated photo areas discarded",
+  "photos": [
+    {
+      "id": "news",
+      "author": "Pru.mitchell / CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_Sturt_University_Canberra.jpg"
+    },
+    {
+      "id": "us",
+      "author": "Ed Brown / Public domain",
+      "license": "Public domain",
+      "url": "https://commons.wikimedia.org/wiki/File:White_House.jpg"
+    },
+    {
+      "id": "uk",
+      "author": "Adambro / CC BY-SA 4.0",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:London_Heathrow_T5_AB2.JPG"
+    },
+    {
+      "id": "sarena",
+      "author": "llorenzi / CC BY-SA 3.0",
+      "license": "CC BY-SA 3.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Entry_of_Telecom_Bretagne.JPG"
+    },
+    {
+      "id": "eu4m",
+      "author": "Zarateman / CC0 1.0",
+      "license": "CC0 1.0",
+      "url": "https://commons.wikimedia.org/wiki/File:Oviedo_-_Universidad,_Edificio_Hist%C3%B3rico_4.jpg"
+    },
+    {
+      "id": "densys",
+      "author": "~Pyb / CC BY-SA 2.5",
+      "license": "CC BY-SA 2.5",
+      "url": "https://commons.wikimedia.org/wiki/File:Universit%C3%A9_de_Nancy_001.jpg"
+    },
+    {
+      "id": "diy",
+      "author": "Anders Sandberg",
+      "license": "CC BY 2.0",
+      "url": "https://commons.wikimedia.org/wiki/File:University_of_Oxford_Botanic_Garden_main_gateway,_Oxford,_England_01.jpg"
+    },
+    {
+      "id": "taiwan",
+      "author": "T Gordon Cheng",
+      "license": "CC BY-SA 4.0",
+      "url": "https://commons.wikimedia.org/wiki/File:NTHU_Learning_Resource_Center_(%E6%97%BA%E5%AE%8F%E9%A4%A8)_2019-11-22.jpg"
+    }
+  ],
+  "review": "Final 360px previews require visual review before publication."
+}
