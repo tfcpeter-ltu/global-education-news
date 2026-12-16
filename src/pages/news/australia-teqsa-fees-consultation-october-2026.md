@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "澳洲TEQSA收費調整徵詢意見：10月16日截止，擬2027年實施"
-description: "澳洲高教監管機關就成本回收與收費調整徵詢意見，截止為10月16日AEDT下午5時；提案不是學生學費公告。"
+title: "澳洲TEQSA收費諮詢已截止：監管成本與學生學費須分開看"
+description: "12月16日重查確認10月16日諮詢已截止；原提案指向2027年1月，不能直接視為每名國際學生的學費調漲通知。"
 date: "2026-10-15T05:06:17.611541+08:00"
 author: "LTU Global Education News 編輯部"
 category: "澳洲高教政策"
@@ -12,23 +12,24 @@ imageAlt: "墨爾本RMIT校園資料照，用以說明澳洲高教環境"
 imageCredit: "Donaldytong / CC BY 3.0; cropped"
 imageSource: "https://commons.wikimedia.org/wiki/File:(VIC)_RMIT_University_City_Campus_Building_2_%26_4_Nov_2010.jpg"
 imageLicense: "CC BY 3.0"
-sources:
-  - label: "TEQSA | Current fees and charges consultation"
-    url: "https://www.teqsa.gov.au/About-us/engagement/consultation"
-  - label: "The PIE | Sector response, 13 October 2026"
-    url: "https://thepienews.com/iteca-warns-australian-policy-is-choking-international-education-and-skills-pipeline/"
+sources: [{"label": "TEQSA | Current fees and charges consultation", "url": "https://www.teqsa.gov.au/About-us/engagement/consultation"}, {"label": "The PIE | Sector response, 13 October 2026", "url": "https://thepienews.com/iteca-warns-australian-policy-is-choking-international-education-and-skills-pipeline/"}]
+updated: "2026-12-16T08:36:43.892504+08:00"
 ---
 
-澳洲高等教育品質與標準署（TEQSA）正就新版成本回收實施聲明及相關收費調整徵詢意見。官方截止時間為2026年10月16日17:00（AEDT），即台灣同日14:00；提案預定自2027年1月1日起實施。
+澳洲高等教育品質與標準署TEQSA的收費諮詢，已不再是開放中的徵求意見。環球教育新聞12月16日重新開啟官方諮詢頁，確認該項目列在過往諮詢之下，標示於2026年10月16日截止。本篇保留10月15日原始發稿日期，更新狀態及學生判讀方式，避免讀者把歷史截止提醒當成今天仍可參與的活動。
 
-## 仍在諮詢階段
+官方說明，TEQSA依澳洲政府收費政策，每年檢視成本回收實施聲明，這次提出收費調整版本，原擬自2027年1月1日起適用。這段文字說明的是監管機關的成本回收與提案時程；諮詢結束與最終收費文件的內容是不同查核事項，不能僅憑截止狀態，就宣稱提案中的每一項安排都已正式實施。
 
-TEQSA表示，這是依澳洲政府收費政策進行的年度檢視。10月13日The PIE報導獨立高教團體ITECA對監管成本的關切，並指出這項諮詢；團體的政策批評應與主管機關已公布的程序分開閱讀。
+The PIE於10月13日報導獨立高教團體ITECA對政策及監管成本的批評，並提及這項諮詢。其執行長Felix Pirie一方面反對增加業者負擔，一方面支持對非正規業者採取行動。這些意見呈現業界對監管方式的爭論，與主管機關自己的收費程序說明不同，不能當成已證實所有學校都將加收同一筆費用。
 
-## 對學生與家庭的意義
+對學生最重要的區分，是誰向誰收費。監管機關向受監管機構收取的費用，不等於學校對個別學生開出的帳單。現有來源沒有提供一個可套用所有國際學生的學費增加額，因此本文不自行換算成每人多付多少澳幣，也不把機構層級的成本變化直接描述為個人已確定的財務義務。
 
-本次討論的是監管機關收費，不是所有國際學生學費已上漲的公告。來源未公布可套用至個別學生帳單的統一加價，不能自行換算為學費增加金額。
+正在比較2027年課程的台灣家庭，可以先保存學校自己的正式費用表，註明學年度、課程、修業長度與幣別。編輯建議將學費、必要雜費及生活預算分開記錄，並追問報價是單學期、單年還是全課程。這能使日後調整有可比較的基準，而不是只拿一則監管新聞推算整段留學的支出。
 
-編輯建議：比較2027年課程時，分別保存學校公布的學費、其他必要費用與付款條件；等待諮詢結果後再追蹤實際變動。
+收到付款通知時，請核對其是否對應自己的錄取文件與學生帳戶。如果新增一個不熟悉的費用項目，先向學校財務或國際學生窗口索取書面解釋，確認收費依據、適用年度及退款規則。這是一般的文件核對建議，不是判定某項費用違法，也不能用新聞中的機關名稱替代學校對該筆帳款的正式說明。
 
-[Photo attribution and adaptation license](/images/daily/2026-10-15/credits.html#rmit-campus)
+選校時也不宜只因業界代表表達不滿，就推論某所學校會停辦或自己的課程必然受影響。機構的財務狀況、課程品質與學生保障，需要各自的證據；單一團體的政策立場無法回答所有問題。若確有學校個別公告，應核對公告日期、受影響課程及學校向在學生提供的安排，再決定是否調整申請計畫。
+
+後續追蹤應聚焦最終正式文件與學校實際帳單，而不是反覆轉貼已截止的諮詢邀請。家庭可以設定在繳付訂金前、接受錄取前及正式註冊前各核對一次費用版本；若學校尚未公布下一學年資料，就把該欄標為待公告，而非以舊年度金額填成已確認。這種標記有助於保留預算中的真實不確定性。
+
+本篇以TEQSA當前諮詢頁核對程序與截止狀態，以The PIE具名報導呈現獨立業界反應。提案預定時間仍以來源原有措辭呈現，未查得的最終個人收費不作推估。本文同時將歷史報導與12月重查日期分開，讓讀者知道哪些是當時發生的討論，哪些是本次確認的狀態。

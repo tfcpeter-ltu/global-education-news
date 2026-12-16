@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-16",
+  "account": "ltuossdtw",
+  "checkedAt": "2026-12-16T05:12:25.0500008+08:00",
+  "publishedCount": 0,
+  "searches": {
+    "query": "留學",
+    "sort": "recent",
+    "url": "https://www.threads.com/search?exact_match=false&q=%E7%95%99%E5%AD%B8&serp_type=default&filter=recent"
+  },
+  "reviewed": [
+    {
+      "url": "https://www.threads.com/@1to1immigration.diane/post/Dg-8g6liFME",
+      "reason": "Commercial immigration promotion, not a question"
+    },
+    {
+      "url": "https://www.threads.com/@jean_t.c/post/Dg-8XsOE_WK",
+      "reason": "SOP writing tutorial, not a question"
+    },
+    {
+      "url": "https://www.threads.com/@jean_t.c/post/Dg-8YQ4k1Qh",
+      "reason": "SOP writing tutorial, not a question"
+    }
+  ],
+  "excludedPreviouslyAnswered": "https://www.threads.com/@ivy0_00001/post/DgpEA13kpuS",
+  "replies": [],
+  "scopeNote": "Limited observed recent search sample; no claim that all current questions were exhausted.",
+  "followupSearch": {
+    "checkedAt": "2026-12-16T08:41:29.056982+08:00",
+    "terms": [
+      "留學",
+      "獎學金"
+    ],
+    "sort": "recent",
+    "questionRead": "https://www.threads.com/@b430730/post/Dg9GUInmU5h",
+    "threadContinuationRead": "https://www.threads.com/@b430730/post/Dg9HRG9mRkR",
+    "decision": "Author explicitly asks for real personal experience and says general information already researched. No invented experience or promotional reply posted. Other recent results were commercial, tutorials or award announcements.",
+    "newReplies": 0
+  }
+}
