@@ -1,0 +1,22 @@
+{
+  "verifiedAt": "2026-12-18T21:49:20.964Z",
+  "desktop": true,
+  "mobile": true,
+  "mobileViewport": 360,
+  "mobileDocumentWidth": 345,
+  "images": "Three distinct current news photos loaded; Yale article photo loaded",
+  "radar": {
+    "total": 355,
+    "search": "MULTIPHASE + master + open returns exactly one new result",
+    "baseline": 352,
+    "additions": 3
+  },
+  "evidence": [
+    "radar-live-desktop.jpg",
+    "radar-live-total-355.jpg",
+    "radar-mobile-search.jpg",
+    "home-mobile.jpg",
+    "news-desktop.jpg",
+    "news-mobile.jpg"
+  ]
+}

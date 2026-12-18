@@ -1,8 +1,8 @@
 {
   "date": "2026-12-19",
   "startedAt": "2026-12-19T05:00:35.9840216+08:00",
-  "status": "in_progress",
-  "currentPhase": "COMMIT_DEPLOY",
+  "status": "blocked",
+  "currentPhase": "VERIFY",
   "baselineCommit": "493d44601c4af07081374d37003f6eba65c8318d",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -358,7 +358,69 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "key": "yale",
+      "slug": "yale-early-action-2031-results-and-next-steps",
+      "kind": "news",
+      "path": "src/pages/news/yale-early-action-2031-results-and-next-steps.md",
+      "url": "https://globalednews.com/news/yale-early-action-2031-results-and-next-steps/",
+      "sources": [
+        {
+          "label": "Yale News — Class of 2031 early results, 14 December 2026",
+          "url": "https://news.yale.edu/2026/12/14/yale-college-admits-764-early-applicants"
+        },
+        {
+          "label": "Yale Daily News — results and direct clarification from admissions officers",
+          "url": "https://yaledailynews.com/articles/yale-admits-11-2-percent-of-early-applicants-keeping-slight-upward-trend"
+        }
+      ],
+      "verifiedAt": "2026-12-18T21:46:50.452740+00:00",
+      "status": "PUBLISHED"
+    },
+    {
+      "key": "korea",
+      "slug": "korea-international-tuition-protests-yonsei-december-2026",
+      "kind": "news",
+      "path": "src/pages/news/korea-international-tuition-protests-yonsei-december-2026.md",
+      "url": "https://globalednews.com/news/korea-international-tuition-protests-yonsei-december-2026/",
+      "sources": [
+        {
+          "label": "Yonsei University — 2026 undergraduate international tuition schedule",
+          "url": "https://www.yonsei.ac.kr/sites/en_sc/down/2026_fee1.pdf"
+        },
+        {
+          "label": "The Korea Herald — Lee Seung-ku's campus reporting, 16 December 2026",
+          "url": "https://m.koreaherald.com/article/10971556?sec=001"
+        }
+      ],
+      "verifiedAt": "2026-12-18T21:46:50.452740+00:00",
+      "status": "PUBLISHED"
+    },
+    {
+      "key": "chennai",
+      "slug": "uwa-chennai-campus-launch-july-2027-admissions",
+      "kind": "news",
+      "path": "src/pages/news/uwa-chennai-campus-launch-july-2027-admissions.md",
+      "url": "https://globalednews.com/news/uwa-chennai-campus-launch-july-2027-admissions/",
+      "sources": [
+        {
+          "label": "University of Western Australia — Chennai campus launch, 11 December 2026",
+          "url": "https://www.uwa.edu.au/news/article/2026/december/uwa-launches-second-indian-campus-in-chennai"
+        },
+        {
+          "label": "South Asian Herald — original interview with vice-chancellor Amit Chakma, September 2026",
+          "url": "https://southasianherald.com/exclusive-uwa-vice-chancellor-amit-chakma-on-building-an-indian-university-with-australian-characteristics/"
+        },
+        {
+          "label": "South Asian Herald — December launch report",
+          "url": "https://southasianherald.com/uwa-opens-second-india-campus-in-chennai/"
+        }
+      ],
+      "verifiedAt": "2026-12-18T21:46:50.452740+00:00",
+      "status": "PUBLISHED"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2026-12-multiphase-sustainable-engineering-2027",
@@ -387,7 +449,8 @@
       "verifiedAt": "2026-12-18T21:19:04.462Z",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "台灣相關理工學士可競爭跨法、義、德碩士資助；須注意最近學位、成績門檻及英文測驗規定。"
+      "updateSummary": "台灣相關理工學士可競爭跨法、義、德碩士資助；須注意最近學位、成績門檻及英文測驗規定。",
+      "publishedVerifiedAt": "2026-12-18T21:46:50.452740+00:00"
     },
     {
       "slug": "2026-12-nucphys-nuclear-physics-2027",
@@ -424,7 +487,8 @@
       "verifiedAt": "2026-12-18T21:19:04.462Z",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "2027–2029輪次至1月15日CET深夜截止；台灣符合物理及相關理工背景者可競爭，當期沒有INFN獎學金。"
+      "updateSummary": "2027–2029輪次至1月15日CET深夜截止；台灣符合物理及相關理工背景者可競爭，當期沒有INFN獎學金。",
+      "publishedVerifiedAt": "2026-12-18T21:46:50.452740+00:00"
     },
     {
       "slug": "2026-12-idoh-next-one-health-2027",
@@ -457,7 +521,8 @@
       "verifiedAt": "2026-12-18T21:19:04.462Z",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "2027–2029申請已開放，台灣相關生命科學背景可競爭EMJM資助；最新指南更新英文證明與線上測驗規則。"
+      "updateSummary": "2027–2029申請已開放，台灣相關生命科學背景可競爭EMJM資助；最新指南更新英文證明與線上測驗規則。",
+      "publishedVerifiedAt": "2026-12-18T21:46:50.452740+00:00"
     }
   ],
   "scholarshipChecks": [
@@ -488,7 +553,8 @@
       "verifiedAt": "2026-12-18T21:19:04.462Z",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "台灣相關理工學士可競爭跨法、義、德碩士資助；須注意最近學位、成績門檻及英文測驗規定。"
+      "updateSummary": "台灣相關理工學士可競爭跨法、義、德碩士資助；須注意最近學位、成績門檻及英文測驗規定。",
+      "publishedVerifiedAt": "2026-12-18T21:46:50.452740+00:00"
     },
     {
       "slug": "2026-12-nucphys-nuclear-physics-2027",
@@ -525,7 +591,8 @@
       "verifiedAt": "2026-12-18T21:19:04.462Z",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "2027–2029輪次至1月15日CET深夜截止；台灣符合物理及相關理工背景者可競爭，當期沒有INFN獎學金。"
+      "updateSummary": "2027–2029輪次至1月15日CET深夜截止；台灣符合物理及相關理工背景者可競爭，當期沒有INFN獎學金。",
+      "publishedVerifiedAt": "2026-12-18T21:46:50.452740+00:00"
     },
     {
       "slug": "2026-12-idoh-next-one-health-2027",
@@ -558,15 +625,284 @@
       "verifiedAt": "2026-12-18T21:19:04.462Z",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "2027–2029申請已開放，台灣相關生命科學背景可競爭EMJM資助；最新指南更新英文證明與線上測驗規則。"
+      "updateSummary": "2027–2029申請已開放，台灣相關生命科學背景可競爭EMJM資助；最新指南更新英文證明與線上測驗規則。",
+      "publishedVerifiedAt": "2026-12-18T21:46:50.452740+00:00"
     }
   ],
-  "socialPosts": [],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGwwxgE6Uy",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGwwxgE6Uy",
+      "articleUrl": "https://globalednews.com/news/yale-early-action-2031-results-and-next-steps/",
+      "publishedAt": "2026-12-18T21:52:14.000Z",
+      "verifiedAt": "2026-12-18T21:53:36.026Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:53:36.026Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/news-threads-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:53:36.026Z"
+    },
+    {
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhGw68mgN5h",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhGw68mgN5h/",
+      "publishedAt": "2026-12-18T21:53:41.000Z",
+      "campaign": "news",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/yale-early-action-2031-results-and-next-steps/",
+      "verifiedAt": "2026-12-18T21:54:42.050Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:54:42.050Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/news-instagram-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:54:42.050Z"
+    },
+    {
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7539810221494546432",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539810221494546432/",
+      "publishedAt": "2026-12-19T05:54:00+08:00",
+      "timePrecision": "minute",
+      "timeEvidence": "Native newly published post shows 剛剛 at 05:54 Taipei",
+      "campaign": "news",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/yale-early-action-2031-results-and-next-steps/",
+      "verifiedAt": "2026-12-18T21:54:42.050Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:54:42.050Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/news-linkedin-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:54:42.050Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGxQcoE3iQ",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxQcoE3iQ",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "publishedAt": "2026-12-18T21:56:34.000Z",
+      "verifiedAt": "2026-12-18T21:58:31.687Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:58:31.687Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/scholarship-threads-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:58:31.687Z",
+      "topic": "獎學金",
+      "replies": [
+        {
+          "id": "DhGxRGJk-J2",
+          "parentId": "DhGxQcoE3iQ",
+          "rootId": "DhGxQcoE3iQ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxRGJk-J2",
+          "publishedAt": "2026-12-18T21:56:39.000Z",
+          "verifiedAt": "2026-12-18T21:58:31.687Z",
+          "status": "PUBLISHED",
+          "text": "① MULTIPHASE｜法國等歐洲合作校／永續工程碩士\n獲選者有每月€1,400及學費、保險支持；相關理工學士、成績至少滿分65%，並須符合近年畢業及英文條件。2027/1/31 23:59巴黎截止（台北2/1 06:59）。詳情：https://globalednews.com/scholarships/items/2026-12-multiphase-sustainable-engineering-2027/"
+        },
+        {
+          "id": "DhGxRhRk0KC",
+          "parentId": "DhGxRGJk-J2",
+          "rootId": "DhGxQcoE3iQ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxRhRk0KC",
+          "publishedAt": "2026-12-18T21:56:42.000Z",
+          "verifiedAt": "2026-12-18T21:58:31.687Z",
+          "status": "PUBLISHED",
+          "text": "② NucPhys｜西班牙、法國、義大利／核物理碩士\nEMJM獲選者可獲每月€1,400等支持；以物理背景為主，其他相關科系依規則評選，需B2英文證明。2027/1/15 23:59 CET截止（台北1/16 06:59）。2027–29不提供INFN獎學金。詳情：https://globalednews.com/scholarships/items/2026-12-nucphys-nuclear-physics-2027/"
+        },
+        {
+          "id": "DhGxSCmk2dF",
+          "parentId": "DhGxRhRk0KC",
+          "rootId": "DhGxQcoE3iQ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxSCmk2dF",
+          "publishedAt": "2026-12-18T21:56:47.000Z",
+          "verifiedAt": "2026-12-18T21:58:31.687Z",
+          "status": "PUBLISHED",
+          "text": "③ IDOH Next｜歐洲合作校／感染疾病與One Health碩士\n相關生命科學背景可競爭EMJM資助，歐盟架構為每月€1,400，實際依授獎文件；須符合學位、英文及線上測驗規定。2027/1/15截止，官網未明示時區，宜提前完成。招生15–25人不是獎學金數。詳情：https://globalednews.com/scholarships/items/2026-12-idoh-next-one-health-2027/"
+        },
+        {
+          "id": "DhGxTnWkx3W",
+          "parentId": "DhGxSCmk2dF",
+          "rootId": "DhGxQcoE3iQ",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxTnWkx3W",
+          "publishedAt": "2026-12-18T21:56:59.000Z",
+          "verifiedAt": "2026-12-18T21:58:31.687Z",
+          "status": "PUBLISHED",
+          "text": "最新環球教育新聞\n耶魯早申錄取率升至約11.2%，但錄取人數較去年少；讀懂數字後，再安排自己的申請下一步。\nhttps://globalednews.com/news/yale-early-action-2031-results-and-next-steps/\n\n追蹤環球教育新聞，免費加入會員：https://globalednews.com/newsletter/\n每週收到最新國際教育新聞與新增國際獎學金摘要、詳情連結。"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "status": "PUBLISHED",
+      "id": "7539811320347475968",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539811320347475968/",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "publishedAt": "2026-12-19T05:58:00+08:00",
+      "timePrecision": "minute",
+      "verifiedAt": "2026-12-18T21:59:08.457Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:59:08.457Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/scholarship-linkedin-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:59:08.457Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGxdJpgzqh",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhGxdJpgzqh/",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "publishedAt": "2026-12-18T21:58:20.000Z",
+      "verifiedAt": "2026-12-18T21:59:26.627Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:59:26.627Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/scholarship-instagram-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:59:26.627Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGxjYSk1xI",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxjYSk1xI",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "publishedAt": "2026-12-18T21:59:09.000Z",
+      "verifiedAt": "2026-12-18T21:59:40.970Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T21:59:40.970Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/study-abroad-threads-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T21:59:40.970Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGxuFjEzzQ",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhGxuFjEzzQ",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "publishedAt": "2026-12-18T22:00:36.000Z",
+      "verifiedAt": "2026-12-18T22:01:34.738Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T22:01:34.738Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/taiwan-universities-threads-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T22:01:34.738Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "status": "PUBLISHED",
+      "id": "7539812010327465984",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539812010327465984/",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "publishedAt": "2026-12-19T06:01:00+08:00",
+      "timePrecision": "minute",
+      "verifiedAt": "2026-12-18T22:01:50.303Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T22:01:50.303Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/study-abroad-linkedin-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T22:01:50.303Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGxyQ9gkbE",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhGxyQ9gkbE/",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "publishedAt": "2026-12-18T22:01:13.000Z",
+      "verifiedAt": "2026-12-18T22:02:15.877Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T22:02:15.877Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/study-abroad-instagram-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T22:02:15.877Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "status": "PUBLISHED",
+      "id": "7539812544572719104",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7539812544572719104/",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "publishedAt": "2026-12-19T06:03:00+08:00",
+      "timePrecision": "minute",
+      "nativeTimeEvidence": "Public post displayed 2 分 at 06:05 Taipei",
+      "verifiedAt": "2026-12-18T22:05:55.928Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T22:05:55.928Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/linkedin-taiwan-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T22:05:55.928Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "id": "DhGyS5ogDXJ",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhGyS5ogDXJ/",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "publishedAt": "2026-12-18T22:05:40.000Z",
+      "verifiedAt": "2026-12-18T22:06:24.300Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-18T22:06:24.300Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-19/instagram-taiwan-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-18T22:06:24.300Z"
+    }
+  ],
   "gaps": [
-    "Content prepared; full build, deployment, native publication, acceptance and historical rewrites pending"
+    "news/facebook: native monthly link quota exhausted (8/8)",
+    "scholarship/facebook: native monthly link quota exhausted (8/8)",
+    "study-abroad/facebook: native monthly link quota exhausted (8/8)"
   ],
   "preflight": {
-    "note": "Native identities and composer/media entrances observed. New FB currently also selects unrelated peter.chen72; deselect before publishing. Current link quota not established.",
+    "note": "All five native account identities and publishing entrances verified. Unrelated Instagram destination deselected on new Facebook page before upload; Facebook-only post published and read back. Main Facebook quota confirmed exhausted at 05:52 Taipei.",
     "accountsCheckedAt": "2026-12-19T05:00:35.987365+08:00",
     "accounts": [
       "FB LTUOSSDTaiwan",
@@ -576,7 +912,7 @@
       "FB 61595164194381"
     ]
   },
-  "lastCheckpointAt": "2026-12-18T21:19:04.462Z",
+  "lastCheckpointAt": "2026-12-18T22:07:53.370Z",
   "security": {
     "status": "PASS",
     "high": 0,
@@ -586,9 +922,15 @@
     "regressionTests": 4
   },
   "verification": {
-    "checkedAt": "2026-12-19T05:05:03.2931108+08:00",
+    "checkedAt": "2026-12-18T22:07:53.370Z",
     "status": "INCOMPLETE",
-    "evidence": "docs/daily-checks/2026-12-19/verification.txt"
+    "exitCode": 1,
+    "evidence": "docs/daily-checks/2026-12-19/verification.txt",
+    "failures": [
+      "INCOMPLETE 2026-12-19: news/facebook: expected one verified published post, got 0",
+      "INCOMPLETE 2026-12-19: scholarship/facebook: expected one verified published post, got 0",
+      "INCOMPLETE 2026-12-19: study-abroad/facebook: expected one verified published post, got 0"
+    ]
   },
   "researchEvidence": "docs/daily-checks/2026-12-19/research-checkpoint.md",
   "preparedContent": [
@@ -754,7 +1096,7 @@
     "finding": "Read native December19 homepage and latest headlines; current entries concern industry, health, property and culture. No new independently verified international education report selected."
   },
   "archiveRemediation": {
-    "status": "prepared",
+    "status": "complete",
     "articles": [
       {
         "slug": "england-assessment-only-qts-five-year-rule-2026",
@@ -762,7 +1104,8 @@
         "englishUrl": "https://globalednews.com/en/news/england-assessment-only-qts-five-year-rule-2026/",
         "originalPublishedAt": "2026-10-14T05:19:00+08:00",
         "updatedAt": "2026-12-18T21:30:34.576Z",
-        "status": "prepared"
+        "status": "complete",
+        "verifiedAt": "2026-12-18T21:46:50.452740+00:00"
       },
       {
         "slug": "australia-bsb80120-overseas-enrolment-stop-october-2026",
@@ -770,7 +1113,8 @@
         "englishUrl": "https://globalednews.com/en/news/australia-bsb80120-overseas-enrolment-stop-october-2026/",
         "originalPublishedAt": "2026-10-14T05:18:00+08:00",
         "updatedAt": "2026-12-18T21:30:34.576Z",
-        "status": "prepared"
+        "status": "complete",
+        "verifiedAt": "2026-12-18T21:46:50.452740+00:00"
       },
       {
         "slug": "eaie-glasgow-2026-international-education-conference",
@@ -778,11 +1122,15 @@
         "englishUrl": "https://globalednews.com/en/news/eaie-glasgow-2026-international-education-conference/",
         "originalPublishedAt": "2026-10-05T06:35:00+08:00",
         "updatedAt": "2026-12-18T21:30:34.576Z",
-        "status": "prepared"
+        "status": "complete",
+        "verifiedAt": "2026-12-18T21:46:50.452740+00:00"
       }
     ],
     "remainingBefore": 98,
-    "notes": "Three newly rewritten bilingual archive articles; QTS commencement correction disclosed. Preserve original dates; live readback pending."
+    "notes": "Three bilingual archive rewrites deployed and exact long paragraphs checked live; original publication dates retained; QTS commencement correction disclosed.",
+    "commit": "6f5bca19fcef2cc4460c808ac8855a9586af09a3",
+    "liveEvidence": "docs/daily-checks/2026-12-19/live-acceptance.json",
+    "remainingAfter": 95
   },
   "ltuMediaReview": {
     "checkedAt": "2026-12-18T21:30:59.601Z",
@@ -837,7 +1185,7 @@
     },
     "bilingual": {
       "status": "success",
-      "englishPages": 1196,
+      "englishPages": 1197,
       "newTranslations": 0,
       "log": "docs/daily-checks/2026-12-19/bilingual-build.log"
     },
@@ -859,5 +1207,88 @@
       "bilingual": "PASS",
       "seo": "PASS"
     }
+  },
+  "deployment": {
+    "commit": "6f5bca19fcef2cc4460c808ac8855a9586af09a3",
+    "status": "success",
+    "runId": 50394069871,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/50394069871",
+    "verifiedAt": "2026-12-18T21:46:50.452740+00:00"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "images": true,
+    "search": true,
+    "rss": true,
+    "verifiedAt": "2026-12-18T21:49:20.964Z",
+    "evidence": [
+      "docs/daily-checks/2026-12-19/live-acceptance.json",
+      "docs/daily-checks/2026-12-19/browser-acceptance.json",
+      "docs/daily-checks/2026-12-19/search-extra-checks.json"
+    ],
+    "scholarshipThread": {
+      "root": "DhGxQcoE3iQ",
+      "children": 4,
+      "evidence": "docs/social-posts/2026-12-19/scholarship-threads-chain.json",
+      "status": "VERIFIED"
+    }
+  },
+  "newFacebookPagePost": {
+    "campaign": "news",
+    "network": "facebook",
+    "pageId": "61595164194381",
+    "account": "環球國際教育新聞網",
+    "status": "PUBLISHED",
+    "id": "122132328153505473",
+    "publicUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0ZjrQ63UuR2Krbb9F8JY6zcPJLmqn6z8QFS8xV3HMNXv7NUEZio881A8LPo9UPQZLl&id=61595164194381",
+    "articleUrl": "https://globalednews.com/news/yale-early-action-2031-results-and-next-steps/",
+    "publishedAt": "2026-12-19T05:52:00+08:00",
+    "timePrecision": "minute",
+    "verifiedAt": "2026-12-18T21:53:36.026Z",
+    "imageCount": 1,
+    "mediaStatus": "VERIFIED",
+    "mediaVerifiedAt": "2026-12-18T21:53:36.026Z",
+    "mediaKind": "uploaded-photo",
+    "mediaEvidence": "docs/daily-checks/2026-12-19/new-facebook-public.jpg",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-19/new-facebook-public.jpg",
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-18T21:53:36.026Z",
+    "photoAttachments": [
+      {
+        "id": "122132327229505473",
+        "url": "https://www.facebook.com/photo/?fbid=122132327229505473"
+      }
+    ],
+    "photoAttachedAt": "2026-12-18T21:43:27.692Z",
+    "photoReadyEvidence": "Native composer shows completed 1080 x 1350 image with empty copy field; Facebook-only destination 環球國際教育新聞網 asset1355044634361784.",
+    "copyAddedAt": "2026-12-18T21:43:27.951Z"
+  },
+  "facebookLinkQuota": {
+    "foundAt": "2026-12-18T21:52:00.040Z",
+    "account": "LTUOSSDTaiwan",
+    "assetId": "101904929207004",
+    "remaining": 0,
+    "monthlyLimit": 8,
+    "scope": [
+      "news/facebook",
+      "scholarship/facebook",
+      "study-abroad/facebook"
+    ],
+    "reason": "你這個月已用完全部8個 Facebook 連結；適用 Reel、貼文和留言",
+    "attempt": "news native publish returned composer with link limit",
+    "status": "BLOCKED"
+  },
+  "unaffectedSocialCompletedAt": "2026-12-18T22:07:53.370Z",
+  "scholarshipRadar": {
+    "total": 355,
+    "baseline": 352,
+    "newCount": 3,
+    "verifiedAt": "2026-12-18T22:07:53.370Z",
+    "card": "public/images/daily/2026-12-19/scholarship-card.jpg",
+    "rawPageScreenshot": "docs/daily-checks/2026-12-19/radar-live-total-355.jpg",
+    "mobilePreview": "docs/daily-checks/2026-12-19/scholarship-preview.jpg",
+    "note": "Total inventory, not number of currently open opportunities"
   }
 }

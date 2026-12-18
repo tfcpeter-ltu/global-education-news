@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 98,
+  "remaining": 95,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -37,18 +37,6 @@
       "path": "src/pages/news/toronto-presidents-impact-phd-scholarship-2027.md",
       "date": "\"2026-10-14T05:20:00+08:00\"",
       "bodyCjk": 324,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/england-assessment-only-qts-five-year-rule-2026.md",
-      "date": "\"2026-10-14T05:19:00+08:00\"",
-      "bodyCjk": 349,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/australia-bsb80120-overseas-enrolment-stop-october-2026.md",
-      "date": "\"2026-10-14T05:18:00+08:00\"",
-      "bodyCjk": 363,
       "needsEditorialReview": true
     },
     {
@@ -103,12 +91,6 @@
       "path": "src/pages/news/edinburgh-five-week-strike-student-guidance-2026.md",
       "date": "\"2026-10-05T06:40:00+08:00\"",
       "bodyCjk": 294,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/eaie-glasgow-2026-international-education-conference.md",
-      "date": "\"2026-10-05T06:35:00+08:00\"",
-      "bodyCjk": 297,
       "needsEditorialReview": true
     },
     {
@@ -592,7 +574,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-08T09:07:26.362300+08:00",
+  "updatedAt": "2026-12-18T21:55:32.277Z",
   "completedBatches": [
     {
       "date": "2026-11-07",

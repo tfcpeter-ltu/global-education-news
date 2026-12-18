@@ -1,0 +1,15 @@
+{
+  "foundAt": "2026-12-18T21:52:00.040Z",
+  "account": "LTUOSSDTaiwan",
+  "assetId": "101904929207004",
+  "remaining": 0,
+  "monthlyLimit": 8,
+  "scope": [
+    "news/facebook",
+    "scholarship/facebook",
+    "study-abroad/facebook"
+  ],
+  "reason": "你這個月已用完全部8個 Facebook 連結；適用 Reel、貼文和留言",
+  "attempt": "news native publish returned composer with link limit",
+  "status": "BLOCKED"
+}
