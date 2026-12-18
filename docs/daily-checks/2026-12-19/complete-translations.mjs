@@ -1,0 +1,2 @@
+import fs from 'node:fs';
+const p='src/data/i18n/en-overrides.json',en=JSON.parse(fs.readFileSync(p));en['179 筆']='179 results';en['2026年12月19日 05:30']='19 December 2026, 05:30';for(const a of JSON.parse(fs.readFileSync('docs/daily-checks/2026-12-19/archive-content.json')))en[a.title[0]+'｜環球教育新聞網 Global Education News']=a.title[1]+' | Global Education News';fs.writeFileSync(p,JSON.stringify(en,null,2)+'\n');

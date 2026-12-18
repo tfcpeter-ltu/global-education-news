@@ -1,0 +1,32 @@
+{
+  "status": "success",
+  "astro": {
+    "status": "success",
+    "pages": 867,
+    "log": "docs/daily-checks/2026-12-19/astro-build.log"
+  },
+  "bilingual": {
+    "status": "success",
+    "englishPages": 1196,
+    "newTranslations": 0,
+    "log": "docs/daily-checks/2026-12-19/bilingual-build.log"
+  },
+  "regressions": {
+    "newsDepth": 3,
+    "scholarshipStatus": "PASS",
+    "facebookPhotoEvidence": "PASS",
+    "vlogBuilt": "PASS",
+    "publicServiceSafety": "PASS"
+  },
+  "checkedAt": "2026-12-18T21:37:35.964Z",
+  "completedAt": "2026-12-18T21:39:55.936Z",
+  "validation": {
+    "bilingualGroups": 1197,
+    "canonicalSitemapUrls": 7122,
+    "seoEntryPages": 11,
+    "newsArticleSchemas": 297,
+    "search": "PASS",
+    "bilingual": "PASS",
+    "seo": "PASS"
+  }
+}
