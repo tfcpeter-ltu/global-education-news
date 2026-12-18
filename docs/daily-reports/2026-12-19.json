@@ -2,7 +2,7 @@
   "date": "2026-12-19",
   "startedAt": "2026-12-19T05:00:35.9840216+08:00",
   "status": "blocked",
-  "currentPhase": "VERIFY",
+  "currentPhase": "BLOCKED_EXTERNAL",
   "baselineCommit": "493d44601c4af07081374d37003f6eba65c8318d",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -912,7 +912,7 @@
       "FB 61595164194381"
     ]
   },
-  "lastCheckpointAt": "2026-12-18T22:07:53.370Z",
+  "lastCheckpointAt": "2026-12-18T22:13:44.448Z",
   "security": {
     "status": "PASS",
     "high": 0,
@@ -922,7 +922,7 @@
     "regressionTests": 4
   },
   "verification": {
-    "checkedAt": "2026-12-18T22:07:53.370Z",
+    "checkedAt": "2026-12-18T22:13:58.833Z",
     "status": "INCOMPLETE",
     "exitCode": 1,
     "evidence": "docs/daily-checks/2026-12-19/verification.txt",
@@ -1209,11 +1209,12 @@
     }
   },
   "deployment": {
-    "commit": "6f5bca19fcef2cc4460c808ac8855a9586af09a3",
+    "commit": "0fd7a59c76325045a764b18f9f2a331efc0183ee",
     "status": "success",
-    "runId": 50394069871,
-    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/50394069871",
-    "verifiedAt": "2026-12-18T21:46:50.452740+00:00"
+    "runId": 50398662254,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/50398662254",
+    "verifiedAt": "2026-12-18T22:13:13.013738+00:00",
+    "evidence": "docs/daily-checks/2026-12-19/deployment-evidence.json"
   },
   "acceptance": {
     "desktop": true,
@@ -1222,11 +1223,12 @@
     "images": true,
     "search": true,
     "rss": true,
-    "verifiedAt": "2026-12-18T21:49:20.964Z",
+    "verifiedAt": "2026-12-18T22:13:13.013738+00:00",
     "evidence": [
       "docs/daily-checks/2026-12-19/live-acceptance.json",
       "docs/daily-checks/2026-12-19/browser-acceptance.json",
-      "docs/daily-checks/2026-12-19/search-extra-checks.json"
+      "docs/daily-checks/2026-12-19/search-extra-checks.json",
+      "docs/daily-checks/2026-12-19/card-live-acceptance.json"
     ],
     "scholarshipThread": {
       "root": "DhGxQcoE3iQ",
@@ -1290,5 +1292,13 @@
     "rawPageScreenshot": "docs/daily-checks/2026-12-19/radar-live-total-355.jpg",
     "mobilePreview": "docs/daily-checks/2026-12-19/scholarship-preview.jpg",
     "note": "Total inventory, not number of currently open opportunities"
-  }
+  },
+  "contentDeployment": {
+    "commit": "6f5bca19fcef2cc4460c808ac8855a9586af09a3",
+    "status": "success",
+    "runId": 50394069871,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/50394069871",
+    "verifiedAt": "2026-12-18T21:46:50.452740+00:00"
+  },
+  "unaffectedWorkCompletedAt": "2026-12-18T22:13:44.448Z"
 }
