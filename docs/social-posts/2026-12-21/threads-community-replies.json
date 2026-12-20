@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-21",
+  "account": "ltuossdtw",
+  "status": "complete",
+  "searched": [
+    "留學 (relevance and recent)",
+    "獎學金",
+    "留學申請",
+    "留學申請 recent, 12 visible results"
+  ],
+  "excluded": [
+    {
+      "originalUrl": "https://www.threads.com/@ivy0_00001/post/DgpEA13kpuS",
+      "reason": "already answered by this account",
+      "existingReply": "https://www.threads.com/@ltuossdtw/post/Dg8_fiTCBp9"
+    },
+    {
+      "originalUrl": "https://www.threads.com/@iwannagotospain/post/DhIinRqoFMI",
+      "reason": "already answered by this account; author thanked response",
+      "existingReply": "https://www.threads.com/@ltuossdtw/post/DhJ41baCHYZ"
+    },
+    {
+      "originalUrl": "https://www.threads.com/@silent.__53/post/Dg-EIJ4GrQC",
+      "reason": "already answered by this account; author acknowledged response",
+      "existingReply": "https://www.threads.com/@ltuossdtw/post/DhEvUBJiHOv"
+    }
+  ],
+  "replies": [
+    {
+      "account": "ltuossdtw",
+      "originalUrl": "https://www.threads.com/@ning__niniii/post/DhLLBz6jhLb",
+      "id": "DhL6GCpk5HT",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhL6GCpk5HT",
+      "publishedAt": "2026-12-20T21:49:59.000Z",
+      "verifiedAt": "2026-12-20T21:50:53.136Z",
+      "status": "PUBLISHED",
+      "text": "看到你補充是教育轉 management／marketing，可以先找招生條件明列「any discipline」的課程，別先因跨科系就排除自己。例如 Bristol 的2027 MSc Management 官網接受任何學科背景，通常要求相當於英國二等一學位，仍須符合英語與個別審查，並非保證錄取：\nhttps://www.bristol.ac.uk/study/postgraduate/taught/msc-management/\n\n比較英、澳、加時，建議用「整段學費＋每月房租生活費×實際月數＋保險、簽證與機票」算總額；先別只比單月生活費。你預計哪一年入學、含學費的總預算大約多少？有了城市和課程長度才比較得準。\n—環球教育新聞",
+      "officialSources": [
+        "https://www.bristol.ac.uk/study/postgraduate/taught/msc-management/"
+      ],
+      "dedupe": "All six prior replies read; no own reply. Repository history search had no matching root. Existing three already-answered questions excluded.",
+      "readback": "Public permalink showed own account, full text, official link and DOM time."
+    }
+  ],
+  "checkedAt": "2026-12-20T21:47:52.846Z"
+}
