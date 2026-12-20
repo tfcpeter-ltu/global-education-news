@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 95,
+  "remaining": 92,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -31,24 +31,6 @@
       "path": "src/pages/news/ireland-student-housing-capacity-debate-2026.md",
       "date": "\"2026-10-16T05:19:15.898652+08:00\"",
       "bodyCjk": 230,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/toronto-presidents-impact-phd-scholarship-2027.md",
-      "date": "\"2026-10-14T05:20:00+08:00\"",
-      "bodyCjk": 324,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/the-2027-asia-universities-rise.md",
-      "date": "\"2026-10-08T05:45:00+08:00\"",
-      "bodyCjk": 221,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/uk-chip-design-doctoral-award-2026.md",
-      "date": "\"2026-10-08T05:40:00+08:00\"",
-      "bodyCjk": 239,
       "needsEditorialReview": true
     },
     {
@@ -574,7 +556,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-18T21:55:32.277Z",
+  "updatedAt": "2026-12-20T22:21:30.584Z",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -774,31 +756,43 @@
       "commit": "98f87c524a688d199be82235eb67e6f7be5958ce",
       "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
       "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
+    },
+    {
+      "date": "2026-12-21",
+      "count": 3,
+      "slugs": [
+        "toronto-presidents-impact-phd-scholarship-2027",
+        "uk-chip-design-doctoral-award-2026",
+        "the-2027-asia-universities-rise"
+      ],
+      "commit": "e02021e37ba4e19cafcf47f33f266c73a067c321",
+      "verifiedAt": "2026-12-20T22:00:52.785850+00:00",
+      "liveEvidence": "docs/daily-checks/2026-12-21/live-acceptance.json"
     }
   ],
   "lastBatch": {
-    "date": "2026-12-08",
+    "date": "2026-12-21",
     "count": 3,
     "slugs": [
-      "japan-student-residence-june-2026",
-      "france-bac-2027-registration-regional-deadlines",
-      "france-apprenticeship-tax-unallocated-balance-2027"
+      "toronto-presidents-impact-phd-scholarship-2027",
+      "uk-chip-design-doctoral-award-2026",
+      "the-2027-asia-universities-rise"
     ],
-    "commit": "98f87c524a688d199be82235eb67e6f7be5958ce",
-    "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
-    "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
+    "commit": "e02021e37ba4e19cafcf47f33f266c73a067c321",
+    "verifiedAt": "2026-12-20T22:00:52.785850+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-21/live-acceptance.json"
   },
   "lastCompleted": {
-    "date": "2026-12-08",
+    "date": "2026-12-21",
     "count": 3,
     "slugs": [
-      "japan-student-residence-june-2026",
-      "france-bac-2027-registration-regional-deadlines",
-      "france-apprenticeship-tax-unallocated-balance-2027"
+      "toronto-presidents-impact-phd-scholarship-2027",
+      "uk-chip-design-doctoral-award-2026",
+      "the-2027-asia-universities-rise"
     ],
-    "commit": "98f87c524a688d199be82235eb67e6f7be5958ce",
-    "verifiedAt": "2026-12-08T09:07:26.362300+08:00",
-    "liveEvidence": "docs/daily-checks/2026-12-08/live-http-seo.json"
+    "commit": "e02021e37ba4e19cafcf47f33f266c73a067c321",
+    "verifiedAt": "2026-12-20T22:00:52.785850+00:00",
+    "liveEvidence": "docs/daily-checks/2026-12-21/live-acceptance.json"
   },
-  "lastVerifiedAt": "2026-12-12T22:00:06.484479+00:00"
+  "lastVerifiedAt": "2026-12-20T22:21:30.584Z"
 }

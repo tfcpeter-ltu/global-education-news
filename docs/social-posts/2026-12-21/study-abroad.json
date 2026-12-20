@@ -24,7 +24,23 @@
   "imageAlt": "奧塔哥鐘樓：1879年校舍與1931年的鐘",
   "CTA": "追蹤並免費加入會員",
   "copyVersion": "2026-12-21-v1",
-  "status": "prepared-awaiting-live-readback",
+  "status": "PARTIALLY_PUBLISHED",
   "verifiedAt": "2026-12-20T21:31:49.684Z",
-  "xCopy": ""
+  "xCopy": "",
+  "published": [
+    {
+      "network": "threads",
+      "id": "DhL8uCYEw8K",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhL8uCYEw8K"
+    },
+    {
+      "network": "linkedin",
+      "id": "7540540032269557760",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E9%80%99%E5%BA%A7%E9%90%98%E6%A8%93%E8%90%BD%E6%88%90%E5%BE%8C%E4%BA%94%E5%8D%81%E5%A4%9A%E5%B9%B4%E6%89%8D%E8%A3%9D%E4%B8%8A%E9%90%98-%E8%AA%8D%E8%AD%98%E7%B4%90%E8%A5%BF%E8%98%AD%E5%A5%A7%E5%A1%94%E5%93%A5%E5%A4%A7%E5%AD%B8%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%BE%9E%E4%B8%80%E5%80%8B%E6%A0%A1%E5%9C%92%E7%96%91%E5%95%8F%E9%96%8B%E5%A7%8B-share-7540540032269557760-HlVb/"
+    }
+  ],
+  "missing": [
+    "study-abroad/facebook",
+    "study-abroad/instagram"
+  ]
 }

@@ -1,0 +1,36 @@
+{
+  "verifiedAt": "2026-12-20T22:17:25.034Z",
+  "desktop": true,
+  "mobile": true,
+  "mobileViewport": {
+    "width": 390,
+    "height": 844
+  },
+  "mobileNewsLayout": {
+    "images": [
+      {
+        "alt": "美國國會大廈外觀，2024年攝影",
+        "loaded": true
+      }
+    ],
+    "scrollWidth": 375,
+    "viewport": 390
+  },
+  "scholarshipTotal": 358,
+  "search": {
+    "enter": "MUrCS returned 1",
+    "combined": "UK/Finland/Spain + masters + open returned MUrCS 1",
+    "button": "No-match query returned 0 and clear-filter guidance",
+    "clear": "Restored 358",
+    "showMore": {
+      "before": 24,
+      "after": 48
+    }
+  },
+  "screenshots": [
+    "news-desktop.jpg",
+    "news-mobile.jpg",
+    "radar-live-total-358.jpg",
+    "radar-mobile-search.jpg"
+  ]
+}

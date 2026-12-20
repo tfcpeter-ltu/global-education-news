@@ -1,0 +1,27 @@
+Browser tab: 231035853, Title: "(4) Facebook", URL: "https://www.facebook.com/LTUOSSDTaiwan/".
+The following is a diff from the previous accessibility tree with ~ and + representing changed and added elements, respectively. Removed elements are summarized by ID range.
+~							13 link Description: Reel, Value: facebook.com/reel/?s=tab
+~							15 link Description: 創作者主控板, Value: facebook.com/professional_dashboard/?ref=tab_bar
+~							19 link Description: 遊戲, Value: facebook.com/gaming/play/?store_visit_source=gaming_tab
+~								55 link Description: 廣告中心, Value: facebook.com/100082986230027/ad_center/?ref_source=www_profile_plus_left_nav_ad_center_button
+~								56 link Description: 刊登廣告, Value: facebook.com/ad_center/create/consolidatedad/?entry_point=www_pages_product_picker&page_id=101904929207004
+~										72 link Description: Meta 驗證, Value: business.facebook.com/latest/settings/mv4b/?nav_ref=mv4b_fb_profile_plus_nav_action_section&entry_point=mv4b_fb_profile_plus_nav_action_section&lp_entry_point=mv4b_fb_profile_plus_nav_action_section
+~										73 link Description: 潛在顧客中心，在新分頁開啟, Value: facebook.com/latest/leads_center?asset_id=101904929207004&nav_ref=manage_page_ap_plus_left_nav_leads_center_button
+~										74 link Description: Meta Business Suite，1 則通知，在新分頁開啟, Value: facebook.com/latest/?asset_id=101904929207004&nav_ref=manage_page_ap_plus_left_nav_mbs_button
+~							85 link Description: 查看個人檔案封面相片, Value: facebook.com/photo/?fbid=977417975034401&set=a.107747312001476
+~							87 link (collapsed) Description: LTU OSSD #1加拿大 台加高中雙聯學制, Value: facebook.com/photo/?fbid=667969852645883&set=a.107747322001475&__tn__=%3C, Secondary Actions: Expand
+~									97 link Description: 聯絡我們, Value: l.facebook.com/l.php?u=https%3A%2F%2Flin.ee%2FBCbxzlv%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETE2RFhSRlRCejRIRWJmcUlVc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH1c0DN91T_fVBiO9wTv9A55Eby8DxcrpJzSUE0OydLXGpSwf07mZ-PhpF20l_aem_TgW4pGxUiVyYbJp6nSfPJQ&h=AUCz2MKgTBLIwsVXjyyYsY-NkczIkKZpuALBe9xn7SBqfyr1HRZ4xnmabr_4dgXJpucHaaEAt3zailO7ZYWiIPIJ4w4KyiHw6Q0N7SNB23o2WxpAm7tV1jxGKS99kxBpHnNKOANbZ88Fmq3Kj0eW1A
+~										141 link Description: 明德路365號學思樓F714-F715, Taipei, Taiwan, 112, Value: l.facebook.com/l.php?u=https%3A%2F%2Fwww.bing.com%2Fmaps%2Fdefault.aspx%3Fv%3D2%26pc%3DFACEBK%26mid%3D8100%26where1%3D25.11755%252C%2520121.52134%26FORM%3DFBKPL1%26name%3D%25E6%2598%258E%25E5%25BE%25B7%25E8%25B7%25AF365%25E8%2599%259F%25E5%25AD%25B8%25E6%2580%259D%25E6%25A8%2593F714-F715%252C%2520Taipei%252C%2520Taiwan%252C%2520112%26mkt%3Den-US%26fbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETE2RFhSRlRCejRIRWJmcUlVc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH7QKwqeH9H-4rxWfieDP-c73cCCnFziqPFzM4s9y8_6uHQReRjqu5KSFVji1_aem_0ySmxcv_wlCAjcjzJGz_XQ&h=AUCl6iUAxSzz_oLcPxGCMqNu1jeCpMBRUTZs5VKEL8ISMJ0K1BFquwI7246B8CH1Lvxp6tkg_yX0BEZeAO_wBjy3Ew_KZfYXbfyzxWmcx06GiBUpk4G527PjvHlWWT4EnRb0eC4irlh0yXxhOFIs
+~										147 link Description: ossdtw.com, Value: l.facebook.com/l.php?u=http%3A%2F%2Fwww.ossdtw.com%2F%3Ffbclid%3DIwZXh0bgNhZW0CMTAAcGRvZgVicmlkETE2RFhSRlRCejRIRWJmcUlVc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABH48TpV0oM0vouiJytcujwElWenOUapRsZ4epv_766PpA0UfywG6GI4pSaHf-_aem_MYhblVyFIUsy9ydt7ySSdg&h=AUB1IdVAstHzfgfop6yTPBL2Xcv5vIuBiJoHicSOHfyGVSIx6QQnZg3dMEYtbhAKA9QrToa7YkjKabfNlzs5fAx2mLUgMSMZtO5xnjom0PyieuXrg-ZPGcJTbrMqKmFbkICokGR68CYw-5TX1rEE
+~								165 link Description: LTU OSSD #1加拿大 台加高中雙聯學制, Value: facebook.com/LTUOSSDTaiwan?__cft__%5B0%5D=AZi2-S6L1a74oHLKOnz_2wvCQkk4SVLPZ_I0Mr8tVWzoog27lJfzmtZc16J0EVYDIstBvGy6SMenkyPYGzMfrmwOuV2XolYl4VVp5Rgs5Y8mvMLo8JPsEQ5SsHd-8SCN-Ur0XTmI88y8cIvhjV5w7q-GcLJWfr8opTzcowmkk94lYqQLspAFaAYARZ2ZwoYWtOGJ5uw&__tn__=%253C%253C%252CP-R
+~									167 link Description: LTU OSSD #1加拿大 台加高中雙聯學制, Value: facebook.com/LTUOSSDTaiwan?__cft__%5B0%5D=AZi2-S6L1a74oHLKOnz_2wvCQkk4SVLPZ_I0Mr8tVWzoog27lJfzmtZc16J0EVYDIstBvGy6SMenkyPYGzMfrmwOuV2XolYl4VVp5Rgs5Y8mvMLo8JPsEQ5SsHd-8SCN-Ur0XTmI88y8cIvhjV5w7q-GcLJWfr8opTzcowmkk94lYqQLspAFaAYARZ2ZwoYWtOGJ5uw&__tn__=-UC%252CP-R
+~								169 link Description: 20小時，20小時前, Value: facebook.com/LTUOSSDTaiwan/?__cft__%5B0%5D=AZi2-S6L1a74oHLKOnz_2wvCQkk4SVLPZ_I0Mr8tVWzoog27lJfzmtZc16J0EVYDIstBvGy6SMenkyPYGzMfrmwOuV2XolYl4VVp5Rgs5Y8mvMLo8JPsEQ5SsHd-8SCN-Ur0XTmI88y8cIvhjV5w7q-GcLJWfr8opTzcowmkk94lYqQLspAFaAYARZ2ZwoYWtOGJ5uw&__tn__=%252CO%252CP-R#?faa
++			195 button 新訊息
++	196 container
++		197 container
++			198 image Monica
++			199 text (opacity: 0) Ctrl+M
++		200 container
++			201 image
++			202 text 解釋
+The focused UI element is 0 AXWebArea (4) Facebook, URL: facebook.com/LTUOSSDTaiwan/

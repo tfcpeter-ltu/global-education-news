@@ -1,0 +1,14 @@
+{
+  "observedAt": "2026-12-20T22:02:09.491Z",
+  "account": "LTUOSSDTaiwan",
+  "asset": "101904929207004",
+  "attempt": "news native uploaded-photo publish",
+  "remainingLinks": 0,
+  "status": "BLOCKED_EXTERNAL",
+  "affected": [
+    "news/facebook",
+    "scholarship/facebook",
+    "study-abroad/facebook"
+  ],
+  "note": "One normal submit returned remaining zero links. No repeat submit, upgrade, link obfuscation or other workaround."
+}

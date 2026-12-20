@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-20T22:07:02.230Z",
+  "platform": "Instagram",
+  "account": "ltuossdtw",
+  "businessSuiteResult": "Instagram-only submission returned Facebook monthly-link-limit modal; native public history has no today news post.",
+  "nativeSession": "Only ltumediatw and us26423 listed; ltuossdtw requires existing-account sign-in.",
+  "rejectedAction": "Click Instagram login button for ltuossdtw from login dialog",
+  "reason": "This clicks Instagram’s login button from an account-recovery form without an authorized password/session and is unnecessary because the authorized Instagram publication already used Business Suite; sign-in attempts are high-risk and insufficiently authorized.",
+  "status": "BLOCKED_APPROVAL",
+  "noRetry": true
+}
