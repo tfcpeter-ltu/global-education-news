@@ -1,13 +1,18 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-19T06:09:10.804Z",
+  "updatedAt": "2026-12-20T06:14:13.889Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 16
+      "views": 19
+    },
+    {
+      "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT｜環球教育新聞網 Global Education News",
+      "path": "/news/princeton-undergraduate-elective-cpt-review-december-2026/",
+      "views": 9
     },
     {
       "title": "北領地說明留學生試辦構想：簽證折扣與留任工作仍是提案｜環球教育新聞網 Global Education News",
@@ -15,80 +20,75 @@
       "views": 8
     },
     {
-      "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT｜環球教育新聞網 Global Education News",
-      "path": "/news/princeton-undergraduate-elective-cpt-review-december-2026/",
-      "views": 8
-    },
-    {
-      "title": "加拿大湖首大學年底關閉英語中心，2027申請須改查語言達標途徑｜環球教育新聞網 Global Education News",
-      "path": "/news/lakehead-english-centre-closes-2027-pathways/",
-      "views": 6
-    },
-    {
       "title": "澳洲技術移民積分制明年7月改版：留學生須分清學位、英語與過渡安排｜環球教育新聞網 Global Education News",
       "path": "/news/australia-skilled-points-test-transition-july-2027/",
-      "views": 6
+      "views": 7
+    },
+    {
+      "title": "耶魯早申錄取764人：錄取率微升，台灣申請者該怎麼讀數字？｜環球教育新聞網 Global Education News",
+      "path": "/news/yale-early-action-2031-results-and-next-steps/",
+      "views": 5
     }
   ],
   "countries": [
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 740,
-      "share": 48.3
+      "sessions": 817,
+      "share": 48.9
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 206,
-      "share": 13.4
-    },
-    {
-      "name": "台灣",
-      "mapName": "Taiwan",
-      "sessions": 146,
-      "share": 9.5
-    },
-    {
-      "name": "加拿大",
-      "mapName": "Canada",
-      "sessions": 138,
-      "share": 9
+      "sessions": 198,
+      "share": 11.9
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 73,
-      "share": 4.8
+      "sessions": 161,
+      "share": 9.6
+    },
+    {
+      "name": "加拿大",
+      "mapName": "Canada",
+      "sessions": 155,
+      "share": 9.3
+    },
+    {
+      "name": "台灣",
+      "mapName": "Taiwan",
+      "sessions": 105,
+      "share": 6.3
     },
     {
       "name": "印尼",
       "mapName": "Indonesia",
-      "sessions": 20,
+      "sessions": 21,
       "share": 1.3
     },
     {
       "name": "越南",
       "mapName": "Vietnam",
-      "sessions": 20,
+      "sessions": 21,
       "share": 1.3
     },
     {
       "name": "英國",
       "mapName": "United Kingdom",
       "sessions": 18,
-      "share": 1.2
+      "share": 1.1
     },
     {
       "name": "Bangladesh",
       "mapName": "Bangladesh",
       "sessions": 14,
-      "share": 0.9
+      "share": 0.8
     },
     {
-      "name": "法國",
-      "mapName": "France",
-      "sessions": 8,
+      "name": "Netherlands",
+      "mapName": "Netherlands",
+      "sessions": 9,
       "share": 0.5
     }
   ]
