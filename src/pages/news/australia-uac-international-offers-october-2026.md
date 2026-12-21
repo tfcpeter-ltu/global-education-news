@@ -1,7 +1,7 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "澳洲UAC國際生10月16日放榜：10月11日前可調整志願序"
-description: "UAC公布國際申請者10月16日無條件錄取輪次，志願調整截止為10月11日23:59；適用資格與院校參與情形須分別核對。"
+title: "澳洲UAC放榜怎麼看：國際申請要分清期限、志願與有條件錄取"
+description: "十月輪次已結束；更新國際申請與一般本科指南的差別，避免把不同管道的志願數、錄取數及截止日混用。"
 date: "2026-10-06T06:25:00+08:00"
 author: "LTU Global Education News 編輯部"
 category: "澳洲高等教育"
@@ -11,23 +11,29 @@ image: "/images/share-photos/69f611d8fea853f7bd7bab3a.jpg"
 imageAlt: "澳洲雪梨大學校園資料照"
 imageCredit: "Jason Tong／CC BY 2.0；裁切為社群預覽尺寸"
 imageSource: "https://commons.wikimedia.org/wiki/File:Main_Quadrangle%2C_University_of_Sydney_(cropped).jpg"
-sources:
-  - label: "UAC｜International applications and offers"
-    url: "https://uac.edu.au/index.php/current-applicants/international-applications-and-offers"
-  - label: "UAC｜Institutions participating in offer rounds"
-    url: "https://uac.edu.au/current-applicants/undergraduate-applications-and-offers/institutions-in-offer-rounds"
-  - label: "Charles Sturt University｜How university offer rounds work"
-    url: "https://insight.study.csu.edu.au/uni-offer-rounds-how-do-they-work/"
+sources: [{"label": "UAC — international applications and offers", "url": "https://uac.edu.au/index.php/current-applicants/international-applications-and-offers"}, {"label": "Charles Sturt University — how offer rounds work", "url": "https://insight.study.csu.edu.au/uni-offer-rounds-how-do-they-work/"}]
+
+updated: "2026-12-22T05:31:47.810153+08:00"
 ---
 
-澳洲 Universities Admissions Centre（UAC）公布，國際申請者下一個無條件錄取輪次將於 **2026 年 10 月 16 日 07:30**發布；要參與該輪次，須在 **10 月 11 日 23:59**前完成志願調整。
+本篇原於十月六日提醒國際申請者注意十月十六日放榜與十一日志願調整截止，該輪次如今已結束。十二月二十二日重新核對UAC資料，本文補上更重要的判讀方法：先辨認自己的申請管道，再看對應的日期與錄取規則。不能因為都寫UAC，就把不同身分、不同輪次的說明拼成一張行事曆。
 
-## 適用範圍
+UAC國際申請頁列出的十二月輪次，申請與付款日期為十二月十日、調整課程為十二月十八日、放榜為十二月二十三日。下一個一月八日輪次，則列一月二日前申請付款與一月三日前調整課程。這些是該頁所列的國際申請日期，不是所有澳洲大學、研究所或直接申請的共同期限，個別課程也可能較早截止。
 
-UAC國際申請管道主要適用於正在修讀2026澳洲Year 12、IB Diploma或紐西蘭NCEA Level 3，以及符合公告年度條件的申請者。各校是否參與特定輪次仍以UAC逐步更新的院校清單為準。
+查爾斯史都華大學自己的輪次指南，說明年底與年初放榜對中學畢業生的重要性，但其一般本科範例使用的申請日期、志願數及錄取說法，不能整套移到國際申請。兩份資料的價值在於幫讀者理解輪次概念與辨識適用範圍；若只挑一份較早或較方便的日期，反而可能錯過真正適用的程序。
 
-## 對台灣學生與家長的影響
+例如，UAC國際申請頁說可列最多六個課程，每一輪每所院校最多收到一份錄取，依該校志願中符合資格且具競爭力的最高順位處理。一般指南提到的一輪一份錄取與五個志願，不宜當成國際管道的通用限制。這不是多填就一定錄取，也不是每個課程都能各獲一份入學通知；資格與競爭仍須同時成立。
 
-在台修讀IB或其他符合資格課程者，應先確認自己是否走UAC而非直接向大學申請。志願排序會影響同一輪次收到的最高優先合格選項，調整前也應確認課程先修條件、英文門檻與國際生學費。
+另一個容易混淆的是有條件與無條件錄取。UAC說明，申請後取得、列出所選課程的有條件通知，不代表已具備正式入學資格。學生仍需達到學校及課程條件，並在競爭中取得無條件錄取。家長看到通知書時，可先問清楚文件名稱、尚缺哪些條件及回覆期限，不要只因信件出現offer就立刻安排不可退的支出。
 
-查核日期：2026 年 10 月 6 日（台灣時間）。
+對在台灣就讀的學生，第一步是確認學歷與畢業年度是否適用這個管道，而不是看到「國際申請」就直接套用。若透過IB等資格申請，還要核對成績如何送達、學校是否須授權提供結果，以及目標輪次能否及時取得完整資料。這些準備與志願排序不同，不能用調整志願代替補齊學歷或成績文件。
+
+志願表也應反映真正願意就讀的課程。可以把必修內容、上課校區、實作安排與費用分開比較，再決定排序；不要只因擔心沒有錄取，就放入完全不了解的課程。若收到較低志願，應先讀該校接受與註冊說明，再查下一輪選項，不能假設接受後一定能轉到原本想讀的科系或校區。
+
+本文不替個別學生判定簽證資格，也不把入學通知與赴澳許可視為同一份文件。較實用的家庭準備表可以分成申請、錄取、接受、住宿與出發五個階段，每一階段寫上負責機構、待完成條件與可退費界線。這樣即使不同學校的放榜時間不一致，也能看出哪些決定可以先做、哪些應等正式文件再確認。
+
+此次補強保留十月原始發稿日期，並明確標示舊輪次已過。後續操作前，請直接打開UAC當期國際申請頁與目標院校課程說明，確認目前顯示的時區、日期及參與輪次；若帳戶與一般網頁提示不一致，應向UAC或招生單位取得書面確認。不要把本文截圖或轉傳訊息當成永遠有效的截止時間表。
+
+## 資料與報導方法
+
+2026年12月22日補強內容，保留原始發稿日期；以官方文件與獨立來源核對，沒有現場採訪。

@@ -1,33 +1,40 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "CU Denver獲准推進海德拉巴校區：預計2027年8月迎接首屆學生"
-description: "科羅拉多大學丹佛分校取得印度UGC意向函，規劃在海德拉巴設立授予學位據點；首屆仍以最終核准與招生公告為準。"
+title: "CU Denver海德拉巴校區進入第二輪申請：課程已列出，認證仍待核准"
+description: "十二月官網已列商管與電腦科學學位及第二輪期限；十月意向函與正式認證仍須分開理解。"
 date: "2026-10-07T06:20:00+08:00"
 author: "LTU Global Education News 編輯部"
 category: "跨境高等教育"
 topic: "asia"
 tags: ["印度", "美國大學", "跨境校區", "海德拉巴"]
-image: "/images/share-photos/cdf850699f0f134927253308.jpg"
-imageAlt: "美國大學校園資料照，非海德拉巴新校址"
-imageCredit: "Wikimedia Commons授權資料照；版面可能裁切"
-imageSource: "https://commons.wikimedia.org/wiki/File:CMU-Campus-Photo-Sphere.jpg"
-sources:
-  - label: "CU Denver｜海德拉巴據點公告"
-    url: "https://news.ucdenver.edu/university-of-colorado-denver-to-establish-india-location-in-hyderabad/"
-  - label: "India University Grants Commission｜Foreign Higher Educational Institutions"
-    url: "https://www.ugc.gov.in/"
-  - label: "Times Higher Education｜印度海外大學校區背景"
-    url: "https://www.timeshighereducation.com/"
+image: "/images/daily/2026-10-28/us.jpg"
+imageAlt: "丹佛Auraria校區，非印度新校址"
+imageCredit: "Auraria Library / CC BY-SA 4.0"
+imageSource: "https://commons.wikimedia.org/wiki/File:Auraria_Campus_Sunrise.jpg"
+sources: [{"label": "CU Denver — original announcement", "url": "https://news.ucdenver.edu/university-of-colorado-denver-to-establish-india-location-in-hyderabad/"}, {"label": "The PIE — direct interview with the chancellor", "url": "https://thepienews.com/cu-denver-takes-step-towards-india-campus-in-hyderabad/"}, {"label": "CU Denver Hyderabad — current official site", "url": "https://www.hyderabad.cudenver.edu/"}]
+
+updated: "2026-12-22T05:31:47.810153+08:00"
+imageLicense: "CC BY-SA 4.0"
 ---
 
-科羅拉多大學丹佛分校於 **10月6日**宣布，已收到印度大學撥款委員會（UGC）的意向函，得以推進在海德拉巴設立授予學位據點。校方表示，目標於 **2027年8月**迎接首屆學生。
+科羅拉多大學丹佛分校於十月六日宣布取得印度大學撥款委員會的意向函，推進海德拉巴學位據點，目標在二○二七年八月迎接首屆學生。本篇原於十月七日刊登；十二月二十二日重讀文件時，官網已從規畫介紹進入具體課程與第二輪申請資訊，不能繼續把十月的招生進度當成現在狀態。
 
-## 意向函不等於所有程序完成
+最新官網列出四年制商業管理及電腦科學學士，以及一年制電腦科學碩士與加速工商管理碩士。首頁顯示第二輪申請於二○二七年二月八日截止，兩千印度盧比申請費減免至同日；本文只轉述可查到的日期，沒有自行補上截止時刻，也不把減免申請費寫成學費獎學金或保證錄取。
 
-校方將此案描述為美國公立大學首度在印度取得此類進展，也是Telangana邦首個外國大學據點。實際課程、學費、招生名額及最終開課，仍須以UGC後續核准及校方正式招生文件為準。
+同一官網頁尾仍明示：大學已申請把海德拉巴據點及課程納入認證範圍，核准仍在等待中。這使「可以提出申請」與「所有辦學程序完成」成為兩件不同的事。對準備把新校區列入選項的家庭，認證說明不是頁尾可略過的小字，而是評估開課、合約及付款安排之前必須讀懂的條件。
 
-## 對台灣學生的意義
+The PIE十月對校長的採訪，補足當時公告沒有說明的細節：初期地點與班級規模尚在規畫，也沒有確認具體交換或轉學方案。這些採訪反映十月階段，不應拿來否定十二月已列出的課程；反過來說，網站現在使用跨校體驗的宣傳語，也不能自動證明每位學生都能赴美就讀一學期。
 
-跨境校區可能提供不同於赴美本校的學習地點，但學位授予、校區資源、實習權利與畢業後簽證制度均須分開核對。台灣申請者不應把「同一大學品牌」直接等同於美國本校的簽證或就業路徑。
+校方把海德拉巴計畫定位為讓學生在印度取得其學位，並以應用學習、產業接點與跨領域內容作為特色；教育公司Emeritus則參與非學術支援。這是辦學單位對計畫的定位，並非畢業就業結果。台灣學生若想比較，應把「誰授予學位、誰負責教學、在哪裡上課」分成三欄，而不是只看同一個大學標誌。
 
-查核日期：2026年10月7日（台灣時間）。
+還要確認自己的學歷是否適用。網站的概括入學介紹不能代替台灣高中或大學學歷的個別認定，也不能由「國際學位」推定所有國籍都使用相同申請程序。實用的下一步是把畢業證書種類、修課紀錄與預計申請學位提供給正式招生窗口，要求書面說明學術、英語及文件條件，再決定是否投入申請。
+
+家庭預算則應拆開學費、生活費、保險、交通與可能的跨校活動支出。申請費減免只影響其中一項前期費用，不代表其他費用已固定，也不能取代退款規則。對尚待認證的新據點，特別值得問清楚：若開課時程改變，學生有哪些選擇，已付費用如何處理，通知與確認會透過什麼正式文件進行。
+
+同一大學品牌也不代表相同居留或就業安排。印度就讀地點、赴美交流及畢業後工作是不同問題，不能由學位名稱推導美國學生身分或工作資格。本文提供的是比較方法；涉及個人許可時，仍須查實際目的地主管機關及校方的現行文件，不以招生口號或其他同學的經驗取代正式條件。
+
+這次更新保留原始發布時間，並將第二輪申請及認證待核准分開標示。後續最值得追蹤的是正式核准文件、入學合約、校址與課程實際安排，而不是把規畫人數或品牌宣傳當成已完成成果。學生可以把此案放進觀察清單，與其他已能提供完整文件的課程並列比較，再依自己的時間與風險承受度作選擇。
+
+## 資料與報導方法
+
+2026年12月22日補強內容，保留原始發稿日期；以官方文件與獨立來源核對，沒有現場採訪。
