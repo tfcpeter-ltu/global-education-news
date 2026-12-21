@@ -1,0 +1,18 @@
+{
+  "verifiedAt": "2026-12-21T04:08:00.651Z",
+  "source": "https://worklog.ltuedu.net/#worklog-peterHq/marketing",
+  "section": "專案發布與影音資源 V61 → 管理分派與紀錄",
+  "assignment": {
+    "vlog": "MSI 筆電 selected",
+    "channels": [
+      "Facebook 61595164194381 LTU-MSI",
+      "Facebook 971468419382073 LTU-MSI",
+      "Instagram @ltupeter LTU-MSI",
+      "Threads @ltupeter LTU-MSI"
+    ],
+    "sharedYouTube": "UCpQEfgKcfpTvhO768DopAuA LTU-MINI"
+  },
+  "observedLimits": "跨電腦派工 UI says only internal drafts; does not log into social accounts or publish. No existing live publishing actuator exposed. Only one current Chrome extension connected; do not impersonate MSI or switch brand accounts.",
+  "x": "paused, excluded",
+  "automation": "Existing vlog-ltu prompt updated with confirmed mapping, schedule preserved."
+}
