@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-23T05:43:06.673737+08:00",
+  "astroPages": 888,
+  "bilingualPageGroups": 1221,
+  "canonicalSitemapUrls": 7266,
+  "newsArticleSchemas": 306,
+  "tests": "Bilingual, education SEO, search index, 374-video catalog/built, dependency audit and regressions, news depth, Facebook image evidence, scholarships, IELTS and public-service safety passed.",
+  "additionalLanguages": "New Korean, Japanese and Vietnamese phrases retain English fallback because optional local models were unavailable; complete manually reviewed English edition has no new translations missing."
+}
