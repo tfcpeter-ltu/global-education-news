@@ -2,7 +2,7 @@
   "date": "2026-12-23",
   "startedAt": "2026-12-23T05:02:00.5901572+08:00",
   "status": "INCOMPLETE",
-  "currentPhase": "COMMIT_DEPLOY",
+  "currentPhase": "PUBLISH",
   "baselineCommit": "74449df2431ae4a4d3ac0025ea1e9481a9ffb806",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -367,7 +367,84 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "us-college-discounts-demographic-pressure-december-2026",
+      "path": "src/pages/news/us-college-discounts-demographic-pressure-december-2026.md",
+      "url": "https://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/",
+      "key": "usa",
+      "kind": "news",
+      "sources": [
+        {
+          "label": "NACUBO — 2025 Tuition Discounting Study findings, published June 2026",
+          "url": "https://www.nacubo.org/Press-Releases/2026/Most-Undergraduates-Receive-Grants-at-Private-Colleges-NACUBO-Research-Shows"
+        },
+        {
+          "label": "The Atlantic — Rose Horowitch's December 22 reporting and interviews",
+          "url": "https://www.theatlantic.com/ideas/2026/12/college-tuition-scholarships-sale/689860/"
+        },
+        {
+          "label": "WICHE — projected high school graduate numbers through 2041",
+          "url": "https://www.wiche.edu/knocking/key-findings/graduates/"
+        },
+        {
+          "label": "American University — AU Ready funding, attributed Inside Higher Ed report",
+          "url": "https://www.american.edu/news/american-university-pledges-funds-for-internships.cfm"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-23T05:21:34.210145+08:00",
+      "verifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
+    },
+    {
+      "slug": "ubc-graduate-language-requirements-2027-senate-update",
+      "path": "src/pages/news/ubc-graduate-language-requirements-2027-senate-update.md",
+      "url": "https://globalednews.com/news/ubc-graduate-language-requirements-2027-senate-update/",
+      "key": "canada",
+      "kind": "news",
+      "sources": [
+        {
+          "label": "UBC Vancouver Senate — December 16, 2026 meeting materials, pages 76–91",
+          "url": "https://scs-senate-2021.sites.olt.ubc.ca/files/20261216-Vancouver-Senate-Materials.pdf"
+        },
+        {
+          "label": "The Ubyssey — independent reporting from the December Senate meeting",
+          "url": "https://join.ubyssey.ca/news/senate-to-weigh-new-china-partnership-admissions-sanctions-language/"
+        },
+        {
+          "label": "UBC Vancouver Senate — official meeting calendar and documents",
+          "url": "https://senate.ubc.ca/vancouver/meetings-agendas/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-23T05:21:34.210145+08:00",
+      "verifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
+    },
+    {
+      "slug": "australia-2027-outlook-policy-stability-student-choice",
+      "path": "src/pages/news/australia-2027-outlook-policy-stability-student-choice.md",
+      "url": "https://globalednews.com/news/australia-2027-outlook-policy-stability-student-choice/",
+      "key": "australia",
+      "kind": "news",
+      "sources": [
+        {
+          "label": "Australian Department of Education — managed international education settings for 2027",
+          "url": "https://www.education.gov.au/managed-system-international-education"
+        },
+        {
+          "label": "The PIE News — December 22 original interviews on the 2027 outlook",
+          "url": "https://thepienews.com/far-easier-to-demolish-than-it-is-to-rebuild-australias-2027-warning/"
+        },
+        {
+          "label": "Australian Department of Education — December 10 strategic framework publication",
+          "url": "https://www.education.gov.au/international-education/resources/international-education-skills-strategic-framework"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-23T05:21:34.210145+08:00",
+      "verifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2026-12-copernicus-digital-earth-2027",
@@ -407,7 +484,9 @@
       "verifiedAt": "2026-12-23T05:21:34.210145+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New open scholarship, checked against programme and EU country/funding rules; not yet live."
+      "updateSummary": "New open Taiwan-eligible scholarship deployed; official benefits, conditions and deadlines verified.",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
     },
     {
       "slug": "2026-12-geotech-geospatial-technologies-2027",
@@ -443,7 +522,9 @@
       "verifiedAt": "2026-12-23T05:21:34.210145+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New open scholarship, checked against programme and EU country/funding rules; not yet live."
+      "updateSummary": "New open Taiwan-eligible scholarship deployed; official benefits, conditions and deadlines verified.",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
     },
     {
       "slug": "2026-12-ilspsd-international-law-peace-2027",
@@ -479,7 +560,9 @@
       "verifiedAt": "2026-12-23T05:21:34.210145+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New open scholarship, checked against programme and EU country/funding rules; not yet live."
+      "updateSummary": "New open Taiwan-eligible scholarship deployed; official benefits, conditions and deadlines verified.",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
     }
   ],
   "scholarshipChecks": [
@@ -521,7 +604,9 @@
       "verifiedAt": "2026-12-23T05:21:34.210145+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New open scholarship, checked against programme and EU country/funding rules; not yet live."
+      "updateSummary": "New open Taiwan-eligible scholarship deployed; official benefits, conditions and deadlines verified.",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
     },
     {
       "slug": "2026-12-geotech-geospatial-technologies-2027",
@@ -557,7 +642,9 @@
       "verifiedAt": "2026-12-23T05:21:34.210145+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New open scholarship, checked against programme and EU country/funding rules; not yet live."
+      "updateSummary": "New open Taiwan-eligible scholarship deployed; official benefits, conditions and deadlines verified.",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
     },
     {
       "slug": "2026-12-ilspsd-international-law-peace-2027",
@@ -593,13 +680,388 @@
       "verifiedAt": "2026-12-23T05:21:34.210145+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New open scholarship, checked against programme and EU country/funding rules; not yet live."
+      "updateSummary": "New open Taiwan-eligible scholarship deployed; official benefits, conditions and deadlines verified.",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
     }
   ],
-  "socialPosts": [],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "articleUrl": "https://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/",
+      "copyVersion": "2026-12-23-v1",
+      "status": "BLOCKED_QUOTA",
+      "reason": "0 remaining external links; 8/8 used. Native quota re-read, existing December21 draft untouched.",
+      "evidence": "docs/daily-checks/2026-12-23/main-facebook-quota.txt"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-23-v1",
+      "status": "BLOCKED_QUOTA",
+      "reason": "0 remaining external links; 8/8 used. Native quota re-read, existing December21 draft untouched.",
+      "evidence": "docs/daily-checks/2026-12-23/main-facebook-quota.txt"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-23-v1",
+      "status": "BLOCKED_QUOTA",
+      "reason": "0 remaining external links; 8/8 used. Native quota re-read, existing December21 draft untouched.",
+      "evidence": "docs/daily-checks/2026-12-23/main-facebook-quota.txt"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFHVTk1wN",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFHVTk1wN",
+      "articleUrl": "https://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/",
+      "publishedAt": "2026-12-22T22:02:29.000Z",
+      "verifiedAt": "2026-12-22T22:03:33.298Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/threads-news-public.jpg",
+      "id": "DhRFHVTk1wN",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:03:33.298Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/threads-news-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:03:33.298Z"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFRIJgA9J",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhRFRIJgA9J/",
+      "articleUrl": "https://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/",
+      "publishedAt": "2026-12-22T22:03:52.000Z",
+      "verifiedAt": "2026-12-22T22:05:11.814Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/instagram-news-public.jpg",
+      "id": "DhRFRIJgA9J",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:05:11.814Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/instagram-news-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:05:11.814Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFd-tk54x",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFd-tk54x",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "publishedAt": "2026-12-22T22:05:34.000Z",
+      "verifiedAt": "2026-12-22T22:06:49.995Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "nativeTopic": "獎學金",
+      "copyVersion": "2026-12-23-v1",
+      "children": [
+        {
+          "index": 2,
+          "postId": "DhRFegIE3-B",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFegIE3-B",
+          "parentId": "DhRFd-tk54x",
+          "rootId": "DhRFd-tk54x",
+          "publishedAt": "2026-12-22T22:05:39.000Z",
+          "text": "2026-12-23 最新獎學金消息\n1. 地理資訊／地球觀測碩士｜CDE，奧地利、法國、捷克：每月1,400歐元、最長24個月，免參與費及保險。台灣申請者須已取得相關學士並具GIS／地球觀測等背景；一般EMJM名額14個，地區限定與僅免學費名額另計。截止2027/1/22 23:59 CET（台北1/23 06:59）。\nhttps://globalednews.com/scholarships/items/2026-12-copernicus-digital-earth-2027/",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T22:06:49.994Z"
+        },
+        {
+          "index": 3,
+          "postId": "DhRFe6iE-jq",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFe6iE-jq",
+          "parentId": "DhRFegIE3-B",
+          "rootId": "DhRFd-tk54x",
+          "publishedAt": "2026-12-22T22:05:42.000Z",
+          "text": "2. 地理空間科技碩士｜GeoTech，葡萄牙、西班牙、德國：每月1,400歐元、18個月，免課程費並含必要保險。台灣申請人送件時須已完成至少180 ECTS等同學士，符合英語與文件條件；獎學金數量待確認。截止2027/1/7 18:00 CET（台北1/8 01:00）。\nhttps://globalednews.com/scholarships/items/2026-12-geotech-geospatial-technologies-2027/",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T22:06:49.994Z"
+        },
+        {
+          "index": 4,
+          "postId": "DhRFfQ7E8Rm",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFfQ7E8Rm",
+          "parentId": "DhRFe6iE-jq",
+          "rootId": "DhRFd-tk54x",
+          "publishedAt": "2026-12-22T22:05:45.000Z",
+          "text": "3. 國際法、和平與永續碩士｜ILSPSD，歐洲跨國：免學費、每月1,400歐元共24個月。獎學金申請時須已取得學士，具指定法律或相關學分；英語與第三學期目的學校另有條件。70個名額是四期合計。截止2027/1/4 23:59 CET（台北1/5 06:59）。\nhttps://globalednews.com/scholarships/items/2026-12-ilspsd-international-law-peace-2027/",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T22:06:49.994Z"
+        },
+        {
+          "index": 5,
+          "postId": "DhRFfsuk8Qg",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFfsuk8Qg",
+          "parentId": "DhRFfQ7E8Rm",
+          "rootId": "DhRFd-tk54x",
+          "publishedAt": "2026-12-22T22:05:49.000Z",
+          "text": "最新環球教育新聞\n美國大學整體折扣率，不等於台灣學生的個人獎學金；先核對資助信，再比較四年支出。\nhttps://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/\n\n追蹤環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T22:06:49.994Z"
+        }
+      ],
+      "evidence": "docs/social-posts/2026-12-23/threads-scholarship-public.jpg",
+      "id": "DhRFd-tk54x",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:06:49.995Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/threads-scholarship-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:06:49.995Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFkmjgpoH",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhRFkmjgpoH/",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "publishedAt": "2026-12-22T22:06:31.000Z",
+      "verifiedAt": "2026-12-22T22:07:25.094Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/instagram-scholarship-public.jpg",
+      "id": "DhRFkmjgpoH",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:07:25.094Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/instagram-scholarship-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:07:25.094Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFqYaExGT",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFqYaExGT",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "publishedAt": "2026-12-22T22:07:16.000Z",
+      "verifiedAt": "2026-12-22T22:08:05.334Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/threads-study-abroad-public.jpg",
+      "id": "DhRFqYaExGT",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:08:05.334Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/threads-study-abroad-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:08:05.334Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFzYvk-wG",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhRFzYvk-wG",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "publishedAt": "2026-12-22T22:08:30.000Z",
+      "verifiedAt": "2026-12-22T22:09:26.389Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/threads-taiwan-universities-public.jpg",
+      "id": "DhRFzYvk-wG",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:09:26.389Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/threads-taiwan-universities-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:09:26.389Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRFzYGAQMf",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhRFzYGAQMf/",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "publishedAt": "2026-12-22T22:08:32.000Z",
+      "verifiedAt": "2026-12-22T22:09:37.833Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/instagram-study-abroad-public.jpg",
+      "id": "DhRFzYGAQMf",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:09:37.833Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/instagram-study-abroad-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:09:37.833Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "postId": "DhRGEUZgAQq",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhRGEUZgAQq/",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "publishedAt": "2026-12-22T22:10:51.000Z",
+      "verifiedAt": "2026-12-22T22:11:42.460Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/instagram-taiwan-universities-public.jpg",
+      "id": "DhRGEUZgAQq",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:11:42.460Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/instagram-taiwan-universities-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:11:42.460Z"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "postId": "7541264356815126528",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541264356815126528/",
+      "articleUrl": "https://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/",
+      "publishedAt": "2026-12-23T06:12:00+08:00",
+      "publishedTimePrecision": "minute; submission clock and native 刚刚 readback",
+      "verifiedAt": "2026-12-22T22:12:47.382Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/linkedin-news-photo.jpg",
+      "id": "7541264356815126528",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:12:47.382Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/linkedin-news-photo.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:12:47.382Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "postId": "7541264687926194177",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541264687926194177/",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "publishedAt": "2026-12-22T22:13:27.338Z",
+      "publishedTimePrecision": "submission clock; native 剛剛 at readback",
+      "verifiedAt": "2026-12-22T22:13:54.521Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/linkedin-scholarship-public.jpg",
+      "id": "7541264687926194177",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:13:54.521Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/linkedin-scholarship-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:13:54.521Z"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "postId": "7541265662007173120",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541265662007173120/",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "publishedAt": "2026-12-22T22:17:18.090Z",
+      "publishedTimePrecision": "submission clock; native 剛剛 at readback",
+      "verifiedAt": "2026-12-22T22:17:49.853Z",
+      "imageVisible": true,
+      "imageVerified": true,
+      "publicationMethod": "native-ui",
+      "mediaType": "uploaded-photo",
+      "copyVersion": "2026-12-23-v1",
+      "evidence": "docs/social-posts/2026-12-23/linkedin-taiwan-universities-public.jpg",
+      "id": "7541265662007173120",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T22:17:49.853Z",
+      "mediaEvidence": "docs/social-posts/2026-12-23/linkedin-taiwan-universities-public.jpg",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T22:17:49.853Z"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "status": "PUBLISHED",
+      "id": "7541264908332695552",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541264908332695552/",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "publishedAt": "2026-12-22T22:14:21.614Z",
+      "verifiedAt": "2026-12-22T22:16:14.385Z",
+      "imageCount": 0,
+      "mediaStatus": "REPAIR_PENDING",
+      "mediaKind": "link-preview",
+      "textStatus": "VERIFIED_AFTER_EDIT",
+      "repairEvidence": "docs/social-posts/2026-12-23/linkedin-study-abroad-repair.json",
+      "note": "Full copy restored in place. Correct uploaded Coimbra image absent; native edit has no media replacement. Action-time delete-and-replace confirmation requested; do not duplicate."
+    }
+  ],
   "gaps": [
-    "Deployment/live acceptance and 16 main-post delivery pending",
-    "Main Facebook monthly external-link quota 8/8 used, 0 remaining observed 05:01"
+    "13 unblocked main posts and scholarship thread continuations pending",
+    "3 main Facebook posts blocked: monthly external-link quota 0/8 remaining"
   ],
   "manualActions": [
     "Main Facebook administrator: legitimate link quota resolution"
@@ -685,7 +1147,7 @@
     "sourceCheckedAt": "2026-12-23T05:21:34.210145+08:00"
   },
   "peterReview": {
-    "status": "pending-live-import",
+    "status": "fewer-new-posts",
     "checkedAt": "2026-12-23T05:21:34.210145+08:00",
     "sourceUrls": [
       "https://www.facebook.com/profile.php?id=61585164670358",
@@ -708,7 +1170,8 @@
     {
       "school": "National Chung Hsing University",
       "url": "https://www.nchu.edu.tw/about/mid/334",
-      "verifiedAt": "2026-12-23T05:21:34.210145+08:00"
+      "verifiedAt": "2026-12-23T05:47:36.320469+08:00",
+      "note": "Official art-centre introduction read; art centre located on library seventh floor. A campus exploration lead, not a claim that visitors may enter without checking current rules."
     }
   ],
   "sunmoonReview": {
@@ -719,7 +1182,7 @@
   },
   "dependencyRepair": {
     "advisory": "GHSA-42h4-gpjh-8xhf",
-    "status": "LOCAL_VERIFIED_PENDING_DEPLOY",
+    "status": "DEPLOYED_VERIFIED",
     "repair": "Targeted svgo>css-select 7.0.0 and css-select>domutils 4.1.0 overrides; no exception or gate weakening.",
     "rawAuditHigh": 0,
     "rawAuditCritical": 0,
@@ -729,7 +1192,7 @@
     "astroBaselineBuild": "PASS 881 pages"
   },
   "archiveRemediation": {
-    "status": "prepared-pending-live",
+    "status": "complete",
     "articles": [
       {
         "slug": "uk-discover-uni-2026-dataset-update",
@@ -747,7 +1210,8 @@
             "url": "https://wonkhe.com/blogs/collaboration-starts-with-data"
           }
         ],
-        "status": "prepared-pending-live"
+        "status": "complete",
+        "verifiedAt": "2026-12-23T05:53:08.761518+08:00"
       },
       {
         "slug": "edinburgh-five-week-strike-student-guidance-2026",
@@ -765,7 +1229,8 @@
             "url": "https://www.ucu.org.uk/article/14665/Staff-at-the-University-of-Edinburgh-start-five-week-strike"
           }
         ],
-        "status": "prepared-pending-live"
+        "status": "complete",
+        "verifiedAt": "2026-12-23T05:53:08.761518+08:00"
       },
       {
         "slug": "philippines-eduphil-international-student-program-2026",
@@ -787,10 +1252,13 @@
             "url": "https://issuances-library.senate.gov.ph/sites/default/files/2026-11/20260908-EO-124-FRM.pdf"
           }
         ],
-        "status": "prepared-pending-live"
+        "status": "complete",
+        "verifiedAt": "2026-12-23T05:53:08.761518+08:00"
       }
     ],
-    "note": "Original publication dates retained; all three source checks and full bilingual revisions prepared, not yet deployed."
+    "note": "Three complete Chinese/English rewrites live, original publication dates retained.",
+    "commit": "370c33e74438879c58af01fec5af2e55c69cddfb",
+    "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
   },
   "ltuMediaReview": {
     "checkedAt": "2026-12-23T05:33:32.756867+08:00",
@@ -824,5 +1292,107 @@
     "newsArticleSchemas": 306,
     "tests": "Bilingual, education SEO, search index, 374-video catalog/built, dependency audit and regressions, news depth, Facebook image evidence, scholarships, IELTS and public-service safety passed.",
     "additionalLanguages": "New Korean, Japanese and Vietnamese phrases retain English fallback because optional local models were unavailable; complete manually reviewed English edition has no new translations missing."
-  }
+  },
+  "peterImports": [
+    {
+      "slug": "oxford-clarendon-deadline-references-complete-application",
+      "sourceId": "pfbid0Fjoj5x45EsXXCFzSA6wK5XiZGvSRpYkyMmZSLVaHyAouA1TpsRx9ZS6EKnPT6Fgwl",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0Fjoj5x45EsXXCFzSA6wK5XiZGvSRpYkyMmZSLVaHyAouA1TpsRx9ZS6EKnPT6Fgwl&id=61585164670358",
+      "url": "https://globalednews.com/peter/oxford-clarendon-deadline-references-complete-application/",
+      "sourceCheckedAt": "2026-12-23T05:21:34.210145+08:00",
+      "verifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "publishedVerifiedAt": "2026-12-23T05:53:08.761518+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json"
+    }
+  ],
+  "deployment": {
+    "commit": "370c33e74438879c58af01fec5af2e55c69cddfb",
+    "status": "success",
+    "verifiedAt": "2026-12-23T05:53:08.761518+08:00",
+    "workflowRun": 51177614625,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/51177614625"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-23T05:53:08.761518+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-23/live-acceptance.json",
+    "scholarshipTotal": 364,
+    "desktopEvidence": "docs/daily-checks/2026-12-23/live-home-desktop.jpg",
+    "mobileEvidence": "docs/daily-checks/2026-12-23/news-live-mobile.jpg",
+    "radarEvidence": "docs/daily-checks/2026-12-23/radar-live-total-364.jpg",
+    "coimbraFinder": "PASS one result and loaded detail, 332-school inventory",
+    "search": "Search Enter/button, masters+open filters, zero-result message, clear and show-more clicked; native mobile search and no horizontal overflow checked."
+  },
+  "newFacebookPagePost": {
+    "campaign": "news-new-page",
+    "network": "facebook",
+    "account": "環球國際教育新聞網",
+    "pageId": "61595164194381",
+    "id": "122133296793505473",
+    "publicUrl": "https://facebook.com/permalink.php?story_fbid=pfbid02LUgnhcBYfxmkogb1fLHQH6frZUJrdcbP3qVy4JiVBddCWPzpNqHQ2xFHSSrc2yesl&id=61595164194381",
+    "publishedAt": "2026-12-23T05:54:00+08:00",
+    "publishedAtPrecision": "Native Business Suite minute precision",
+    "status": "PUBLISHED",
+    "articleUrl": "https://globalednews.com/news/us-college-discounts-demographic-pressure-december-2026/",
+    "copyVersion": "2026-12-23-v1",
+    "verifiedAt": "2026-12-22T21:56:16.922Z",
+    "imageCount": 1,
+    "mediaStatus": "VERIFIED",
+    "mediaKind": "uploaded-photo",
+    "mediaVerifiedAt": "2026-12-22T21:56:16.922Z",
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-22T21:56:16.922Z",
+    "mediaEvidence": "docs/daily-checks/2026-12-23/new-facebook-public.jpg",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-23/new-facebook-public.jpg",
+    "photoAttachments": [
+      {
+        "id": "122133296709505473",
+        "url": "https://www.facebook.com/photo/?fbid=122133296709505473&set=a.122094964809505473&__cft__[0]=AZgc5WGjuISFfof4XGR-nZSk8u8vwtEFwEvVnj_KNXnAEk9eRK8D2z177XF0X-RsxfRzbeEZuxGg4MxAvHudfYPyjvRuVBsRiWZ2VuJzYj1eNfcm_rL1VE_1E76JMH8QBV8Zpkrtytt2GxffcUTpLKYD20oZGKlZb8cM&__tn__=EH-R"
+      }
+    ],
+    "photoAttachedAt": "2026-12-22T21:53:57.551Z",
+    "copyAddedAt": "2026-12-22T21:53:57.974Z",
+    "photoReadyEvidence": "docs/daily-checks/2026-12-23/new-facebook-photo-ready.jpg"
+  },
+  "updatedAt": "2026-12-23T06:18:30.900955+08:00",
+  "phase": "VERIFY",
+  "deliverySummary": {
+    "verifiedRegularPosts": 11,
+    "publishedRegularPosts": 12,
+    "verifiedNewFacebookPosts": 1,
+    "mainFacebookQuotaBlocked": 3,
+    "linkedinDiyImageRepairPending": 1,
+    "threadsScholarshipChildReplies": 4,
+    "threadsCommunityReplies": 1
+  },
+  "remainingIssues": [
+    {
+      "platform": "Facebook LTUOSSDTaiwan",
+      "campaigns": [
+        "news",
+        "scholarship",
+        "study-abroad"
+      ],
+      "status": "BLOCKED_QUOTA",
+      "evidence": "docs/daily-checks/2026-12-23/main-facebook-quota.txt",
+      "detail": "Monthly external-link limit 8/8 used, 0 remaining. No upgrade or bypass."
+    },
+    {
+      "platform": "LinkedIn Peter Chen",
+      "campaign": "study-abroad",
+      "status": "IMAGE_REPAIR_CONFIRMATION_PENDING",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541264908332695552/",
+      "detail": "Native publication dropped uploaded photo and copy. Copy restored and read after reload; permanent deletion/replacement needs action-time confirmation. Do not mark photo verified."
+    }
+  ],
+  "completedAt": null,
+  "handoff": {
+    "status": "PENDING_PRIOR_APPROVAL_REJECTION",
+    "duplicateFound": false,
+    "checkedAt": "2026-12-23T06:19:30.070853+08:00",
+    "note": "Private Pages append previously rejected over page ownership/destination authorization; no retry or workaround. Deidentified pending handoff retained outside public repository."
+  },
+  "publicationEvidencePolicy": "Raw native UI screenshots and readbacks remain in the local OneDrive delivery bundle. Public repository carries only deidentified publication receipts and public website acceptance results."
 }

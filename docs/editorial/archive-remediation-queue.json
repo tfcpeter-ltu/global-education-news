@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 89,
+  "remaining": 86,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -49,24 +49,6 @@
       "path": "src/pages/news/us-cpt-guidance-lawsuit-october-2026.md",
       "date": "\"2026-10-07T06:10:00+08:00\"",
       "bodyCjk": 263,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/uk-discover-uni-2026-dataset-update.md",
-      "date": "\"2026-10-06T06:20:00+08:00\"",
-      "bodyCjk": 226,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/edinburgh-five-week-strike-student-guidance-2026.md",
-      "date": "\"2026-10-05T06:40:00+08:00\"",
-      "bodyCjk": 294,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/philippines-eduphil-international-student-program-2026.md",
-      "date": "2026-10-01T08:30:00+08:00",
-      "bodyCjk": 364,
       "needsEditorialReview": true
     },
     {
@@ -788,5 +770,6 @@
     "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
     "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
   },
-  "lastVerifiedAt": "2026-12-22T09:23:09.615491+08:00"
+  "lastVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+  "lastRemediationDate": "2026-12-23"
 }
