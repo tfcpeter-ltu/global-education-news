@@ -1,8 +1,8 @@
 {
   "date": "2026-12-22",
   "startedAt": "2026-12-22T05:04:53.7524025+08:00",
-  "status": "in_progress",
-  "currentPhase": "BUILD",
+  "status": "INCOMPLETE",
+  "currentPhase": "PUBLISHED_WITH_FACEBOOK_QUOTA_GAPS",
   "baselineCommit": "b5898ddaaf90ccece3eb919e152b68e0a87658ef",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -394,7 +394,10 @@
       "open": true,
       "verifiedAt": "2026-12-22T05:18:28.802392+08:00",
       "isNew": true,
-      "baselineAbsent": true
+      "baselineAbsent": true,
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+      "updateSummary": "New open Taiwan-eligible 2027 scholarship; current benefits, eligibility, deadline and official sources checked."
     },
     {
       "slug": "2026-12-groundwatch-groundwater-climate-2027",
@@ -429,7 +432,10 @@
       "open": true,
       "verifiedAt": "2026-12-22T05:18:28.802392+08:00",
       "isNew": true,
-      "baselineAbsent": true
+      "baselineAbsent": true,
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+      "updateSummary": "New open Taiwan-eligible 2027 scholarship; current benefits, eligibility, deadline and official sources checked."
     },
     {
       "slug": "2026-12-epico-electric-vehicle-control-2027",
@@ -468,15 +474,17 @@
       "open": true,
       "verifiedAt": "2026-12-22T05:18:28.802392+08:00",
       "isNew": true,
-      "baselineAbsent": true
+      "baselineAbsent": true,
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+      "updateSummary": "New open Taiwan-eligible 2027 scholarship; current benefits, eligibility, deadline and official sources checked."
     }
   ],
   "gaps": [
-    "Main Facebook: three posts blocked by visible zero external-link allowance.",
-    "Deployment, live acceptance and thirteen unblocked main posts still pending."
+    "Main Facebook LTUOSSDTaiwan: news, scholarship, study-abroad remain unpublished because all 8 monthly external-link slots are used."
   ],
   "manualActions": [
-    "Main Facebook external-link allowance shows 0 remaining at 05:03 Taipei"
+    "Resolve main-Facebook external-link allowance through normal platform access."
   ],
   "preflight": {
     "threads": "ltuossdtw authenticated",
@@ -563,31 +571,37 @@
     "note": "Visible latest headlines reviewed; no new independently corroborated international-education article selected."
   },
   "archiveRemediation": {
-    "status": "prepared",
+    "status": "complete",
     "articles": [
       {
         "slug": "cu-denver-hyderabad-campus-2027",
         "url": "https://globalednews.com/news/cu-denver-hyderabad-campus-2027/",
         "englishUrl": "https://globalednews.com/en/news/cu-denver-hyderabad-campus-2027/",
         "originalPublishedAt": "2026-10-07T06:20:00+08:00",
-        "updatedAt": "2026-12-22T05:31:47.810153+08:00"
+        "updatedAt": "2026-12-22T05:31:47.810153+08:00",
+        "verifiedAt": "2026-12-22T09:23:09.615491+08:00"
       },
       {
         "slug": "australia-uac-international-offers-october-2026",
         "url": "https://globalednews.com/news/australia-uac-international-offers-october-2026/",
         "englishUrl": "https://globalednews.com/en/news/australia-uac-international-offers-october-2026/",
         "originalPublishedAt": "2026-10-06T06:25:00+08:00",
-        "updatedAt": "2026-12-22T05:31:47.810153+08:00"
+        "updatedAt": "2026-12-22T05:31:47.810153+08:00",
+        "verifiedAt": "2026-12-22T09:23:09.615491+08:00"
       },
       {
         "slug": "cmu-miami-campus-three-billion-gift-2026",
         "url": "https://globalednews.com/news/cmu-miami-campus-three-billion-gift-2026/",
         "englishUrl": "https://globalednews.com/en/news/cmu-miami-campus-three-billion-gift-2026/",
         "originalPublishedAt": "2026-10-05T06:30:00+08:00",
-        "updatedAt": "2026-12-22T05:31:47.810153+08:00"
+        "updatedAt": "2026-12-22T05:31:47.810153+08:00",
+        "verifiedAt": "2026-12-22T09:23:09.615491+08:00"
       }
     ],
-    "note": "Three original publication dates retained; deployment and live verification pending."
+    "note": "Three complete bilingual rewrites deployed and read back; original publication dates retained.",
+    "commit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+    "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+    "verifiedAt": "2026-12-22T09:23:09.615491+08:00"
   },
   "sourceRestrictions": [
     {
@@ -620,7 +634,7 @@
     ],
     "record": "docs/social-posts/2026-12-22/threads-community-replies.json"
   },
-  "updatedAt": "2026-12-22T05:45:01.732486+08:00",
+  "updatedAt": "2026-12-22T09:38:04.044322+08:00",
   "localChecks": {
     "newsDepth": "PASS 210 enforced / 303 total",
     "astro": "PASS 881 pages",
@@ -633,5 +647,526 @@
     "searchIndex": "PASS 7218 canonical sitemap URLs",
     "educationSeo": "PASS"
   },
-  "phase": "COMMIT_DEPLOY"
+  "phase": "PUBLISHED_WITH_FACEBOOK_QUOTA_GAPS",
+  "deployment": {
+    "status": "success",
+    "commit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+    "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+    "workflowRunId": 50942898686,
+    "workflowUrl": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/50942898686",
+    "jobs": [
+      "build:success",
+      "deploy:success",
+      "indexnow:success"
+    ],
+    "evidence": "docs/daily-checks/2026-12-22/content-ci.json"
+  },
+  "blockers": [
+    {
+      "type": "platform-quota",
+      "platform": "main Facebook LTUOSSDTaiwan",
+      "checkedAt": "2026-12-22T09:17:00+08:00",
+      "remainingExternalLinks": 0,
+      "affectedCampaigns": [
+        "news",
+        "scholarship",
+        "study-abroad"
+      ]
+    }
+  ],
+  "preparedSummary": {
+    "news": 3,
+    "newScholarships": 3,
+    "scholarshipBaseline": 358,
+    "scholarshipExpectedTotal": 361,
+    "peterImports": 1,
+    "historicalBilingualRewrites": 3,
+    "socialMainPostsPublished": 12,
+    "threadsCommunityRepliesPublished": 1,
+    "newFacebookPostsPublished": 1,
+    "websitePublished": true,
+    "scholarshipLiveTotal": 361
+  },
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhO3UmYCAW4",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO3UmYCAW4",
+      "publishedAt": "2026-12-22T01:23:29.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/canada-student-trusted-ai-agent-2027-promise/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:24:27.101Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:24:27.101Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:24:27.101Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/news-threads-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhO3b7rAHtR",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhO3b7rAHtR/",
+      "publishedAt": "2026-12-22T01:24:31.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/canada-student-trusted-ai-agent-2027-promise/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:27:41.167Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:27:41.167Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:27:41.167Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/news-instagram-public.jpg"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7540951180466864128",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7540951180466864128/",
+      "publishedAt": "2026-12-22T01:28:11.469Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/news/canada-student-trusted-ai-agent-2027-promise/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:28:11.469Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:28:11.469Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:28:11.469Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/news-linkedin-public.jpg",
+      "publishedAtPrecision": "observed-now; native UI 剛剛"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhO4DK0AL_n",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhO4DK0AL_n/",
+      "publishedAt": "2026-12-22T01:29:52.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:30:56.581Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:30:56.581Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:30:56.581Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/scholarship-instagram-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7540951862599073792",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%83%B3%E6%89%BE%E8%A3%9C%E5%8A%A9%E5%8D%BB%E8%A2%AB%E4%B8%8D%E5%90%8C%E5%9C%8B%E5%AE%B6%E7%9A%84%E8%B3%87%E6%A0%BC%E8%88%87%E6%9C%9F%E9%99%90%E5%BC%84%E5%BE%97%E7%9C%BC%E8%8A%B1%E5%97%8E-%E9%80%99%E6%98%AFglobal-share-7540951862599073792-Bh88/",
+      "publishedAt": "2026-12-22T01:32:33.290Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:32:33.290Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:32:33.290Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:32:33.290Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/scholarship-linkedin-public.jpg",
+      "publishedAtPrecision": "verification timestamp; native UI 1 分"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhO4KNYCGLe",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4KNYCGLe",
+      "publishedAt": "2026-12-22T01:30:48.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:32:45.504Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:32:45.504Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:32:45.504Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/scholarship-threads-public.jpg",
+      "topic": "獎學金",
+      "replies": [
+        {
+          "id": "DhO4LUciBzD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4LUciBzD",
+          "publishedAt": "2026-12-22T01:30:57.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        },
+        {
+          "id": "DhO4MHsCE--",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4MHsCE--",
+          "publishedAt": "2026-12-22T01:31:03.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        },
+        {
+          "id": "DhO4M6KiNy-",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4M6KiNy-",
+          "publishedAt": "2026-12-22T01:31:10.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        },
+        {
+          "id": "DhO4NtHCOJ_",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4NtHCOJ_",
+          "publishedAt": "2026-12-22T01:31:16.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        }
+      ]
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhO4cioCOgb",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4cioCOgb",
+      "publishedAt": "2026-12-22T01:33:18.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:34:04.402Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:34:04.402Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:34:04.402Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/study-abroad-threads-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhO4ak1gs5n",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhO4ak1gs5n/",
+      "publishedAt": "2026-12-22T01:33:05.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:34:04.404Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:34:04.404Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:34:04.404Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/study-abroad-instagram-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7540952736398262272",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7540952736398262272/",
+      "publishedAt": "2026-12-22T01:34:44.148Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:34:44.148Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:34:44.148Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:34:44.148Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/study-abroad-linkedin-public.jpg",
+      "publishedAtPrecision": "verification timestamp; native UI 剛剛"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhO4kHdCEJj",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4kHdCEJj",
+      "publishedAt": "2026-12-22T01:34:20.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:35:08.274Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:35:08.274Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:35:08.274Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/taiwan-universities-threads-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhO4qRaAlvs",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhO4qRaAlvs/",
+      "publishedAt": "2026-12-22T01:35:13.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:36:22.256Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:36:22.256Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:36:22.256Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/taiwan-universities-instagram-public.jpg"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7540953223449403392",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%AF%92%E5%81%87%E7%9C%8B%E5%A4%A7%E5%AD%B8%E5%85%88%E6%89%93%E9%96%8B%E4%B8%89%E7%A8%AE%E5%AE%98%E6%96%B9%E5%9C%B0%E5%9C%96-%E5%BE%9E%E4%BA%A4%E9%80%9A%E7%94%9F%E6%B4%BB%E8%A8%AD%E6%96%BD%E5%88%B0%E5%A4%9C%E9%96%93%E5%8B%95%E7%B7%9A%E6%8A%8A%E6%A0%A1%E5%9C%92%E6%95%A3%E6%AD%A5%E8%AE%8A%E6%88%90%E9%81%B8%E6%A0%A1%E8%A7%80%E5%AF%9F-share-7540953223449403392-Mvgq/",
+      "publishedAt": "2026-12-22T01:36:38.227Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:36:38.227Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:36:38.227Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:36:38.227Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/taiwan-universities-linkedin-public.jpg",
+      "publishedAtPrecision": "verification timestamp; native UI 剛剛"
+    }
+  ],
+  "newFacebookPagePost": {
+    "campaign": "news",
+    "network": "facebook",
+    "account": "環球國際教育新聞網",
+    "id": "122133035937505473",
+    "publicUrl": "https://facebook.com/permalink.php?story_fbid=pfbid0CSUBYQUj4AeCrBRHQCpa9wxaL73oK828NmKfNyHMbvRHvQif9NTx2unsNX5z6TDbl&id=61595164194381",
+    "publishedAt": "2026-12-22T09:24:00+08:00",
+    "status": "PUBLISHED",
+    "articleUrl": "https://globalednews.com/news/canada-student-trusted-ai-agent-2027-promise/",
+    "copyVersion": "2026-12-22-v1",
+    "verifiedAt": "2026-12-22T01:28:47.944Z",
+    "imageCount": 1,
+    "mediaStatus": "VERIFIED",
+    "mediaKind": "uploaded-photo",
+    "mediaVerifiedAt": "2026-12-22T01:28:47.944Z",
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-22T01:28:47.944Z",
+    "mediaEvidence": "docs/daily-checks/2026-12-22/news-new-facebook-public.jpg",
+    "pageId": "61595164194381",
+    "publishedAtPrecision": "minute; Meta Business Suite 12月22日9:24",
+    "photoAttachedAt": "2026-12-22T01:19:21.457Z",
+    "copyAddedAt": "2026-12-22T01:19:21.653Z",
+    "photoReadyEvidence": "docs/daily-checks/2026-12-22/new-facebook-photo-ready.jpg",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-22/news-new-facebook-public.jpg",
+    "photoAttachments": [
+      {
+        "id": "122133035331505473",
+        "url": "https://www.facebook.com/photo/?fbid=122133035331505473&set=a.122094964809505473"
+      }
+    ]
+  },
+  "newsPublished": [
+    {
+      "slug": "canada-student-trusted-ai-agent-2027-promise",
+      "path": "src/pages/news/canada-student-trusted-ai-agent-2027-promise.md",
+      "url": "https://globalednews.com/news/canada-student-trusted-ai-agent-2027-promise/",
+      "key": "canada",
+      "kind": "news",
+      "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
+    },
+    {
+      "slug": "cyprus-schengen-readiness-student-mobility-2026",
+      "path": "src/pages/news/cyprus-schengen-readiness-student-mobility-2026.md",
+      "url": "https://globalednews.com/news/cyprus-schengen-readiness-student-mobility-2026/",
+      "key": "cyprus",
+      "kind": "news",
+      "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
+    },
+    {
+      "slug": "eu-india-horizon-europe-agreement-signed-2026",
+      "path": "src/pages/news/eu-india-horizon-europe-agreement-signed-2026.md",
+      "url": "https://globalednews.com/news/eu-india-horizon-europe-agreement-signed-2026/",
+      "key": "india",
+      "kind": "news",
+      "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
+    }
+  ],
+  "scholarshipChecks": [
+    {
+      "slug": "2026-12-tccm-theoretical-chemistry-2027",
+      "key": "tccm",
+      "kind": "scholarship",
+      "path": "src/pages/scholarships/items/2026-12-tccm-theoretical-chemistry-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-tccm-theoretical-chemistry-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-tccm-theoretical-chemistry-2027/",
+      "sources": [
+        {
+          "label": "tccm — current scholarship call",
+          "url": "https://www.emtccm.org/scholarship-call/"
+        },
+        {
+          "label": "KU Leuven — 2027–2028 scholarship listing",
+          "url": "https://www.kuleuven.be/scholarships/year/2027-2028/erasmus-mundus-scholarship"
+        },
+        {
+          "label": "European Commission — EMJM rules",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus"
+        },
+        {
+          "label": "European Commission — eligible countries, including Taiwan",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-22T05:18:28.802392+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+      "updateSummary": "New open Taiwan-eligible 2027 scholarship; current benefits, eligibility, deadline and official sources checked."
+    },
+    {
+      "slug": "2026-12-groundwatch-groundwater-climate-2027",
+      "key": "groundwatch",
+      "kind": "scholarship",
+      "path": "src/pages/scholarships/items/2026-12-groundwatch-groundwater-climate-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-groundwatch-groundwater-climate-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-groundwatch-groundwater-climate-2027/",
+      "sources": [
+        {
+          "label": "groundwatch — current scholarship call",
+          "url": "https://www.groundwatermaster.eu/scholarships"
+        },
+        {
+          "label": "GroundwatCh — admission criteria",
+          "url": "https://www.groundwatermaster.eu/admission-criteria"
+        },
+        {
+          "label": "GroundwatCh — application procedure",
+          "url": "https://www.groundwatermaster.eu/how-to-apply"
+        },
+        {
+          "label": "European Commission — EMJM rules",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus"
+        },
+        {
+          "label": "European Commission — eligible countries, including Taiwan",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-22T05:18:28.802392+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+      "updateSummary": "New open Taiwan-eligible 2027 scholarship; current benefits, eligibility, deadline and official sources checked."
+    },
+    {
+      "slug": "2026-12-epico-electric-vehicle-control-2027",
+      "key": "epico",
+      "kind": "scholarship",
+      "path": "src/pages/scholarships/items/2026-12-epico-electric-vehicle-control-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-epico-electric-vehicle-control-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-epico-electric-vehicle-control-2027/",
+      "sources": [
+        {
+          "label": "epico — current scholarship call",
+          "url": "https://master-epico.ec-nantes.fr/english-version/admission/fees-scholarships"
+        },
+        {
+          "label": "E-PiCo+ — current deadlines",
+          "url": "https://master-epico.ec-nantes.fr/english-version/admission/deadlines"
+        },
+        {
+          "label": "E-PiCo+ — live application portal",
+          "url": "https://epico.ec-nantes.fr/"
+        },
+        {
+          "label": "Centrale Nantes — programme and eligibility",
+          "url": "https://www.ec-nantes.fr/study/erasmus-mundus-joint-master-degrees/electric-vehicle-propulsion-and-control-e-pico"
+        },
+        {
+          "label": "European Commission — EMJM rules",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus"
+        },
+        {
+          "label": "European Commission — eligible countries, including Taiwan",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-22T05:18:28.802392+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+      "updateSummary": "New open Taiwan-eligible 2027 scholarship; current benefits, eligibility, deadline and official sources checked."
+    }
+  ],
+  "peterImports": [
+    {
+      "slug": "us-college-second-choice-major-not-two-chances",
+      "url": "https://globalednews.com/peter/us-college-second-choice-major-not-two-chances/",
+      "sourceId": "pfbid033JUFrQx8p9AzmyaPY5PNSA9xQrH9vEnYcjzmTVzXcBUR4Kv3qPACcpNkX7EsnYXUl",
+      "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "publishedVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
+    }
+  ],
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json",
+    "desktopEvidence": "docs/daily-checks/2026-12-22/live-home-desktop.jpg",
+    "mobileEvidence": "docs/daily-checks/2026-12-22/news-live-mobile.jpg",
+    "scholarshipTotal": 361,
+    "radarEvidence": "docs/daily-checks/2026-12-22/radar-live-total-361.jpg",
+    "mobileSearchEvidence": "docs/daily-checks/2026-12-22/radar-mobile-search.jpg",
+    "ecuFinder": "PASS one school result and detail link",
+    "ecuEvidence": "docs/daily-checks/2026-12-22/ecu-finder-live.txt",
+    "note": "20 full Chinese/English pages, four feeds, unique live news photos; native radar search/Enter/button/filters/zero/clear/mobile checked. Show-more clicked; no exact before/after count assertion."
+  },
+  "approvalResolution": {
+    "status": "RESOLVED",
+    "userInstruction": "请发布。",
+    "normalPushSucceeded": true,
+    "contentCommit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+    "historyAmended": false,
+    "previousEvidence": "docs/daily-checks/2026-12-22/deployment-approval-block.json"
+  },
+  "deadline": {
+    "target": "2026-12-22T08:00:00+08:00",
+    "met": false,
+    "note": "Initial deployment was blocked by automatic approval review; subsequent explicit user publication approval allowed normal push. Actual content live acceptance at 2026-12-22T09:23:09.615491+08:00; social publications 09:23–09:36 Taipei."
+  }
 }

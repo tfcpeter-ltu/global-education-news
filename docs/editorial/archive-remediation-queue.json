@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 92,
+  "remaining": 89,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -46,21 +46,9 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/cu-denver-hyderabad-campus-2027.md",
-      "date": "\"2026-10-07T06:20:00+08:00\"",
-      "bodyCjk": 241,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/us-cpt-guidance-lawsuit-october-2026.md",
       "date": "\"2026-10-07T06:10:00+08:00\"",
       "bodyCjk": 263,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/australia-uac-international-offers-october-2026.md",
-      "date": "\"2026-10-06T06:25:00+08:00\"",
-      "bodyCjk": 204,
       "needsEditorialReview": true
     },
     {
@@ -73,12 +61,6 @@
       "path": "src/pages/news/edinburgh-five-week-strike-student-guidance-2026.md",
       "date": "\"2026-10-05T06:40:00+08:00\"",
       "bodyCjk": 294,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/cmu-miami-campus-three-billion-gift-2026.md",
-      "date": "\"2026-10-05T06:30:00+08:00\"",
-      "bodyCjk": 345,
       "needsEditorialReview": true
     },
     {
@@ -556,7 +538,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-20T22:21:30.584Z",
+  "updatedAt": "2026-12-22T09:38:04.044322+08:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -768,31 +750,43 @@
       "commit": "e02021e37ba4e19cafcf47f33f266c73a067c321",
       "verifiedAt": "2026-12-20T22:00:52.785850+00:00",
       "liveEvidence": "docs/daily-checks/2026-12-21/live-acceptance.json"
+    },
+    {
+      "date": "2026-12-22",
+      "count": 3,
+      "slugs": [
+        "cu-denver-hyderabad-campus-2027",
+        "australia-uac-international-offers-october-2026",
+        "cmu-miami-campus-three-billion-gift-2026"
+      ],
+      "commit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+      "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+      "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
     }
   ],
   "lastBatch": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "count": 3,
     "slugs": [
-      "toronto-presidents-impact-phd-scholarship-2027",
-      "uk-chip-design-doctoral-award-2026",
-      "the-2027-asia-universities-rise"
+      "cu-denver-hyderabad-campus-2027",
+      "australia-uac-international-offers-october-2026",
+      "cmu-miami-campus-three-billion-gift-2026"
     ],
-    "commit": "e02021e37ba4e19cafcf47f33f266c73a067c321",
-    "verifiedAt": "2026-12-20T22:00:52.785850+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-21/live-acceptance.json"
+    "commit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+    "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
   },
   "lastCompleted": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "count": 3,
     "slugs": [
-      "toronto-presidents-impact-phd-scholarship-2027",
-      "uk-chip-design-doctoral-award-2026",
-      "the-2027-asia-universities-rise"
+      "cu-denver-hyderabad-campus-2027",
+      "australia-uac-international-offers-october-2026",
+      "cmu-miami-campus-three-billion-gift-2026"
     ],
-    "commit": "e02021e37ba4e19cafcf47f33f266c73a067c321",
-    "verifiedAt": "2026-12-20T22:00:52.785850+00:00",
-    "liveEvidence": "docs/daily-checks/2026-12-21/live-acceptance.json"
+    "commit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+    "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
   },
-  "lastVerifiedAt": "2026-12-20T22:21:30.584Z"
+  "lastVerifiedAt": "2026-12-22T09:23:09.615491+08:00"
 }

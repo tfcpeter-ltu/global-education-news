@@ -11,7 +11,7 @@
   "socialImage": "/images/daily/2026-12-22/study-abroad-card.jpg",
   "imageAlt": "ECU校園老屋：保存構件與重建故事",
   "copyVersion": "2026-12-22-v1",
-  "status": "PREPARED",
+  "status": "PARTIAL",
   "source": "ecu.jpg",
   "lines": [
     "校園裡的老屋",
@@ -26,5 +26,75 @@
     "https://www.ecu.edu.au/about-ecu/welcome-to-ecu/about-the-university",
     "https://www.pcwc.org.au/our-history",
     "https://www.abc.net.au/news/2021-07-31/the-remarkable-rise-of-ecu-joondalup/100333552"
-  ]
+  ],
+  "posts": [
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "status": "BLOCKED_QUOTA",
+      "reason": "0 remaining external links"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhO4cioCOgb",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4cioCOgb",
+      "publishedAt": "2026-12-22T01:33:18.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:34:04.402Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:34:04.402Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:34:04.402Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/study-abroad-threads-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhO4ak1gs5n",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhO4ak1gs5n/",
+      "publishedAt": "2026-12-22T01:33:05.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:34:04.404Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:34:04.404Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:34:04.404Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/study-abroad-instagram-public.jpg"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7540952736398262272",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7540952736398262272/",
+      "publishedAt": "2026-12-22T01:34:44.148Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:34:44.148Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:34:44.148Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:34:44.148Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/study-abroad-linkedin-public.jpg",
+      "publishedAtPrecision": "verification timestamp; native UI 剛剛"
+    }
+  ],
+  "updatedAt": "2026-12-22T09:38:04.044322+08:00"
 }

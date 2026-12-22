@@ -11,7 +11,7 @@
   "socialImage": "/images/daily/2026-12-22/scholarship-card.jpg",
   "imageAlt": "台灣學生國際獎學金雷達",
   "copyVersion": "2026-12-22-v1",
-  "status": "PREPARED",
+  "status": "PARTIAL",
   "source": null,
   "lines": [],
   "kicker": "",
@@ -24,5 +24,106 @@
   ],
   "threadsTopic": "獎學金",
   "total": 361,
-  "requiresLiveTotalVerification": true
+  "requiresLiveTotalVerification": true,
+  "posts": [
+    {
+      "campaign": "scholarship",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "status": "BLOCKED_QUOTA",
+      "reason": "0 remaining external links"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhO4DK0AL_n",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhO4DK0AL_n/",
+      "publishedAt": "2026-12-22T01:29:52.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:30:56.581Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:30:56.581Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:30:56.581Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/scholarship-instagram-public.jpg"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7540951862599073792",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%83%B3%E6%89%BE%E8%A3%9C%E5%8A%A9%E5%8D%BB%E8%A2%AB%E4%B8%8D%E5%90%8C%E5%9C%8B%E5%AE%B6%E7%9A%84%E8%B3%87%E6%A0%BC%E8%88%87%E6%9C%9F%E9%99%90%E5%BC%84%E5%BE%97%E7%9C%BC%E8%8A%B1%E5%97%8E-%E9%80%99%E6%98%AFglobal-share-7540951862599073792-Bh88/",
+      "publishedAt": "2026-12-22T01:32:33.290Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:32:33.290Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:32:33.290Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:32:33.290Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/scholarship-linkedin-public.jpg",
+      "publishedAtPrecision": "verification timestamp; native UI 1 分"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhO4KNYCGLe",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4KNYCGLe",
+      "publishedAt": "2026-12-22T01:30:48.000Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "copyVersion": "2026-12-22-v1",
+      "verifiedAt": "2026-12-22T01:32:45.504Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaKind": "uploaded-photo",
+      "mediaVerifiedAt": "2026-12-22T01:32:45.504Z",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-22T01:32:45.504Z",
+      "mediaEvidence": "docs/daily-checks/2026-12-22/scholarship-threads-public.jpg",
+      "topic": "獎學金",
+      "replies": [
+        {
+          "id": "DhO4LUciBzD",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4LUciBzD",
+          "publishedAt": "2026-12-22T01:30:57.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        },
+        {
+          "id": "DhO4MHsCE--",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4MHsCE--",
+          "publishedAt": "2026-12-22T01:31:03.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        },
+        {
+          "id": "DhO4M6KiNy-",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4M6KiNy-",
+          "publishedAt": "2026-12-22T01:31:10.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        },
+        {
+          "id": "DhO4NtHCOJ_",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhO4NtHCOJ_",
+          "publishedAt": "2026-12-22T01:31:16.000Z",
+          "status": "PUBLISHED",
+          "verifiedAt": "2026-12-22T01:32:45.504Z"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-22T09:38:04.044322+08:00"
 }

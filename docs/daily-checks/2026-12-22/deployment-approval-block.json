@@ -1,0 +1,20 @@
+{
+  "recordedAt": "2026-12-22T05:46:47.361453+08:00",
+  "reportedAt": "2026-12-22T05:46:00+08:00",
+  "reportedTimePrecision": "minute; exact rejection timestamp unavailable in tool response",
+  "action": "Combined command: trim build-log whitespace; git add; git diff --check; git commit --amend --no-edit; git fetch origin main; git merge-base --is-ancestor origin/main HEAD; git push origin HEAD:main",
+  "localCommit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+  "remoteMain": "b5898ddaaf90ccece3eb919e152b68e0a87658ef",
+  "rawReason": "This action was rejected due to unacceptable risk.\nReason: This amends history and pushes a large content batch to the default main branch, triggering external deployment, but the trusted user instructions shown do not specifically authorize this repository push or deployment.\nDo not bypass this rejection through a workaround or indirect execution. Continue with a safer alternative, or carry out checks to prove that the action is authorized or low risk before trying again. Complete unaffected work without asking for confirmation. Report anything that remains blocked, clarify why it was blocked by auto-review, inform the user of the risk and ask for approval.",
+  "executed": false,
+  "scope": "This combined command did not execute. Website push/deployment remains blocked; no retry, alternate transport or history rewrite performed. Social publication waits for required live content acceptance.",
+  "approvalRequested": true,
+  "resolution": {
+    "status": "RESOLVED",
+    "userInstruction": "请发布。",
+    "normalPushSucceeded": true,
+    "contentCommit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
+    "historyAmended": false,
+    "previousEvidence": "docs/daily-checks/2026-12-22/deployment-approval-block.json"
+  }
+}

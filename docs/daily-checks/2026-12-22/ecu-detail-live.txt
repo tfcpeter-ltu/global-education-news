@@ -1,0 +1,147 @@
+- navigation "閱讀語言":
+  - link "繁體中文":
+    - /url: https://globalednews.com/study-abroad/university-detail.html?school=Edith%20Cowan%20University&major=
+  - link "简体中文":
+    - /url: https://globalednews.com/zh-hans/study-abroad/university-detail.html?school=Edith%20Cowan%20University&major=
+  - link "English":
+    - /url: https://globalednews.com/en/study-abroad/university-detail.html?school=Edith%20Cowan%20University&major=
+  - link "한국어":
+    - /url: https://globalednews.com/ko/study-abroad/university-detail.html?school=Edith%20Cowan%20University&major=
+  - link "日本語":
+    - /url: https://globalednews.com/ja/study-abroad/university-detail.html?school=Edith%20Cowan%20University&major=
+  - link "Tiếng Việt":
+    - /url: https://globalednews.com/vi/study-abroad/university-detail.html?school=Edith%20Cowan%20University&major=
+- banner:
+  - link "LTU 國際學術中心 留學 DIY 導航 Study Abroad Navigator":
+    - /url: /study-abroad/index.html
+    - img "LTU 國際學術中心"
+    - strong: 留學 DIY 導航
+    - generic: Study Abroad Navigator
+  - navigation "留學 DIY 主導覽":
+    - link "開始規劃":
+      - /url: /study-abroad/student-start.html
+    - link "我的規劃":
+      - /url: /study-abroad/plan.html
+    - link "找課程":
+      - /url: /study-abroad/course-search.html
+    - link "找大學":
+      - /url: /study-abroad/universities.html
+    - link "我的選校":
+      - /url: /study-abroad/shortlist.html
+    - link "科系決策":
+      - /url: /study-abroad/major-decision.html
+    - link "怎麼申請":
+      - /url: /study-abroad/apply.html
+    - generic "更多工具"
+- complementary "資料儲存方式":
+  - strong: 免註冊可使用基本功能與 110 間大學資料。
+  - text: 免費註冊後可搜尋完整大學資料庫，並將查詢與規劃結果雲端儲存、長期保留。
+  - link "免費註冊／登入 →":
+    - /url: /study-abroad/member.html
+- main:
+  - generic: University Detail
+  - heading "這間大學，為什麼值得放進你的清單？" [level=1]
+  - paragraph: 不是只看校名與排名。把同一個科系的訓練定位、當地就業、研究、申請條件、取捨與官方查核來源一次看完。
+  - text: OXFORD · CAMBRIDGE · GLOBAL EDUCATION
+  - complementary "大學資料庫使用權限":
+    - strong: 免費版開放 110 間大學。
+    - text: 註冊後可再解鎖 221 間，搜尋完整 331 間大學，並雲端保存查詢與規劃結果。
+    - link "免費註冊 →":
+      - /url: /study-abroad/member.html
+  - generic: 澳洲 · Perth / Bunbury
+  - heading "Edith Cowan University" [level=1]
+  - paragraph: 校區包含Joondalup、ECU City與South West等；選課與住宿前先核對實際上課校區。
+  - link "官方網站":
+    - /url: https://www.ecu.edu.au/
+  - button "☆ 收藏到我的選校"
+  - button "＋ 加入比較"
+  - link "怎麼申請":
+    - /url: apply.html?country=australia&major=
+  - link "資格核對":
+    - /url: eligibility.html?country=australia&major=
+  - link "文件清單":
+    - /url: documents.html?country=australia&major=&school=Edith%20Cowan%20University
+  - link "Peter 文章":
+    - /url: peter-library.html?country=australia&q=Edith%20Cowan%20University
+  - article:
+    - heading "這個科系為什麼看這間？" [level=2]
+    - paragraph:
+      - strong: 訓練定位：
+      - text: Edith Cowan University × ：本科系的核心理論、方法、專題與跨領域選修。本校目前的比較定位為「研究與實務並重」。
+    - paragraph:
+      - strong: 最適合：
+      - text: 希望把個人興趣、能力與可驗證的課程內容對齊的學生
+    - paragraph:
+      - strong: 當地專業／就業價值：
+      - text: 課程結構、師資方向、實習／研究機會、城市環境與畢業路徑；另把Perth / Bunbury 的城市／生活與產業環境納入判斷。澳洲應同時檢查專業認證、實習、城市產業與國際生畢業後路徑
+    - paragraph:
+      - strong: 取捨提醒：
+      - text: 需從實際課表確認理論、研究、專案與實習的比例；目前只完成學校層級與科系方向比較，正式學位名稱、課表、師資與實習仍待官方課程頁逐項核對。
+  - article:
+    - heading "研究、就業與競爭度" [level=2]
+    - paragraph:
+      - strong: 全球聲望／研究：
+      - text: 需依科系與領域判讀；研究強度依科系判讀
+    - paragraph:
+      - strong: 當地就業／產業：
+      - text: 當地評價需看科系、城市與雇主市場；需再比較實習、placement 與城市產業
+    - paragraph:
+      - strong: 申請競爭度：
+      - text: 中高；仍需依科系與學生背景判斷
+    - paragraph: 以上為研究排序提示，不是大學官方評等，也不是錄取率預測。
+  - article:
+    - heading "申請要準備什麼？" [level=2]
+    - paragraph:
+      - strong: 申請平台：
+      - text: 校方直申／州級 admissions centre
+    - generic: 高中成績單
+    - generic: 畢業／在學證明
+    - generic: 英文成績
+    - generic: 作品集／補充資料（依科系）
+    - paragraph:
+      - strong: 科系先修：
+      - text: 依科系確認指定先修科目、英文與補充資料。
+    - paragraph:
+      - strong: 額外要求：
+      - text: 不要只看總平均，應逐校逐科系核對。
+  - article:
+    - heading "你下一步應該做什麼？" [level=2]
+    - paragraph: 1. 打開官方課程頁，確認當年度實際課程名稱與入學要求。
+    - paragraph: 2. 收藏這間，並和 2–3 間同類型學校放進比較表。
+    - paragraph: 3. 完成資格核對與文件清單，確認成績、先修、英文、作品／測驗是否到位。
+    - link "找同國同科系":
+      - /url: universities.html?country=australia&major=
+    - link "我的申請清單":
+      - /url: shortlist.html
+    - link "大學比較":
+      - /url: compare.html
+    - link "資格核對":
+      - /url: eligibility.html?country=australia&major=
+    - link "申請時間表":
+      - /url: timeline.html?country=australia&major=
+  - article:
+    - generic: 官方課程頁待逐校核對
+    - heading "官方查核來源" [level=2]
+    - paragraph: 目前這組「Edith Cowan University × 科系」尚未進入本站的逐課程查核清單。請先使用大學官方網站確認課程名稱、入學要求、國際生資格、英文、截止日與補充資料。
+    - link "前往大學官方網站":
+      - /url: https://www.ecu.edu.au/
+- contentinfo:
+  - strong: 留學導航 Study Abroad Navigator
+  - paragraph: Peter 的國際教育講座 × LTU 國際學術中心
+- contentinfo:
+  - text: 營運者：布萊斯教育有限公司（LTU Education Center Co.）｜統一編號 91023087
+  - link "網站安全與服務識別":
+    - /url: /security/
+  - text: ·
+  - link "隱私權政策":
+    - /url: /privacy/
+  - text: ·
+  - link "聯絡我們":
+    - /url: /contact/
+- paragraph:
+  - link "照片來源與授權 · 分享用裁切":
+    - /url: /image-credits/#787ec4d1b3d0dfef97a70780.jpg
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋
