@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "startedAt": "2026-12-23T21:02:56.700Z",
-  "status": "IN_PROGRESS",
-  "currentPhase": "PUBLISH",
+  "status": "INCOMPLETE",
+  "currentPhase": "VERIFY",
   "baselineCommit": "f4c1df2eb1d5a26cf0e430adfb9e16c8a3850069",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -1012,11 +1012,10 @@
     "record": "docs/social-posts/2026-12-24/threads-community-replies.json"
   },
   "gaps": [
-    "Facebook main page three posts and new page one post: both native composers show monthly eight-link quota exhausted. Proposed link-free versions awaiting today-specific format decision.",
-    "Mobile search decoration and English counter fallback fixes are prepared; final live visual acceptance pending redeployment."
+    "Main Facebook page: news, scholarship, study-abroad posts; new Facebook page: one news post. Both native composers independently show the monthly eight-link quota exhausted. Four concrete link-free proposed copies await a 2026-12-24-specific format decision."
   ],
   "manualActions": [
-    "Approve or hold the four proposed link-free Facebook posts for 2026-12-24. No purchase or quota bypass requested."
+    "Review the four proposed link-free Facebook copies for 2026-12-24; the prior 2026-12-23 exception does not cover today. No paid subscription or quota bypass authorized."
   ],
   "preflight": {
     "checkedAt": "2026-12-23T21:02:56.700Z",
@@ -1222,7 +1221,7 @@
     "status": "BLOCKED_PENDING_FORMAT_DECISION",
     "evidence": "docs/daily-checks/2026-12-24/facebook-link-quota.txt"
   },
-  "updatedAt": "2026-12-23T22:16:22.665Z",
+  "updatedAt": "2026-12-23T22:26:07.146Z",
   "newFacebookLinkQuota": {
     "observedAt": "2026-12-23T22:01:58.164Z",
     "account": "61595164194381",
@@ -1270,10 +1269,49 @@
     ]
   },
   "deployment": {
-    "commit": "82fe908e457371a56f892740c41386c67d6fa30a",
+    "commit": "92f58cca296852b5b39f2cf638263886a35633e3",
     "status": "success",
-    "verifiedAt": "2026-12-24T05:55:34.703952+08:00",
-    "runId": 51446377088,
-    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/51446377088"
+    "verifiedAt": "2026-12-23T22:26:07.146Z",
+    "runId": 51451316197,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/51451316197",
+    "jobs": {
+      "build": "success",
+      "deploy": "success",
+      "indexnow": "success"
+    }
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "images": true,
+    "search": true,
+    "filters": true,
+    "canonical": true,
+    "og": true,
+    "schema": true,
+    "sitemap": true,
+    "newsSitemap": true,
+    "rss": true,
+    "verifiedAt": "2026-12-23T22:26:07.146Z",
+    "evidence": [
+      "docs/daily-checks/2026-12-24/live-acceptance.json",
+      "docs/daily-checks/2026-12-24/native-site-acceptance.json",
+      "docs/daily-checks/2026-12-24/radar-interaction-check.json"
+    ],
+    "pagesChecked": 20,
+    "feedsChecked": 4,
+    "scholarshipTotal": 367
+  },
+  "internalHandoff": {
+    "status": "PENDING_PRIOR_APPROVAL_REVIEW_HOLD",
+    "dateKeyFound": false,
+    "note": "Private journal read successfully; prior precise append ownership/destination authorization rejection was not retried. Deidentified pending summary retained outside public repository."
+  },
+  "verification": {
+    "status": "INCOMPLETE",
+    "exitCode": 1,
+    "evidence": "docs/daily-checks/2026-12-24/verification.txt",
+    "remainingPosts": 4
   }
 }

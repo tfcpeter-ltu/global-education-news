@@ -1,0 +1,32 @@
+{
+  "verifiedAt": "2026-12-23T22:18:06.078Z",
+  "desktopHomepage": true,
+  "latestNews3": true,
+  "ltuMediaIndices": [
+    4,
+    5,
+    6
+  ],
+  "mobileNews360": true,
+  "newsOverflow": false,
+  "searchQuery": "懷卡托",
+  "searchResults": 2,
+  "radarSearchFilter": "PASS; see radar-interaction-check.json",
+  "radarMobileFix": {
+    "status": "PASS",
+    "url": "https://globalednews.com/scholarships/",
+    "width": 360,
+    "clientWidth": 345,
+    "scrollWidth": 345,
+    "beforeDisplay": "none",
+    "afterDisplay": "none",
+    "screenshot": "radar-mobile-fixed-live.jpg",
+    "verifiedAt": "2026-12-23T22:25:10.485Z"
+  },
+  "englishCounterFix": {
+    "status": "PASS",
+    "hasChinese": false,
+    "evidence": "english-footer-live.txt",
+    "verifiedAt": "2026-12-23T22:25:10.485Z"
+  }
+}
