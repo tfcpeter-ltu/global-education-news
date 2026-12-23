@@ -1,23 +1,37 @@
-[
-  {
-    "slug": "australia-coalition-student-cuts-response-2026",
-    "url": "https://globalednews.com/news/australia-coalition-student-cuts-response-2026/",
-    "originalDate": "2026-10-07T06:30:00+08:00",
-    "updatedAt": "2026-12-24T05:32:31.464228+08:00",
-    "status": "prepared-pending-live"
-  },
-  {
-    "slug": "new-zealand-international-education-exports-2026",
-    "url": "https://globalednews.com/news/new-zealand-international-education-exports-2026/",
-    "originalDate": "2026-09-28T05:45:00+08:00",
-    "updatedAt": "2026-12-24T05:32:31.464228+08:00",
-    "status": "prepared-pending-live"
-  },
-  {
-    "slug": "australia-august-2026-student-visa-grant-rates",
-    "url": "https://globalednews.com/news/australia-august-2026-student-visa-grant-rates/",
-    "originalDate": "2026-09-29T06:30:00+08:00",
-    "updatedAt": "2026-12-24T05:32:31.464228+08:00",
-    "status": "prepared-pending-live"
-  }
-]
+{
+  "status": "complete",
+  "commit": "82fe908e457371a56f892740c41386c67d6fa30a",
+  "liveEvidence": "docs/daily-checks/2026-12-24/live-acceptance.json",
+  "articles": [
+    {
+      "slug": "australia-coalition-student-cuts-response-2026",
+      "url": "https://globalednews.com/news/australia-coalition-student-cuts-response-2026/",
+      "originalDate": "2026-10-07T06:30:00+08:00",
+      "updatedAt": "2026-12-24T05:32:31.464228+08:00",
+      "status": "complete",
+      "originalPublishedAt": "2026-10-07T06:30:00+08:00",
+      "englishUrl": "https://globalednews.com/en/news/australia-coalition-student-cuts-response-2026/",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    },
+    {
+      "slug": "new-zealand-international-education-exports-2026",
+      "url": "https://globalednews.com/news/new-zealand-international-education-exports-2026/",
+      "originalDate": "2026-09-28T05:45:00+08:00",
+      "updatedAt": "2026-12-24T05:32:31.464228+08:00",
+      "status": "complete",
+      "originalPublishedAt": "2026-09-28T05:45:00+08:00",
+      "englishUrl": "https://globalednews.com/en/news/new-zealand-international-education-exports-2026/",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    },
+    {
+      "slug": "australia-august-2026-student-visa-grant-rates",
+      "url": "https://globalednews.com/news/australia-august-2026-student-visa-grant-rates/",
+      "originalDate": "2026-09-29T06:30:00+08:00",
+      "updatedAt": "2026-12-24T05:32:31.464228+08:00",
+      "status": "complete",
+      "originalPublishedAt": "2026-09-29T06:30:00+08:00",
+      "englishUrl": "https://globalednews.com/en/news/australia-august-2026-student-visa-grant-rates/",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    }
+  ]
+}

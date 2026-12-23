@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 86,
+  "remaining": 80,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -16,33 +16,9 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/atlantic-canada-international-enrolment-october-2026.md",
-      "date": "\"2026-10-18T07:39:50.711083+08:00\"",
-      "bodyCjk": 229,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/australia-preliminary-overseas-commencements-2026.md",
-      "date": "\"2026-10-16T05:19:15.898652+08:00\"",
-      "bodyCjk": 226,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/ireland-student-housing-capacity-debate-2026.md",
-      "date": "\"2026-10-16T05:19:15.898652+08:00\"",
-      "bodyCjk": 230,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/us-opt-proposed-school-fee-2026.md",
       "date": "\"2026-10-08T05:35:00+08:00\"",
       "bodyCjk": 259,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/australia-coalition-student-cuts-response-2026.md",
-      "date": "\"2026-10-07T06:30:00+08:00\"",
-      "bodyCjk": 224,
       "needsEditorialReview": true
     },
     {
@@ -64,21 +40,9 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/australia-august-2026-student-visa-grant-rates.md",
-      "date": "\"2026-09-29T06:30:00+08:00\"",
-      "bodyCjk": 289,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/canada-work-permit-short-study-exemption-2026.md",
       "date": "\"2026-09-29T06:20:00+08:00\"",
       "bodyCjk": 316,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/new-zealand-international-education-exports-2026.md",
-      "date": "\"2026-09-28T05:45:00+08:00\"",
-      "bodyCjk": 295,
       "needsEditorialReview": true
     },
     {
@@ -771,5 +735,21 @@
     "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
   },
   "lastVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
-  "lastRemediationDate": "2026-12-23"
+  "lastRemediationDate": "2026-12-23",
+  "reviewedAt": "2026-12-23T22:16:22.765Z",
+  "reconciliation": {
+    "previousCount": 86,
+    "remainingQueued": 80,
+    "fullInventoryIssues": 87,
+    "unlistedIssuePaths": [
+      "src/pages/news/australia-graduate-diploma-management-learning-cancelled-2026.md",
+      "src/pages/news/australia-macquarie-virtual-peer-ai-tutorials-2026.md",
+      "src/pages/news/australia-nova-institute-closure-tps-2026.md",
+      "src/pages/news/australia-student-visa-refusal-rate-24-percent-2026.md",
+      "src/pages/news/canada-2027-study-permit-cap-planning-150000-target.md",
+      "src/pages/news/new-zealand-ncea-replacement-nzce-nzace-2028-2030.md",
+      "src/pages/news/us-stanford-daily-f1-free-speech-ruling-2026.md"
+    ],
+    "note": "Reconciled completed rewrites against current audit; remaining legacy issues are not claimed resolved."
+  }
 }

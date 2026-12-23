@@ -2,7 +2,7 @@
   "date": "2026-12-24",
   "startedAt": "2026-12-23T21:02:56.700Z",
   "status": "IN_PROGRESS",
-  "currentPhase": "COMMIT_DEPLOY",
+  "currentPhase": "PUBLISH",
   "baselineCommit": "f4c1df2eb1d5a26cf0e430adfb9e16c8a3850069",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -370,7 +370,81 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "waikato-medical-school-2028-domestic-admissions-equity",
+      "path": "src/pages/news/waikato-medical-school-2028-domestic-admissions-equity.md",
+      "url": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+      "kind": "news",
+      "key": "nz",
+      "sources": [
+        {
+          "label": "University of Waikato — proposed medical admissions criteria",
+          "url": "https://www.waikato.ac.nz/about/faculties-schools/health/nzgsm/admission/"
+        },
+        {
+          "label": "Te Ao Māori News — Rawiri Keenan interview, 4 December 2026",
+          "url": "https://www.teaonews.co.nz/2026/12/04/this-was-never-about-special-treatment-waikato-academic-doctor-stands-firm-on-resignation/"
+        },
+        {
+          "label": "University of Canterbury — graduate-entry medicine planning, 8 December 2026",
+          "url": "https://www.canterbury.ac.nz/news-and-events/student-notices/2026/thinking-about-studying-medicine-after-your-uc-degree-"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-24T05:19:44.963953+08:00",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    },
+    {
+      "slug": "ireland-gaza-students-arrival-university-support-december-2026",
+      "path": "src/pages/news/ireland-gaza-students-arrival-university-support-december-2026.md",
+      "url": "https://globalednews.com/news/ireland-gaza-students-arrival-university-support-december-2026/",
+      "kind": "news",
+      "key": "ireland",
+      "sources": [
+        {
+          "label": "Trinity College Dublin — research on Gazan student experiences, 14 December 2026",
+          "url": "https://www.tcd.ie/news_events/articles/2026/gazan-students-experience-research/"
+        },
+        {
+          "label": "The Irish Times — Jack White reports December 23 arrivals",
+          "url": "https://www.irishtimes.com/ireland/2026/12/23/they-were-just-so-relieved-to-be-here-39-gazan-students-arrive-at-dublin-airport/"
+        },
+        {
+          "label": "RTÉ — Emma O’Kelly on university support arrangements, 23 December 2026",
+          "url": "https://www.rte.ie/news/education/2026/1223/1603855-gaza-students-evacuation/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-24T05:19:44.963953+08:00",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    },
+    {
+      "slug": "exeter-brunel-india-campus-plans-2027-cost-evidence",
+      "path": "src/pages/news/exeter-brunel-india-campus-plans-2027-cost-evidence.md",
+      "url": "https://globalednews.com/news/exeter-brunel-india-campus-plans-2027-cost-evidence/",
+      "kind": "news",
+      "key": "india",
+      "sources": [
+        {
+          "label": "University of Exeter — Gurugram branch campus announcement, 21 December 2026",
+          "url": "https://news.exeter.ac.uk/staff-news/university-of-exeter-to-establish-international-campus-in-gurugram-marking-major-milestone-in-uk-india-education-partnership/"
+        },
+        {
+          "label": "Times Higher Education — Tom Williams on the latest India campus plans, 22 December 2026",
+          "url": "https://www.timeshighereducation.com/news/brunel-and-exeter-join-latest-wave-india-campus-openings"
+        },
+        {
+          "label": "Times Higher Education — Rahul Choudaha analysis of branch-campus pricing, 15 December 2026",
+          "url": "https://www.timeshighereducation.com/opinion/indian-branch-campuses-will-test-wests-premium-price-model"
+        },
+        {
+          "label": "Brunel University of London — first international campus announcement",
+          "url": "https://www.brunel.ac.uk/news-and-events/news/articles/Brunel-University-of-London-to-Establish-First-International-Campus-in-India"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-24T05:19:44.963953+08:00",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2026-12-live-vaccinology-2027",
@@ -406,7 +480,8 @@
       "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New active 2027 LIVE call checked against programme eligibility, calendar and EU funding/country rules. Pending live deployment."
+      "updateSummary": "New active 2027 LIVE call checked against programme eligibility, calendar and EU funding/country rules. Chinese and English live pages verified after deployment.",
+      "publishedVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
     },
     {
       "slug": "2026-12-paris-cite-smarts-up-2027",
@@ -438,7 +513,8 @@
       "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027–28 live call and Taiwan eligibility checked; guideline year inconsistencies disclosed, with 2027 graduates asked to confirm. Pending live deployment."
+      "updateSummary": "New 2027–28 live call and Taiwan eligibility checked; guideline year inconsistencies disclosed, with 2027 graduates asked to confirm. Chinese and English live pages verified after deployment.",
+      "publishedVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
     },
     {
       "slug": "2026-12-dgist-international-undergraduate-2027",
@@ -470,7 +546,8 @@
       "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New DGIST 2027 international undergraduate call checked against official benefits, nationality conditions and government application dates. Pending live deployment."
+      "updateSummary": "New DGIST 2027 international undergraduate call checked against official benefits, nationality conditions and government application dates. Chinese and English live pages verified after deployment.",
+      "publishedVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
     }
   ],
   "scholarshipChecks": [
@@ -508,7 +585,8 @@
       "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New active 2027 LIVE call checked against programme eligibility, calendar and EU funding/country rules. Pending live deployment."
+      "updateSummary": "New active 2027 LIVE call checked against programme eligibility, calendar and EU funding/country rules. Chinese and English live pages verified after deployment.",
+      "publishedVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
     },
     {
       "slug": "2026-12-paris-cite-smarts-up-2027",
@@ -540,7 +618,8 @@
       "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027–28 live call and Taiwan eligibility checked; guideline year inconsistencies disclosed, with 2027 graduates asked to confirm. Pending live deployment."
+      "updateSummary": "New 2027–28 live call and Taiwan eligibility checked; guideline year inconsistencies disclosed, with 2027 graduates asked to confirm. Chinese and English live pages verified after deployment.",
+      "publishedVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
     },
     {
       "slug": "2026-12-dgist-international-undergraduate-2027",
@@ -572,11 +651,359 @@
       "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New DGIST 2027 international undergraduate call checked against official benefits, nationality conditions and government application dates. Pending live deployment."
+      "updateSummary": "New DGIST 2027 international undergraduate call checked against official benefits, nationality conditions and government application dates. Chinese and English live pages verified after deployment.",
+      "publishedVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
     }
   ],
-  "peterImports": [],
-  "socialPosts": [],
+  "peterImports": [
+    {
+      "slug": "engineering-model-bridge-learning-from-failure",
+      "sourceId": "122153809047172155",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122153809047172155&id=61585164670358",
+      "url": "https://globalednews.com/peter/engineering-model-bridge-learning-from-failure/",
+      "sourceCheckedAt": "2026-12-24T05:19:44.963953+08:00",
+      "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+    }
+  ],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhTpZJgAbuJ",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhTpZJgAbuJ/",
+      "articleUrl": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T21:58:01.000Z",
+      "submittedAt": "2026-12-23T21:57:57.897Z",
+      "verifiedAt": "2026-12-23T21:59:08.590Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T21:59:08.590Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/instagram-news-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhTpijLk0Zx",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTpijLk0Zx",
+      "articleUrl": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T21:59:15.000Z",
+      "submittedAt": "2026-12-23T21:59:14.737Z",
+      "verifiedAt": "2026-12-23T21:59:56.346Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T21:59:56.346Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/threads-news-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7541623713247666176",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541623713247666176/",
+      "articleUrl": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:00:06.183Z",
+      "publishedTimePrecision": "Observed submission time; native public readback displayed 1 minute ago",
+      "submittedAt": "2026-12-23T22:00:06.183Z",
+      "verifiedAt": "2026-12-23T22:01:34.450Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:01:34.450Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/linkedin-news-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhTqkgyAeKN",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhTqkgyAeKN/",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:08:19.000Z",
+      "submittedAt": "2026-12-23T22:08:15.014Z",
+      "verifiedAt": "2026-12-23T22:09:26.228Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:09:26.228Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/instagram-scholarship-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhTqr5iE_9z",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqr5iE_9z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:09:16.000Z",
+      "submittedAt": "2026-12-23T22:09:15.152Z",
+      "verifiedAt": "2026-12-23T22:10:30.742Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:10:30.742Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/threads-scholarship-public.jpg",
+      "publicationMethod": "native-ui",
+      "nativeTopic": "獎學金",
+      "threadReplies": [
+        {
+          "id": "DhTqsmEkzgR",
+          "parentId": "DhTqr5iE_9z",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqsmEkzgR",
+          "publishedAt": "2026-12-23T22:09:22.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "2026-12-24 最新獎學金消息\n1. 疫苗學聯合碩士LIVE｜西班牙、比利時、法國：全額SHIC涵蓋校方與生活費，M1最長24個月；IC部分補助只含校方費用。台灣相關學士須符合生物學與英語條件。截止2027/1/20（里昂時間，官方未列時分）。\nhttps://globalednews.com/scholarships/items/2026-12-live-vaccinology-2027/",
+          "sequence": 2
+        },
+        {
+          "id": "DhTqtDHEy4I",
+          "parentId": "DhTqsmEkzgR",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqtDHEy4I",
+          "publishedAt": "2026-12-23T22:09:25.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "2. 巴黎SMARTS-UP｜法國碩士：一年10,000歐元，學費仍自付、不可併領其他獎學金。台灣申請人須符合外國國籍、首次法國高教及指定學程條件；官方簡章部分學歷年度不一致，2027應屆生須先向學程確認。截止2027/1/15 12:00 CET（台北19:00）。\nhttps://globalednews.com/scholarships/items/2026-12-paris-cite-smarts-up-2027/",
+          "sequence": 3
+        },
+        {
+          "id": "DhTqtciE2cK",
+          "parentId": "DhTqtDHEy4I",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqtciE2cK",
+          "publishedAt": "2026-12-23T22:09:29.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "3. DGIST｜韓國學士：八學期全額學費減免，另有每月支持與一次安頓金；各項續領有學分、學業條件。一般外國人管道要求本人及父母非韓國籍、入學前高中畢業。截止2027/1/28（韓國時間，另核對系統時分）。\nhttps://globalednews.com/scholarships/items/2026-12-dgist-international-undergraduate-2027/",
+          "sequence": 4
+        },
+        {
+          "id": "DhTqt6Ek3wZ",
+          "parentId": "DhTqtciE2cK",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqt6Ek3wZ",
+          "publishedAt": "2026-12-23T22:09:32.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "最新環球教育新聞\n紐西蘭新醫學院規劃120個本地名額，台灣國際學生先辨識身分限制，不把設校消息當成開放申請。\nhttps://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/\n\n追蹤 Global Education News｜環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/",
+          "sequence": 5
+        }
+      ],
+      "children": [
+        {
+          "id": "DhTqsmEkzgR",
+          "parentId": "DhTqr5iE_9z",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqsmEkzgR",
+          "publishedAt": "2026-12-23T22:09:22.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "2026-12-24 最新獎學金消息\n1. 疫苗學聯合碩士LIVE｜西班牙、比利時、法國：全額SHIC涵蓋校方與生活費，M1最長24個月；IC部分補助只含校方費用。台灣相關學士須符合生物學與英語條件。截止2027/1/20（里昂時間，官方未列時分）。\nhttps://globalednews.com/scholarships/items/2026-12-live-vaccinology-2027/",
+          "sequence": 2
+        },
+        {
+          "id": "DhTqtDHEy4I",
+          "parentId": "DhTqsmEkzgR",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqtDHEy4I",
+          "publishedAt": "2026-12-23T22:09:25.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "2. 巴黎SMARTS-UP｜法國碩士：一年10,000歐元，學費仍自付、不可併領其他獎學金。台灣申請人須符合外國國籍、首次法國高教及指定學程條件；官方簡章部分學歷年度不一致，2027應屆生須先向學程確認。截止2027/1/15 12:00 CET（台北19:00）。\nhttps://globalednews.com/scholarships/items/2026-12-paris-cite-smarts-up-2027/",
+          "sequence": 3
+        },
+        {
+          "id": "DhTqtciE2cK",
+          "parentId": "DhTqtDHEy4I",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqtciE2cK",
+          "publishedAt": "2026-12-23T22:09:29.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "3. DGIST｜韓國學士：八學期全額學費減免，另有每月支持與一次安頓金；各項續領有學分、學業條件。一般外國人管道要求本人及父母非韓國籍、入學前高中畢業。截止2027/1/28（韓國時間，另核對系統時分）。\nhttps://globalednews.com/scholarships/items/2026-12-dgist-international-undergraduate-2027/",
+          "sequence": 4
+        },
+        {
+          "id": "DhTqt6Ek3wZ",
+          "parentId": "DhTqtciE2cK",
+          "rootId": "DhTqr5iE_9z",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTqt6Ek3wZ",
+          "publishedAt": "2026-12-23T22:09:32.000Z",
+          "verifiedAt": "2026-12-23T22:10:30.742Z",
+          "status": "PUBLISHED",
+          "text": "最新環球教育新聞\n紐西蘭新醫學院規劃120個本地名額，台灣國際學生先辨識身分限制，不把設校消息當成開放申請。\nhttps://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/\n\n追蹤 Global Education News｜環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/",
+          "sequence": 5
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7541626200641957888",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541626200641957888/",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:09:58.884Z",
+      "publishedAtPrecision": "observed-native-submission; public display 剛剛",
+      "submittedAt": "2026-12-23T22:09:58.884Z",
+      "verifiedAt": "2026-12-23T22:10:47.762Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:10:47.762Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/linkedin-scholarship-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhTrAafE7hE",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTrAafE7hE",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:12:04.000Z",
+      "submittedAt": "2026-12-23T22:12:03.533Z",
+      "verifiedAt": "2026-12-23T22:12:54.737Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:12:54.737Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/threads-study-abroad-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhTrAVvg9Lf",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhTrAVvg9Lf/",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:12:06.000Z",
+      "submittedAt": "2026-12-23T22:12:02.793Z",
+      "verifiedAt": "2026-12-23T22:13:09.993Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:13:09.993Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/instagram-study-abroad-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7541626886993428480",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541626886993428480/",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:12:42.472Z",
+      "publishedAtPrecision": "observed-native-submission; public display 剛剛",
+      "submittedAt": "2026-12-23T22:12:42.472Z",
+      "verifiedAt": "2026-12-23T22:13:26.237Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:13:26.237Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/linkedin-study-abroad-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhTrKdmk2dK",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTrKdmk2dK",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:13:26.000Z",
+      "submittedAt": "2026-12-23T22:13:26.240Z",
+      "verifiedAt": "2026-12-23T22:14:39.073Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:14:39.073Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/threads-taiwan-universities-public.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7541627242561519616",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541627242561519616/",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:14:07.396Z",
+      "publishedAtPrecision": "observed-native-submission; public display 剛剛",
+      "submittedAt": "2026-12-23T22:14:07.396Z",
+      "verifiedAt": "2026-12-23T22:15:16.066Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:15:16.066Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/linkedin-taiwan-universities-photo.jpg",
+      "publicationMethod": "native-ui"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhTrUFlgWgN",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhTrUFlgWgN/",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-23T22:14:51.000Z",
+      "submittedAt": "2026-12-23T22:14:45.075Z",
+      "verifiedAt": "2026-12-23T22:15:30.757Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-23T22:15:30.757Z",
+      "mediaKind": "uploaded-photo",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-v1",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/instagram-taiwan-universities-public.jpg",
+      "publicationMethod": "native-ui"
+    }
+  ],
   "newFacebookPagePost": null,
   "threadsCommunityReplies": {
     "count": 1,
@@ -584,8 +1011,13 @@
     "url": "https://www.threads.com/@ltuossdtw/post/DhTnMhUk2gN",
     "record": "docs/social-posts/2026-12-24/threads-community-replies.json"
   },
-  "gaps": [],
-  "manualActions": [],
+  "gaps": [
+    "Facebook main page three posts and new page one post: both native composers show monthly eight-link quota exhausted. Proposed link-free versions awaiting today-specific format decision.",
+    "Mobile search decoration and English counter fallback fixes are prepared; final live visual acceptance pending redeployment."
+  ],
+  "manualActions": [
+    "Approve or hold the four proposed link-free Facebook posts for 2026-12-24. No purchase or quota bypass requested."
+  ],
   "preflight": {
     "checkedAt": "2026-12-23T21:02:56.700Z",
     "baselineCommit": "f4c1df2eb1d5a26cf0e430adfb9e16c8a3850069",
@@ -675,7 +1107,7 @@
     "sourceCheckedAt": "2026-12-24T05:19:44.963953+08:00"
   },
   "peterReview": {
-    "status": "pending-live-import",
+    "status": "fewer-new-posts",
     "checkedAt": "2026-12-24T05:19:44.963953+08:00",
     "sourceUrls": [
       "https://www.facebook.com/profile.php?id=61585164670358",
@@ -759,8 +1191,8 @@
     "checkedAt": "2026-12-23T21:37:21.474Z",
     "status": "PASS",
     "actualPhotographs": 9,
-    "mobileCards": 3,
-    "radarCard": "pending-live-total",
+    "mobileCards": 4,
+    "radarCard": "PASS: live total 367, current 4:5 card and 360px preview verified",
     "note": "Nine-image contact sheet inspected. Reused NTU file differed from its credited source; replaced with a fresh licensed Commons download before publication. 360px text previews inspected."
   },
   "build": {
@@ -780,5 +1212,68 @@
     "facebookPhotoEvidenceRules": "PASS",
     "educationSeo": "PASS",
     "limitations": "New Korean, Japanese and Vietnamese strings retained English when model download DNS failed; all Chinese and English pages translated and validated. No validation bypass or security exception added."
+  },
+  "facebookLinkQuota": {
+    "observedAt": "2026-12-23T21:57:02.364Z",
+    "account": "LTUOSSDTaiwan",
+    "message": "你這個月已用完全部8個 Facebook 連結",
+    "scope": "Main-page three posts and new-page one post; each account independently checked",
+    "submittedNewsAt": "2026-12-23T21:56:30.299Z",
+    "status": "BLOCKED_PENDING_FORMAT_DECISION",
+    "evidence": "docs/daily-checks/2026-12-24/facebook-link-quota.txt"
+  },
+  "updatedAt": "2026-12-23T22:16:22.665Z",
+  "newFacebookLinkQuota": {
+    "observedAt": "2026-12-23T22:01:58.164Z",
+    "account": "61595164194381",
+    "assetId": "1355044634361784",
+    "message": "你這個月已用完全部8個 Facebook 連結",
+    "status": "BLOCKED_PENDING_FORMAT_DECISION",
+    "evidence": "docs/daily-checks/2026-12-24/new-facebook-link-quota.txt",
+    "nativeHistory": "Reloaded: latest remains yesterday US college discounts; today news absent"
+  },
+  "archiveRemediation": {
+    "status": "complete",
+    "commit": "82fe908e457371a56f892740c41386c67d6fa30a",
+    "liveEvidence": "docs/daily-checks/2026-12-24/live-acceptance.json",
+    "articles": [
+      {
+        "slug": "australia-coalition-student-cuts-response-2026",
+        "url": "https://globalednews.com/news/australia-coalition-student-cuts-response-2026/",
+        "originalDate": "2026-10-07T06:30:00+08:00",
+        "updatedAt": "2026-12-24T05:32:31.464228+08:00",
+        "status": "complete",
+        "originalPublishedAt": "2026-10-07T06:30:00+08:00",
+        "englishUrl": "https://globalednews.com/en/news/australia-coalition-student-cuts-response-2026/",
+        "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+      },
+      {
+        "slug": "new-zealand-international-education-exports-2026",
+        "url": "https://globalednews.com/news/new-zealand-international-education-exports-2026/",
+        "originalDate": "2026-09-28T05:45:00+08:00",
+        "updatedAt": "2026-12-24T05:32:31.464228+08:00",
+        "status": "complete",
+        "originalPublishedAt": "2026-09-28T05:45:00+08:00",
+        "englishUrl": "https://globalednews.com/en/news/new-zealand-international-education-exports-2026/",
+        "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+      },
+      {
+        "slug": "australia-august-2026-student-visa-grant-rates",
+        "url": "https://globalednews.com/news/australia-august-2026-student-visa-grant-rates/",
+        "originalDate": "2026-09-29T06:30:00+08:00",
+        "updatedAt": "2026-12-24T05:32:31.464228+08:00",
+        "status": "complete",
+        "originalPublishedAt": "2026-09-29T06:30:00+08:00",
+        "englishUrl": "https://globalednews.com/en/news/australia-august-2026-student-visa-grant-rates/",
+        "verifiedAt": "2026-12-24T05:55:34.703952+08:00"
+      }
+    ]
+  },
+  "deployment": {
+    "commit": "82fe908e457371a56f892740c41386c67d6fa30a",
+    "status": "success",
+    "verifiedAt": "2026-12-24T05:55:34.703952+08:00",
+    "runId": 51446377088,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/51446377088"
   }
 }

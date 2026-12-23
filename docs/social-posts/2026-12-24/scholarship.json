@@ -21,7 +21,7 @@
   ],
   "kicker": "免費查詢・公益資訊",
   "expectedTotal": 367,
-  "totalStatus": "PENDING_LIVE_VERIFICATION",
+  "totalStatus": "VERIFIED_LIVE",
   "sources": [
     {
       "slug": "2026-12-live-vaccinology-2027",
@@ -94,8 +94,10 @@
   "socialImage": "/images/daily/2026-12-24/scholarship-card.jpg",
   "imageAlt": "台灣學生國際獎學金雷達｜2026-12-24 新增LIVE、SMARTS-UP、DGIST",
   "copyVersion": "2026-12-24-v1",
-  "status": "PREPARED_PENDING_LIVE",
+  "status": "PARTIALLY_PUBLISHED_FACEBOOK_BLOCKED",
   "category": "scholarship",
   "topic": "scholarship",
-  "verifiedAt": "2026-12-24T05:23:09.044386+08:00"
+  "verifiedAt": "2026-12-24T05:23:09.044386+08:00",
+  "liveVerifiedAt": "2026-12-24T05:55:34.703952+08:00",
+  "liveTotal": 367
 }
