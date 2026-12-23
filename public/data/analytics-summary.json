@@ -1,95 +1,95 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-22T07:30:32.076Z",
+  "updatedAt": "2026-12-23T07:11:57.231Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 29
-    },
-    {
-      "title": "校方實習學分設計影響工作授權：普林斯頓暫未恢復學士生選修型 CPT｜環球教育新聞網 Global Education News",
-      "path": "/news/princeton-undergraduate-elective-cpt-review-december-2026/",
-      "views": 12
+      "views": 36
     },
     {
       "title": "澳洲技術移民積分制明年7月改版：留學生須分清學位、英語與過渡安排｜環球教育新聞網 Global Education News",
       "path": "/news/australia-skilled-points-test-transition-july-2027/",
-      "views": 12
+      "views": 13
     },
     {
       "title": "美國國會通過大學體育法案：台灣運動員先分清送交簽署與正式生效｜環球教育新聞網 Global Education News",
       "path": "/news/us-college-sports-act-congress-passage-international-athletes-2026/",
-      "views": 9
+      "views": 12
     },
     {
       "title": "芬蘭留學新法分兩階段上路：家屬等待期4月起、語言證明10月起｜環球教育新聞網 Global Education News",
       "path": "/news/finland-student-residence-law-april-october-2027/",
-      "views": 9
+      "views": 12
+    },
+    {
+      "title": "韓國研議把韓語與成績納入留學生打工審查：英文授課不等於工作條件相同｜環球教育新聞網 Global Education News",
+      "path": "/news/korea-student-work-language-roadmap-december-2026/",
+      "views": 12
     }
   ],
   "countries": [
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 1170,
-      "share": 54.9
+      "sessions": 1572,
+      "share": 58.2
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 242,
-      "share": 11.4
+      "sessions": 315,
+      "share": 11.7
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 194,
-      "share": 9.1
+      "sessions": 211,
+      "share": 7.8
     },
     {
       "name": "加拿大",
       "mapName": "Canada",
       "sessions": 157,
-      "share": 7.4
+      "share": 5.8
     },
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 116,
-      "share": 5.4
+      "sessions": 107,
+      "share": 4
     },
     {
       "name": "Netherlands",
       "mapName": "Netherlands",
-      "sessions": 23,
+      "sessions": 31,
       "share": 1.1
-    },
-    {
-      "name": "英國",
-      "mapName": "United Kingdom",
-      "sessions": 19,
-      "share": 0.9
     },
     {
       "name": "United Arab Emirates",
       "mapName": "United Arab Emirates",
-      "sessions": 18,
-      "share": 0.8
+      "sessions": 30,
+      "share": 1.1
     },
     {
       "name": "印尼",
       "mapName": "Indonesia",
-      "sessions": 15,
-      "share": 0.7
+      "sessions": 23,
+      "share": 0.9
     },
     {
-      "name": "越南",
-      "mapName": "Vietnam",
-      "sessions": 15,
-      "share": 0.7
+      "name": "英國",
+      "mapName": "United Kingdom",
+      "sessions": 22,
+      "share": 0.8
+    },
+    {
+      "name": "德國",
+      "mapName": "Germany",
+      "sessions": 21,
+      "share": 0.8
     }
   ]
 }
