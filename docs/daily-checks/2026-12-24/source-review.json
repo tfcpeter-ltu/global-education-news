@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-24",
+  "checkedAt": "2026-12-23T21:37:21.474Z",
+  "news": [
+    {
+      "slug": "waikato-medical-school-2028-domestic-admissions-equity",
+      "sources": [
+        {
+          "label": "University of Waikato — proposed medical admissions criteria",
+          "url": "https://www.waikato.ac.nz/about/faculties-schools/health/nzgsm/admission/"
+        },
+        {
+          "label": "Te Ao Māori News — Rawiri Keenan interview, 4 December 2026",
+          "url": "https://www.teaonews.co.nz/2026/12/04/this-was-never-about-special-treatment-waikato-academic-doctor-stands-firm-on-resignation/"
+        },
+        {
+          "label": "University of Canterbury — graduate-entry medicine planning, 8 December 2026",
+          "url": "https://www.canterbury.ac.nz/news-and-events/student-notices/2026/thinking-about-studying-medicine-after-your-uc-degree-"
+        }
+      ],
+      "review": {
+        "newsValue": "The approaching GAMSAT registration date makes the proposed domestic-only eligibility directly relevant to Taiwanese families considering medical education.",
+        "background": "Explains graduate entry, the planned 2028 start and why a new institution is not automatically an international admissions route.",
+        "development": "Separates the January test-registration milestone from expected mid-2027 applications and the outstanding accreditation process.",
+        "perspectives": "Attributes Keenan and clinical-partner concerns to Te Ao interviews and distinguishes the university response from achieved results.",
+        "taiwanImpact": "Explicit international exclusion prevents readers spending on preparation for an inapplicable route; individual domestic status is not inferred.",
+        "uncertainty": "No admission outcomes or accreditation completion are claimed; targets, future practice and applicant probabilities remain unestablished.",
+        "independence": "Te Ao Māori News conducts interviews about disagreement and resignation; it is not a republication of the university admissions announcement."
+      }
+    },
+    {
+      "slug": "ireland-gaza-students-arrival-university-support-december-2026",
+      "sources": [
+        {
+          "label": "Trinity College Dublin — research on Gazan student experiences, 14 December 2026",
+          "url": "https://www.tcd.ie/news_events/articles/2026/gazan-students-experience-research/"
+        },
+        {
+          "label": "The Irish Times — Jack White reports December 23 arrivals",
+          "url": "https://www.irishtimes.com/ireland/2026/12/23/they-were-just-so-relieved-to-be-here-39-gazan-students-arrive-at-dublin-airport/"
+        },
+        {
+          "label": "RTÉ — Emma O’Kelly on university support arrangements, 23 December 2026",
+          "url": "https://www.rte.ie/news/education/2026/1223/1603855-gaza-students-evacuation/"
+        }
+      ],
+      "review": {
+        "newsValue": "Confirmed December 23 arrivals turn a current international education event into an examination of institutional support beyond offers.",
+        "background": "Connects delayed September starts and visa appeals to prior qualitative research without equating ordinary Taiwanese study abroad with evacuation.",
+        "development": "Distinguishes departure, arrival, settling in and future academic participation, and keeps study participants separate from the arriving cohort.",
+        "perspectives": "Uses Irish Times reporting and Stokes interview, RTÉ support reporting and the separately conducted Trinity qualitative study.",
+        "taiwanImpact": "Translates the event into concrete questions about service referral and delayed arrival support without inventing Taiwan-specific experiences.",
+        "uncertainty": "No national policy implementation or programme success is claimed; qualitative evidence cannot establish population-wide incidence.",
+        "independence": "The Irish Times reports the actual arrival and interviews a coordinator independently of Trinity’s publication of its earlier research."
+      }
+    },
+    {
+      "slug": "exeter-brunel-india-campus-plans-2027-cost-evidence",
+      "sources": [
+        {
+          "label": "University of Exeter — Gurugram branch campus announcement, 21 December 2026",
+          "url": "https://news.exeter.ac.uk/staff-news/university-of-exeter-to-establish-international-campus-in-gurugram-marking-major-milestone-in-uk-india-education-partnership/"
+        },
+        {
+          "label": "Times Higher Education — Tom Williams on the latest India campus plans, 22 December 2026",
+          "url": "https://www.timeshighereducation.com/news/brunel-and-exeter-join-latest-wave-india-campus-openings"
+        },
+        {
+          "label": "Times Higher Education — Rahul Choudaha analysis of branch-campus pricing, 15 December 2026",
+          "url": "https://www.timeshighereducation.com/opinion/indian-branch-campuses-will-test-wests-premium-price-model"
+        },
+        {
+          "label": "Brunel University of London — first international campus announcement",
+          "url": "https://www.brunel.ac.uk/news-and-events/news/articles/Brunel-University-of-London-to-Establish-First-International-Campus-in-India"
+        }
+      ],
+      "review": {
+        "newsValue": "Fresh December 21 announcements and December 22 independent reporting establish a timely cross-border education development in India and Britain.",
+        "background": "Explains letters of intent, proposed portfolios and distinct local partners rather than implying completed campuses or automatic UK mobility.",
+        "development": "Sets out planned August 2027 opening and the subsequent approvals, fees and student-support evidence still to be monitored.",
+        "perspectives": "Separates university ambitions, Williams reporting on mixed recruitment and Choudaha’s explicitly attributed pricing interpretation.",
+        "taiwanImpact": "Students are advised to compare specific campus-degree packages, total programme costs and documented mobility rights rather than brand alone.",
+        "uncertainty": "Does not invent tuition, guaranteed internships, transfer rights or outcomes for campuses that have not yet opened.",
+        "independence": "THE contributes recruitment context and pricing analysis beyond the press announcement; Times Group partner media are not used as the independent check."
+      }
+    }
+  ],
+  "scholarships": [
+    {
+      "slug": "2026-12-live-vaccinology-2027",
+      "path": "src/pages/scholarships/items/2026-12-live-vaccinology-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-live-vaccinology-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-live-vaccinology-2027/",
+      "kind": "scholarship",
+      "key": "live",
+      "sources": [
+        {
+          "label": "LIVE — current admissions calendar",
+          "url": "https://masterlive-vaccinology.eu/calendars/"
+        },
+        {
+          "label": "European Commission — Erasmus Mundus funding rules",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus"
+        },
+        {
+          "label": "LIVE — scholarships and loans",
+          "url": "https://masterlive-vaccinology.eu/scholarships-loans/"
+        },
+        {
+          "label": "LIVE — academic and language eligibility",
+          "url": "https://masterlive-vaccinology.eu/who-can-apply/"
+        },
+        {
+          "label": "European Commission — eligible countries, including Taiwan",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New active 2027 LIVE call checked against programme eligibility, calendar and EU funding/country rules. Pending live deployment."
+    },
+    {
+      "slug": "2026-12-paris-cite-smarts-up-2027",
+      "path": "src/pages/scholarships/items/2026-12-paris-cite-smarts-up-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-paris-cite-smarts-up-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-paris-cite-smarts-up-2027/",
+      "kind": "scholarship",
+      "key": "smarts",
+      "sources": [
+        {
+          "label": "Université Paris Cité — current incoming scholarship announcement",
+          "url": "https://u-paris.fr/language/en/smarts-up-call-for-applications-apply-for-an-incoming-mobility-scholarship/"
+        },
+        {
+          "label": "detikEdu — current call and eligibility reporting, 22 December 2026",
+          "url": "https://www.detik.com/edu/beasiswa/d-8809872/ada-beasiswa-kuliah-di-paris-prancis-untuk-2027-bantuan-uang-capai-rp-197-juta"
+        },
+        {
+          "label": "Université Paris Cité — live 2027–28 application portal",
+          "url": "https://graduateschools-mobility.app.u-pariscite.fr/en/candidature-bourse-smarts-up-graduate-schools?view=programme"
+        },
+        {
+          "label": "Université Paris Cité — 2027–28 guidelines and eligible master list",
+          "url": "https://graduateschools-mobility.app.u-pariscite.fr/files/14/candidature-bourse-smarts-up-graduate-schools-44053/3/2027-28GuidelinesEn_ListMasters.pdf"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027–28 live call and Taiwan eligibility checked; guideline year inconsistencies disclosed, with 2027 graduates asked to confirm. Pending live deployment."
+    },
+    {
+      "slug": "2026-12-dgist-international-undergraduate-2027",
+      "path": "src/pages/scholarships/items/2026-12-dgist-international-undergraduate-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-dgist-international-undergraduate-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-dgist-international-undergraduate-2027/",
+      "kind": "scholarship",
+      "key": "dgist",
+      "sources": [
+        {
+          "label": "DGIST — official scholarship benefits and continuation conditions",
+          "url": "https://www.dgist.ac.kr/iuadm/sub04_01.do"
+        },
+        {
+          "label": "Korean government Study in Korea — active 2027 DGIST admission window",
+          "url": "https://www.studyinkorea.go.kr/ko/receipt/OnlineReceipt11.do?ei_code=100122"
+        },
+        {
+          "label": "DGIST — foreign-applicant eligibility",
+          "url": "https://www.dgist.ac.kr/iuadm/sub02_01.do"
+        },
+        {
+          "label": "Korean Education Center in Atlanta — 2027 admission announcement",
+          "url": "https://atlkec.org/Announcements/?mod=document&pageid=3&uid=1144"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New DGIST 2027 international undergraduate call checked against official benefits, nationality conditions and government application dates. Pending live deployment."
+    }
+  ],
+  "peter": {
+    "slug": "engineering-model-bridge-learning-from-failure",
+    "sourceId": "122153809047172155",
+    "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=122153809047172155&id=61585164670358",
+    "url": "https://globalednews.com/peter/engineering-model-bridge-learning-from-failure/",
+    "sourceCheckedAt": "2026-12-24T05:19:44.963953+08:00"
+  },
+  "campus": [
+    {
+      "school": "National Taiwan University",
+      "url": "https://booking-campus-museum.ntu.edu.tw/docDetail.aspx?docid=54&pid=10006&uid=10006",
+      "verifiedAt": "2026-12-24T05:19:44.963953+08:00"
+    },
+    {
+      "school": "National Tsing Hua University",
+      "url": "https://museum.site.nthu.edu.tw/p/404-1153-149191.php?Lang=zh-tw",
+      "verifiedAt": "2026-12-24T05:19:44.963953+08:00"
+    },
+    {
+      "school": "National Cheng Kung University",
+      "url": "https://museum.ncku.edu.tw/index.php",
+      "verifiedAt": "2026-12-24T05:19:44.963953+08:00",
+      "note": "Official homepage states repair closure; not promoted as currently open."
+    }
+  ],
+  "ltu": {
+    "checkedAt": "2026-12-23T21:37:21.474Z",
+    "selectedIndices": [
+      4,
+      5,
+      6
+    ],
+    "sourceUrls": [
+      "https://www.ctee.com.tw/news/20260401701821-431204",
+      "https://www.ctee.com.tw/news/20250723702079-431204",
+      "https://udn.com/news/story/6898/9271435"
+    ],
+    "status": "native-originals-read",
+    "note": "Existing three media links checked in native pages, with original 2026-04-01, 2025-07-23 and 2026-01-17 dates. Historical coverage, not new announcements. Older unrelated restricted sources remain held."
+  },
+  "researchLimits": [
+    {
+      "scope": "Archived Western University CBC source",
+      "discoveredAt": "2026-12-24T05:20:00+08:00",
+      "precision": "approximate minute",
+      "status": "source-held",
+      "reason": "Native site safety refused access to the CBC article; no alternative mechanism used to access the restricted source.",
+      "url": "https://www.cbc.ca/news/canada/london/western-university-research-to-develop-hiv-cure-receives-24m-in-federal-funds-9.7393176",
+      "action": "Selected independently accessible alternative archive subjects; no effect on social publishing authorization."
+    },
+    {
+      "scope": "SMARTS-UP PDF",
+      "status": "discrepancy-disclosed",
+      "reason": "2027–28 live portal and PDF cover are current, but internal sections retain 2026 academic/qualification-year wording. Already-qualified Taiwanese applicants can assess the call; eligibility of all 2027 graduates is not asserted."
+    }
+  ]
+}

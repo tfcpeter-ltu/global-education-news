@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-24T05:49:47.805429+08:00",
+  "status": "PASS",
+  "astroPages": 895,
+  "bilingualGroups": 1229,
+  "photoPreviews": 7332,
+  "originalPhotos": 604,
+  "canonicalUrls": 7314,
+  "newsReviewCount": 222,
+  "newsDepthRegressionTests": 3,
+  "dependencyRegressionTests": 4,
+  "dependencyAuditHigh": 0,
+  "dependencyAuditCritical": 0,
+  "scholarshipStatus": "PASS",
+  "facebookPhotoEvidenceRules": "PASS",
+  "educationSeo": "PASS",
+  "limitations": "New Korean, Japanese and Vietnamese strings retained English when model download DNS failed; all Chinese and English pages translated and validated. No validation bypass or security exception added."
+}
