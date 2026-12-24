@@ -25,11 +25,44 @@
   "socialImage": "/images/daily/2026-12-25/news-card.png",
   "imageAlt": "美國研究生返校受阻：10043號公告審查範圍引關注，台灣學生先分清適用身分",
   "copyVersion": "2026-12-25-v1",
-  "status": "PREPARED_PENDING_LIVE",
+  "status": "PUBLISHED",
   "category": "news",
   "topic": "news",
-  "verifiedAt": "2026-12-25T05:27:30.104896+08:00",
+  "verifiedAt": "2026-12-25T06:24:04.757837+08:00",
   "pageId": "61595164194381",
   "account": "環球國際教育新聞網",
-  "assetId": "1355044634361784"
+  "assetId": "1355044634361784",
+  "publicationReceipts": [
+    {
+      "campaign": "new-facebook-page",
+      "network": "facebook",
+      "publishedAt": "2026-12-25T06:06:00+08:00",
+      "timestampPrecision": "minute",
+      "verifiedAt": "2026-12-24T22:08:26.113Z",
+      "articleUrl": "https://globalednews.com/news/us-proclamation-10043-research-student-travel-december-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:08:26.113Z",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-24T22:08:26.113Z",
+      "photoReadyEvidence": "1122 x 1402, edit/remove photo controls before copy",
+      "formatException": "2026-12-25 explicit user-approved full copy without external URLs",
+      "account": "環球國際教育新聞網",
+      "pageId": "61595164194381",
+      "id": "122133793617505473",
+      "publicUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0aDGUeo399gQX6EjCyjmLhcsdgqpJud7EuGznkDa6Tjbn33VjKzxEorghxy64Zfbrl&id=61595164194381",
+      "photoAttachedAt": "2026-12-24T22:06:15.193Z",
+      "copyAddedAt": "2026-12-24T22:06:15.330Z",
+      "mediaEvidence": "docs/social-posts/2026-12-25/new-facebook-news-readback.png",
+      "photoAttachments": [
+        {
+          "id": "122133793443505473",
+          "url": "https://www.facebook.com/photo?fbid=122133793443505473&set=a.122094964809505473"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-25/new-facebook-news-readback.png"
+    }
+  ]
 }

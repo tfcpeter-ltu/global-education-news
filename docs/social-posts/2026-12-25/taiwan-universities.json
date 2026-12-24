@@ -16,8 +16,59 @@
   "socialImage": "/images/daily/2026-12-25/taiwan-universities-card.png",
   "imageAlt": "選校先看課程，再看每天怎麼到校",
   "copyVersion": "2026-12-25-v1",
-  "status": "PREPARED_PENDING_LIVE",
+  "status": "PUBLISHED",
   "category": "taiwan-universities",
   "topic": "taiwan-universities",
-  "verifiedAt": "2026-12-25T05:27:30.108879+08:00"
+  "verifiedAt": "2026-12-25T06:24:04.757837+08:00",
+  "publicationReceipts": [
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhWQggVE2x_",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhWQggVE2x_",
+      "publishedAt": "2026-12-24T22:18:14.000Z",
+      "verifiedAt": "2026-12-24T22:19:01.646Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:19:01.646Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/threads-taiwan-universities-readback.png"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhWQjfXgvRp",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhWQjfXgvRp/",
+      "publishedAt": "2026-12-24T22:18:42.000Z",
+      "verifiedAt": "2026-12-24T22:19:45.163Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:19:45.163Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/instagram-taiwan-universities-readback.png"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7541990807780769792",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E9%81%B8%E6%A0%A1%E5%85%88%E7%9C%8B%E8%AA%B2%E7%A8%8B%E5%86%8D%E7%9C%8B%E6%AF%8F%E5%A4%A9%E6%80%8E%E9%BA%BC%E5%88%B0%E6%A0%A1-%E7%B3%BB%E9%A4%A8%E6%95%99%E5%AE%A4%E8%88%87%E7%94%9F%E6%B4%BB%E5%8B%95%E7%B7%9A%E6%AF%94%E6%A0%A1%E9%96%80%E7%85%A7%E7%89%87%E6%9B%B4%E6%8E%A5%E8%BF%91%E6%97%A5%E5%B8%B8-%E6%94%BF%E6%B2%BB%E5%A4%A7%E5%AD%B8%E7%9A%84%E4%B8%BB%E6%A0%A1%E5%8D%80%E5%8C%85%E5%90%AB%E5%B1%B1%E4%B8%8A%E8%88%87%E5%B1%B1%E4%B8%8B-share-7541990807780769792-yk7o/",
+      "publishedAt": "2026-12-24T22:18:51.988Z",
+      "timestampSource": "LinkedIn public share ID timestamp; native relative time verified",
+      "verifiedAt": "2026-12-24T22:20:25.963Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:20:25.963Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/linkedin-taiwan-universities-readback.png"
+    }
+  ]
 }

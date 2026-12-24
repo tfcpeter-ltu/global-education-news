@@ -1,0 +1,175 @@
+Browser tab: 231042476, Title: "發表 | LinkedIn", URL: "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%83%B3%E6%89%BE%E8%A3%9C%E5%8A%A9%E5%8D%BB%E4%B8%8D%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E8%83%BD%E4%B8%8D%E8%83%BD%E7%94%B3%E8%AB%8B%E4%BD%95%E6%99%82%E6%88%AA%E6%AD%A2-global-share-7541989033649045504-7z2m/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADkQRXIBYCn6W-Bkm2AssjAwcuQts8jPmPk".
+0 AXWebArea 發表 | LinkedIn, URL: linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%83%B3%E6%89%BE%E8%A3%9C%E5%8A%A9%E5%8D%BB%E4%B8%8D%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E8%83%BD%E4%B8%8D%E8%83%BD%E7%94%B3%E8%AB%8B%E4%BD%95%E6%99%82%E6%88%AA%E6%AD%A2-global-share-7541989033649045504-7z2m/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADkQRXIBYCn6W-Bkm2AssjAwcuQts8jPmPk
+	1 container
+		2 button
+			3 image
+		4 container (opacity: 0)
+			5 link (opacity: 0) signalhire.com/
+			6 button (opacity: 0)
+			7 button (opacity: 0)
+			8 heading (opacity: 0) Welcome to SignalHire!, Value: 1
+				9 text (opacity: 0) Welcome to SignalHire!
+			10 text (opacity: 0) SignalHire is a great way to find contact information in a couple of clicks
+			11 link (opacity: 0) Description: Sign In, Value: signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+			12 text (opacity: 0) Don’t have an account yet?
+			13 link (opacity: 0) Description: Sign up for free, Value: signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+	14 container root
+		15 heading 0 則通知, Value: 2
+			16 text 0 則通知
+		17 container (opacity: 0) 略過導覽選單
+			18 container (opacity: 0)
+				19 button (opacity: 0) 前往搜尋
+				20 button (opacity: 0) 前往內容
+				21 button (opacity: 0) 前往側邊欄
+				22 button (opacity: 0) 前往主要內容
+				23 button (opacity: 0) 前往側邊
+				24 button (opacity: 0) 關閉選單
+		25 container
+			26 button LinkedIn
+				27 image Description: LinkedIn, ID: linkedin-bug-blue-medium
+			28 container
+				29 text field (settable, opacity: 0)
+			30 content list
+				31 button 首頁，1 則新通知
+				32 link Description: 我的人脈，0 則新通知, Value: linkedin.com/mynetwork
+				33 link Description: 職缺，0 則新通知, Value: linkedin.com/jobs/
+				34 button 訊息，2 則新通知
+					35 text 2
+					36 text 訊息
+				37 link Description: 通知，25 則新通知, Value: linkedin.com/notifications/
+				38 button (collapsed) 我, Secondary Actions: Expand
+			39 content list
+				40 button (collapsed) Description: 商務功能, Secondary Actions: Expand
+				41 link Description: Learning，0 則新通知, Value: linkedin.com/learning/?trk=nav_neptune_learning
+		42 container workspace
+			43 container 側邊欄
+				44 container
+					45 link Description: Premium, Value: linkedin.com/in/peter-chen-26a754228/
+					46 link Description: 查看Peter Chen的個人檔案, Value: linkedin.com/in/peter-chen-26a754228/
+					47 link Description: LTU Education Center Co.,, Value: linkedin.com/in/peter-chen-26a754228/
+				48 container
+					49 text 讓朋友免費體驗 Premium 2 個月
+					50 link Description: 推薦好友, Value: linkedin.com/premium/referrals/?referralType=PREMIUM&upsellOrderOrigin=premium_referrals_homepage_identity_1_sided_entry
+				51 container
+					52 menu
+						53 個人檔案訪客人數 11
+							54 text 個人檔案訪客人數
+							55 text 11
+						56 貼文曝光次數 301
+							57 text 貼文曝光次數
+							58 text 301
+					59 menu
+						60 LinkedIn Premium 功能
+							61 text LinkedIn Premium 功能
+			62 container 主要內容
+				63 container
+					64 container expandedr27O2UVm7sodouCYZ79YoxfKZsMYbuxdgSoR2bffJtEFeedType_FEED_DETAIL
+						65 heading 動態消息, Value: 2
+							66 text 動態消息
+						67 text 宣傳此貼文，觸及您所重視的受眾。
+						68 link Description: 宣傳, Value: linkedin.com/campaignmanager/boost/campaigns/new/details/?origin=memberPostDetails&content=urn%3Ali%3Ashare%3A7541989033649045504&isNileReferrer=true
+						69 link (collapsed) Value: linkedin.com/in/peter-chen-26a754228/, Secondary Actions: Expand
+						70 container
+							71 link Description: Peter Chen Premium個人檔案 您, Value: linkedin.com/in/peter-chen-26a754228/
+							72 text LTU Education Center CEO
+							73 link Description: 前往我的網站, Value: linkedin.com/safety/go/?url=https%3A%2F%2Fglobalednews%2Ecom%2Fen%2F&urlhash=VSWE&mt=jfeFpExyRGn3FKcuyvZBj0e7tSVJ1-Uo-a8RBu9oe3Com2ZbTTYv6yIFHRmaOU3szjxKGJN6747-G0eGj1cEA6299kdMc5Rk982KGBQ7UR0JimSA49qwjC7-EOWHKkEXGxLpyegyXx7UHaKpXlONdiy9KA5os74HVCPDgBaGkcgNoTsmoA&isSdui=true
+							74 text 1 分 •
+							75 image Description: 公開度：全球, ID: earth-americas-outline-small
+							76 link Description: Peter Chen Premium個人檔案 您, Value: linkedin.com/in/peter-chen-26a754228/
+						77 button 開啟Peter Chen貼文的控制選單
+						78 container
+							79 text 台灣學生國際獎學金雷達
+							80 text 想找補助，卻不知道自己能不能申請、何時截止？
+							81 text Global Education News｜環球教育新聞提供免費開放、具公益性質的資訊整理，今天收錄370筆獎學金資料。可依國家、學位與申請狀態查找，了解補助、資格、期限及官方來源。全庫總量不代表全部開放。
+							82 text 專區：
+							83 link Description: 開啟 https://lnkd.in/gKQVT8iz, Value: linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgKQVT8iz&urlhash=jMV-&mt=RtlRHz_VYUWNYZGbgMynqhjWXxyLN7iouK4g8bRcSmcdg0VfDvclfd_p8wWfKouZTqldyEo9GHKaTfOiDJvQxh3z7U-Ol7ocxV12bbSUj8P9VS__GTZJNb4yrwyJFWOa6VPut2mmnuYqzPjZ1TLw6fI6lQvRtW2yB5pwkwk4Jw9g6_ykWlCC7B9Q5DApnz7A1g&isSdui=true
+							84 text 2026-12-25 最新獎學金消息
+							85 text 1. EMLE法律與經濟｜歐洲聯合碩士：獎學金每月最高1,400歐元。台灣申請人可依一般非歐盟類別競爭，需240 ECTS等值學歷等條件；不等於台灣適用所有區域專款。截止2026/12/31 23:59:59 CET（台北2027/1/1 06:59:59），以現行申請系統為準。
+							86 link Description: 開啟 https://lnkd.in/gjhQJdAu, Value: linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgjhQJdAu&urlhash=MHlr&mt=tIFqJlSe0QQr6D7ah1pdX3_zb5j6RMgEhd4ix1XMwoUQwsHP5pGaUOiym7eagJMKbHlNakgGm5ZbEfoSt_-Kub9-FoiVUbOP0OCFZSY33QsS95ttxk7jK-zpvTljPhSN_raDxyTIONYBiFu1kf1Yn6E_Jr1tPTw1HzC9hzq87lCeC6ClvLVMGJ_4w_hkNR3Sxg&isSdui=true
+							87 text 2. EGEI全球化與歐洲整合經濟｜歐洲碩士：當期公告10個獎學金，每月1,400歐元、最長24個月並免學費。須經濟相關學歷及英語條件，其他背景另核對經濟與量化課程；居留史及既有獎項也會影響資格。獎學金截止2027/2/28，官方未列時分。
+							88 link Description: 開啟 https://lnkd.in/gBmwmuKC, Value: linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgBmwmuKC&urlhash=MYse&mt=K5qRg47jrjKQtNze8e9UzwKOab_S9Qeq3TNqHMe3kETYSP1dfwX1ajl2kIzXNsyejjflmqYwZ4T-hoqoAb1qUhfAJlCdlkpO3pq5_5GaGERfotP7M0oGgpSmt2QTsRI7Zs5NEGeP3Jjn8a7rnam9AYs4Vv7lcNgMcJK4Eq0CYhUADvZ_L0Ocrgm_Udjz8jOTnw&isSdui=true
+							89 text 3. CoDaS通訊與資料科學｜歐洲聯合碩士：EMJM獎學金涵蓋每年8,000歐元學費與每月1,400歐元、最長24個月。台灣相關學士可申請，須符合課程與英語條件；曾領EMJM者排除。申請截止2027/1/5 15:00 GMT+2（台北21:00）；1/12補件日不是延長申請。
+							90 link Description: 開啟 https://lnkd.in/g88wfGjr, Value: linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fg88wfGjr&urlhash=YbUP&mt=b_RI6jju0kBaphWc0Qv_3qPm3io9xhjReJqsiE5wc6SN-TreDtKQl8IWg1xl_UODHo_luslYHEfwM-xg1_wWascSJuVxKTHRQOtXirsZg6oFt0FEJpRvEwuGuKW5j_t2UOE9WgLfNxTLrQXiQDFBI0wUyDGvnTho3pGJAnwjG36kJad1JYfIzaHxDgwAhByPbQ&isSdui=true
+							91 text 最新環球教育新聞
+							92 text 美國研究生返校延誤：分清10043號公告適用身分、校方提醒與個案經驗，不把同一風險直接套用到所有台灣學生。
+							93 link Description: 開啟 https://lnkd.in/gqKbX5iW, Value: linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgqKbX5iW&urlhash=7JIh&mt=CHJFv34HUmwSWa1PgKcUvlWSgaWW3B82Ol9oMTuZAp1lPVokCMHgi7Z70CeAGJPQA8bFcjhYIu_S8z4qay_CxEt_3gtB_nlN-BKaQ1UAeQb2wl4vfwKsxUrhdeDKqMOn1QzOJytAzV9EPm42P4qjY3A6BGpQmp9K1W9IgDvFZcqRXu5TD0MrKOSHJ6bYKMFyYg&isSdui=true
+							94 text 追蹤 Global Education News｜環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：
+							95 link Description: 開啟 https://lnkd.in/g8qTgA39, Value: linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fg8qTgA39&urlhash=q1ph&mt=7rRz1yy9tJKaqJ8yuZ2YxWmFqWXoR30ZXl3td1KNzESW5TMXTw175zRWCJM0BGd2bzPgOHGlfgXuJ-Geac0YCuc4yPgoo2EQLpmyiBCwpAxV607iYbk-e3QKC1vI-xTP_ezrl4q7DDhBIx6FGAPDA38XsGvMemYSb0wj2DBulruiM3a9xMhSHLdLM71pIV5d4g&isSdui=true
+						96 link linkedin.com/
+						97 button 此圖片有內容憑證。
+						98 button 感受按鈕狀態：無感受
+						99 button (collapsed, opacity: 0) Description: 開啟感受選單, Secondary Actions: Expand
+						100 button 回應
+						101 button (collapsed) Description: 轉發, Secondary Actions: Expand
+						102 link Description: 傳送, Value: linkedin.com/
+						103 container
+							104 text entry area (settable) Description: 用於建立回應的文字編輯器, Value:
+
+							105 button (collapsed) Description: 顯示表情符號選擇工具, Secondary Actions: Expand
+							106 pop up button (collapsed) Description: 開啟 GIF 選擇工具, Secondary Actions: Expand
+							107 button 分享照片
+					108 link linkedin.com/
+			109 container 側邊
+				110 container 廣告
+					111 AXWebArea Work With Us, URL: linkedin.com/tscp-serving/dtag?z=home&c=1&li_theme=light&pk=d_flagship3_detail_base&pz=BR&p=1&sz=300x250&ti=1
+						112 container Description: Work With Us Container, ID: wwu-container
+							113 container
+								114 image Peter
+								115 link Description: Qnity, Value: …
+							116 container
+								117 text Peter ，即時掌握 Qnity 徵才快訊
+							118 text 獲得第一手徵才資訊和產業消息
+							119 link Description: 關注, Value: …
+							120 container
+								121 text 促銷內容
+								122 button 廣告選項
+				123 container
+					124 link Description: 關於, Value: about.linkedin.com/
+					125 link Description: 無障礙功能, Value: linkedin.com/accessibility/
+					126 link Description: 說明中心, Value: linkedin.com/help/linkedin/
+					127 button 傳送意見反映
+						128 text 傳送意見反映
+					129 button (collapsed) 隱私權及條款, Secondary Actions: Expand
+						130 text 隱私權及條款
+					131 link Description: Ad Choices, Value: linkedin.com/help/linkedin/answer/62931/
+					132 link Description: 廣告, Value: linkedin.com/ad/start/?trk=n_nav_ads_rr
+					133 button (collapsed) 商務服務, Secondary Actions: Expand
+						134 text 商務服務
+					135 link Description: 下載 LinkedIn App, Value: linkedin.com/mobile/
+					136 link Description: 更多, Value: linkedin.com/
+				137 text LinkedIn Corporation © 2026 年
+		138 container interop-outlet
+			139 container
+				140 container Description: 能為您的職涯發展、求職等提供協助的 AI 助理, ID: coach-container
+		141 AXWebArea (opacity: 0) (27) LinkedIn, URL: linkedin.com/preload/?_bprMode=vanilla
+			142 container (opacity: 0)
+				143 container (opacity: 0) Description: 祝賀訊息, ID: artdeco-toasts
+					144 heading (opacity: 0) 0 則通知, Value: 2
+						145 text (opacity: 0) 0 則通知
+				146 container (opacity: 0)
+					147 button (opacity: 0) 前往搜尋, ID: ember6
+					148 button (opacity: 0) 前往內容, ID: ember7
+					149 button (opacity: 0) 鍵盤快捷鍵, ID: ember9
+					150 button (opacity: 0) 關閉選單, ID: ember10
+				151 container (opacity: 0) Description: 全域導覽, ID: global-nav
+					152 link (opacity: 0) Description: LinkedIn, Value: linkedin.com/feed/
+					153 container (opacity: 0)
+						154 button (opacity: 0) 按一下開始搜尋
+					155 container (opacity: 0) 主選單
+						156 content list (opacity: 0)
+							157 link (opacity: 0) Description: 動態消息 新通知 首頁, Value: linkedin.com/feed/
+							158 link (opacity: 0) Description: 我的人脈, Value: linkedin.com/mynetwork/?
+							159 link (opacity: 0) Description: 職缺, Value: linkedin.com/jobs/?
+							160 link (opacity: 0) Description: 2 個新通知訊息 訊息, Value: linkedin.com/messaging/?
+							161 link (opacity: 0) Description: 25 個新通知 通知, Value: linkedin.com/notifications/?
+							162 button (collapsed, opacity: 0) ID: ember46, Secondary Actions: Expand
+	163 button (opacity: 0) open-side-panel
+	164 container
+		165 container
+			166 image Monica
+			167 text (opacity: 0) Ctrl+M
+		168 container
+			169 image
+			170 text 解釋
+
+The focused UI element is 0 AXWebArea 發表 | LinkedIn, URL: linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%83%B3%E6%89%BE%E8%A3%9C%E5%8A%A9%E5%8D%BB%E4%B8%8D%E7%9F%A5%E9%81%93%E8%87%AA%E5%B7%B1%E8%83%BD%E4%B8%8D%E8%83%BD%E7%94%B3%E8%AB%8B%E4%BD%95%E6%99%82%E6%88%AA%E6%AD%A2-global-share-7541989033649045504-7z2m/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADkQRXIBYCn6W-Bkm2AssjAwcuQts8jPmPk

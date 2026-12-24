@@ -1,0 +1,11 @@
+{
+  "commit": "1fdf8ee9d5e2edfcc81fa6ce67c76cc06b03a076",
+  "runId": 51674160469,
+  "verifiedAt": "2026-12-25T06:25:10.182595+08:00",
+  "jobs": {
+    "build": "success",
+    "deploy": "success",
+    "indexnow": "success"
+  },
+  "source": "GitHub native connector fetch_workflow_run_jobs"
+}

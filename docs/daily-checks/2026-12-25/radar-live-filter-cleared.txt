@@ -1,0 +1,703 @@
+Browser tab: 231042491, Title: "國際獎學金雷達｜370+ 全球獎學金資料庫", URL: "https://globalednews.com/scholarships/".
+1 AXWebArea 國際獎學金雷達｜370+ 全球獎學金資料庫, URL: globalednews.com/scholarships/
+	2 container 閱讀語言
+		3 link Description: 繁體中文, Value: globalednews.com/scholarships/
+		4 link Description: 简体中文, Value: globalednews.com/zh-hans/scholarships/
+		5 link Description: English, Value: globalednews.com/en/scholarships/
+		6 link Description: 한국어, Value: globalednews.com/ko/scholarships/
+		7 link Description: 日本語, Value: globalednews.com/ja/scholarships/
+		8 link Description: Tiếng Việt, Value: globalednews.com/vi/scholarships/
+	9 container
+		10 text 環球教育新聞網 · TAIWAN EDITION · EST. 2026 INTERNATIONAL EDUCATION · UNIVERSITIES · POLICY · GLOBAL MOBILITY
+		11 link Description: ⌕ 站內搜尋, Value: globalednews.com/search/
+		12 link Description: LINE 升學諮詢, Value: lin.ee/4QqTZ2S
+		13 container
+			14 text INTERNATIONAL EDUCATION
+			15 text JOURNALISM & ANALYSIS
+		16 link Description: Global Education News 環球教育新聞網 首頁, Value: globalednews.com/
+		17 container
+			18 text TAIWAN · ASIA
+			19 text GLOBAL PERSPECTIVE
+		20 container Description: 主要導覽, ID: reader-navigation
+			690 container
+				691 button (collapsed) Description: 首頁 Home, Help: 首頁, Secondary Actions: Expand
+					692 text 首頁
+			23 link Description: 留遊學交換誌 Study Abroad Magazine, Value: studyabmag.globalednews.com/?lang=zh
+			693 container
+				694 button (collapsed) Description: 海外教育 Global Education, Help: 海外教育, Secondary Actions: Expand
+					695 text 海外教育
+			26 link Description: 國際獎學金雷達 Scholarship Radar, Value: globalednews.com/scholarships/
+			27 link Description: 留學DIY導航 Study Abroad Navigator, Value: globalednews.com/study-abroad/
+			28 link Description: 留遊學Vlog Study Abroad Vlog, Value: globalednews.com/vlog/
+			696 container
+				697 button (collapsed) Description: Peter的國際教育講座 Peter’s Education Talk, Help: Peter的國際教育講座, Secondary Actions: Expand
+					698 text Peter的國際教育講座
+			31 link Description: 免費電子報 Free Newsletter, Value: globalednews.com/newsletter/
+			699 container
+				700 button (collapsed) Description: 國內大學選校選系 University Explorer, Help: 國內大學選校選系, Secondary Actions: Expand
+					701 text 國內大學選校選系
+		709 text EUROPEAN ACADEMIC EDITION · SCHOLARSHIPS · FELLOWSHIPS · RESEARCH MOBILITY
+	35 container
+		710 text OXFORD · PARIS
+		37 container
+			711 text ACADEMIC REVIEW
+			39 container
+				40 text GLOBAL EDUCATION NEWS  ◆  EUROPEAN SCHOLARSHIP REVIEW
+			41 heading 國際獎學金雷達, Value: 1
+				42 text 國際獎學金雷達
+			43 container
+				44 text 370+ 全球獎學金資料庫  ｜  查核日期與申請狀態逐筆列示
+			45 text 從台灣學生的視角，整理全球獎學金、政府補助、研究資助與國際大學機會。以官方來源、台灣資格與截止日為核心，建立可以長期搜尋與追蹤的國際升學資料庫。
+			46 link Description: ▤ 立即查看獎學金, Value: globalednews.com/scholarships/#all-opportunities
+			47 link Description: 台灣官方補助, Value: globalednews.com/scholarships/#taiwan-programs
+			48 link Description: 今日精選, Value: globalednews.com/scholarships/#today-picks
+			49 text TAIPEI 最近全庫盤點：2026-11-02
+			50 text 全庫盤點涵蓋連結與申請時程，不代表每筆資格、金額都已重新通過雙重查核。待複查與下一輪項目保留供追蹤；「開放中」仍須核對個別資格。
+			51 container 獎學金雷達統計
+				712 text ◆
+				53 text BY THE NUMBERS
+				54 container
+					55 text ◎ 370+ 全球機會 SCHOLARSHIPS
+				56 container
+					57 text ▥ 77+ 國家與地區 COUNTRIES
+				58 container
+					59 text ◷ 3 本日查核精選 DAILY SELECTION
+				60 container
+					61 text ◇ Review 逐筆標示查核狀態 EDITORIAL REVIEW
+		713 text EUROPEAN SCHOLARSHIP REVIEW · ANNUAL ACADEMIC EDITION
+		63 container 獎學金搜尋與篩選
+			64 container
+				65 text SEARCH THE SCHOLARSHIP ARCHIVE 搜尋全球獎學金資料庫 輸入獎學金名稱、學校、國家或關鍵字，再依學位、補助與申請狀態縮小範圍。
+			66 container scholarship-search-form
+				67 container
+					68 text SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD
+					69 search text field (settable) SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD, ID: scholarship-search
+				70 button 搜尋獎學金
+				71 container
+					72 text ◎
+					73 pop up button (collapsed, settable) Description: 國家, Value: 國家／地區, ID: country-filter, Secondary Actions: Expand
+						74 menu
+							75 (selected) 國家／地區
+							76 中國／北京
+							77 日本
+							78 比利時
+							79 比利時及歐洲合作國
+							80 加拿大
+							81 全球
+							82 全球（不含中國大陸及港澳）
+							83 全球／依學門
+							84 匈牙利／西班牙／葡萄牙／法國
+							85 多國
+							86 西班牙、義大利、法國及德國
+							87 西班牙／比利時／法國
+							88 西班牙／法國／義大利
+							89 西班牙／法國／葡萄牙
+							90 西班牙／德國／義大利／葡萄牙
+							91 法國
+							92 法國／西班牙／德國
+							93 法國／義大利／西班牙／波蘭
+							94 法國／義大利／德國
+							95 法國／德國／義大利／西班牙
+							96 法國／歐洲多國
+							97 法國／盧森堡／比利時
+							98 法國及跨國合作校
+							99 芬蘭
+							100 芬蘭、法國、葡萄牙、德國、西班牙合作校
+							101 芬蘭／歐洲多國
+							102 美國
+							103 美國／加拿大
+							104 英國
+							105 英國／芬蘭／西班牙
+							106 英國／威爾斯
+							107 英國／蘇格蘭
+							108 香港
+							109 紐西蘭
+							110 荷蘭
+							111 荷蘭／瑞典／德國／愛沙尼亞
+							112 荷蘭／歐洲多國
+							113 奧地利
+							114 奧地利／希臘／瑞典或英國
+							115 奧地利／法國／捷克
+							116 愛爾蘭
+							117 新加坡
+							118 新南向國家
+							119 瑞士
+							120 瑞典
+							121 義大利
+							122 義大利、西班牙及比利時
+							123 義大利／奧地利／德國／法國／西班牙
+							124 義大利／德國／法國（部分路線含英國倫敦）
+							125 義大利等跨國學程
+							126 葡萄牙／比利時／芬蘭
+							127 葡萄牙／荷蘭／德國
+							128 跨國（芬蘭、法國、日本）
+							129 德國
+							130 德國／愛沙尼亞／法國／西班牙／英國（依路徑）
+							131 德國／葡萄牙／西班牙
+							132 德國／歐洲多國
+							133 德國及跨國伙伴
+							134 德國及歐洲合作大學
+							135 德國等跨國學程
+							136 歐洲多國
+							137 歐洲跨國
+							138 歐洲跨國（丹麥等）
+							139 歐洲跨國（比利時等）
+							140 歐洲跨國（西班牙等）
+							141 歐洲跨國（法國、義大利、西班牙）
+							142 歐洲跨國（法國、義大利、德國）
+							143 歐洲跨國（法國等）
+							144 歐洲跨國（波蘭、法國等）
+							145 歐洲跨國（愛沙尼亞等）
+							146 歐洲跨國（義大利等）
+							147 歐洲跨國聯合課程
+							148 歐盟
+							149 歐盟／多國
+							150 歐盟／歐洲
+							151 澳洲
+							152 韓國
+				153 container
+					154 text 🎓
+					155 pop up button (collapsed, settable) Description: 學位, Value: 學位層級, ID: level-filter, Secondary Actions: Expand
+						156 menu
+							157 (selected) 學位層級
+							158 大學
+							159 學士
+							160 碩士
+							161 博士
+							162 研究
+				163 container
+					164 text ◇
+					165 pop up button (collapsed, settable) Description: 補助類型, ID: funding-filter, Secondary Actions: Expand
+						166 menu
+							167 (selected) 補助類型
+							168 全額
+							169 學費
+							170 生活費
+							171 部分補助
+				172 container
+					173 text ♢
+					174 pop up button (collapsed, settable) Description: 狀態, Value: 申請狀態, ID: status-filter, Secondary Actions: Expand
+						175 menu
+							176 (selected) 申請狀態
+							177 開放中
+							178 尚未開放
+							179 下一輪追蹤
+							180 待複查
+							181 本輪已截止
+							182 限已完成前階段者
+				183 button ↻ 清除篩選, ID: clear-filters
+		184 container all-opportunities
+			185 container
+				186 text THE SCHOLARSHIP ARCHIVE
+				187 heading 探索全部獎學金, Value: 2
+					188 text 探索全部獎學金
+				189 text Scholarships · Fellowships · Research Funding · International Mobility
+				714 text 370
+				191 text 個符合條件的機會
+			715 container catalog-grid
+				716 container
+					717 text 🌐 芬蘭、法國、葡萄牙、德國、西班牙合作校 開放中
+					718 heading CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: 3
+						719 link Description: CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: globalednews.com/scholarships/items/2026-12-codas-communications-data-science-2027
+					720 text 碩士 官方獎學金
+					721 definition list
+						722 container 補助
+							723 text 補助
+						724 text 兩年學程費＋每月€1,400，最長24個月
+						725 container 截止
+							726 text 截止
+						727 text 2027-01-05 15:00 GMT+2（台北21:00）
+					728 text 時程盤點：未記錄
+					729 text 資格查核日期：2026-12-25 台灣資格請見個別條件
+					730 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-codas-communications-data-science-2027
+					731 text ROYAL ACADEMIC ARCHIVE
+				732 container
+					733 text 🌐 義大利等跨國學程 開放中
+					734 heading EGEI全球化與歐洲整合經濟碩士2027：10個全額獎助名額, Value: 3
+						735 link Description: EGEI全球化與歐洲整合經濟碩士2027：10個全額獎助名額, Value: globalednews.com/scholarships/items/2026-12-egei-economics-globalisation-2027
+					736 text 碩士 官方獎學金
+					737 definition list
+						738 container 補助
+							739 text 補助
+						740 text 免學費＋每月€1,400，生活支持總額最高€33,600
+						741 container 截止
+							742 text 截止
+						743 text 2027-02-28（官方未列截止時分；請提前完成）
+					744 text 時程盤點：未記錄
+					745 text 資格查核日期：2026-12-25 台灣資格請見個別條件
+					746 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-egei-economics-globalisation-2027
+					747 text ROYAL ACADEMIC ARCHIVE
+				748 container
+					749 text 🌐 德國等跨國學程 開放中
+					750 heading EMLE法律經濟聯合碩士2027獎學金：非歐洲申請12月31日截止, Value: 3
+						751 link Description: EMLE法律經濟聯合碩士2027獎學金：非歐洲申請12月31日截止, Value: globalednews.com/scholarships/items/2026-12-emle-law-economics-2027
+					752 text 碩士 官方獎學金
+					753 definition list
+						754 container 補助
+							755 text 補助
+						756 text EMJM最高每月€1,400；依獎助及移動規則發放
+						757 container 截止
+							758 text 截止
+						759 text 2026-12-31 23:59 CET（台北2027-01-01 06:59）
+					760 text 時程盤點：未記錄
+					761 text 資格查核日期：2026-12-25 台灣資格請見個別條件
+					762 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-emle-law-economics-2027
+					763 text ROYAL ACADEMIC ARCHIVE
+				764 container
+					765 text 🇰🇷 韓國 待複查
+					766 heading 韓國DGIST 2027外國本科招生：八學期學費減免與每月支持, Value: 3
+						767 link Description: 韓國DGIST 2027外國本科招生：八學期學費減免與每月支持, Value: globalednews.com/scholarships/items/2026-12-dgist-international-undergraduate-2027
+					768 text 學士 官方獎學金
+					769 definition list
+						770 container 補助
+							771 text 補助
+						772 text 八學期全額學費減免；另有每月補助及一次安頓金，續領有條件
+						773 container 截止
+							774 text 截止
+						775 text 2027年1月28日（韓國時間；送件前核對系統截止時分）
+					776 text 時程盤點：未記錄
+					777 text 資格查核日期：2026-12-24 台灣資格請見個別條件
+					778 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-dgist-international-undergraduate-2027
+					779 text ROYAL ACADEMIC ARCHIVE
+				780 container
+					781 text 🌐 西班牙／比利時／法國 待複查
+					782 heading LIVE疫苗學聯合碩士2027：跨三國學習與Erasmus Mundus資助, Value: 3
+						783 link Description: LIVE疫苗學聯合碩士2027：跨三國學習與Erasmus Mundus資助, Value: globalednews.com/scholarships/items/2026-12-live-vaccinology-2027
+					784 text 碩士 官方獎學金
+					785 definition list
+						786 container 補助
+							787 text 補助
+						788 text 全額SHIC涵蓋校方費用與生活費；另有僅校方費用IC補助
+						789 container 截止
+							790 text 截止
+						791 text 2027年1月20日（法國里昂時間；官方日曆未列時分）
+					792 text 時程盤點：未記錄
+					793 text 資格查核日期：2026-12-24 台灣資格請見個別條件
+					794 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-live-vaccinology-2027
+					795 text ROYAL ACADEMIC ARCHIVE
+				796 container
+					797 text 🇫🇷 法國 待複查
+					798 heading 巴黎SMARTS-UP 2027–28：一年10,000歐元，台灣申請者先核對學歷年度, Value: 3
+						799 link Description: 巴黎SMARTS-UP 2027–28：一年10,000歐元，台灣申請者先核對學歷年度, Value: globalednews.com/scholarships/items/2026-12-paris-cite-smarts-up-2027
+					800 text 碩士 官方獎學金
+					801 definition list
+						802 container 補助
+							803 text 補助
+						804 text 一年10,000歐元；學費自付，不可與其他獎學金併領
+						805 container 截止
+							806 text 截止
+						807 text 2027年1月15日12:00 CET（台北19:00）
+					808 text 時程盤點：未記錄
+					809 text 資格查核日期：2026-12-24 台灣資格請見個別條件
+					810 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-paris-cite-smarts-up-2027
+					811 text ROYAL ACADEMIC ARCHIVE
+				812 container
+					813 text 🌐 奧地利／法國／捷克 待複查
+					814 heading 地理資訊畢業生的歐洲碩士資助：CDE每月1,400歐元，1月22日截止, Value: 3
+						815 link Description: 地理資訊畢業生的歐洲碩士資助：CDE每月1,400歐元，1月22日截止, Value: globalednews.com/scholarships/items/2026-12-copernicus-digital-earth-2027
+					816 text 碩士 官方獎學金
+					817 definition list
+						818 container 補助
+							819 text 補助
+						820 text 每月1,400歐元、最長24個月，免參與費及健康保險
+						821 container 截止
+							822 text 截止
+						823 text 2027年1月22日23:59 CET；台北1月23日06:59
+					824 text 時程盤點：未記錄
+					825 text 資格查核日期：2026-12-23 台灣資格請見個別條件
+					826 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-copernicus-digital-earth-2027
+					827 text ROYAL ACADEMIC ARCHIVE
+				828 container
+					829 text 🌐 德國／葡萄牙／西班牙 待複查
+					830 heading 地理空間科技碩士18個月資助：GeoTech獎學金1月7日截止, Value: 3
+						831 link Description: 地理空間科技碩士18個月資助：GeoTech獎學金1月7日截止, Value: globalednews.com/scholarships/items/2026-12-geotech-geospatial-technologies-2027
+					832 text 碩士 官方獎學金
+					833 definition list
+						834 container 補助
+							835 text 補助
+						836 text 每月1,400歐元、18個月共25,200歐元，另免學費及必要費用
+						837 container 截止
+							838 text 截止
+						839 text 2027年1月7日18:00 CET；台北1月8日01:00
+					840 text 時程盤點：未記錄
+					841 text 資格查核日期：2026-12-23 台灣資格請見個別條件
+					842 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-geotech-geospatial-technologies-2027
+					843 text ROYAL ACADEMIC ARCHIVE
+				844 container
+					845 text 🌐 德國及歐洲合作大學 待複查
+					846 heading 國際法、和平與永續碩士：ILSPSD免學費及24個月津貼，1月4日截止, Value: 3
+						847 link Description: 國際法、和平與永續碩士：ILSPSD免學費及24個月津貼，1月4日截止, Value: globalednews.com/scholarships/items/2026-12-ilspsd-international-law-peace-2027
+					848 text 碩士 官方獎學金
+					849 definition list
+						850 container 補助
+							851 text 補助
+						852 text 免學費及每月1,400歐元、24個月津貼
+						853 container 截止
+							854 text 截止
+						855 text 2027年1月4日23:59 CET；台北1月5日06:59
+					856 text 時程盤點：未記錄
+					857 text 資格查核日期：2026-12-23 台灣資格請見個別條件
+					858 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-ilspsd-international-law-peace-2027
+					859 text ROYAL ACADEMIC ARCHIVE
+				860 container
+					861 text 🌐 法國及跨國合作校 待複查
+					862 heading E-PiCo+電動車控制碩士獎學金：學費減免、每月1,400歐元, Value: 3
+						863 link Description: E-PiCo+電動車控制碩士獎學金：學費減免、每月1,400歐元, Value: globalednews.com/scholarships/items/2026-12-epico-electric-vehicle-control-2027
+					864 text 碩士 官方獎學金
+					865 definition list
+						866 container 補助
+							867 text 補助
+						868 text 學費補助及每月1,400歐元，最長24個月
+						869 container 截止
+							870 text 截止
+						871 text 2027年1月31日23:59 GMT+1；台北2月1日06:59
+					872 text 時程盤點：未記錄
+					873 text 資格查核日期：2026-12-22 台灣資格請見個別條件
+					874 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-epico-electric-vehicle-control-2027
+					875 text ROYAL ACADEMIC ARCHIVE
+				876 container
+					877 text 🌐 葡萄牙／荷蘭／德國 待複查
+					878 heading GroundwatCh地下水與氣候碩士：台灣申請人1月4日清晨前競爭獎學金, Value: 3
+						879 link Description: GroundwatCh地下水與氣候碩士：台灣申請人1月4日清晨前競爭獎學金, Value: globalednews.com/scholarships/items/2026-12-groundwatch-groundwater-climate-2027
+					880 text 碩士 官方獎學金
+					881 definition list
+						882 container 補助
+							883 text 補助
+						884 text 學費補助及每月1,400歐元，最長24個月
+						885 container 截止
+							886 text 截止
+						887 text 2027年1月3日23:59荷蘭時間；台北1月4日06:59
+					888 text 時程盤點：未記錄
+					889 text 資格查核日期：2026-12-22 台灣資格請見個別條件
+					890 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-groundwatch-groundwater-climate-2027
+					891 text ROYAL ACADEMIC ARCHIVE
+				892 container
+					893 text 🌐 歐洲跨國聯合課程 待複查
+					894 heading TCCM理論化學碩士獎學金：每月1,400歐元，2月1日前申請, Value: 3
+						895 link Description: TCCM理論化學碩士獎學金：每月1,400歐元，2月1日前申請, Value: globalednews.com/scholarships/items/2026-12-tccm-theoretical-chemistry-2027
+					896 text 碩士 官方獎學金
+					897 definition list
+						898 container 補助
+							899 text 補助
+						900 text 學費補助及每月1,400歐元，最長24個月
+						901 container 截止
+							902 text 截止
+						903 text 2027年2月1日；官方未標明截止時刻與時區
+					904 text 時程盤點：未記錄
+					905 text 資格查核日期：2026-12-22 台灣資格請見個別條件
+					906 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-tccm-theoretical-chemistry-2027
+					907 text ROYAL ACADEMIC ARCHIVE
+				908 container
+					909 text 🌐 德國／愛沙尼亞／法國／西班牙／英國（依路徑） 待複查
+					910 heading MIPDaL智慧財產與資料法獎學金：1月15日前須備齊文件, Value: 3
+						911 link Description: MIPDaL智慧財產與資料法獎學金：1月15日前須備齊文件, Value: globalednews.com/scholarships/items/2026-12-mipdal-intellectual-property-data-law-2027
+					912 text 碩士 官方獎學金
+					913 definition list
+						914 container 補助
+							915 text 補助
+						916 text 計畫學費、英國夥伴加收學費及生活支出補助；月額待確認
+						917 container 截止
+							918 text 截止
+						919 text 2027年1月15日；完整文件截止，精確時刻未確認
+					920 text 時程盤點：未記錄
+					921 text 資格查核日期：2026-12-21 台灣資格請見個別條件
+					922 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-mipdal-intellectual-property-data-law-2027
+					923 text ROYAL ACADEMIC ARCHIVE
+				924 container
+					925 text 🌐 英國／芬蘭／西班牙 待複查
+					926 heading MUrCS城市氣候碩士獎學金：每月1,400歐元，須具畢業後工作經驗, Value: 3
+						927 link Description: MUrCS城市氣候碩士獎學金：每月1,400歐元，須具畢業後工作經驗, Value: globalednews.com/scholarships/items/2026-12-murcs-urban-climate-2027
+					928 text 碩士 官方獎學金
+					929 definition list
+						930 container 補助
+							931 text 補助
+						932 text 學費、保險及每月1,400歐元，共24期
+						933 container 截止
+							934 text 截止
+						935 text 2027年1月15日12:00 CET；台北同日19:00
+					936 text 時程盤點：未記錄
+					937 text 資格查核日期：2026-12-21 台灣資格請見個別條件
+					938 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-murcs-urban-climate-2027
+					939 text ROYAL ACADEMIC ARCHIVE
+				940 container
+					941 text 🌐 葡萄牙／比利時／芬蘭 待複查
+					942 heading REPLAY遊戲設計碩士獎學金：學費全免與生活補助，先準備作品集, Value: 3
+						943 link Description: REPLAY遊戲設計碩士獎學金：學費全免與生活補助，先準備作品集, Value: globalednews.com/scholarships/items/2026-12-replay-game-design-2027
+					944 text 碩士 官方獎學金
+					945 definition list
+						946 container 補助
+							947 text 補助
+						948 text 學費全免，每月1,400歐元，最長24個月
+						949 container 截止
+							950 text 截止
+						951 text 2027年1月8日23:59里斯本；台北1月9日07:59
+					952 text 時程盤點：未記錄
+					953 text 資格查核日期：2026-12-21 台灣資格請見個別條件
+					954 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-replay-game-design-2027
+					955 text ROYAL ACADEMIC ARCHIVE
+				956 container
+					957 text 🌐 法國／西班牙／德國 待複查
+					958 heading IDOH Next傳染病與One Health碩士獎學金：1月15日截止, Value: 3
+						959 link Description: IDOH Next傳染病與One Health碩士獎學金：1月15日截止, Value: globalednews.com/scholarships/items/2026-12-idoh-next-one-health-2027
+					960 text 碩士 官方獎學金
+					961 definition list
+						962 container 補助
+							963 text 補助
+						964 text 競爭性EMJM獎學金；歐盟架構每月1,400歐元及參與費支持
+						965 container 截止
+							966 text 截止
+						967 text 2027年1月15日；指南未列截止時刻與時區，請提早完成
+					968 text 時程盤點：未記錄
+					969 text 資格查核日期：2026-12-19 台灣資格請見個別條件
+					970 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-idoh-next-one-health-2027
+					971 text ROYAL ACADEMIC ARCHIVE
+				972 container
+					973 text 🌐 法國／義大利／德國 待複查
+					974 heading MULTIPHASE永續工程碩士獎學金：每月1,400歐元，1月31日截止, Value: 3
+						975 link Description: MULTIPHASE永續工程碩士獎學金：每月1,400歐元，1月31日截止, Value: globalednews.com/scholarships/items/2026-12-multiphase-sustainable-engineering-2027
+					976 text 碩士 官方獎學金
+					977 definition list
+						978 container 補助
+							979 text 補助
+						980 text 參與費全免、保險及每月1,400歐元
+						981 container 截止
+							982 text 截止
+						983 text 2027年1月31日23:59巴黎時間；台北2月1日06:59
+					984 text 時程盤點：未記錄
+					985 text 資格查核日期：2026-12-19 台灣資格請見個別條件
+					986 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-multiphase-sustainable-engineering-2027
+					987 text ROYAL ACADEMIC ARCHIVE
+				988 container
+					989 text 🌐 西班牙／法國／義大利 待複查
+					990 heading NucPhys核物理碩士獎學金：學費減免與每月1,400歐元, Value: 3
+						991 link Description: NucPhys核物理碩士獎學金：學費減免與每月1,400歐元, Value: globalednews.com/scholarships/items/2026-12-nucphys-nuclear-physics-2027
+					992 text 碩士 官方獎學金
+					993 definition list
+						994 container 補助
+							995 text 補助
+						996 text 學費減免及每月1,400歐元，依兩年課程安排
+						997 container 截止
+							998 text 截止
+						999 text 2027年1月15日23:59 CET；台北1月16日06:59
+					1000 text 時程盤點：未記錄
+					1001 text 資格查核日期：2026-12-19 台灣資格請見個別條件
+					1002 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-nucphys-nuclear-physics-2027
+					1003 text ROYAL ACADEMIC ARCHIVE
+				1004 container
+					1005 text 🌐 歐洲跨國（義大利等） 待複查
+					1006 heading EMSSE永續系統工程碩士獎學金：每月1,400歐元、2月15日截止, Value: 3
+						1007 link Description: EMSSE永續系統工程碩士獎學金：每月1,400歐元、2月15日截止, Value: globalednews.com/scholarships/items/2026-12-emsse-systems-engineering-2027
+					1008 text 碩士 官方獎學金
+					1009 definition list
+						1010 container 補助
+							1011 text 補助
+						1012 text 參與費及每月1,400歐元補助，最長24個月
+						1013 container 截止
+							1014 text 截止
+						1015 text 2027年2月15日23:59（巴黎）；台北2月16日06:59
+					1016 text 時程盤點：未記錄
+					1017 text 資格查核日期：2026-12-18 台灣資格請見個別條件
+					1018 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-emsse-systems-engineering-2027
+					1019 text ROYAL ACADEMIC ARCHIVE
+				1020 container
+					1021 text 🌐 跨國（芬蘭、法國、日本） 待複查
+					1022 heading IMLEX影像與光學碩士獎學金：每月1,400歐元、1月13日截止, Value: 3
+						1023 link Description: IMLEX影像與光學碩士獎學金：每月1,400歐元、1月13日截止, Value: globalednews.com/scholarships/items/2026-12-imlex-imaging-masters-2027
+					1024 text 碩士 官方獎學金
+					1025 definition list
+						1026 container 補助
+							1027 text 補助
+						1028 text 參與費及每月1,400歐元補助，最長24個月
+						1029 container 截止
+							1030 text 截止
+						1031 text 2027年1月13日23:59（芬蘭UTC+2）；台北1月14日05:59
+					1032 text 時程盤點：未記錄
+					1033 text 資格查核日期：2026-12-18 台灣資格請見個別條件
+					1034 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-imlex-imaging-masters-2027
+					1035 text ROYAL ACADEMIC ARCHIVE
+				1036 container
+					1037 text 🌐 歐洲跨國（法國、義大利、德國） 待複查
+					1038 heading MemBioMed細胞膜生物醫學碩士：19個獎學金名額、台灣2月28日截止, Value: 3
+						1039 link Description: MemBioMed細胞膜生物醫學碩士：19個獎學金名額、台灣2月28日截止, Value: globalednews.com/scholarships/items/2026-12-membiomed-membrane-masters-2027
+					1040 text 碩士 官方獎學金
+					1041 definition list
+						1042 container 補助
+							1043 text 補助
+						1044 text 參與費及每月1,400歐元補助，最長24個月
+						1045 container 截止
+							1046 text 截止
+						1047 text 2027年2月28日23:59（巴黎）；台北3月1日06:59
+					1048 text 時程盤點：未記錄
+					1049 text 資格查核日期：2026-12-18 台灣資格請見個別條件
+					1050 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-membiomed-membrane-masters-2027
+					1051 text ROYAL ACADEMIC ARCHIVE
+				1052 container
+					1053 text 🌐 歐洲跨國 待複查
+					1054 heading 智慧能源跨國碩士DENSYS：免參與費與每月1,400歐元，1月27日截止, Value: 3
+						1055 link Description: 智慧能源跨國碩士DENSYS：免參與費與每月1,400歐元，1月27日截止, Value: globalednews.com/scholarships/items/2026-12-densys-energy-masters-2027
+					1056 text 碩士 官方獎學金
+					1057 definition list
+						1058 container 補助
+							1059 text 補助
+						1060 text EMJM獎學金涵蓋參與費及每月1,400歐元，為期兩年
+						1061 container 截止
+							1062 text 截止
+						1063 text 2027年1月27日18:00（Europe/Paris，以當期平台為準）
+					1064 text 時程盤點：未記錄
+					1065 text 資格查核日期：2026-12-17 台灣資格請見個別條件
+					1066 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-densys-energy-masters-2027
+					1067 text ROYAL ACADEMIC ARCHIVE
+				1068 container
+					1069 text 🌐 歐洲跨國 待複查
+					1070 heading 機電整合跨國碩士EU4M：全額獎學金含每月1,400歐元，須準備兩種授課語言, Value: 3
+						1071 link Description: 機電整合跨國碩士EU4M：全額獎學金含每月1,400歐元，須準備兩種授課語言, Value: globalednews.com/scholarships/items/2026-12-eu4m-mechatronics-2027
+					1072 text 碩士 官方獎學金
+					1073 definition list
+						1074 container 補助
+							1075 text 補助
+						1076 text 全額獎學金免參與費，另每月1,400歐元、最長24個月；部分獎學金無月津貼
+						1077 container 截止
+							1078 text 截止
+						1079 text 2027年1月15日（官網未列截止時刻）
+					1080 text 時程盤點：未記錄
+					1081 text 資格查核日期：2026-12-17 台灣資格請見個別條件
+					1082 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-eu4m-mechatronics-2027
+					1083 text ROYAL ACADEMIC ARCHIVE
+				1084 container
+					1085 text 🌐 歐洲跨國 待複查
+					1086 heading 核能安全跨國碩士獎學金：SARENA免學費、每月最高1,400歐元, Value: 3
+						1087 link Description: 核能安全跨國碩士獎學金：SARENA免學費、每月最高1,400歐元, Value: …
+					1088 text 碩士 官方獎學金
+					1089 definition list
+						1090 container 補助
+							1091 text 補助
+						1092 text 全額學費減免及每月最高1,400歐元，最長24個月
+						1093 container 截止
+							1094 text 截止
+						1095 text 2027年2月15日23:59（Europe/Paris）
+					1096 text 時程盤點：未記錄
+					1097 text 資格查核日期：2026-12-17 台灣資格請見個別條件
+					1098 link Description: 詳情 →, Value: …
+					1099 text ROYAL ACADEMIC ARCHIVE
+			1100 button 顯示更多獎學金 ＋, ID: load-more
+				1101 text 顯示更多獎學金
+				1102 text ＋
+		580 container 廣告：獎學金資料庫後
+			581 text ADVERTISEMENT · 廣告
+			582 text GLOBAL EDUCATION NEWS
+			583 text 大學與國際教育招生合作
+			584 text 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+			585 link Description: 洽詢此版位 , Value: globalednews.com/advertise/
+		586 container today-picks
+			587 container
+				588 text EDITOR'S SELECTION
+				589 heading 今日精選, Value: 2
+					590 text 今日精選
+				591 text 2026年12月25日 · Curated & Verified
+			592 container
+				593 text 🌐 芬蘭、法國、葡萄牙、德國、西班牙合作校 開放中 國際獎學金
+				594 heading CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: 3
+					595 link Description: CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: …
+				596 text 台灣相關學士可申請跨國聯合碩士；EMJM獎助含學程費及每月1,400歐元，2027年1月5日台北21時截止。 FUNDING · 補助 兩年學程費＋每月€1,400，最長24個月 LEVEL · 學位 碩士 DEADLINE · 截止 2027-01-05 15:00 GMT+2（台北21:00） ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+				597 link Description: 查看申請重點 →, Value: …
+			598 container
+				599 text 🌐 義大利等跨國學程 開放中 國際獎學金
+				600 heading EGEI全球化與歐洲整合經濟碩士2027：10個全額獎助名額, Value: 3
+					601 link Description: EGEI全球化與歐洲整合經濟碩士2027：10個全額獎助名額, Value: …
+				602 text 台灣經濟或相關背景學生可評估兩年聯合碩士；當期公告列免學費及每月1,400歐元，獎學金截止2027年2月28日。 FUNDING · 補助 免學費＋每月€1,400，生活支持總額最高€33,600 LEVEL · 學位 碩士 DEADLINE · 截止 2027-02-28（官方未列截止時分；請提前完成） ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+				603 link Description: 查看申請重點 →, Value: …
+			604 container
+				605 text 🌐 德國等跨國學程 開放中 國際獎學金
+				606 heading EMLE法律經濟聯合碩士2027獎學金：非歐洲申請12月31日截止, Value: 3
+					607 link Description: EMLE法律經濟聯合碩士2027獎學金：非歐洲申請12月31日截止, Value: …
+				608 text 台灣申請人可依非歐洲類別競逐一般排名獎助；須具240 ECTS相當學歷，最高每月1,400歐元，名額有限。 FUNDING · 補助 EMJM最高每月€1,400；依獎助及移動規則發放 LEVEL · 學位 碩士 DEADLINE · 截止 2026-12-31 23:59 CET（台北2027-01-01 06:59） ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+				609 link Description: 查看申請重點 →, Value: …
+		610 container 廣告：獎學金精選區後
+			611 text ADVERTISEMENT · 廣告
+			612 text GLOBAL EDUCATION NEWS
+			613 text 大學與國際教育招生合作
+			614 text 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+			615 link Description: 洽詢此版位 , Value: …
+		616 container taiwan-programs
+			617 container
+				618 text TAIWAN FUNDING & MOBILITY PROGRAMMES
+				619 heading 從台灣出發，走向世界, Value: 2
+					620 text 從台灣出發，走向世界
+				621 text 從教育部學海系列到公費留學與青年海外圓夢，把台灣本地可用的國際資源納入同一套升學與研究規劃。
+			622 container
+				623 link Description: ◆ ✈ 學海飛颺, Value: …
+				624 link Description: ◆ ◇ 學海惜珠, Value: …
+				625 link Description: ◆ ▤ 學海築夢, Value: …
+				626 link Description: ◆ ✦ 新南向學海築夢, Value: …
+				627 link Description: ◆ ↗ 青年百億海外圓夢, Value: …
+				628 link Description: ◆ 🎓 留學獎學金, Value: …
+				629 link Description: ◆ ▥ 公費留學, Value: …
+		630 text EDITORIAL & VERIFICATION STANDARD
+		631 heading 獎學金資料庫，也採用新聞編輯室的查核標準。, Value: 2
+			632 text 獎學金資料庫，也採用新聞編輯室的查核標準。
+		633 text 01
+		634 container
+			635 text Official Source
+			636 text 政府、大學、基金會或主辦單位原始公告。
+		637 text 02
+		638 container
+			639 text Cross-check
+			640 text FAQ、招生頁、官方窗口或可靠來源。
+		641 text 03
+		642 container
+			643 text Taiwan Eligibility
+			644 text 國籍、居住地、學位與申請方式。
+		645 text 04
+		646 container
+			647 text Deadline Tracking
+			648 text 開放、延期、截止與下一年度更新。
+		1103 text VERITAS · SCIENTIA · MOBILITAS
+		1104 text CAMBRIDGE · ZÜRICH
+	651 container 廣告
+		652 button 關閉廣告
+		653 text ADVERTISEMENT · 廣告
+		654 image 大學招生廣告示意圖
+		655 text 國際獎學金廣告版位
+		656 text 向查找獎學金的學生介紹資助機會。
+		657 link Description: 了解廣告合作 ↗, Value: …
+	658 container
+		659 heading 環球教育新聞網 | Global Education News, Value: 3
+			660 text 環球教育新聞網 | Global Education News
+		661 text 涵蓋國內外國際教育新聞、大學科系選擇與申請、獎學金雷達，以及深度探討文章-Peter 的國際教育講座。
+		662 link Description: 開啟留學DIY導航 Study Abroad Navigator, Value: …
+		663 link Description: Global Education Weekly｜免費電子報, Value: …
+		664 link Description: Peter的國際教育講座, Value: …
+		665 link Description: Facebook 粉絲專頁 ↗, Value: …
+		666 text © 2026 環球教育新聞網 Global Education News. All rights reserved.
+		667 heading LTU 環球教育新聞網編輯部, Value: 3
+			668 text LTU 環球教育新聞網編輯部
+		669 text LTU Global Education News Editorial Desk
+		670 link Description: 關於我們 About, Value: …
+		671 link Description: 編輯政策 Editorial Policy, Value: …
+		672 link Description: 更正政策 Corrections, Value: …
+		673 link Description: editor.jsti.ltu@gmail.com, Value: …
+		674 heading 合作與透明度, Value: 3
+			675 text 合作與透明度
+		676 text 營運者：布萊斯教育有限公司
+		677 text 統一編號：91023087
+		678 link Description: 網站安全與服務識別, Value: …
+		679 link Description: 廣告合作 Advertising, Value: …
+		680 link Description: 聯絡我們 Contact, Value: …
+		681 link Description: 利益揭露 Disclosure, Value: …
+		682 link Description: 隱私權政策 Privacy, Value: …
+		683 container 網站累積瀏覽統計
+			684 text READERSHIP
+			685 container
+				686 text 累積瀏覽
+				687 text —
+	688 link Description: 照片來源與授權 · 分享用裁切, Value: …
+	689 button (opacity: 0) open-side-panel
+	702 container
+		703 container
+			704 image Monica
+			705 text (opacity: 0) Ctrl+M
+		706 container
+			707 image
+			708 text 解釋
+
+The focused UI element is 183 button ↻ 清除篩選, ID: clear-filters

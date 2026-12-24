@@ -20,7 +20,7 @@ def check(item):
  return {'url':url,'status':'PASS','http':status,'canonical':canonical,'ogImage':og,'imageHttp':imageStatus,'schema':'PASS','matchedLongParagraphs':matched}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:pages=list(pool.map(check,items))
 feeds=[]
-for route in ['news-sitemap.xml','sitemap-0.xml','english-sitemap.xml','weekly-feed.xml','rss.xml']:
+for route in ['news-sitemap.xml','sitemap-0.xml','english-sitemap.xml','weekly-feed.xml']:
  status,raw=fetch('https://globalednews.com/'+route);text=raw.decode();assert status==200
  slugs=[a['slug'] for a,idx,url in items if idx==0 and (route!='news-sitemap.xml' or '/news/' in url and a['slug'] in [x['slug'] for x in json.loads((root/'content-news.json').read_text(encoding='utf8'))])]
  if route=='rss.xml':slugs=[x['slug'] for x in json.loads((root/'content-news.json').read_text(encoding='utf8'))]

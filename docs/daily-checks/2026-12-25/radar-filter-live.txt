@@ -1,0 +1,331 @@
+Browser tab: 231042491, Title: "國際獎學金雷達｜370+ 全球獎學金資料庫", URL: "https://globalednews.com/scholarships/".
+1 AXWebArea 國際獎學金雷達｜370+ 全球獎學金資料庫, URL: globalednews.com/scholarships/
+	2 container 閱讀語言
+		3 link Description: 繁體中文, Value: globalednews.com/scholarships/
+		4 link Description: 简体中文, Value: globalednews.com/zh-hans/scholarships/
+		5 link Description: English, Value: globalednews.com/en/scholarships/
+		6 link Description: 한국어, Value: globalednews.com/ko/scholarships/
+		7 link Description: 日本語, Value: globalednews.com/ja/scholarships/
+		8 link Description: Tiếng Việt, Value: globalednews.com/vi/scholarships/
+	9 container
+		10 text 環球教育新聞網 · TAIWAN EDITION · EST. 2026 INTERNATIONAL EDUCATION · UNIVERSITIES · POLICY · GLOBAL MOBILITY
+		11 link Description: ⌕ 站內搜尋, Value: globalednews.com/search/
+		12 link Description: LINE 升學諮詢, Value: lin.ee/4QqTZ2S
+		13 container
+			14 text INTERNATIONAL EDUCATION
+			15 text JOURNALISM & ANALYSIS
+		16 link Description: Global Education News 環球教育新聞網 首頁, Value: globalednews.com/
+		17 container
+			18 text TAIWAN · ASIA
+			19 text GLOBAL PERSPECTIVE
+		20 container Description: 主要導覽, ID: reader-navigation
+			690 container
+				691 button (collapsed) Description: 首頁 Home, Help: 首頁, Secondary Actions: Expand
+					692 text 首頁
+			23 link Description: 留遊學交換誌 Study Abroad Magazine, Value: studyabmag.globalednews.com/?lang=zh
+			693 container
+				694 button (collapsed) Description: 海外教育 Global Education, Help: 海外教育, Secondary Actions: Expand
+					695 text 海外教育
+			26 link Description: 國際獎學金雷達 Scholarship Radar, Value: globalednews.com/scholarships/
+			27 link Description: 留學DIY導航 Study Abroad Navigator, Value: globalednews.com/study-abroad/
+			28 link Description: 留遊學Vlog Study Abroad Vlog, Value: globalednews.com/vlog/
+			696 container
+				697 button (collapsed) Description: Peter的國際教育講座 Peter’s Education Talk, Help: Peter的國際教育講座, Secondary Actions: Expand
+					698 text Peter的國際教育講座
+			31 link Description: 免費電子報 Free Newsletter, Value: globalednews.com/newsletter/
+			699 container
+				700 button (collapsed) Description: 國內大學選校選系 University Explorer, Help: 國內大學選校選系, Secondary Actions: Expand
+					701 text 國內大學選校選系
+		34 text EUROPEAN ACADEMIC EDITION · SCHOLARSHIPS · FELLOWSHIPS · RESEARCH MOBILITY
+	35 container
+		36 text OXFORD · PARIS
+		37 container
+			38 text ACADEMIC REVIEW
+			39 container
+				40 text GLOBAL EDUCATION NEWS  ◆  EUROPEAN SCHOLARSHIP REVIEW
+			41 heading 國際獎學金雷達, Value: 1
+				42 text 國際獎學金雷達
+			43 container
+				44 text 370+ 全球獎學金資料庫  ｜  查核日期與申請狀態逐筆列示
+			45 text 從台灣學生的視角，整理全球獎學金、政府補助、研究資助與國際大學機會。以官方來源、台灣資格與截止日為核心，建立可以長期搜尋與追蹤的國際升學資料庫。
+			46 link Description: ▤ 立即查看獎學金, Value: globalednews.com/scholarships/#all-opportunities
+			47 link Description: 台灣官方補助, Value: globalednews.com/scholarships/#taiwan-programs
+			48 link Description: 今日精選, Value: globalednews.com/scholarships/#today-picks
+			49 text TAIPEI 最近全庫盤點：2026-11-02
+			50 text 全庫盤點涵蓋連結與申請時程，不代表每筆資格、金額都已重新通過雙重查核。待複查與下一輪項目保留供追蹤；「開放中」仍須核對個別資格。
+			51 container 獎學金雷達統計
+				52 text ◆
+				53 text BY THE NUMBERS
+				54 container
+					55 text ◎ 370+ 全球機會 SCHOLARSHIPS
+				56 container
+					57 text ▥ 77+ 國家與地區 COUNTRIES
+				58 container
+					59 text ◷ 3 本日查核精選 DAILY SELECTION
+				60 container
+					61 text ◇ Review 逐筆標示查核狀態 EDITORIAL REVIEW
+		62 text EUROPEAN SCHOLARSHIP REVIEW · ANNUAL ACADEMIC EDITION
+		63 container 獎學金搜尋與篩選
+			64 container
+				65 text SEARCH THE SCHOLARSHIP ARCHIVE 搜尋全球獎學金資料庫 輸入獎學金名稱、學校、國家或關鍵字，再依學位、補助與申請狀態縮小範圍。
+			66 container scholarship-search-form
+				67 container
+					68 text SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD
+					69 search text field (settable) SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD, Value: CoDaS, ID: scholarship-search
+				70 button 搜尋獎學金
+				71 container
+					72 text ◎
+					73 pop up button (collapsed, settable) Description: 國家, Value: 國家／地區, ID: country-filter, Secondary Actions: Expand
+						74 menu
+							75 (selected) 國家／地區
+							76 中國／北京
+							77 日本
+							78 比利時
+							79 比利時及歐洲合作國
+							80 加拿大
+							81 全球
+							82 全球（不含中國大陸及港澳）
+							83 全球／依學門
+							84 匈牙利／西班牙／葡萄牙／法國
+							85 多國
+							86 西班牙、義大利、法國及德國
+							87 西班牙／比利時／法國
+							88 西班牙／法國／義大利
+							89 西班牙／法國／葡萄牙
+							90 西班牙／德國／義大利／葡萄牙
+							91 法國
+							92 法國／西班牙／德國
+							93 法國／義大利／西班牙／波蘭
+							94 法國／義大利／德國
+							95 法國／德國／義大利／西班牙
+							96 法國／歐洲多國
+							97 法國／盧森堡／比利時
+							98 法國及跨國合作校
+							99 芬蘭
+							100 芬蘭、法國、葡萄牙、德國、西班牙合作校
+							101 芬蘭／歐洲多國
+							102 美國
+							103 美國／加拿大
+							104 英國
+							105 英國／芬蘭／西班牙
+							106 英國／威爾斯
+							107 英國／蘇格蘭
+							108 香港
+							109 紐西蘭
+							110 荷蘭
+							111 荷蘭／瑞典／德國／愛沙尼亞
+							112 荷蘭／歐洲多國
+							113 奧地利
+							114 奧地利／希臘／瑞典或英國
+							115 奧地利／法國／捷克
+							116 愛爾蘭
+							117 新加坡
+							118 新南向國家
+							119 瑞士
+							120 瑞典
+							121 義大利
+							122 義大利、西班牙及比利時
+							123 義大利／奧地利／德國／法國／西班牙
+							124 義大利／德國／法國（部分路線含英國倫敦）
+							125 義大利等跨國學程
+							126 葡萄牙／比利時／芬蘭
+							127 葡萄牙／荷蘭／德國
+							128 跨國（芬蘭、法國、日本）
+							129 德國
+							130 德國／愛沙尼亞／法國／西班牙／英國（依路徑）
+							131 德國／葡萄牙／西班牙
+							132 德國／歐洲多國
+							133 德國及跨國伙伴
+							134 德國及歐洲合作大學
+							135 德國等跨國學程
+							136 歐洲多國
+							137 歐洲跨國
+							138 歐洲跨國（丹麥等）
+							139 歐洲跨國（比利時等）
+							140 歐洲跨國（西班牙等）
+							141 歐洲跨國（法國、義大利、西班牙）
+							142 歐洲跨國（法國、義大利、德國）
+							143 歐洲跨國（法國等）
+							144 歐洲跨國（波蘭、法國等）
+							145 歐洲跨國（愛沙尼亞等）
+							146 歐洲跨國（義大利等）
+							147 歐洲跨國聯合課程
+							148 歐盟
+							149 歐盟／多國
+							150 歐盟／歐洲
+							151 澳洲
+							152 韓國
+				153 container
+					154 text 🎓
+					155 pop up button (collapsed, settable) Description: 學位, Value: 碩士, ID: level-filter, Secondary Actions: Expand
+						156 menu
+							157 學位層級
+							158 大學
+							159 學士
+							160 (selected) 碩士
+							161 博士
+							162 研究
+				163 container
+					164 text ◇
+					165 pop up button (collapsed, settable) Description: 補助類型, ID: funding-filter, Secondary Actions: Expand
+						166 menu
+							167 (selected) 補助類型
+							168 全額
+							169 學費
+							170 生活費
+							171 部分補助
+				172 container
+					173 text ♢
+					174 pop up button (collapsed, settable) Description: 狀態, Value: 申請狀態, ID: status-filter, Secondary Actions: Expand
+						175 menu
+							176 (selected) 申請狀態
+							177 開放中
+							178 尚未開放
+							179 下一輪追蹤
+							180 待複查
+							181 本輪已截止
+							182 限已完成前階段者
+				183 button ↻ 清除篩選, ID: clear-filters
+		184 container all-opportunities
+			185 container
+				186 text THE SCHOLARSHIP ARCHIVE
+				187 heading 探索全部獎學金, Value: 2
+					188 text 探索全部獎學金
+				189 text Scholarships · Fellowships · Research Funding · International Mobility
+				709 text 1
+				191 text 個符合條件的機會
+			710 container
+				711 text 🌐 芬蘭、法國、葡萄牙、德國、西班牙合作校 開放中
+				712 heading CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: 3
+					713 link Description: CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: globalednews.com/scholarships/items/2026-12-codas-communications-data-science-2027
+				714 text 碩士 官方獎學金
+				715 definition list
+					716 container 補助
+						717 text 補助
+					718 text 兩年學程費＋每月€1,400，最長24個月
+					719 container 截止
+						720 text 截止
+					721 text 2027-01-05 15:00 GMT+2（台北21:00）
+				722 text 時程盤點：未記錄
+				723 text 資格查核日期：2026-12-25 台灣資格請見個別條件
+				724 link Description: 詳情 →, Value: globalednews.com/scholarships/items/2026-12-codas-communications-data-science-2027
+				725 text ROYAL ACADEMIC ARCHIVE
+		580 container 廣告：獎學金資料庫後
+			581 text ADVERTISEMENT · 廣告
+			582 text GLOBAL EDUCATION NEWS
+			583 text 大學與國際教育招生合作
+			584 text 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+			585 link Description: 洽詢此版位 , Value: globalednews.com/advertise/
+		586 container today-picks
+			587 container
+				588 text EDITOR'S SELECTION
+				589 heading 今日精選, Value: 2
+					590 text 今日精選
+				591 text 2026年12月25日 · Curated & Verified
+			592 container
+				593 text 🌐 芬蘭、法國、葡萄牙、德國、西班牙合作校 開放中 國際獎學金
+				594 heading CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: 3
+					595 link Description: CoDaS通訊與資料科學2027獎學金：免學程費、最高24個月生活支持, Value: globalednews.com/scholarships/items/2026-12-codas-communications-data-science-2027
+				596 text 台灣相關學士可申請跨國聯合碩士；EMJM獎助含學程費及每月1,400歐元，2027年1月5日台北21時截止。 FUNDING · 補助 兩年學程費＋每月€1,400，最長24個月 LEVEL · 學位 碩士 DEADLINE · 截止 2027-01-05 15:00 GMT+2（台北21:00） ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+				597 link Description: 查看申請重點 →, Value: globalednews.com/scholarships/items/2026-12-codas-communications-data-science-2027
+			598 container
+				599 text 🌐 義大利等跨國學程 開放中 國際獎學金
+				600 heading EGEI全球化與歐洲整合經濟碩士2027：10個全額獎助名額, Value: 3
+					601 link Description: EGEI全球化與歐洲整合經濟碩士2027：10個全額獎助名額, Value: globalednews.com/scholarships/items/2026-12-egei-economics-globalisation-2027
+				602 text 台灣經濟或相關背景學生可評估兩年聯合碩士；當期公告列免學費及每月1,400歐元，獎學金截止2027年2月28日。 FUNDING · 補助 免學費＋每月€1,400，生活支持總額最高€33,600 LEVEL · 學位 碩士 DEADLINE · 截止 2027-02-28（官方未列截止時分；請提前完成） ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+				603 link Description: 查看申請重點 →, Value: globalednews.com/scholarships/items/2026-12-egei-economics-globalisation-2027
+			604 container
+				605 text 🌐 德國等跨國學程 開放中 國際獎學金
+				606 heading EMLE法律經濟聯合碩士2027獎學金：非歐洲申請12月31日截止, Value: 3
+					607 link Description: EMLE法律經濟聯合碩士2027獎學金：非歐洲申請12月31日截止, Value: globalednews.com/scholarships/items/2026-12-emle-law-economics-2027
+				608 text 台灣申請人可依非歐洲類別競逐一般排名獎助；須具240 ECTS相當學歷，最高每月1,400歐元，名額有限。 FUNDING · 補助 EMJM最高每月€1,400；依獎助及移動規則發放 LEVEL · 學位 碩士 DEADLINE · 截止 2026-12-31 23:59 CET（台北2027-01-01 06:59） ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+				609 link Description: 查看申請重點 →, Value: globalednews.com/scholarships/items/2026-12-emle-law-economics-2027
+		610 container 廣告：獎學金精選區後
+			611 text ADVERTISEMENT · 廣告
+			612 text GLOBAL EDUCATION NEWS
+			613 text 大學與國際教育招生合作
+			614 text 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+			615 link Description: 洽詢此版位 , Value: globalednews.com/advertise/
+		616 container taiwan-programs
+			617 container
+				618 text TAIWAN FUNDING & MOBILITY PROGRAMMES
+				619 heading 從台灣出發，走向世界, Value: 2
+					620 text 從台灣出發，走向世界
+				621 text 從教育部學海系列到公費留學與青年海外圓夢，把台灣本地可用的國際資源納入同一套升學與研究規劃。
+			622 container
+				623 link Description: ◆ ✈ 學海飛颺, Value: studyabroad.moe.gov.tw/new/index.php/
+				624 link Description: ◆ ◇ 學海惜珠, Value: studyabroad.moe.gov.tw/new/index.php/
+				625 link Description: ◆ ▤ 學海築夢, Value: studyabroad.moe.gov.tw/new/index.php/
+				626 link Description: ◆ ✦ 新南向學海築夢, Value: studyabroad.moe.gov.tw/new/index.php/
+				627 link Description: ◆ ↗ 青年百億海外圓夢, Value: twpathfinder.yda.gov.tw/
+				628 link Description: ◆ 🎓 留學獎學金, Value: scholarship.moe.gov.tw/scholarship
+				629 link Description: ◆ ▥ 公費留學, Value: scholarship.moe.gov.tw/exam-v2/student/login
+		630 text EDITORIAL & VERIFICATION STANDARD
+		631 heading 獎學金資料庫，也採用新聞編輯室的查核標準。, Value: 2
+			632 text 獎學金資料庫，也採用新聞編輯室的查核標準。
+		633 text 01
+		634 container
+			635 text Official Source
+			636 text 政府、大學、基金會或主辦單位原始公告。
+		637 text 02
+		638 container
+			639 text Cross-check
+			640 text FAQ、招生頁、官方窗口或可靠來源。
+		641 text 03
+		642 container
+			643 text Taiwan Eligibility
+			644 text 國籍、居住地、學位與申請方式。
+		645 text 04
+		646 container
+			647 text Deadline Tracking
+			648 text 開放、延期、截止與下一年度更新。
+		649 text VERITAS · SCIENTIA · MOBILITAS
+		650 text CAMBRIDGE · ZÜRICH
+	651 container 廣告
+		652 button 關閉廣告
+		653 text ADVERTISEMENT · 廣告
+		654 image 大學招生廣告示意圖
+		655 text 國際獎學金廣告版位
+		656 text 向查找獎學金的學生介紹資助機會。
+		657 link Description: 了解廣告合作 ↗, Value: globalednews.com/advertise/
+	658 container
+		659 heading 環球教育新聞網 | Global Education News, Value: 3
+			660 text 環球教育新聞網 | Global Education News
+		661 text 涵蓋國內外國際教育新聞、大學科系選擇與申請、獎學金雷達，以及深度探討文章-Peter 的國際教育講座。
+		662 link Description: 開啟留學DIY導航 Study Abroad Navigator, Value: globalednews.com/study-abroad/
+		663 link Description: Global Education Weekly｜免費電子報, Value: globalednews.com/newsletter/
+		664 link Description: Peter的國際教育講座, Value: globalednews.com/peter/
+		665 link Description: Facebook 粉絲專頁 ↗, Value: facebook.com/profile.php?id=61585164670358
+		666 text © 2026 環球教育新聞網 Global Education News. All rights reserved.
+		667 heading LTU 環球教育新聞網編輯部, Value: 3
+			668 text LTU 環球教育新聞網編輯部
+		669 text LTU Global Education News Editorial Desk
+		670 link Description: 關於我們 About, Value: globalednews.com/about/
+		671 link Description: 編輯政策 Editorial Policy, Value: globalednews.com/editorial-policy/
+		672 link Description: 更正政策 Corrections, Value: globalednews.com/corrections/
+		673 link Description: editor.jsti.ltu@gmail.com, Value: mailto:editor.jsti.ltu@gmail.com
+		674 heading 合作與透明度, Value: 3
+			675 text 合作與透明度
+		676 text 營運者：布萊斯教育有限公司
+		677 text 統一編號：91023087
+		678 link Description: 網站安全與服務識別, Value: globalednews.com/security/
+		679 link Description: 廣告合作 Advertising, Value: globalednews.com/advertise/
+		680 link Description: 聯絡我們 Contact, Value: globalednews.com/contact/
+		681 link Description: 利益揭露 Disclosure, Value: globalednews.com/disclosure/
+		682 link Description: 隱私權政策 Privacy, Value: globalednews.com/privacy/
+		683 container 網站累積瀏覽統計
+			684 text READERSHIP
+			685 container
+				686 text 累積瀏覽
+				687 text —
+	688 link Description: 照片來源與授權 · 分享用裁切, Value: globalednews.com/image-credits/#787ec4d1b3d0dfef97a70780.jpg
+	689 button (opacity: 0) open-side-panel
+	702 container
+		703 container
+			704 image Monica
+			705 text (opacity: 0) Ctrl+M
+		706 container
+			707 image
+			708 text 解釋
+
+The focused UI element is 69 search text field (settable) SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD, Value: CoDaS, ID: scholarship-search

@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 80,
+  "remaining": 77,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -13,24 +13,6 @@
       "path": "src/pages/news/memorial-international-enrolment-measures-2026.md",
       "date": "\"2026-10-26T05:11:51.822053+08:00\"",
       "bodyCjk": 286,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/us-opt-proposed-school-fee-2026.md",
-      "date": "\"2026-10-08T05:35:00+08:00\"",
-      "bodyCjk": 259,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/us-cpt-guidance-lawsuit-october-2026.md",
-      "date": "\"2026-10-07T06:10:00+08:00\"",
-      "bodyCjk": 263,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/buckinghamshire-new-university-sponsor-licence-suspended-2026.md",
-      "date": "2026-10-01T08:10:00+08:00",
-      "bodyCjk": 310,
       "needsEditorialReview": true
     },
     {
@@ -736,11 +718,11 @@
   },
   "lastVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
   "lastRemediationDate": "2026-12-23",
-  "reviewedAt": "2026-12-23T22:16:22.765Z",
+  "reviewedAt": "2026-12-25T06:24:04.808114+08:00",
   "reconciliation": {
-    "previousCount": 86,
-    "remainingQueued": 80,
-    "fullInventoryIssues": 87,
+    "previousCount": 80,
+    "remainingQueued": 77,
+    "fullInventoryIssues": 84,
     "unlistedIssuePaths": [
       "src/pages/news/australia-graduate-diploma-management-learning-cancelled-2026.md",
       "src/pages/news/australia-macquarie-virtual-peer-ai-tutorials-2026.md",
@@ -750,6 +732,6 @@
       "src/pages/news/new-zealand-ncea-replacement-nzce-nzace-2028-2030.md",
       "src/pages/news/us-stanford-daily-f1-free-speech-ruling-2026.md"
     ],
-    "note": "Reconciled completed rewrites against current audit; remaining legacy issues are not claimed resolved."
+    "note": "Completed three bilingual rewrites verified live. Remaining legacy issues are not claimed resolved."
   }
 }

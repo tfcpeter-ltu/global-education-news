@@ -17,8 +17,89 @@
   "socialImage": "/images/daily/2026-12-25/study-abroad-card.png",
   "imageAlt": "芬蘭Aalto：從三校合併理解跨領域選校",
   "copyVersion": "2026-12-25-v1",
-  "status": "PREPARED_PENDING_LIVE",
+  "status": "PUBLISHED",
   "category": "study-abroad",
   "topic": "study-abroad",
-  "verifiedAt": "2026-12-25T05:27:30.108324+08:00"
+  "verifiedAt": "2026-12-25T06:24:04.757837+08:00",
+  "publicationReceipts": [
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhWQLIHk0CY",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhWQLIHk0CY",
+      "publishedAt": "2026-12-24T22:15:19.000Z",
+      "verifiedAt": "2026-12-24T22:16:38.014Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:16:38.014Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/threads-study-abroad-readback.png"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhWQQtJg-M1",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhWQQtJg-M1/",
+      "publishedAt": "2026-12-24T22:16:08.000Z",
+      "verifiedAt": "2026-12-24T22:17:27.295Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:17:27.295Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/instagram-study-abroad-readback.png"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7541989997269307392",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E7%90%86%E5%B7%A5%E8%A8%AD%E8%A8%88%E5%95%86%E5%AD%B8%E7%82%BA%E4%BD%95%E5%9C%A8%E5%90%8C%E4%B8%80%E6%89%80%E8%8A%AC%E8%98%AD%E5%A4%A7%E5%AD%B8%E7%9B%B8%E9%81%87-%E5%96%9C%E6%AD%A1%E8%B7%A8%E9%A0%98%E5%9F%9F%E5%85%88%E6%9F%A5%E8%AA%B2%E7%A8%8B%E7%9C%9F%E7%9A%84%E6%80%8E%E9%BA%BC%E9%80%A3%E5%9C%A8%E4%B8%80%E8%B5%B7-share-7541989997269307392-Dhqf/",
+      "publishedAt": "2026-12-24T22:15:38.747Z",
+      "timestampSource": "LinkedIn public share ID timestamp; native relative time verified",
+      "verifiedAt": "2026-12-24T22:17:46.081Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:17:46.081Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/linkedin-study-abroad-readback.png"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "publishedAt": "2026-12-25T06:16:00+08:00",
+      "timestampPrecision": "minute",
+      "verifiedAt": "2026-12-24T22:17:57.502Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:17:57.502Z",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-24T22:17:57.502Z",
+      "photoReadyEvidence": "1122 x 1402, edit/remove photo controls before copy",
+      "formatException": "2026-12-25 explicit user-approved full copy without external URLs",
+      "account": "LTUOSSDTaiwan",
+      "id": "1162363629873167",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid033jNaJoEFgRG5aqBFPUwCK9mwRJajyQhGVHLcWmv1nn9iDD1JhKc7WtmL5HGkHECdl",
+      "photoAttachedAt": "2026-12-24T22:16:03.356Z",
+      "copyAddedAt": "2026-12-24T22:16:03.474Z",
+      "mediaEvidence": "docs/social-posts/2026-12-25/facebook-study-abroad-readback.png",
+      "photoAttachments": [
+        {
+          "id": "1162363206539876",
+          "url": "https://www.facebook.com/photo?fbid=1162363206539876&set=a.107747308668143"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-25/facebook-study-abroad-readback.png"
+    }
+  ]
 }

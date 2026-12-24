@@ -1,0 +1,26 @@
+{
+  "verifiedAt": "2026-12-24T22:20:53.721Z",
+  "desktop": "PASS",
+  "mobile": "PASS",
+  "mobileWidth": 360,
+  "horizontalOverflow": false,
+  "search": {
+    "query": "10043",
+    "matched": 1,
+    "url": "https://globalednews.com/search/?q=10043",
+    "status": "PASS"
+  },
+  "filters": {
+    "query": "CoDaS",
+    "level": "碩士",
+    "matched": 1,
+    "status": "PASS"
+  },
+  "scholarshipTotal": 370,
+  "radarCard": {
+    "width": 360,
+    "status": "PASS",
+    "evidence": "scholarship-card-360-preview.png"
+  },
+  "status": "PASS"
+}

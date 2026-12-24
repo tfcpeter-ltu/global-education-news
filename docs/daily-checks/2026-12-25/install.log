@@ -1,0 +1,47 @@
+✓ Lockfile passes supply-chain policies (verified 2d ago)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +195
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 195, reused 2, downloaded 0, added 0
+Progress: resolved 195, reused 14, downloaded 0, added 0
+Progress: resolved 195, reused 30, downloaded 0, added 0
+Progress: resolved 195, reused 40, downloaded 0, added 0
+Progress: resolved 195, reused 56, downloaded 0, added 0
+Progress: resolved 195, reused 74, downloaded 0, added 0
+Progress: resolved 195, reused 82, downloaded 0, added 0
+Progress: resolved 195, reused 92, downloaded 0, added 0
+Progress: resolved 195, reused 100, downloaded 0, added 0
+Progress: resolved 195, reused 115, downloaded 0, added 0
+Progress: resolved 195, reused 126, downloaded 0, added 0
+Progress: resolved 195, reused 137, downloaded 0, added 0
+Progress: resolved 195, reused 161, downloaded 0, added 0
+Progress: resolved 195, reused 177, downloaded 0, added 0
+Packages are hard linked from the content-addressable store to the virtual store.
+  Content-addressable store is at: C:\Users\User\AppData\Local\pnpm\store\v11
+  Virtual store is at:             node_modules/.pnpm
+Progress: resolved 195, reused 185, downloaded 0, added 17
+Progress: resolved 195, reused 186, downloaded 0, added 17
+Progress: resolved 195, reused 187, downloaded 0, added 17
+Progress: resolved 195, reused 187, downloaded 0, added 18
+Progress: resolved 195, reused 190, downloaded 0, added 55
+Progress: resolved 195, reused 192, downloaded 0, added 95
+Progress: resolved 195, reused 194, downloaded 0, added 133
+Progress: resolved 195, reused 194, downloaded 0, added 141
+Progress: resolved 195, reused 194, downloaded 0, added 142
+Progress: resolved 195, reused 194, downloaded 0, added 178
+Progress: resolved 195, reused 194, downloaded 0, added 185
+Progress: resolved 195, reused 194, downloaded 0, added 186
+Progress: resolved 195, reused 194, downloaded 0, added 189
+Progress: resolved 195, reused 194, downloaded 0, added 194
+Progress: resolved 195, reused 195, downloaded 0, added 194
+Progress: resolved 195, reused 195, downloaded 0, added 195
+Progress: resolved 195, reused 195, downloaded 0, added 195, done
+
+dependencies:
++ @astrojs/sitemap 3.7.4
++ acorn 8.19.0
++ astro 7.2.8
++ sharp 0.35.5
+
+Done in 1m 5.2s using pnpm v11.25.0

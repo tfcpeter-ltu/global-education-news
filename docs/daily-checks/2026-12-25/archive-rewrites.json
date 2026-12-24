@@ -1,23 +1,37 @@
-[
-  {
-    "slug": "us-opt-proposed-school-fee-2026",
-    "url": "https://globalednews.com/news/us-opt-proposed-school-fee-2026/",
-    "originalDate": "2026-10-08T05:35:00+08:00",
-    "updatedAt": "2026-12-25T05:26:14.188664+08:00",
-    "status": "prepared-pending-live"
-  },
-  {
-    "slug": "us-cpt-guidance-lawsuit-october-2026",
-    "url": "https://globalednews.com/news/us-cpt-guidance-lawsuit-october-2026/",
-    "originalDate": "2026-10-07T06:10:00+08:00",
-    "updatedAt": "2026-12-25T05:26:14.188664+08:00",
-    "status": "prepared-pending-live"
-  },
-  {
-    "slug": "buckinghamshire-new-university-sponsor-licence-suspended-2026",
-    "url": "https://globalednews.com/news/buckinghamshire-new-university-sponsor-licence-suspended-2026/",
-    "originalDate": "2026-10-01T08:10:00+08:00",
-    "updatedAt": "2026-12-25T05:26:14.188664+08:00",
-    "status": "prepared-pending-live"
-  }
-]
+{
+  "status": "complete",
+  "commit": "1fdf8ee9d5e2edfcc81fa6ce67c76cc06b03a076",
+  "liveEvidence": "docs/daily-checks/2026-12-25/live-acceptance.json",
+  "articles": [
+    {
+      "slug": "us-opt-proposed-school-fee-2026",
+      "url": "https://globalednews.com/news/us-opt-proposed-school-fee-2026/",
+      "originalDate": "2026-10-08T05:35:00+08:00",
+      "updatedAt": "2026-12-25T05:26:14.188664+08:00",
+      "status": "complete",
+      "originalPublishedAt": "2026-10-08T05:35:00+08:00",
+      "englishUrl": "https://globalednews.com/en/news/us-opt-proposed-school-fee-2026/",
+      "verifiedAt": "2026-12-25T06:09:01.083621+08:00"
+    },
+    {
+      "slug": "us-cpt-guidance-lawsuit-october-2026",
+      "url": "https://globalednews.com/news/us-cpt-guidance-lawsuit-october-2026/",
+      "originalDate": "2026-10-07T06:10:00+08:00",
+      "updatedAt": "2026-12-25T05:26:14.188664+08:00",
+      "status": "complete",
+      "originalPublishedAt": "2026-10-07T06:10:00+08:00",
+      "englishUrl": "https://globalednews.com/en/news/us-cpt-guidance-lawsuit-october-2026/",
+      "verifiedAt": "2026-12-25T06:09:01.083621+08:00"
+    },
+    {
+      "slug": "buckinghamshire-new-university-sponsor-licence-suspended-2026",
+      "url": "https://globalednews.com/news/buckinghamshire-new-university-sponsor-licence-suspended-2026/",
+      "originalDate": "2026-10-01T08:10:00+08:00",
+      "updatedAt": "2026-12-25T05:26:14.188664+08:00",
+      "status": "complete",
+      "originalPublishedAt": "2026-10-01T08:10:00+08:00",
+      "englishUrl": "https://globalednews.com/en/news/buckinghamshire-new-university-sponsor-licence-suspended-2026/",
+      "verifiedAt": "2026-12-25T06:09:01.083621+08:00"
+    }
+  ]
+}

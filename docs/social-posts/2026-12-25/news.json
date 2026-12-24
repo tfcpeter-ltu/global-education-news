@@ -25,8 +25,90 @@
   "socialImage": "/images/daily/2026-12-25/news-card.png",
   "imageAlt": "美國研究生返校受阻：10043號公告審查範圍引關注，台灣學生先分清適用身分",
   "copyVersion": "2026-12-25-v1",
-  "status": "PREPARED_PENDING_LIVE",
+  "status": "PUBLISHED",
   "category": "news",
   "topic": "news",
-  "verifiedAt": "2026-12-25T05:27:30.104896+08:00"
+  "verifiedAt": "2026-12-25T06:24:04.757837+08:00",
+  "publicationReceipts": [
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhWOM-fgNL6",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhWOM-fgNL6/",
+      "publishedAt": "2026-12-24T21:58:10.000Z",
+      "verifiedAt": "2026-12-24T22:01:28.889Z",
+      "articleUrl": "https://globalednews.com/news/us-proclamation-10043-research-student-travel-december-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:01:28.889Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/instagram-news-readback.png"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhWOocQEyzl",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhWOocQEyzl",
+      "publishedAt": "2026-12-24T22:01:51.000Z",
+      "verifiedAt": "2026-12-24T22:03:26.790Z",
+      "articleUrl": "https://globalednews.com/news/us-proclamation-10043-research-student-travel-december-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:03:26.790Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/threads-news-readback.png"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7541986553502498817",
+      "shareId": "7541986552630075393",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%AF%92%E5%81%87%E5%87%BA%E5%A2%83%E5%86%8D%E8%BF%94%E7%BE%8E%E5%85%88%E7%A2%BA%E8%AA%8D%E4%BD%A0%E7%9A%84%E7%B0%BD%E8%AD%89%E9%81%A9%E7%94%A8%E8%A6%8F%E5%89%87-%E5%88%A5%E6%8A%8A%E4%B8%AD%E5%9C%8B%E7%B1%8D%E7%A0%94%E7%A9%B6%E7%94%9F%E7%9A%84%E5%80%8B%E6%A1%88%E7%9B%B4%E6%8E%A5%E5%A5%97%E7%94%A8%E5%88%B0%E6%89%80%E6%9C%89%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F-share-7541986552630075393-P8hp/",
+      "publishedAt": "2026-12-24T22:01:57.689Z",
+      "timestampSource": "LinkedIn public activity ID timestamp; native relative time verified",
+      "verifiedAt": "2026-12-24T22:07:00.066Z",
+      "articleUrl": "https://globalednews.com/news/us-proclamation-10043-research-student-travel-december-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:07:00.066Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-25/linkedin-news-readback.png"
+    },
+    {
+      "campaign": "news",
+      "network": "facebook",
+      "publishedAt": "2026-12-25T06:06:00+08:00",
+      "timestampPrecision": "minute",
+      "verifiedAt": "2026-12-24T22:08:26.113Z",
+      "articleUrl": "https://globalednews.com/news/us-proclamation-10043-research-student-travel-december-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T22:08:26.113Z",
+      "mediaKind": "uploaded-photo",
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-24T22:08:26.113Z",
+      "photoReadyEvidence": "1122 x 1402, edit/remove photo controls before copy",
+      "formatException": "2026-12-25 explicit user-approved full copy without external URLs",
+      "account": "LTUOSSDTaiwan",
+      "id": "1162357859873744",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid034S7CfA768C99GCzXZTZmozDaHZJdjjGNndhq6vDBaU5gsQxMqtUUEcs1y2Rutb4Tl",
+      "photoAttachedAt": "2026-12-24T22:06:36.967Z",
+      "copyAddedAt": "2026-12-24T22:06:37.100Z",
+      "mediaEvidence": "docs/social-posts/2026-12-25/facebook-news-readback.png",
+      "photoAttachments": [
+        {
+          "id": "1162357409873789",
+          "url": "https://www.facebook.com/photo?fbid=1162357409873789&set=a.107747308668143"
+        }
+      ],
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-25/facebook-news-readback.png"
+    }
+  ]
 }
