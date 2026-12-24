@@ -1887,25 +1887,35 @@
       "country": "Belgium",
       "schoolName": "University of Antwerp",
       "storyAngle": "1516 mayoral residence versus university merger in 2003; verify courses, language and campus",
-      "status": "PARTIAL_FACEBOOK_BLOCKED",
+      "status": "PUBLISHED",
       "contentFile": "docs/social-posts/2026-12-24/study-abroad.json",
       "posts": [
         {
           "network": "threads",
           "id": "DhTrAafE7hE",
-          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTrAafE7hE"
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhTrAafE7hE",
+          "publishedAt": "2026-12-23T22:12:04.000Z"
         },
         {
           "network": "instagram",
           "id": "DhTrAVvg9Lf",
-          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhTrAVvg9Lf/"
+          "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhTrAVvg9Lf/",
+          "publishedAt": "2026-12-23T22:12:06.000Z"
         },
         {
           "network": "linkedin",
           "id": "7541626886993428480",
-          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541626886993428480/"
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7541626886993428480/",
+          "publishedAt": "2026-12-23T22:12:42.472Z"
+        },
+        {
+          "network": "facebook",
+          "id": "1161747646601432",
+          "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0dGqs6LEggRu99d5qVyCr9ZK8EXcr8thqvxzA1pvo2Vj1ejMmKiThM7w8wZptSMSkl",
+          "publishedAt": "2026-12-24T17:20:00+08:00"
         }
-      ]
+      ],
+      "actualPublicationDate": "2026-12-24"
     }
   ]
 }

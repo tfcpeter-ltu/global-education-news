@@ -1,8 +1,8 @@
 {
   "date": "2026-12-24",
   "startedAt": "2026-12-23T21:02:56.700Z",
-  "status": "INCOMPLETE",
-  "currentPhase": "VERIFY",
+  "status": "COMPLETE",
+  "currentPhase": "DELIVERY_RECORD_PUSH",
   "baselineCommit": "f4c1df2eb1d5a26cf0e430adfb9e16c8a3850069",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -1002,21 +1002,165 @@
       "copyVersion": "2026-12-24-v1",
       "mediaEvidence": "docs/daily-checks/2026-12-24/instagram-taiwan-universities-public.jpg",
       "publicationMethod": "native-ui"
+    },
+    {
+      "photoAttachedAt": "2026-12-24T09:15:02.038Z",
+      "photoReadyEvidence": "docs/daily-checks/2026-12-24/facebook-news-resume-photo-ready.txt",
+      "copyAddedAt": "2026-12-24T09:15:11.234Z",
+      "submittedAt": "2026-12-24T09:15:24.895Z",
+      "campaign": "news",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "pageId": "101904929207004",
+      "id": "1161743996601797",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0wPfQSQJ9TKFsDcVrrFErJCBdrKAaUzg2aYFTugxZ46E4vdHixibS5WGtvptYhQXWl",
+      "articleUrl": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-24T17:15:00+08:00",
+      "timestampPrecision": "native UI minute; observed submission stored separately",
+      "verifiedAt": "2026-12-24T09:16:56.095Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T09:16:56.095Z",
+      "mediaKind": "uploaded-photo",
+      "mediaType": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/facebook-news-resume-public.txt",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-24/facebook-news-resume-public.jpg",
+      "photoId": "1161743526601844",
+      "photoAttachments": [
+        {
+          "id": "1161743526601844",
+          "url": "https://www.facebook.com/photo?fbid=1161743526601844&set=a.107747308668143"
+        }
+      ],
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-24T09:16:56.100Z",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-no-external-links-approved-v1",
+      "publicationMethod": "native-ui",
+      "formatApproval": "User explicitly agreed to the four no-external-link copies on 2026-12-24."
+    },
+    {
+      "photoAttachedAt": "2026-12-24T09:18:08.738Z",
+      "photoReadyEvidence": "docs/daily-checks/2026-12-24/facebook-scholarship-resume-photo-ready.txt",
+      "copyAddedAt": "2026-12-24T09:18:20.053Z",
+      "submittedAt": "2026-12-24T09:18:28.956Z",
+      "campaign": "scholarship",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "pageId": "101904929207004",
+      "id": "1161746533268210",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0vYX2BCfZgi4BoWr4Sg55sEj3CvzNbYUePwQdMaS4KHVc2YSjy8LLXGrPq58Sz9kKl",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-24T17:18:00+08:00",
+      "timestampPrecision": "native UI minute; observed submission stored separately",
+      "verifiedAt": "2026-12-24T09:19:32.105Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T09:19:32.105Z",
+      "mediaKind": "uploaded-photo",
+      "mediaType": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/facebook-scholarship-resume-public.txt",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-24/facebook-scholarship-resume-public.jpg",
+      "photoId": "1161746183268245",
+      "photoAttachments": [
+        {
+          "id": "1161746183268245",
+          "url": "https://www.facebook.com/photo?fbid=1161746183268245&set=a.107747308668143"
+        }
+      ],
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-24T09:19:32.105Z",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-no-external-links-approved-v1",
+      "publicationMethod": "native-ui",
+      "formatApproval": "User explicitly agreed to the four no-external-link copies on 2026-12-24."
+    },
+    {
+      "photoAttachedAt": "2026-12-24T09:20:07.620Z",
+      "photoReadyEvidence": "docs/daily-checks/2026-12-24/facebook-study-abroad-resume-photo-ready.txt",
+      "copyAddedAt": "2026-12-24T09:20:07.737Z",
+      "submittedAt": "2026-12-24T09:20:18.459Z",
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "account": "LTUOSSDTaiwan",
+      "pageId": "101904929207004",
+      "id": "1161747646601432",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0dGqs6LEggRu99d5qVyCr9ZK8EXcr8thqvxzA1pvo2Vj1ejMmKiThM7w8wZptSMSkl",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "publishedAt": "2026-12-24T17:20:00+08:00",
+      "timestampPrecision": "native UI minute; observed submission stored separately",
+      "verifiedAt": "2026-12-24T09:21:06.709Z",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-24T09:21:06.709Z",
+      "mediaKind": "uploaded-photo",
+      "mediaType": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-24/facebook-study-abroad-resume-public.txt",
+      "publicPhotoScreenshot": "docs/daily-checks/2026-12-24/facebook-study-abroad-resume-public.jpg",
+      "photoId": "1161747429934787",
+      "photoAttachments": [
+        {
+          "id": "1161747429934787",
+          "url": "https://www.facebook.com/photo?fbid=1161747429934787&set=a.107747308668143"
+        }
+      ],
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-24T09:21:06.709Z",
+      "imageVisible": true,
+      "copyVersion": "2026-12-24-no-external-links-approved-v1",
+      "publicationMethod": "native-ui",
+      "formatApproval": "User explicitly agreed to the four no-external-link copies on 2026-12-24."
     }
   ],
-  "newFacebookPagePost": null,
+  "newFacebookPagePost": {
+    "photoAttachedAt": "2026-12-24T09:23:51.313Z",
+    "photoReadyEvidence": "docs/daily-checks/2026-12-24/new-facebook-resume-photo-ready.txt",
+    "copyAddedAt": "2026-12-24T09:23:51.876Z",
+    "submittedAt": "2026-12-24T09:24:03.175Z",
+    "campaign": "new-facebook-page",
+    "network": "facebook",
+    "account": "61595164194381",
+    "pageId": "61595164194381",
+    "id": "122133664071505473",
+    "publicUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0ofuEwTtB8sNv79SvwNoeJ8MncwqWnrtaHPB77yVNecGV7PJBD9R3zpJrTdagDQwol&id=61595164194381",
+    "articleUrl": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-24T17:24:00+08:00",
+    "timestampPrecision": "native UI minute; observed submission stored separately",
+    "verifiedAt": "2026-12-24T09:24:47.400Z",
+    "imageCount": 1,
+    "mediaStatus": "VERIFIED",
+    "mediaVerifiedAt": "2026-12-24T09:24:47.400Z",
+    "mediaKind": "uploaded-photo",
+    "mediaType": "uploaded-photo",
+    "mediaEvidence": "docs/daily-checks/2026-12-24/new-facebook-resume-public.txt",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-24/new-facebook-resume-public.jpg",
+    "photoId": "122133663621505473",
+    "photoAttachments": [
+      {
+        "id": "122133663621505473",
+        "url": "https://www.facebook.com/photo?fbid=122133663621505473&set=a.122094964809505473"
+      }
+    ],
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-24T09:24:47.400Z",
+    "imageVisible": true,
+    "copyVersion": "2026-12-24-no-external-links-approved-v1",
+    "publicationMethod": "native-ui",
+    "formatApproval": "User explicitly agreed to the four no-external-link copies on 2026-12-24.",
+    "assetId": "1355044634361784"
+  },
   "threadsCommunityReplies": {
     "count": 1,
     "status": "PUBLISHED",
     "url": "https://www.threads.com/@ltuossdtw/post/DhTnMhUk2gN",
     "record": "docs/social-posts/2026-12-24/threads-community-replies.json"
   },
-  "gaps": [
-    "Main Facebook page: news, scholarship, study-abroad posts; new Facebook page: one news post. Both native composers independently show the monthly eight-link quota exhausted. Four concrete link-free proposed copies await a 2026-12-24-specific format decision."
-  ],
-  "manualActions": [
-    "Review the four proposed link-free Facebook copies for 2026-12-24; the prior 2026-12-23 exception does not cover today. No paid subscription or quota bypass authorized."
-  ],
+  "gaps": [],
+  "manualActions": [],
   "preflight": {
     "checkedAt": "2026-12-23T21:02:56.700Z",
     "baselineCommit": "f4c1df2eb1d5a26cf0e430adfb9e16c8a3850069",
@@ -1218,18 +1362,22 @@
     "message": "你這個月已用完全部8個 Facebook 連結",
     "scope": "Main-page three posts and new-page one post; each account independently checked",
     "submittedNewsAt": "2026-12-23T21:56:30.299Z",
-    "status": "BLOCKED_PENDING_FORMAT_DECISION",
-    "evidence": "docs/daily-checks/2026-12-24/facebook-link-quota.txt"
+    "status": "RESOLVED_BY_APPROVED_FORMAT",
+    "evidence": "docs/daily-checks/2026-12-24/facebook-link-quota.txt",
+    "resolution": "December 24 only: original photo/full information with no external URLs. Quota itself was not changed.",
+    "resolvedAt": "2026-12-24T09:26:02.216Z"
   },
-  "updatedAt": "2026-12-23T22:26:07.146Z",
+  "updatedAt": "2026-12-24T09:26:02.216Z",
   "newFacebookLinkQuota": {
     "observedAt": "2026-12-23T22:01:58.164Z",
     "account": "61595164194381",
     "assetId": "1355044634361784",
     "message": "你這個月已用完全部8個 Facebook 連結",
-    "status": "BLOCKED_PENDING_FORMAT_DECISION",
+    "status": "RESOLVED_BY_APPROVED_FORMAT",
     "evidence": "docs/daily-checks/2026-12-24/new-facebook-link-quota.txt",
-    "nativeHistory": "Reloaded: latest remains yesterday US college discounts; today news absent"
+    "nativeHistory": "Reloaded: latest remains yesterday US college discounts; today news absent",
+    "resolution": "December 24 only: original photo/full information with no external URLs. Quota itself was not changed.",
+    "resolvedAt": "2026-12-24T09:26:02.216Z"
   },
   "archiveRemediation": {
     "status": "complete",
@@ -1306,12 +1454,34 @@
   "internalHandoff": {
     "status": "PENDING_PRIOR_APPROVAL_REVIEW_HOLD",
     "dateKeyFound": false,
-    "note": "Private journal read successfully; prior precise append ownership/destination authorization rejection was not retried. Deidentified pending summary retained outside public repository."
+    "note": "Private journal read successfully; prior precise append ownership/destination authorization rejection was not retried. Deidentified pending summary retained outside public repository.",
+    "lastReadAt": "2026-12-24T09:26:02.216Z",
+    "pendingEventKey": "GEN|2026-12-24|resume|social-delivery-complete"
   },
   "verification": {
-    "status": "INCOMPLETE",
-    "exitCode": 1,
+    "status": "COMPLETE",
+    "exitCode": 0,
     "evidence": "docs/daily-checks/2026-12-24/verification.txt",
-    "remainingPosts": 4
+    "remainingPosts": 0,
+    "verifiedAt": "2026-12-24T09:26:02.216Z"
+  },
+  "recordCommit": {
+    "commit": "ac1863a290a6b13354a574bc03d6cddcee222ed1",
+    "status": "APPROVED_PENDING_NORMAL_PUSH",
+    "evidence": "docs/daily-checks/2026-12-24/final-record-push-block.json"
+  },
+  "publicDeliveryCompletedAt": "2026-12-24T17:24:00+08:00",
+  "deadline": {
+    "target": "2026-12-24T08:00:00+08:00",
+    "met": false,
+    "lastPostAt": "2026-12-24T17:24:00+08:00",
+    "note": "Website and 12 posts completed in morning; four Facebook posts completed after explicit afternoon approval."
+  },
+  "resumeApproval": {
+    "observedAt": "2026-12-24T09:26:02.216Z",
+    "userStatement": "我同意哦。",
+    "scope": "Four December 24 no-external-link Facebook copies with original photos, and ordinary push of ac1863a to main with Pages deployment; day-specific format exception only.",
+    "status": "APPROVED",
+    "recordPush": "PENDING_NORMAL_PUSH"
   }
 }

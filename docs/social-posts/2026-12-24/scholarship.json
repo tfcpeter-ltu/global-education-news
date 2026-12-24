@@ -94,10 +94,49 @@
   "socialImage": "/images/daily/2026-12-24/scholarship-card.jpg",
   "imageAlt": "台灣學生國際獎學金雷達｜2026-12-24 新增LIVE、SMARTS-UP、DGIST",
   "copyVersion": "2026-12-24-v1",
-  "status": "PARTIALLY_PUBLISHED_FACEBOOK_BLOCKED",
+  "status": "PUBLISHED",
   "category": "scholarship",
   "topic": "scholarship",
   "verifiedAt": "2026-12-24T05:23:09.044386+08:00",
-  "liveVerifiedAt": "2026-12-24T05:55:34.703952+08:00",
-  "liveTotal": 367
+  "liveVerifiedAt": "2026-12-24T09:19:32.105Z",
+  "liveTotal": 367,
+  "facebookCopyApprovedVariant": "台灣學生國際獎學金雷達\n想找補助，卻不知道自己能不能申請、何時截止？\n\nGlobal Education News｜環球教育新聞提供免費開放、具公益性質的資訊整理，今天收錄367筆獎學金資料。可依國家、學位與申請狀態查找，了解補助、資格、期限及官方來源。全庫總量不代表全部開放。\n\n2026-12-24 最新獎學金消息\n1. 疫苗學聯合碩士LIVE｜西班牙、比利時、法國：全額SHIC涵蓋校方與生活費，M1最長24個月；IC部分補助只含校方費用。台灣相關學士須符合生物學與英語條件。截止2027/1/20（里昂時間，官方未列時分）。\n\n2. 巴黎SMARTS-UP｜法國碩士：一年10,000歐元，學費仍自付、不可併領其他獎學金。台灣申請人須符合外國國籍、首次法國高教及指定學程條件；官方簡章部分學歷年度不一致，2027應屆生須先向學程確認。截止2027/1/15 12:00 CET（台北19:00）。\n\n3. DGIST｜韓國學士：八學期全額學費減免，另有每月支持與一次安頓金；各項續領有學分、學業條件。一般外國人管道要求本人及父母非韓國籍、入學前高中畢業。截止2027/1/28（韓國時間，另核對系統時分）。\n\n最新環球教育新聞\n紐西蘭新醫學院規劃120個本地名額，台灣國際學生先辨識身分限制，不把設校消息當成開放申請。\n\n追蹤 Global Education News｜環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。\n\n完整內容與官方來源，可在「環球教育新聞」查詢。",
+  "facebookCopyApproval": "Four December 24 no-external-link Facebook copies with original photos, and ordinary push of ac1863a to main with Pages deployment; day-specific format exception only.",
+  "facebookPublication": {
+    "photoAttachedAt": "2026-12-24T09:18:08.738Z",
+    "photoReadyEvidence": "docs/daily-checks/2026-12-24/facebook-scholarship-resume-photo-ready.txt",
+    "copyAddedAt": "2026-12-24T09:18:20.053Z",
+    "submittedAt": "2026-12-24T09:18:28.956Z",
+    "campaign": "scholarship",
+    "network": "facebook",
+    "account": "LTUOSSDTaiwan",
+    "pageId": "101904929207004",
+    "id": "1161746533268210",
+    "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0vYX2BCfZgi4BoWr4Sg55sEj3CvzNbYUePwQdMaS4KHVc2YSjy8LLXGrPq58Sz9kKl",
+    "articleUrl": "https://globalednews.com/scholarships/",
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-24T17:18:00+08:00",
+    "timestampPrecision": "native UI minute; observed submission stored separately",
+    "verifiedAt": "2026-12-24T09:19:32.105Z",
+    "imageCount": 1,
+    "mediaStatus": "VERIFIED",
+    "mediaVerifiedAt": "2026-12-24T09:19:32.105Z",
+    "mediaKind": "uploaded-photo",
+    "mediaType": "uploaded-photo",
+    "mediaEvidence": "docs/daily-checks/2026-12-24/facebook-scholarship-resume-public.txt",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-24/facebook-scholarship-resume-public.jpg",
+    "photoId": "1161746183268245",
+    "photoAttachments": [
+      {
+        "id": "1161746183268245",
+        "url": "https://www.facebook.com/photo?fbid=1161746183268245&set=a.107747308668143"
+      }
+    ],
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-24T09:19:32.105Z",
+    "imageVisible": true,
+    "copyVersion": "2026-12-24-no-external-links-approved-v1",
+    "publicationMethod": "native-ui",
+    "formatApproval": "User explicitly agreed to the four no-external-link copies on 2026-12-24."
+  }
 }

@@ -1,0 +1,38 @@
+{
+  "observedAt": "2026-12-24T09:26:02.216Z",
+  "userStatement": "我同意哦。",
+  "scope": "Four December 24 no-external-link Facebook copies with original photos, and ordinary push of ac1863a to main with Pages deployment; day-specific format exception only.",
+  "status": "APPROVED",
+  "recordPush": "PENDING_NORMAL_PUSH",
+  "publicDeliveryStatus": "COMPLETE",
+  "regularPosts": 15,
+  "newFacebookPagePosts": 1,
+  "facebookReceipts": [
+    {
+      "id": "1161743996601797",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0wPfQSQJ9TKFsDcVrrFErJCBdrKAaUzg2aYFTugxZ46E4vdHixibS5WGtvptYhQXWl",
+      "publishedAt": "2026-12-24T17:15:00+08:00",
+      "photoId": "1161743526601844"
+    },
+    {
+      "id": "1161746533268210",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0vYX2BCfZgi4BoWr4Sg55sEj3CvzNbYUePwQdMaS4KHVc2YSjy8LLXGrPq58Sz9kKl",
+      "publishedAt": "2026-12-24T17:18:00+08:00",
+      "photoId": "1161746183268245"
+    },
+    {
+      "id": "1161747646601432",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0dGqs6LEggRu99d5qVyCr9ZK8EXcr8thqvxzA1pvo2Vj1ejMmKiThM7w8wZptSMSkl",
+      "publishedAt": "2026-12-24T17:20:00+08:00",
+      "photoId": "1161747429934787"
+    },
+    {
+      "id": "122133664071505473",
+      "publicUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0ofuEwTtB8sNv79SvwNoeJ8MncwqWnrtaHPB77yVNecGV7PJBD9R3zpJrTdagDQwol&id=61595164194381",
+      "publishedAt": "2026-12-24T17:24:00+08:00",
+      "photoId": "122133663621505473"
+    }
+  ],
+  "priorPushRejection": "Retained as historical evidence; fresh explicit approval now permits normal reviewed push.",
+  "remoteMerge": "Preserved concurrent Vlog and GA4 changes from origin/main; no force push."
+}

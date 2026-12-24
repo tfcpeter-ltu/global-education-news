@@ -30,9 +30,48 @@
   "socialImage": "/images/daily/2026-12-24/news-card.jpg",
   "imageAlt": "紐西蘭新醫學院2028年招生：120個本地名額，國際學生暫不適用",
   "copyVersion": "2026-12-24-v1",
-  "status": "PARTIALLY_PUBLISHED_FACEBOOK_BLOCKED",
+  "status": "PUBLISHED",
   "category": "news",
   "topic": "news",
   "verifiedAt": "2026-12-24T05:23:09.042394+08:00",
-  "liveVerifiedAt": "2026-12-24T05:55:34.703952+08:00"
+  "liveVerifiedAt": "2026-12-24T09:16:56.095Z",
+  "facebookCopyApprovedVariant": "紐西蘭新醫學院，台灣學生能申請嗎？\n先看身分限制，別把新增名額當成國際招生。\n\n懷卡托大學規劃2028年首屆120個名額，目前擬議條件限定本地學生，明列國際學生不具資格，且仍待認證與核准。\n\n這是學士後入學設計，2027年3月GAMSAT是供2028年入學採計的最後一場，報名於1月25日截止；考試期限和醫學院申請期限不同。一般以國際學生身分申請的台灣家庭，現階段不要把這120個名額算進可申請清單。\n\n完整報導也整理偏鄉醫療與招生公平的討論，分清校方目標、受訪者意見和尚未出現的成果。\n\n追蹤 Global Education News｜環球教育新聞，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。\n照片：Waikato Wordwizard／CC BY-SA 3.0\n\n完整內容與官方來源，可在「環球教育新聞」查詢。",
+  "facebookCopyApproval": "Four December 24 no-external-link Facebook copies with original photos, and ordinary push of ac1863a to main with Pages deployment; day-specific format exception only.",
+  "facebookPublication": {
+    "photoAttachedAt": "2026-12-24T09:15:02.038Z",
+    "photoReadyEvidence": "docs/daily-checks/2026-12-24/facebook-news-resume-photo-ready.txt",
+    "copyAddedAt": "2026-12-24T09:15:11.234Z",
+    "submittedAt": "2026-12-24T09:15:24.895Z",
+    "campaign": "news",
+    "network": "facebook",
+    "account": "LTUOSSDTaiwan",
+    "pageId": "101904929207004",
+    "id": "1161743996601797",
+    "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/pfbid0wPfQSQJ9TKFsDcVrrFErJCBdrKAaUzg2aYFTugxZ46E4vdHixibS5WGtvptYhQXWl",
+    "articleUrl": "https://globalednews.com/news/waikato-medical-school-2028-domestic-admissions-equity/",
+    "status": "PUBLISHED",
+    "publishedAt": "2026-12-24T17:15:00+08:00",
+    "timestampPrecision": "native UI minute; observed submission stored separately",
+    "verifiedAt": "2026-12-24T09:16:56.095Z",
+    "imageCount": 1,
+    "mediaStatus": "VERIFIED",
+    "mediaVerifiedAt": "2026-12-24T09:16:56.095Z",
+    "mediaKind": "uploaded-photo",
+    "mediaType": "uploaded-photo",
+    "mediaEvidence": "docs/daily-checks/2026-12-24/facebook-news-resume-public.txt",
+    "publicPhotoScreenshot": "docs/daily-checks/2026-12-24/facebook-news-resume-public.jpg",
+    "photoId": "1161743526601844",
+    "photoAttachments": [
+      {
+        "id": "1161743526601844",
+        "url": "https://www.facebook.com/photo?fbid=1161743526601844&set=a.107747308668143"
+      }
+    ],
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-24T09:16:56.100Z",
+    "imageVisible": true,
+    "copyVersion": "2026-12-24-no-external-links-approved-v1",
+    "publicationMethod": "native-ui",
+    "formatApproval": "User explicitly agreed to the four no-external-link copies on 2026-12-24."
+  }
 }
