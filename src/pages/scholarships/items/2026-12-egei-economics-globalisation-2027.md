@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "台灣經濟或相關背景學生可評估兩年聯合碩士；當期公告列免學費及每月1,400歐元，獎學金截止2027年2月28日。"
 country: "義大利等跨國學程"
-level: "master"
+level: "碩士"
 funding: "免學費＋每月€1,400，生活支持總額最高€33,600"
 deadline: "2027-02-28（官方未列截止時分；請提前完成）"
 ---

@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "台灣相關學士可申請跨國聯合碩士；EMJM獎助含學程費及每月1,400歐元，2027年1月5日台北21時截止。"
 country: "芬蘭、法國、葡萄牙、德國、西班牙合作校"
-level: "master"
+level: "碩士"
 funding: "兩年學程費＋每月€1,400，最長24個月"
 deadline: "2027-01-05 15:00 GMT+2（台北21:00）"
 ---

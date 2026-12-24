@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "台灣申請人可依非歐洲類別競逐一般排名獎助；須具240 ECTS相當學歷，最高每月1,400歐元，名額有限。"
 country: "德國等跨國學程"
-level: "master"
+level: "碩士"
 funding: "EMJM最高每月€1,400；依獎助及移動規則發放"
 deadline: "2026-12-31 23:59 CET（台北2027-01-01 06:59）"
 ---
