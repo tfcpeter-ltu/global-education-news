@@ -1,0 +1,16 @@
+{
+  "checkedAt": "2026-12-25T05:46:00.679582+08:00",
+  "status": "PASS",
+  "bilingualPageGroups": 1237,
+  "canonicalPages": 7362,
+  "seoEntryPages": 11,
+  "newsSchemas": 312,
+  "dependencyAudit": {
+    "high": 0,
+    "critical": 0,
+    "moderate": 6,
+    "low": 2,
+    "regressionTests": 4
+  },
+  "notes": "Full Astro, bilingual, photo previews, search finalization, search tests, bilingual tests and education SEO passed. Final LTU rotation-only source change separately compiled; final commit receives full CI build."
+}

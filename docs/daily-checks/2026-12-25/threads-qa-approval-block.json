@@ -1,0 +1,10 @@
+{
+  "discoveredAt": "2026-12-24T21:35:32.107Z",
+  "action": "Native Threads reply submit to https://www.threads.com/@chingshun.yang.7/post/DhUNxo4GeEx from @ltuossdtw",
+  "reason": "This click would publicly submit a Threads reply, a consequential external action; the transcript does not contain trusted user authorization for this exact public posting, so it should not proceed.",
+  "status": "RESOLVED_WITH_FRESH_USER_APPROVAL",
+  "replyText": "看到您補充姪子是數學系，我們從申請資料整理的角度提供建議：先讓他釐清想走純／應用數學、資料科學，還是量化金融，再選學程，別只看校名或把某個GPA當錄取保證。\n\n大二可以先做三件事：整理已修數學與程式課的課綱；挑2–3個目標學程比對先修、英語與學歷要求；做一個能說清楚問題、方法和限制的專題。以NUS數學授課型碩士為例，Track 2限指定合作項目，不能因同叫碩士就套用：\nhttps://www.math.nus.edu.sg/pg/msc-cwk/msc-cwk-prospective/\n\n一月見學長姐時，可問實際選課、作業型態與專題支援。他目前較想做研究，還是畢業後就業？這會影響準備方向。",
+  "scope": "This one community reply only; no retry or workaround.",
+  "resolvedAt": "2026-12-25T05:46:00.679582+08:00",
+  "resolution": "User explicitly approved the prepared version. Normal native submit succeeded; public reply DhWMQMnk8rN verified."
+}
