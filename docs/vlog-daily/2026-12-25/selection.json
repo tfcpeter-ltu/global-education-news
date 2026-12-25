@@ -1,0 +1,894 @@
+{
+  "date": "2026-12-25",
+  "baseline": "a312d651d09a02f7fc364d68dcbf0fd4772c046c",
+  "before": 386,
+  "after": 392,
+  "baselineIds": [
+    "8-zSAurL2hY",
+    "nBD6XJWkaPk",
+    "8PCtk9OV-sk",
+    "fhxXy0P7gkc",
+    "QdWNTNuOxso",
+    "zM3H-bUNvUg",
+    "5AeDNw4kxu4",
+    "70D3Legd1kc",
+    "lEJ-qc82YG4",
+    "HpHE4oPReO4",
+    "nlCvYs1BrMo",
+    "7c7Exh_PRn8",
+    "p0Lk-mkOOow",
+    "ZS3Ez_mHsqo",
+    "uc6Q1l11MhY",
+    "b2Az7_lLh3g",
+    "Hsgx4IVyIEA",
+    "9bxccQwHyro",
+    "UF8uR6Z6KLc",
+    "lLC75gPigTQ",
+    "LuJKrTGKFpI",
+    "Iw9u5XO2uf0",
+    "wuUK-mmpiZY",
+    "S2aqST-Fbqk",
+    "KQG282CRC5k",
+    "LlCwHnp3kL4",
+    "1RyQjF7cH2Y",
+    "Di0mvQAX8dE",
+    "Jr4GyBOhWrI",
+    "4mjPt7cZW1k",
+    "Ump6rmktf3k",
+    "UibfDUPJAEU",
+    "_VKIsD3MYNA",
+    "8Rgn-TskeQI",
+    "vu-_XMeo1tk",
+    "vrDAInX2KxQ",
+    "Y_H1reEGV0E",
+    "RDDDlBReyjI",
+    "JdKukj8yn0c",
+    "1jlZwuedH-8",
+    "YScfNNBNSZE",
+    "WIYpkGJCGdw",
+    "svhqSyrUl1Q",
+    "JrXECILbeUg",
+    "m3m7cUuJqW8",
+    "0FGlsuTnt_U",
+    "97hq9hrzXDU",
+    "KGoMpPW_y0Q",
+    "0oI64NONYkk",
+    "1VBw__D1UFE",
+    "7EhcGw5A13k",
+    "Jr4LC1q1N_g",
+    "el7hxpsFaQ8",
+    "4npS2JMGQa8",
+    "hpJnqGf2p9Q",
+    "YcMtyo2pYXo",
+    "xUolVTrixqE",
+    "pqWUuYTcG-o",
+    "fK_w3hcSCeI",
+    "1CN_oOl3uPE",
+    "SHsXnOlbVK8",
+    "PIbV8ux2FkA",
+    "VvbXisqYFKU",
+    "OeQf-eXBbzE",
+    "wZ1SSZP3w0w",
+    "zcScv_MVj2Y",
+    "IsfRRADxqBQ",
+    "lpzhRyUsGTE",
+    "iPqzTbK3ydU",
+    "--WWvrwrIp0",
+    "jDaZu_KEMCY",
+    "bQ9TYrkHWDo",
+    "JWE4ba_0was",
+    "jhUeCIWlFmc",
+    "G1qD4r2QL9Y",
+    "ELC_e2QBQMk",
+    "rkurboo-4-Y",
+    "WFzdf0eCbZE",
+    "s_awnXxt17U",
+    "rn9w21GUxcc",
+    "RBQIO5lyfuE",
+    "baIlinqoExQ",
+    "qD8NzzzeAp0",
+    "O7XBDYy8Eew",
+    "7l72QC0UwCc",
+    "iA7B06-3PM8",
+    "dcZQqST3vsE",
+    "Bpd3raj8xww",
+    "yhhuSXlzi_c",
+    "yt97AoJYTL8",
+    "6Pd6DmIoq5c",
+    "kkLUneUgiI8",
+    "s2rrYwI72jw",
+    "OXu0VrmvO9M",
+    "K7yxuQ8ZMc4",
+    "3NalKesnp1I",
+    "efpUpU55s5A",
+    "9ge2LQdtIRE",
+    "EDs-UOoU6zQ",
+    "npfQcvUcQYM",
+    "QtpJ2krLO-Y",
+    "MfNapDOG_gU",
+    "WIf_YUpp-vE",
+    "aZplMJMOfNg",
+    "3lIUVGLkJKA",
+    "IvbhVPLS2fM",
+    "ivZe7ZjDOR8",
+    "tO0HlWpxV8M",
+    "cKgvjDRKa7w",
+    "rBzz72tBN5Y",
+    "cvB0pT2Eo-Y",
+    "q4eqjE6ZLaE",
+    "GJ53htckLZc",
+    "ft42fIka-qc",
+    "xY6Wh_Znljs",
+    "QuM-zrCJTGU",
+    "YJMHu126yB4",
+    "EBM2wxw_834",
+    "GpR_xk-DWsQ",
+    "BmYv8XGl-YU",
+    "yCKgL42RG74",
+    "xnw-QUnSWts",
+    "Cs5E2LcH4G4",
+    "8EUX0DzJmKM",
+    "-hm9RzZOpYY",
+    "oXEQ8r-8C9Y",
+    "wFIo795BXb4",
+    "L3gZplooDV0",
+    "eTjBgHIHaHU",
+    "TFCChM2fliE",
+    "6licLESffrk",
+    "pEPLWygiRJk",
+    "oknlDjUio0Y",
+    "gW9kR_VA7ZQ",
+    "GFg0rqWE9O0",
+    "IhDaSKWEzwA",
+    "ckAwNx5XBhQ",
+    "lTHplvVXik8",
+    "rBt-r3QeIK0",
+    "mQyOqiTWE_8",
+    "PjYC2PjCimo",
+    "NgzcOUz2yp8",
+    "DptFY_MszQs",
+    "RrJL_JibHQQ",
+    "Mx1rpgn4wG8",
+    "qpfM1mVkIk4",
+    "C4LqyanLSTI",
+    "PPQ83oD8w68",
+    "duW9YWQz1fI",
+    "BheBbnWtaRc",
+    "bXPcptTs5gE",
+    "1b2LfAGkkpk",
+    "bkh-oLCaXSY",
+    "CsF9q1H_a-s",
+    "OURrEmTnX50",
+    "qcmJuK9u7pk",
+    "F2EUshsTILQ",
+    "DFyJgOAap2c",
+    "JiHidcFG7fA",
+    "utwfvRQLwwo",
+    "wEL11GbwRNE",
+    "yxatHoVI7JU",
+    "pHmFGjjbyPQ",
+    "F3fCktnkBbc",
+    "SGbSH5dJDfE",
+    "LZfmM5ha8V8",
+    "sS1psyud7AU",
+    "U6M2b5ZID_c",
+    "Wiymp51L8pA",
+    "wzhsT3ojyzo",
+    "E5uhafwbHbo",
+    "R2EvtV2Zv9o",
+    "y558VFY4frg",
+    "LcZMk_73fzA",
+    "OZl4ckH5Sc0",
+    "Uw3Q6vIjnzA",
+    "d54wWnSfJWU",
+    "dERxplKRGuQ",
+    "IPh74wReu-Y",
+    "sXZseZ82Wlg",
+    "NieWG7UgFWY",
+    "_Nq4Z5i7lcs",
+    "bnJm0C4SJKI",
+    "oA7KSmBVF2I",
+    "r7R8ewU1Wqc",
+    "uoIVGSqtS3o",
+    "IQuBEfxcD1s",
+    "JETjrBMhjlU",
+    "CVPGNbkFx8A",
+    "AkndNlkj2xo",
+    "k7u5O7DJ6JU",
+    "XUme3-gV8wE",
+    "nL3tF2hl7ho",
+    "t53HghVhSnI",
+    "gCKAYv76fFY",
+    "d_M4CCx4J3U",
+    "Z-9TJB7x0L8",
+    "OBG50aoUwlI",
+    "cv4G6eBMB58",
+    "6VpE3FuH2h0",
+    "K-aBtWowinI",
+    "m160sOqUip8",
+    "waWZoUL7PvM",
+    "WYH02K0stHE",
+    "2C2VJwGBRRw",
+    "okh8DiRBNwI",
+    "wii-EWgHNv8",
+    "BO1hINodxwQ",
+    "Pf6Cx7yQ97E",
+    "907yEkALaAY",
+    "n7nH6KYbFuw",
+    "hwGNV2XkaVI",
+    "IIRedj0m_qc",
+    "qWHMvLLpEek",
+    "4h3sOg8lt4Y",
+    "RkdXaCpPpE0",
+    "zPx5N6Lh3sw",
+    "Mk_3nHupnWg",
+    "PAEfh_xlBrw",
+    "k6-VxRCxH5s",
+    "PSwItM6ojYI",
+    "DvakVP8T9v0",
+    "nRN9FwWQY8w",
+    "JA7xpOOwwJE",
+    "kt1_PqhkaAg",
+    "RuapqMaWrH4",
+    "ddlzIh_qr2o",
+    "TWO7wTWaWAE",
+    "qT6ScftAtLc",
+    "VQCZJm2ZsLg",
+    "wC2Eq_XDnB4",
+    "Cy3KbmQ2UZM",
+    "kep2oGX5LVw",
+    "Ip6elrhBquw",
+    "_D1X236iG44",
+    "hRERx_q-nFM",
+    "i99zRuiCgIU",
+    "ady66V5Ua8U",
+    "gTiTt3sDDXU",
+    "2XibKJgLNMs",
+    "qtUSJ2k9l_A",
+    "M0c5oscVHEI",
+    "A1x7YsQmXxc",
+    "8xHbIpuK9GA",
+    "9ACD7b7qOyI",
+    "nZSHaelZd0E",
+    "uj0jzLYuPKs",
+    "rsDOnph6SLE",
+    "w49J8ED04-w",
+    "QJqtgtI0NzM",
+    "A0aC64PBigQ",
+    "P5umZXVZdyo",
+    "95N_spFNEkY",
+    "JfSG9G4KJUc",
+    "qqAfIf_SgEc",
+    "7bjSB_bl4so",
+    "wINVEBiCxMw",
+    "ZjkggAVPYWs",
+    "aF9vyPytuzQ",
+    "MM8Dca-QZSU",
+    "oibugfjsYt4",
+    "969i7d4g_ZE",
+    "MTZESy1Q9Ec",
+    "LphzDlYlqpk",
+    "jYjLrcozUjM",
+    "YXOZU9AIDNI",
+    "CerMUvEKEtU",
+    "OZ2S5qSE0F8",
+    "Q9kQZm955Yw",
+    "CZ-Bu3mcufM",
+    "r-ksS1FwCmE",
+    "R2xB8wJH808",
+    "hne-vfqB1VA",
+    "SS_vT5huox8",
+    "cHuNvoZzIkg",
+    "AzeStTJfL2M",
+    "JeAqNmyiQjo",
+    "ivR9vBVPVQE",
+    "xGHiCNG6GFE",
+    "rVkJhxeD6Lk",
+    "_NshpVB6rik",
+    "a3VDdlFaytk",
+    "ZJFg7eopln4",
+    "qQcV-pUO5pw",
+    "4ZyYui6oQHA",
+    "Yq8JHDspgMw",
+    "-ref66IgVQ4",
+    "E_HX6lhtXY4",
+    "Drvzw8o7w1A",
+    "OU1XDJsVOTs",
+    "BUN0sSa2e9c",
+    "Vz8nTXFL1lc",
+    "PGr0omGu5zA",
+    "yoCGLnA3XDQ",
+    "cjop49Ba_34",
+    "7kKjRQQ8hMI",
+    "ziF5uHUOD3k",
+    "vgx1VR3XHQ4",
+    "8DuxYmwmgUM",
+    "u_VDerhPBpc",
+    "nFlgR9Ro650",
+    "gSEkmlML1ek",
+    "030tVbNxQOQ",
+    "VfORrYGIoCQ",
+    "-ZoY2tulB5o",
+    "TRgO2l5ApIY",
+    "sO47LUtyunc",
+    "3tpnJmCCBdw",
+    "Lsg4UpixdUs",
+    "9UW6jnkiRQE",
+    "hUe0cGHOOo8",
+    "zIqP9I-CMBg",
+    "MzvAVD8y8vw",
+    "6C39FDaNXy8",
+    "Av7urfSgh8Y",
+    "bEllkUyQLC4",
+    "ZxqvOODccxQ",
+    "FwqdB7FMVFg",
+    "aFF6Oduqj28",
+    "VfniP8DMFG0",
+    "RclQrCegc0Y",
+    "XgbCj2QJc28",
+    "mybIGDKeWoE",
+    "edWPU2OLtp8",
+    "tYjHngOT4Gs",
+    "r5G610E-rQ0",
+    "DbZALsDfLuU",
+    "uDYh3LjZZdY",
+    "W4uBByb4R4k",
+    "AFPeVrw2iR0",
+    "LigMEU_w3IU",
+    "tean4Mwejw8",
+    "HpWY-dGY6Hk",
+    "a6nKw5FYHuU",
+    "JVL4xyvqU3A",
+    "3YN6asK2ixw",
+    "CQVoXVLin7o",
+    "FN2WE6B2LEs",
+    "ShQQi-e-wAA",
+    "xbprRn8bgU4",
+    "iMgWJD8a2Xc",
+    "T2Bw0D460wQ",
+    "2w8C2Y0ppH4",
+    "AEpVTWGrDzc",
+    "doSavATy0dg",
+    "kZr-VE8r88U",
+    "GRV5gTRjan0",
+    "eQHOcISxPII",
+    "gBP7_BNj7NY",
+    "7cYt9JC1hKA",
+    "9foPV3IGWhY",
+    "_kFexLYRGrA",
+    "mKCp3Y8rFPU",
+    "4RLZWWjtKSE",
+    "RitoybPdTQ0",
+    "EmM6P1E4_kY",
+    "E8YnnN2YH68",
+    "qgLDfUm4y_o",
+    "yHTNvLC1c4A",
+    "MkQToKsUsts",
+    "JNuNWqVP3jM",
+    "sPEQQriAh3Y",
+    "1UFqxS_OEa0",
+    "BX7BeTj5ubU",
+    "3Kdlyc48aM4",
+    "Lsc_83Jjpng",
+    "sacvcQN9_VM",
+    "dSj2CZMNskY",
+    "ktWQU0mg0Xk",
+    "_ATv-h794RI",
+    "bLR0S6yUVYY",
+    "wCm6EkloHEg",
+    "YV87R54LYtc",
+    "uJNiTxNBcP4",
+    "jyWC890nP5w",
+    "sovjfABcx9s",
+    "XFFgvWwcptk",
+    "RDDZgpY8iZM",
+    "9DDNZJI1wxs",
+    "bFxFA5IJGH0",
+    "q86BluxipWI",
+    "WfdsLFc9CQ0",
+    "9KKZemMdGUs",
+    "CL8-MBe_9Oo",
+    "Iy7DjozrXcg",
+    "end02JFaN00"
+  ],
+  "additions": [
+    {
+      "id": "JgUDjixWB5I",
+      "title": "Mindy Kaling 2018畢業致詞：人生清單也可以調整",
+      "originalTitle": "Dartmouth’s 2018 Commencement Address by Mindy Kaling ’01",
+      "description": "Dartmouth官方2018畢業致詞中，Mindy Kaling用自己的清單與人生變化，談自我支持、同儕支持，以及容許計畫改變。適合台灣學生練習區分「我真的想做」與「我以為必須照順序完成」。這是2018年歷史演講與個人觀點，不是本刊新訪談，也不保證照著某種成功故事就有相同結果。",
+      "country": "美國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "Dartmouth",
+      "channelId": "UCmzAvLjPYUfY0ELVz-TOPbw",
+      "publishedAt": "2018-06-10T18:30:42.000Z",
+      "duration": "PT17M3S",
+      "thumbnail": "https://i.ytimg.com/vi/JgUDjixWB5I/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=JgUDjixWB5I",
+      "featured": false,
+      "priority": 2784,
+      "verifiedAt": "2026-12-25",
+      "collectedAt": "2026-12-25",
+      "status": "published"
+    },
+    {
+      "id": "iqm-XEqpayc",
+      "title": "Sheryl Sandberg 2016柏克萊致詞：困難之後的連結與韌性",
+      "originalTitle": "Sheryl Sandberg Gives UC Berkeley Commencement Keynote Speech",
+      "description": "UC Berkeley官方影片記錄Sheryl Sandberg於2016年5月14日的畢業致詞，原片在5月16日上架。她從個人失落談到感謝、面對改變，以及家人、朋友與社群之間的支持。適合學生思考海外學習之外如何維持真實連結。這是歷史演講中的個人觀點，並非心理治療、診斷或對每個人復原方式的保證。",
+      "country": "美國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "UC Berkeley",
+      "channelId": "UCZAXKyvvIV4uU4YvP5dmrmA",
+      "publishedAt": "2016-05-16T16:48:04.000Z",
+      "duration": "PT25M41S",
+      "thumbnail": "https://i.ytimg.com/vi/iqm-XEqpayc/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=iqm-XEqpayc",
+      "featured": false,
+      "priority": 2785,
+      "verifiedAt": "2026-12-25",
+      "collectedAt": "2026-12-25",
+      "status": "published"
+    },
+    {
+      "id": "rjQkGLJnZFM",
+      "title": "Ken Jeong為Duke 2020屆致詞：2021年的學習與自我探索",
+      "originalTitle": "Ken Jeong | Duke Commencement 2020 Address",
+      "description": "Duke官方說明指出，這場為2020屆舉行的畢業慶祝實際在2021年9月26日進行，不能只看影片標題就當成2020現場。Ken Jeong回顧在校接觸表演、醫學與職涯探索，鼓勵持續學習並整合興趣與思考。適合台灣學生思考自己想嘗試哪一堂不同領域的課；演講不構成雙主修、轉系或職涯成果保證。",
+      "country": "美國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "Duke University",
+      "channelId": "UCtXRIIGnq4rU8REt1vAuttw",
+      "publishedAt": "2021-09-27T00:42:56.000Z",
+      "duration": "PT14M52S",
+      "thumbnail": "https://i.ytimg.com/vi/rjQkGLJnZFM/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=rjQkGLJnZFM",
+      "featured": false,
+      "priority": 2786,
+      "verifiedAt": "2026-12-25",
+      "collectedAt": "2026-12-25",
+      "status": "published"
+    },
+    {
+      "id": "uLkUoeMNeeY",
+      "title": "Lisa Kudrow的Vassar 2010畢業致詞原片",
+      "originalTitle": "Lisa Kudrow Commencement Address 2010",
+      "description": "Vassar官方上傳Lisa Kudrow於2010年5月23日向畢業班致詞的完整影片，影片發布日為6月4日。這則歷史校園演講可作為英文聆聽與大學畢業文化的觀看素材：先記下自己聽懂的問題，再回看片段核對。原片未提供可用字幕，本刊不替她補寫未核實的勵志語錄，也不從演員身分推定演講主張或學校現況。",
+      "country": "美國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "Vassar",
+      "channelId": "UCLOLVsn3HN-Ija5naCa-AKQ",
+      "publishedAt": "2010-06-04T15:43:49.000Z",
+      "duration": "PT26M32S",
+      "thumbnail": "https://i.ytimg.com/vi/uLkUoeMNeeY/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=uLkUoeMNeeY",
+      "featured": false,
+      "priority": 2787,
+      "verifiedAt": "2026-12-25",
+      "collectedAt": "2026-12-25",
+      "status": "published"
+    },
+    {
+      "id": "RcehZ3CjedU",
+      "title": "Adichie 2015 Wellesley致詞：讓自己的聲音有位置",
+      "originalTitle": "Chimamanda Ngozi Adichie: 2015 Wellesley College Commencement Speaker",
+      "description": "Wellesley官方2015年5月29日畢業致詞中，作家Chimamanda Ngozi Adichie從個人選擇、性別期待與表達談起，提醒畢業生辨認真正重視的事，並思考如何與別人相處。適合台灣學生把「自己的選擇」與「別人的期待」列成討論問題。這是歷史演講與講者觀點，不是全校學生立場，也不是當期招生資訊。",
+      "country": "美國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "WellesleyCollege",
+      "channelId": "UCHIZCvocr0Doe2RLjDmtJwg",
+      "publishedAt": "2015-05-29T19:16:48.000Z",
+      "duration": "PT20M48S",
+      "thumbnail": "https://i.ytimg.com/vi/RcehZ3CjedU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=RcehZ3CjedU",
+      "featured": false,
+      "priority": 2788,
+      "verifiedAt": "2026-12-25",
+      "collectedAt": "2026-12-25",
+      "status": "published"
+    },
+    {
+      "id": "T7mDzhs6mSI",
+      "title": "LTU寄宿生活短片：家務與用餐習慣先問清楚",
+      "originalTitle": "在寄宿家庭生活，學會觀察文化細節是提升適應力的關鍵！比起語言，這些小習慣更能拉近距離：",
+      "description": "Peter頻道2026年12月LTU Global Mobility Academy商業關聯短片，官方說明以家務規範、用餐交流與尊重差異為主題。可把它變成行前提問：哪些事需要先詢問、家務如何分工、怎麼表達不理解。影片無字幕，本文只依標題與說明整理，不據畫面認定真實寄宿家庭個案，不保證特定住宿安排、適應成效或2027招生名額。",
+      "country": "跨國",
+      "topic": "遊學體驗",
+      "sourceType": "peter",
+      "channelTitle": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "publishedAt": "2026-12-22T04:53:54.000Z",
+      "duration": "PT0M9S",
+      "thumbnail": "https://i.ytimg.com/vi/T7mDzhs6mSI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=T7mDzhs6mSI",
+      "featured": false,
+      "priority": 2789,
+      "verifiedAt": "2026-12-25",
+      "collectedAt": "2026-12-25",
+      "status": "published",
+      "format": "short"
+    }
+  ],
+  "label": "編輯精選",
+  "evidence": [
+    {
+      "id": "JgUDjixWB5I",
+      "title": "Dartmouth’s 2018 Commencement Address by Mindy Kaling ’01",
+      "channel": "Dartmouth",
+      "channelId": "UCmzAvLjPYUfY0ELVz-TOPbw",
+      "description": "“Don’t let anyone tell you that you can’t do something, but especially not yourself,“ Kaling told the Class of 2018.",
+      "views": "786205",
+      "publishedAt": "2018-06-10T11:30:42-07:00",
+      "seconds": "1023",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/JgUDjixWB5I",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "en"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-25T04:14:01.580Z"
+    },
+    {
+      "id": "iqm-XEqpayc",
+      "title": "Sheryl Sandberg Gives UC Berkeley Commencement Keynote Speech",
+      "channel": "UC Berkeley",
+      "channelId": "UCZAXKyvvIV4uU4YvP5dmrmA",
+      "description": "http://www.news.berkeley.edu/\nhttp://www.facebook.com/UCBerkeley\nhttp://twitter.com/UCBerkeley\nhttp://instagram.com/ucberkeleyofficial\nhttps://plus.google.com/+berkeley",
+      "views": "511209",
+      "publishedAt": "2016-05-16T09:48:04-07:00",
+      "seconds": "1541",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/iqm-XEqpayc",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "en"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-25T04:14:02.145Z"
+    },
+    {
+      "id": "rjQkGLJnZFM",
+      "title": "Ken Jeong | Duke Commencement 2020 Address",
+      "channel": "Duke University",
+      "channelId": "UCtXRIIGnq4rU8REt1vAuttw",
+      "description": "Sixteen months after receiving their degrees, the Class of 2020 celebrated their accomplishments with friends and family on September 26, 2021. Actor, comedian, and Duke alum Ken Jeong delivered the 2020 Commencement address.\n\n\"Never deny your potential. Find your flow. That's important while you're at Duke. It's more important now that we've left Duke.\"\n\nJeong discovered his love of acting at Duke, but went on to earn an MD at UNC. While practicing medicine in Los Angeles, he began pursuing a career in comedy and acting on the side. His breakthrough role came in Judd Apatow’s \"Knocked Up\" — and he has since gone on to star in the acclaimed series \"Community\" and in the \"Hangover\" trilogy. He also appeared in \"Crazy Rich Asians,\" sharing the nominations for a Screen Actors Guild Award and a Golden Globe for Best Picture. His recent television credits include ABC’s Dr. Ken, which he wrote, produced, and starred in; his Netflix comedy special; and \"The Masked Singer,\" where he serves as a judge and panelist.\n\nInspired by his wife, Tran Ho—a breast cancer survivor—Jeong has been a committed supporter of Stand Up to Cancer, helping to raise hundreds of millions of dollars for cancer research as a host of the annual telecast.  He is a vocal advocate for Asians and Asian Americans in the performing arts, having received wide recognition for his efforts to raise the visibility of the APA community—and he has been a leading voice in condemning violence against Asians. During the COVID pandemic, he has also led efforts in Hollywood to support public health measures and vaccinations.\n\nSubscribe ➡ http://duke.is/zUTmxY\n\n𝐅𝐨𝐥𝐥𝐨𝐰 #𝐃𝐮𝐤𝐞𝐔𝐧𝐢𝐯𝐞𝐫𝐬𝐢𝐭𝐲\nHome: https://duke.edu/\nNews: https://news.duke.edu/\nTwitter: https://twitter.com/DukeU\nInstagram: https://www.instagram.com/dukeuniversity\nFacebook: https://www.facebook.com/DukeUniv\n\n#Duke2020",
+      "views": "21755",
+      "publishedAt": "2021-09-26T17:42:56-07:00",
+      "seconds": "892",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/rjQkGLJnZFM",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "ja",
+          "kind": "asr"
+        },
+        {
+          "language": "id",
+          "kind": "asr"
+        },
+        {
+          "language": "hi",
+          "kind": "asr"
+        },
+        {
+          "language": "es",
+          "kind": "asr"
+        },
+        {
+          "language": "iw",
+          "kind": "asr"
+        },
+        {
+          "language": "bn",
+          "kind": "asr"
+        },
+        {
+          "language": "fr",
+          "kind": "asr"
+        },
+        {
+          "language": "pl",
+          "kind": "asr"
+        },
+        {
+          "language": "ar",
+          "kind": "asr"
+        },
+        {
+          "language": "ru",
+          "kind": "asr"
+        },
+        {
+          "language": "en"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "uk",
+          "kind": "asr"
+        },
+        {
+          "language": "ml",
+          "kind": "asr"
+        },
+        {
+          "language": "nl",
+          "kind": "asr"
+        },
+        {
+          "language": "it",
+          "kind": "asr"
+        },
+        {
+          "language": "pt",
+          "kind": "asr"
+        },
+        {
+          "language": "de",
+          "kind": "asr"
+        },
+        {
+          "language": "ko",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-25T04:14:02.956Z"
+    },
+    {
+      "id": "uLkUoeMNeeY",
+      "title": "Lisa Kudrow Commencement Address 2010",
+      "channel": "Vassar",
+      "channelId": "UCLOLVsn3HN-Ija5naCa-AKQ",
+      "description": "Lisa Kudrow '85 delivers an address to the graduating class of 2010 at Vassar's 146th commencement on May 23rd.",
+      "views": "1116669",
+      "publishedAt": "2010-06-04T08:43:49-07:00",
+      "seconds": "1592",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/uLkUoeMNeeY",
+        "width": 480,
+        "height": 360
+      },
+      "thumbnailStatus": 200,
+      "captions": [],
+      "verifiedAt": "2026-12-25T04:14:03.608Z"
+    },
+    {
+      "id": "RcehZ3CjedU",
+      "title": "Chimamanda Ngozi Adichie: 2015 Wellesley College Commencement Speaker",
+      "channel": "WellesleyCollege",
+      "channelId": "UCHIZCvocr0Doe2RLjDmtJwg",
+      "description": "Award-winning author Chimamanda Ngozi Adichie gave the Commencement Address at Wellesley College's 137th Commencement on Friday, May 29, 2015.\n\nFor video of all the 2015 Commencement speeches, see https://youtu.be/XHOAFo7mN6E.",
+      "views": "1186131",
+      "publishedAt": "2015-05-29T12:16:48-07:00",
+      "seconds": "1248",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M=",
+        "paygatedQualitiesMetadata": {
+          "qualityDetails": [
+            {
+              "key": "1080p",
+              "value": {
+                "paygatedIndicatorText": "超高解析度",
+                "trackingParams": "CAYQs8cJIhMIw8L07djtmAMVIEYPAh3KxRmC"
+              }
+            }
+          ]
+        }
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/RcehZ3CjedU",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "ja",
+          "kind": "asr"
+        },
+        {
+          "language": "id",
+          "kind": "asr"
+        },
+        {
+          "language": "hi",
+          "kind": "asr"
+        },
+        {
+          "language": "es-US",
+          "kind": "asr"
+        },
+        {
+          "language": "iw",
+          "kind": "asr"
+        },
+        {
+          "language": "ta",
+          "kind": "asr"
+        },
+        {
+          "language": "bn",
+          "kind": "asr"
+        },
+        {
+          "language": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "language": "pl",
+          "kind": "asr"
+        },
+        {
+          "language": "ar",
+          "kind": "asr"
+        },
+        {
+          "language": "ru",
+          "kind": "asr"
+        },
+        {
+          "language": "en"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "pa",
+          "kind": "asr"
+        },
+        {
+          "language": "te",
+          "kind": "asr"
+        },
+        {
+          "language": "uk",
+          "kind": "asr"
+        },
+        {
+          "language": "ml",
+          "kind": "asr"
+        },
+        {
+          "language": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "language": "it",
+          "kind": "asr"
+        },
+        {
+          "language": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "language": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "language": "ko",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-25T04:14:04.610Z"
+    },
+    {
+      "id": "T7mDzhs6mSI",
+      "title": "在寄宿家庭生活，學會觀察文化細節是提升適應力的關鍵！比起語言，這些小習慣更能拉近距離：",
+      "channel": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "description": "在寄宿家庭生活，學會觀察文化細節是提升適應力的關鍵！比起語言，這些小習慣更能拉近距離：\n\n1. 主動參與家庭清潔或簡單餐點準備，展現你的責任感。\n2. 在用餐時多分享台灣生活，並對寄宿家庭的飲食文化保持好奇。\n3. 詢問對方對家務的具體規範，這能減少很多誤會。\n\n這些跨文化的生活體驗，正是 LTU Global Mobility Academy 帶給學生的成長養分。學會尊重差異，你會發現自己變得更有彈性。喜歡的話，歡迎收藏或分享這篇貼文！想了解更多海外學習資訊，歡迎索取簡章或加入官方 LINE。\n\n國際交換 海外學習 短期交換 美國公立高中交換生 寒暑假課程 海外入班 大學校園體驗 寄宿家庭 國際交流 英文學習 青少年遊學 學習歷程 行前準備 海外生活 加拿大遊學 英國遊學 美國高中 交換學生 國際教育 LTU",
+      "views": "0",
+      "publishedAt": "2026-12-21T20:53:54-08:00",
+      "seconds": "9",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/T7mDzhs6mSI",
+        "width": 405,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [],
+      "verifiedAt": "2026-12-25T04:14:05.238Z"
+    }
+  ],
+  "popularity": "Visible public lifetime views: Mindy786205; Berkeley511209; Duke21755; Vassar1116668; Wellesley1186131; LTU0. No recent velocity or global rank inferred. Five US institutions and historic personal perspectives form a commencement collection; geographic diversity is limited and recorded rather than mislabeled.",
+  "captionReview": "Native English captions reviewed for Mindy (including checklist conclusion), Duke, Wellesley; Berkeley concluding caption sections and official news/report/PDF support only broad resilience and connections summary. Vassar and LTU have no usable captions; summaries limited to official title/description, no fabricated speech takeaways.",
+  "additionalSources": [
+    {
+      "id": "iqm-XEqpayc",
+      "url": "https://news.berkeley.edu/2016/05/16/commencement-2016-laughter-tears-math-and-magic/",
+      "eventDate": "2016-05-14",
+      "publicationDate": "2016-05-16"
+    },
+    {
+      "id": "iqm-XEqpayc",
+      "url": "https://news.berkeley.edu/wp-content/uploads/archive/2016/05/Sheryl-Sandberg-Berkeley-commencement-speech.pdf"
+    }
+  ],
+  "excluded": "Five-country campus candidates saved but not selected; clearly scored campus videos omitted. Denzel Washington2011 contains a protected song performance, and Randy Pausch2008 has a music outro, so not embedded. Third-party reuploads excluded. No copyrighted soundtrack fetched, downloaded, edited or reuploaded."
+}

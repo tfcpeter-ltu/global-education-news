@@ -1,0 +1,5 @@
+const fs=require('fs'),d='docs/vlog-daily/2026-12-25',ids=['1lmTs3bXOq4','DuSfaRHwyIE','At8mBm2cC6w','mKmSCTbNtTo','8nNQEL8mHMI','T7mDzhs6mSI'];(async()=>{let rows=[];for(const id of ids){const h=await(await fetch('https://www.youtube.com/watch?v='+id)).text(),m=h.match(/var ytInitialPlayerResponse = (.*?);<\/script>/);if(!m)throw Error(id);const p=JSON.parse(m[1]),v=p.videoDetails,f=p.microformat.playerMicroformatRenderer,thumb=await fetch('https://i.ytimg.com/vi/'+id+'/hqdefault.jpg');const x={id,title:v.title,channel:v.author,channelId:v.channelId,description:v.shortDescription,views:v.viewCount,publishedAt:f.publishDate,seconds:v.lengthSeconds,playability:p.playabilityStatus,embed:f.embed,thumbnailStatus:thumb.status,captions:(p.captions?.playerCaptionsTracklistRenderer?.captionTracks||[]).map(c=>({language:c.languageCode,kind:c.kind})),verifiedAt:new Date().toISOString()};rows.push(x);console.log(JSON.stringify(x));}fs.writeFileSync(d+'/source-review.json',JSON.stringify(rows,null,2));})();
+
+
+
+
