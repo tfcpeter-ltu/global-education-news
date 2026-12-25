@@ -1,95 +1,95 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-24T07:23:05.003Z",
+  "updatedAt": "2026-12-25T07:38:35.331Z",
   "period": "rolling-7-days",
   "audienceDisplay": "accumulating",
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 35
+      "views": 36
     },
     {
       "title": "芬蘭留學新法分兩階段上路：家屬等待期4月起、語言證明10月起｜環球教育新聞網 Global Education News",
       "path": "/news/finland-student-residence-law-april-october-2027/",
-      "views": 21
+      "views": 19
     },
     {
       "title": "韓國研議把韓語與成績納入留學生打工審查：英文授課不等於工作條件相同｜環球教育新聞網 Global Education News",
       "path": "/news/korea-student-work-language-roadmap-december-2026/",
-      "views": 16
+      "views": 19
     },
     {
       "title": "美國國會通過大學體育法案：台灣運動員先分清送交簽署與正式生效｜環球教育新聞網 Global Education News",
       "path": "/news/us-college-sports-act-congress-passage-international-athletes-2026/",
-      "views": 13
+      "views": 16
     },
     {
       "title": "耶魯早申錄取764人：錄取率微升，台灣申請者該怎麼讀數字？｜環球教育新聞網 Global Education News",
       "path": "/news/yale-early-action-2031-results-and-next-steps/",
-      "views": 10
+      "views": 13
     }
   ],
   "countries": [
     {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 1727,
-      "share": 54.2
+      "sessions": 2487,
+      "share": 56.5
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 367,
-      "share": 11.5
+      "sessions": 466,
+      "share": 10.6
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 319,
-      "share": 10
+      "sessions": 353,
+      "share": 8
     },
     {
       "name": "加拿大",
       "mapName": "Canada",
-      "sessions": 163,
-      "share": 5.1
+      "sessions": 149,
+      "share": 3.4
     },
     {
       "name": "台灣",
       "mapName": "Taiwan",
-      "sessions": 99,
-      "share": 3.1
+      "sessions": 106,
+      "share": 2.4
     },
     {
       "name": "Netherlands",
       "mapName": "Netherlands",
-      "sessions": 45,
-      "share": 1.4
-    },
-    {
-      "name": "United Arab Emirates",
-      "mapName": "United Arab Emirates",
-      "sessions": 45,
-      "share": 1.4
+      "sessions": 71,
+      "share": 1.6
     },
     {
       "name": "印尼",
       "mapName": "Indonesia",
-      "sessions": 43,
-      "share": 1.4
+      "sessions": 67,
+      "share": 1.5
     },
     {
-      "name": "德國",
-      "mapName": "Germany",
-      "sessions": 29,
-      "share": 0.9
+      "name": "United Arab Emirates",
+      "mapName": "United Arab Emirates",
+      "sessions": 67,
+      "share": 1.5
     },
     {
-      "name": "Nigeria",
-      "mapName": "Nigeria",
-      "sessions": 26,
-      "share": 0.8
+      "name": "Colombia",
+      "mapName": "Colombia",
+      "sessions": 51,
+      "share": 1.2
+    },
+    {
+      "name": "越南",
+      "mapName": "Vietnam",
+      "sessions": 42,
+      "share": 1
     }
   ]
 }
