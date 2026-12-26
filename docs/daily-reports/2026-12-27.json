@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "startedAt": "2026-12-27T04:57:38+08:00",
   "status": "INCOMPLETE",
-  "currentPhase": "PUBLISH_BLOCKED_BY_AUTOMATIC_REVIEW",
+  "currentPhase": "BLOCKED_NATIVE_FACEBOOK_INSTAGRAM_LINKEDIN",
   "baselineCommit": "76d112044c6081dc44a6f6a8675597279b8087db",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -498,7 +498,114 @@
       "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     }
   ],
-  "socialPosts": [],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbX67Vk_tE",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbX67Vk_tE",
+      "publishedAt": "2026-12-26T21:59:13.000Z",
+      "verifiedAt": "2026-12-26T22:00:08.552Z",
+      "articleUrl": "https://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:00:08.552Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-news-readback.png",
+      "copyVersion": "2026-12-27-v2"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbYF5tE5KG",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYF5tE5KG",
+      "publishedAt": "2026-12-26T22:00:43.000Z",
+      "verifiedAt": "2026-12-26T22:01:09.567Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:01:09.567Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-study-abroad-readback.png",
+      "copyVersion": "2026-12-27-v2"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbYNIckxWw",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYNIckxWw",
+      "publishedAt": "2026-12-26T22:01:42.000Z",
+      "verifiedAt": "2026-12-26T22:01:59.506Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:01:59.506Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-taiwan-universities-readback.png",
+      "copyVersion": "2026-12-27-v2"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbYfGXk36y",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYfGXk36y",
+      "publishedAt": "2026-12-26T22:04:09.000Z",
+      "verifiedAt": "2026-12-26T22:04:38.708Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:04:38.708Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-scholarship-readback.png",
+      "copyVersion": "2026-12-27-v2",
+      "threadReplies": [
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYf7bk9iQ",
+          "publishedAt": "2026-12-26T22:04:16.000Z",
+          "id": "DhbYf7bk9iQ",
+          "parentId": "DhbYfGXk36y",
+          "rootId": "DhbYfGXk36y",
+          "index": 2,
+          "copy": "2026-12-27 最新獎學金消息\n1. TELME語言教育｜歐洲聯合碩士：12個獎學金名額，含學費、保險與每月1,400歐元。台灣相關學士可競爭，須具所選兩語B2等條件。1/10法國12:00截止（台北19:00）。\nhttps://globalednews.com/scholarships/items/telme-language-education-erasmus-mundus-2027/"
+        },
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYgY5k6ZC",
+          "publishedAt": "2026-12-26T22:04:20.000Z",
+          "id": "DhbYgY5k6ZC",
+          "parentId": "DhbYf7bk9iQ",
+          "rootId": "DhbYfGXk36y",
+          "index": 3,
+          "copy": "2. ECT+環境污染與毒理學｜歐洲聯合碩士：含學程費用、保險與每月1,400歐元。台灣相關理科學士可申請，須符合英語、居住與既有獎助規定。先於1/15申請資格，再於3/1前申請獎學金，不能跳過第一階段。\nhttps://globalednews.com/scholarships/items/ect-one-health-erasmus-mundus-2027/"
+        },
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYg1sE6no",
+          "publishedAt": "2026-12-26T22:04:24.000Z",
+          "id": "DhbYg1sE6no",
+          "parentId": "DhbYgY5k6ZC",
+          "rootId": "DhbYfGXk36y",
+          "index": 4,
+          "copy": "3. SuCat永續催化｜法國等聯合碩士：含參與費與每月1,400歐元、最長24個月。台灣化學、生化、化工等背景可競爭，須具B2英語並符合既有獎助限制。2/19布魯塞爾23:59截止（台北2/20 06:59）。\nhttps://globalednews.com/scholarships/items/sucat-sustainable-catalysis-erasmus-mundus-2027/"
+        },
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYhVFk13u",
+          "publishedAt": "2026-12-26T22:04:28.000Z",
+          "id": "DhbYhVFk13u",
+          "parentId": "DhbYg1sE6no",
+          "rootId": "DhbYfGXk36y",
+          "index": 5,
+          "copy": "最新環球教育新聞\n留學選校別只看排名：南加大排名資料案陪審團裁賠，校方將上訴。先核對統計母體、授課方式與費用，不把學院名次直接當成每個課程的保證。\nhttps://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/"
+        }
+      ]
+    }
+  ],
   "preflight": {
     "checkedAt": "2026-12-27T05:04:51.1190919+08:00",
     "nativeAccounts": "FB asset101904929207004, IG/Threads ltuossdtw, LinkedIn Peter Chen and FB asset1355044634361784 identities and media composers visible. No submission. New FB unrelated IG destination deselected."
@@ -839,10 +946,10 @@
     }
   ],
   "deployment": {
-    "commit": "d3eb145f64067950961e56c04c7aee3c672935d3",
+    "commit": "3a50064ee3d4add6fc13ed0aa6d743c0f8eabfe4",
     "status": "success",
-    "verifiedAt": "2026-12-27T05:54:14.681394+08:00",
-    "runId": 52013513755
+    "verifiedAt": "2026-12-27T06:05:32.779022+08:00",
+    "runId": 52014684816
   },
   "scholarshipTotalVerified": 376,
   "scholarshipTotalVerifiedAt": "2026-12-27T05:53:59.800786+08:00",
@@ -886,10 +993,32 @@
     "uiEvidence": "docs/daily-checks/2026-12-27/ui-acceptance.json",
     "rss": "weekly-feed.xml PASS; three new scholarships and news included"
   },
-  "nativeMainPostsPublished": 0,
+  "nativeMainPostsPublished": 4,
   "newFacebookPagePost": {
     "pageId": "61595164194381",
     "status": "NOT_PUBLISHED",
     "reason": "Native Facebook composer read rejected by automatic approval review; no submit attempted"
+  },
+  "remainingNativePosts": {
+    "facebook": 4,
+    "instagram": 4,
+    "linkedin": 4,
+    "threads": 0
+  },
+  "threadsScholarshipChain": "docs/social-posts/2026-12-27/threads-scholarship-chain.json",
+  "websiteCompletedAt": "2026-12-27T06:05:32.779022+08:00",
+  "blockingSummary": "Automatic approval review rejected native Facebook, Instagram and LinkedIn composer reads. Exact reasons retained; no retry/bypass. Threads unaffected: all four main posts plus four scholarship continuation segments verified; one community reply verified.",
+  "privateHandoff": {
+    "status": "PENDING_PREVIOUS_APPEND_REVIEW_HOLD",
+    "readAt": "2026-12-27T06:05:32.779022+08:00",
+    "eventKey": "GEN|2026-12-27|05|website-threads-verified",
+    "matchingEventsFound": 0,
+    "note": "Private log checked; prior append rejection not retried. Deidentified summary retained outside public repository."
+  },
+  "verification": {
+    "status": "INCOMPLETE",
+    "checkedAt": "2026-12-27T06:05:57.995921+08:00",
+    "evidence": "docs/daily-checks/2026-12-27/verify-daily-delivery.log",
+    "remaining": "11 regular Facebook/Instagram/LinkedIn posts plus new Facebook page post; Threads4 and website pass"
   }
 }

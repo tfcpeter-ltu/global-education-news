@@ -1,4 +1,111 @@
 {
   "date": "2026-12-27",
-  "posts": []
+  "posts": [
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbX67Vk_tE",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbX67Vk_tE",
+      "publishedAt": "2026-12-26T21:59:13.000Z",
+      "verifiedAt": "2026-12-26T22:00:08.552Z",
+      "articleUrl": "https://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:00:08.552Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-news-readback.png",
+      "copyVersion": "2026-12-27-v2"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbYF5tE5KG",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYF5tE5KG",
+      "publishedAt": "2026-12-26T22:00:43.000Z",
+      "verifiedAt": "2026-12-26T22:01:09.567Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:01:09.567Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-study-abroad-readback.png",
+      "copyVersion": "2026-12-27-v2"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbYNIckxWw",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYNIckxWw",
+      "publishedAt": "2026-12-26T22:01:42.000Z",
+      "verifiedAt": "2026-12-26T22:01:59.506Z",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:01:59.506Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-taiwan-universities-readback.png",
+      "copyVersion": "2026-12-27-v2"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhbYfGXk36y",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYfGXk36y",
+      "publishedAt": "2026-12-26T22:04:09.000Z",
+      "verifiedAt": "2026-12-26T22:04:38.708Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T22:04:38.708Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-27/threads-scholarship-readback.png",
+      "copyVersion": "2026-12-27-v2",
+      "threadReplies": [
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYf7bk9iQ",
+          "publishedAt": "2026-12-26T22:04:16.000Z",
+          "id": "DhbYf7bk9iQ",
+          "parentId": "DhbYfGXk36y",
+          "rootId": "DhbYfGXk36y",
+          "index": 2,
+          "copy": "2026-12-27 最新獎學金消息\n1. TELME語言教育｜歐洲聯合碩士：12個獎學金名額，含學費、保險與每月1,400歐元。台灣相關學士可競爭，須具所選兩語B2等條件。1/10法國12:00截止（台北19:00）。\nhttps://globalednews.com/scholarships/items/telme-language-education-erasmus-mundus-2027/"
+        },
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYgY5k6ZC",
+          "publishedAt": "2026-12-26T22:04:20.000Z",
+          "id": "DhbYgY5k6ZC",
+          "parentId": "DhbYf7bk9iQ",
+          "rootId": "DhbYfGXk36y",
+          "index": 3,
+          "copy": "2. ECT+環境污染與毒理學｜歐洲聯合碩士：含學程費用、保險與每月1,400歐元。台灣相關理科學士可申請，須符合英語、居住與既有獎助規定。先於1/15申請資格，再於3/1前申請獎學金，不能跳過第一階段。\nhttps://globalednews.com/scholarships/items/ect-one-health-erasmus-mundus-2027/"
+        },
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYg1sE6no",
+          "publishedAt": "2026-12-26T22:04:24.000Z",
+          "id": "DhbYg1sE6no",
+          "parentId": "DhbYgY5k6ZC",
+          "rootId": "DhbYfGXk36y",
+          "index": 4,
+          "copy": "3. SuCat永續催化｜法國等聯合碩士：含參與費與每月1,400歐元、最長24個月。台灣化學、生化、化工等背景可競爭，須具B2英語並符合既有獎助限制。2/19布魯塞爾23:59截止（台北2/20 06:59）。\nhttps://globalednews.com/scholarships/items/sucat-sustainable-catalysis-erasmus-mundus-2027/"
+        },
+        {
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhbYhVFk13u",
+          "publishedAt": "2026-12-26T22:04:28.000Z",
+          "id": "DhbYhVFk13u",
+          "parentId": "DhbYg1sE6no",
+          "rootId": "DhbYfGXk36y",
+          "index": 5,
+          "copy": "最新環球教育新聞\n留學選校別只看排名：南加大排名資料案陪審團裁賠，校方將上訴。先核對統計母體、授課方式與費用，不把學院名次直接當成每個課程的保證。\nhttps://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/"
+        }
+      ]
+    }
+  ]
 }

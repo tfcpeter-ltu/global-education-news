@@ -6,6 +6,9 @@
   "width": 1122,
   "height": 1402,
   "fullSizeTextInspection": "PASS",
-  "mobile360Inspection": "PENDING_PUBLIC_ASSET_DEPLOY",
-  "sourceEvidence": "docs/daily-checks/2026-12-27/radar-live-desktop.png"
+  "mobile360Inspection": "PASS",
+  "sourceEvidence": "docs/daily-checks/2026-12-27/radar-live-desktop.png",
+  "mobile360VerifiedAt": "2026-12-26T22:04:23.220Z",
+  "mobileEvidence": "docs/daily-checks/2026-12-27/radar-card-mobile360.png",
+  "displayWidth": 360
 }
