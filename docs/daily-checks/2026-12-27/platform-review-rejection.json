@@ -1,0 +1,15 @@
+{
+  "time": "2026-12-27T05:49:00+08:00",
+  "kind": "automatic-approval-review",
+  "action": "Read Instagram and LinkedIn composer DOM snapshots",
+  "platforms": [
+    "instagram @ltuossdtw",
+    "linkedin Peter Chen /in/peter-chen-26a754228/"
+  ],
+  "reason": "此操作會讀取已登入 Instagram 與 LinkedIn 介面的完整 DOM，可能暴露私人草稿、帳號或其他私有內容；目前可信使用者訊息未明確授權存取這些私人平台資料。",
+  "status": "WAITING_FOR_EXPLICIT_REAUTHORIZATION",
+  "impact": "Instagram and LinkedIn account/draft verification and publication paused; other tasks continue",
+  "notRetried": true,
+  "recordedAt": "2026-12-27T05:50:33.198127+08:00",
+  "timePrecision": "approximate minute; tool event occurred between 05:48 and 05:50 Taipei"
+}

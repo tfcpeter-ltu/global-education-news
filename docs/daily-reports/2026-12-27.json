@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "startedAt": "2026-12-27T04:57:38+08:00",
   "status": "INCOMPLETE",
-  "currentPhase": "COMMIT_DEPLOY",
+  "currentPhase": "PUBLISH_BLOCKED_BY_AUTOMATIC_REVIEW",
   "baselineCommit": "76d112044c6081dc44a6f6a8675597279b8087db",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -379,7 +379,20 @@
     "catalog-vanderbilt-ingram",
     "catalog-yale-international-aid"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "url": "https://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/",
+      "verifiedAt": "2026-12-27T05:53:59.800786+08:00"
+    },
+    {
+      "url": "https://globalednews.com/news/glasgow-caledonian-strikes-assessment-student-support-2026/",
+      "verifiedAt": "2026-12-27T05:53:59.800786+08:00"
+    },
+    {
+      "url": "https://globalednews.com/news/cityu-scope-closure-student-records-transition-2027/",
+      "verifiedAt": "2026-12-27T05:53:59.800786+08:00"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "telme-language-education-erasmus-mundus-2027",
@@ -411,7 +424,8 @@
       "verifiedAt": "2026-12-27T05:21:35.438034+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     },
     {
       "slug": "ect-one-health-erasmus-mundus-2027",
@@ -447,7 +461,8 @@
       "verifiedAt": "2026-12-27T05:21:35.438034+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     },
     {
       "slug": "sucat-sustainable-catalysis-erasmus-mundus-2027",
@@ -479,7 +494,8 @@
       "verifiedAt": "2026-12-27T05:21:35.438034+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     }
   ],
   "socialPosts": [],
@@ -594,7 +610,8 @@
       "verifiedAt": "2026-12-27T05:21:35.438034+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     },
     {
       "slug": "ect-one-health-erasmus-mundus-2027",
@@ -630,7 +647,8 @@
       "verifiedAt": "2026-12-27T05:21:35.438034+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     },
     {
       "slug": "sucat-sustainable-catalysis-erasmus-mundus-2027",
@@ -662,7 +680,8 @@
       "verifiedAt": "2026-12-27T05:21:35.438034+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. TELME Jan10 noon France; ECT eligibility Jan15 then scholarship Mar1; SuCat Feb19 23:59 Brussels. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-27T05:53:59.800786+08:00"
     }
   ],
   "scholarshipTotalPrepared": 376,
@@ -805,5 +824,72 @@
       "public-service-safety",
       "readership-summary"
     ]
+  },
+  "contentCommit": "d3eb145f64067950961e56c04c7aee3c672935d3",
+  "externalBlockers": [
+    {
+      "kind": "automatic-approval-review",
+      "status": "PENDING_REAUTHORIZATION",
+      "evidence": "docs/daily-checks/2026-12-27/platform-review-rejection.json"
+    },
+    {
+      "kind": "automatic-approval-review",
+      "status": "PENDING_REAUTHORIZATION",
+      "evidence": "docs/daily-checks/2026-12-27/facebook-review-rejection.json"
+    }
+  ],
+  "deployment": {
+    "commit": "d3eb145f64067950961e56c04c7aee3c672935d3",
+    "status": "success",
+    "verifiedAt": "2026-12-27T05:54:14.681394+08:00",
+    "runId": 52013513755
+  },
+  "scholarshipTotalVerified": 376,
+  "scholarshipTotalVerifiedAt": "2026-12-27T05:53:59.800786+08:00",
+  "archiveRemediation": {
+    "status": "complete",
+    "articles": [
+      {
+        "slug": "uk-university-student-fraud-guide-september-2026",
+        "url": "https://globalednews.com/news/uk-university-student-fraud-guide-september-2026/",
+        "englishUrl": "https://globalednews.com/en/news/uk-university-student-fraud-guide-september-2026/",
+        "originalPublishedAt": "2026-09-26T06:06:59.570210+08:00",
+        "updatedAt": "2026-12-27T05:25:21.556908+08:00",
+        "verifiedAt": "2026-12-27T05:53:59.800786+08:00"
+      },
+      {
+        "slug": "ucas-2027-october-early-application-deadline",
+        "url": "https://globalednews.com/news/ucas-2027-october-early-application-deadline/",
+        "englishUrl": "https://globalednews.com/en/news/ucas-2027-october-early-application-deadline/",
+        "originalPublishedAt": "2026-09-25T05:20:00+08:00",
+        "updatedAt": "2026-12-27T05:25:21.556908+08:00",
+        "verifiedAt": "2026-12-27T05:53:59.800786+08:00"
+      },
+      {
+        "slug": "australia-student-transport-concessions-advocacy-2026",
+        "url": "https://globalednews.com/news/australia-student-transport-concessions-advocacy-2026/",
+        "englishUrl": "https://globalednews.com/en/news/australia-student-transport-concessions-advocacy-2026/",
+        "originalPublishedAt": "2026-09-26T06:21:25.800069+08:00",
+        "updatedAt": "2026-12-27T05:25:21.556908+08:00",
+        "verifiedAt": "2026-12-27T05:53:59.800786+08:00"
+      }
+    ],
+    "commit": "d3eb145f64067950961e56c04c7aee3c672935d3",
+    "liveEvidence": "docs/daily-checks/2026-12-27/live-acceptance.json"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-26T21:57:29.579Z",
+    "httpEvidence": "docs/daily-checks/2026-12-27/live-acceptance.json",
+    "uiEvidence": "docs/daily-checks/2026-12-27/ui-acceptance.json",
+    "rss": "weekly-feed.xml PASS; three new scholarships and news included"
+  },
+  "nativeMainPostsPublished": 0,
+  "newFacebookPagePost": {
+    "pageId": "61595164194381",
+    "status": "NOT_PUBLISHED",
+    "reason": "Native Facebook composer read rejected by automatic approval review; no submit attempted"
   }
 }

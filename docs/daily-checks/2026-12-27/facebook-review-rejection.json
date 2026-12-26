@@ -1,0 +1,9 @@
+{
+  "time": "2026-12-27T05:49:00+08:00",
+  "action": "Read Facebook Business Suite composer DOM snapshot",
+  "reason": "使用者明確授權的是 Instagram 與 LinkedIn；此操作改為讀取 Facebook 已登入介面的完整 DOM，超出該授權且可能暴露私人草稿與帳號資料。",
+  "status": "WAITING_FOR_EXPLICIT_REAUTHORIZATION",
+  "notRetried": true,
+  "recordedAt": "2026-12-27T05:50:33.198127+08:00",
+  "timePrecision": "approximate minute; tool event occurred between 05:48 and 05:50 Taipei"
+}

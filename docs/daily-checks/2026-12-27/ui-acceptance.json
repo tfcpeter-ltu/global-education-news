@@ -1,0 +1,24 @@
+{
+  "verifiedAt": "2026-12-26T21:57:29.579Z",
+  "homeDesktop": true,
+  "homeMobile": true,
+  "radarDesktop": true,
+  "radarMobile": true,
+  "mobileDim": {
+    "client": 345,
+    "scroll": 345,
+    "width": 360
+  },
+  "searchEnter": {
+    "desktop": "TELME:1",
+    "mobile": "SuCat:1"
+  },
+  "combinedFilters": "masters plus open, one result both sizes",
+  "zeroResults": "message verified both sizes",
+  "clear": "376 restored both sizes",
+  "showMore": {
+    "before": 27,
+    "after": 51
+  },
+  "note": "Mobile ad dismissed before rechecking clear button; viewport verified on radar tab after navigating homepage; full-page screenshot is not the social cover."
+}
