@@ -11,3 +11,5 @@ Peter HQ native page now shows paused due usage limits. Latest explicit Dec21 ro
 Source, evidence and delivery assets saved to localOneDrive through conflict-aware merge; no verifiedcloudsync claim. Dependencies/models/build outputs outsideOneDrive. Generateden.json remainsunstaged, no whole-file discard. Build/deploy/publicreadback receipts appended after completion.
 
 LocalAstro build, allsix fullEnglishsummaries,398catalog/builtVlog and1173sixlanguagegroups passed. Integratedmain8b330cd (analyticsandpublishingevidence); merged12tasktranslationkeyswithoutoverwritingupstream. FinalintegratedfullbuildanddeploymentawaitCI.
+
+Nativeacceptancefoundcardduration0:472fromseconds-onlyISOinput. Correctedonlysixnewdurations tocanonicalminutes/seconds (Aiden7:52), matchingexistingformatter. Noadditionalvideos; firstdeploymenta7b5a28supersededbydurationfix.
