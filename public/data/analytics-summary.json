@@ -1,13 +1,25 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-25T07:38:35.331Z",
-  "period": "rolling-7-days",
-  "audienceDisplay": "accumulating",
+  "updatedAt": "2026-12-26T03:49:49.586Z",
+  "period": "all-time",
+  "articlePeriod": "rolling-7-days",
+  "audiencePeriod": "all-time",
+  "audienceDisplay": "ready",
+  "startDate": "2026-08-31",
+  "endDate": "2026-12-26",
+  "timeZone": "Asia/Taipei",
+  "totalSessions": 15992,
+  "totalUsers": 14262,
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
       "path": "/news/",
-      "views": 36
+      "views": 33
+    },
+    {
+      "title": "韓國研議把韓語與成績納入留學生打工審查：英文授課不等於工作條件相同｜環球教育新聞網 Global Education News",
+      "path": "/news/korea-student-work-language-roadmap-december-2026/",
+      "views": 20
     },
     {
       "title": "芬蘭留學新法分兩階段上路：家屬等待期4月起、語言證明10月起｜環球教育新聞網 Global Education News",
@@ -15,81 +27,695 @@
       "views": 19
     },
     {
-      "title": "韓國研議把韓語與成績納入留學生打工審查：英文授課不等於工作條件相同｜環球教育新聞網 Global Education News",
-      "path": "/news/korea-student-work-language-roadmap-december-2026/",
-      "views": 19
-    },
-    {
       "title": "美國國會通過大學體育法案：台灣運動員先分清送交簽署與正式生效｜環球教育新聞網 Global Education News",
       "path": "/news/us-college-sports-act-congress-passage-international-athletes-2026/",
-      "views": 16
+      "views": 17
     },
     {
-      "title": "耶魯早申錄取764人：錄取率微升，台灣申請者該怎麼讀數字？｜環球教育新聞網 Global Education News",
-      "path": "/news/yale-early-action-2031-results-and-next-steps/",
-      "views": 13
+      "title": "赴韓預算別只看本地學費：延世、梨大國際生抗議漲價｜環球教育新聞網 Global Education News",
+      "path": "/news/korea-international-tuition-protests-yonsei-december-2026/",
+      "views": 12
     }
   ],
   "countries": [
     {
+      "name": "台灣",
+      "mapName": "Taiwan",
+      "countryCode": "TW",
+      "sessions": 5246,
+      "share": 32.8
+    },
+    {
       "name": "新加坡",
       "mapName": "Singapore",
-      "sessions": 2487,
-      "share": 56.5
+      "countryCode": "SG",
+      "sessions": 4921,
+      "share": 30.8
     },
     {
       "name": "美國",
       "mapName": "United States",
-      "sessions": 466,
-      "share": 10.6
+      "countryCode": "US",
+      "sessions": 2286,
+      "share": 14.3
     },
     {
       "name": "中國",
       "mapName": "China",
-      "sessions": 353,
-      "share": 8
+      "countryCode": "CN",
+      "sessions": 605,
+      "share": 3.8
     },
     {
       "name": "加拿大",
       "mapName": "Canada",
-      "sessions": 149,
-      "share": 3.4
+      "countryCode": "CA",
+      "sessions": 482,
+      "share": 3
     },
     {
-      "name": "台灣",
-      "mapName": "Taiwan",
-      "sessions": 106,
-      "share": 2.4
+      "name": "英國",
+      "mapName": "United Kingdom",
+      "countryCode": "GB",
+      "sessions": 324,
+      "share": 2
     },
     {
-      "name": "Netherlands",
+      "name": "荷蘭",
       "mapName": "Netherlands",
-      "sessions": 71,
-      "share": 1.6
+      "countryCode": "NL",
+      "sessions": 182,
+      "share": 1.1
+    },
+    {
+      "name": "愛爾蘭",
+      "mapName": "Ireland",
+      "countryCode": "IE",
+      "sessions": 155,
+      "share": 1
+    },
+    {
+      "name": "瑞典",
+      "mapName": "Sweden",
+      "countryCode": "SE",
+      "sessions": 155,
+      "share": 1
+    },
+    {
+      "name": "中國香港特別行政區",
+      "mapName": "Hong Kong",
+      "countryCode": "HK",
+      "sessions": 127,
+      "share": 0.8
+    },
+    {
+      "name": "澳洲",
+      "mapName": "Australia",
+      "countryCode": "AU",
+      "sessions": 115,
+      "share": 0.7
+    },
+    {
+      "name": "印度",
+      "mapName": "India",
+      "countryCode": "IN",
+      "sessions": 115,
+      "share": 0.7
+    },
+    {
+      "name": "阿拉伯聯合大公國",
+      "mapName": "United Arab Emirates",
+      "countryCode": "AE",
+      "sessions": 114,
+      "share": 0.7
     },
     {
       "name": "印尼",
       "mapName": "Indonesia",
-      "sessions": 67,
-      "share": 1.5
+      "countryCode": "ID",
+      "sessions": 112,
+      "share": 0.7
     },
     {
-      "name": "United Arab Emirates",
-      "mapName": "United Arab Emirates",
-      "sessions": 67,
-      "share": 1.5
-    },
-    {
-      "name": "Colombia",
-      "mapName": "Colombia",
-      "sessions": 51,
-      "share": 1.2
+      "name": "德國",
+      "mapName": "Germany",
+      "countryCode": "DE",
+      "sessions": 101,
+      "share": 0.6
     },
     {
       "name": "越南",
       "mapName": "Vietnam",
+      "countryCode": "VN",
+      "sessions": 77,
+      "share": 0.5
+    },
+    {
+      "name": "哥倫比亞",
+      "mapName": "Colombia",
+      "countryCode": "CO",
+      "sessions": 73,
+      "share": 0.5
+    },
+    {
+      "name": "日本",
+      "mapName": "Japan",
+      "countryCode": "JP",
+      "sessions": 72,
+      "share": 0.5
+    },
+    {
+      "name": "奈及利亞",
+      "mapName": "Nigeria",
+      "countryCode": "NG",
+      "sessions": 57,
+      "share": 0.4
+    },
+    {
+      "name": "柬埔寨",
+      "mapName": "Cambodia",
+      "countryCode": "KH",
+      "sessions": 55,
+      "share": 0.3
+    },
+    {
+      "name": "西班牙",
+      "mapName": "Spain",
+      "countryCode": "ES",
+      "sessions": 43,
+      "share": 0.3
+    },
+    {
+      "name": "法國",
+      "mapName": "France",
+      "countryCode": "FR",
       "sessions": 42,
-      "share": 1
+      "share": 0.3
+    },
+    {
+      "name": "伊拉克",
+      "mapName": "Iraq",
+      "countryCode": "IQ",
+      "sessions": 42,
+      "share": 0.3
+    },
+    {
+      "name": "泰國",
+      "mapName": "Thailand",
+      "countryCode": "TH",
+      "sessions": 42,
+      "share": 0.3
+    },
+    {
+      "name": "菲律賓",
+      "mapName": "Philippines",
+      "countryCode": "PH",
+      "sessions": 39,
+      "share": 0.2
+    },
+    {
+      "name": "智利",
+      "mapName": "Chile",
+      "countryCode": "CL",
+      "sessions": 38,
+      "share": 0.2
+    },
+    {
+      "name": "孟加拉",
+      "mapName": "Bangladesh",
+      "countryCode": "BD",
+      "sessions": 37,
+      "share": 0.2
+    },
+    {
+      "name": "秘魯",
+      "mapName": "Peru",
+      "countryCode": "PE",
+      "sessions": 35,
+      "share": 0.2
+    },
+    {
+      "name": "南韓",
+      "mapName": "South Korea",
+      "countryCode": "KR",
+      "sessions": 28,
+      "share": 0.2
+    },
+    {
+      "name": "巴西",
+      "mapName": "Brazil",
+      "countryCode": "BR",
+      "sessions": 26,
+      "share": 0.2
+    },
+    {
+      "name": "沙烏地阿拉伯",
+      "mapName": "Saudi Arabia",
+      "countryCode": "SA",
+      "sessions": 25,
+      "share": 0.2
+    },
+    {
+      "name": "未識別地區",
+      "mapName": "(not set)",
+      "countryCode": "(not set)",
+      "sessions": 22,
+      "share": 0.1
+    },
+    {
+      "name": "肯亞",
+      "mapName": "Kenya",
+      "countryCode": "KE",
+      "sessions": 22,
+      "share": 0.1
+    },
+    {
+      "name": "墨西哥",
+      "mapName": "Mexico",
+      "countryCode": "MX",
+      "sessions": 18,
+      "share": 0.1
+    },
+    {
+      "name": "比利時",
+      "mapName": "Belgium",
+      "countryCode": "BE",
+      "sessions": 15,
+      "share": 0.1
+    },
+    {
+      "name": "寮國",
+      "mapName": "Laos",
+      "countryCode": "LA",
+      "sessions": 14,
+      "share": 0.1
+    },
+    {
+      "name": "阿曼",
+      "mapName": "Oman",
+      "countryCode": "OM",
+      "sessions": 14,
+      "share": 0.1
+    },
+    {
+      "name": "紐西蘭",
+      "mapName": "New Zealand",
+      "countryCode": "NZ",
+      "sessions": 13,
+      "share": 0.1
+    },
+    {
+      "name": "伊朗",
+      "mapName": "Iran",
+      "countryCode": "IR",
+      "sessions": 12,
+      "share": 0.1
+    },
+    {
+      "name": "馬來西亞",
+      "mapName": "Malaysia",
+      "countryCode": "MY",
+      "sessions": 12,
+      "share": 0.1
+    },
+    {
+      "name": "哈薩克",
+      "mapName": "Kazakhstan",
+      "countryCode": "KZ",
+      "sessions": 11,
+      "share": 0.1
+    },
+    {
+      "name": "中國澳門特別行政區",
+      "mapName": "Macao",
+      "countryCode": "MO",
+      "sessions": 10,
+      "share": 0.1
+    },
+    {
+      "name": "土耳其",
+      "mapName": "Türkiye",
+      "countryCode": "TR",
+      "sessions": 10,
+      "share": 0.1
+    },
+    {
+      "name": "巴林",
+      "mapName": "Bahrain",
+      "countryCode": "BH",
+      "sessions": 9,
+      "share": 0.1
+    },
+    {
+      "name": "尼泊爾",
+      "mapName": "Nepal",
+      "countryCode": "NP",
+      "sessions": 9,
+      "share": 0.1
+    },
+    {
+      "name": "巴基斯坦",
+      "mapName": "Pakistan",
+      "countryCode": "PK",
+      "sessions": 9,
+      "share": 0.1
+    },
+    {
+      "name": "奧地利",
+      "mapName": "Austria",
+      "countryCode": "AT",
+      "sessions": 7,
+      "share": 0
+    },
+    {
+      "name": "摩洛哥",
+      "mapName": "Morocco",
+      "countryCode": "MA",
+      "sessions": 6,
+      "share": 0
+    },
+    {
+      "name": "阿根廷",
+      "mapName": "Argentina",
+      "countryCode": "AR",
+      "sessions": 5,
+      "share": 0
+    },
+    {
+      "name": "貝里斯",
+      "mapName": "Belize",
+      "countryCode": "BZ",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "保加利亞",
+      "mapName": "Bulgaria",
+      "countryCode": "BG",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "埃及",
+      "mapName": "Egypt",
+      "countryCode": "EG",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "義大利",
+      "mapName": "Italy",
+      "countryCode": "IT",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "巴拉圭",
+      "mapName": "Paraguay",
+      "countryCode": "PY",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "波蘭",
+      "mapName": "Poland",
+      "countryCode": "PL",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "俄羅斯",
+      "mapName": "Russia",
+      "countryCode": "RU",
+      "sessions": 4,
+      "share": 0
+    },
+    {
+      "name": "阿爾巴尼亞",
+      "mapName": "Albania",
+      "countryCode": "AL",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "不丹",
+      "mapName": "Bhutan",
+      "countryCode": "BT",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "關島",
+      "mapName": "Guam",
+      "countryCode": "GU",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "匈牙利",
+      "mapName": "Hungary",
+      "countryCode": "HU",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "約旦",
+      "mapName": "Jordan",
+      "countryCode": "JO",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "拉脫維亞",
+      "mapName": "Latvia",
+      "countryCode": "LV",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "緬甸",
+      "mapName": "Myanmar (Burma)",
+      "countryCode": "MM",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "挪威",
+      "mapName": "Norway",
+      "countryCode": "NO",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "南非",
+      "mapName": "South Africa",
+      "countryCode": "ZA",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "瑞士",
+      "mapName": "Switzerland",
+      "countryCode": "CH",
+      "sessions": 3,
+      "share": 0
+    },
+    {
+      "name": "阿富汗",
+      "mapName": "Afghanistan",
+      "countryCode": "AF",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "亞塞拜然",
+      "mapName": "Azerbaijan",
+      "countryCode": "AZ",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "克羅埃西亞",
+      "mapName": "Croatia",
+      "countryCode": "HR",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "厄瓜多",
+      "mapName": "Ecuador",
+      "countryCode": "EC",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "瓜地馬拉",
+      "mapName": "Guatemala",
+      "countryCode": "GT",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "斯洛維尼亞",
+      "mapName": "Slovenia",
+      "countryCode": "SI",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "敘利亞",
+      "mapName": "Syria",
+      "countryCode": "SY",
+      "sessions": 2,
+      "share": 0
+    },
+    {
+      "name": "亞美尼亞",
+      "mapName": "Armenia",
+      "countryCode": "AM",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "白俄羅斯",
+      "mapName": "Belarus",
+      "countryCode": "BY",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "玻利維亞",
+      "mapName": "Bolivia",
+      "countryCode": "BO",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "喀麥隆",
+      "mapName": "Cameroon",
+      "countryCode": "CM",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "捷克",
+      "mapName": "Czechia",
+      "countryCode": "CZ",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "多明尼加共和國",
+      "mapName": "Dominican Republic",
+      "countryCode": "DO",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "薩爾瓦多",
+      "mapName": "El Salvador",
+      "countryCode": "SV",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "愛沙尼亞",
+      "mapName": "Estonia",
+      "countryCode": "EE",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "喬治亞",
+      "mapName": "Georgia",
+      "countryCode": "GE",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "希臘",
+      "mapName": "Greece",
+      "countryCode": "GR",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "宏都拉斯",
+      "mapName": "Honduras",
+      "countryCode": "HN",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "以色列",
+      "mapName": "Israel",
+      "countryCode": "IL",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "科威特",
+      "mapName": "Kuwait",
+      "countryCode": "KW",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "吉爾吉斯",
+      "mapName": "Kyrgyzstan",
+      "countryCode": "KG",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "摩爾多瓦",
+      "mapName": "Moldova",
+      "countryCode": "MD",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "巴拿馬",
+      "mapName": "Panama",
+      "countryCode": "PA",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "葡萄牙",
+      "mapName": "Portugal",
+      "countryCode": "PT",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "卡達",
+      "mapName": "Qatar",
+      "countryCode": "QA",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "羅馬尼亞",
+      "mapName": "Romania",
+      "countryCode": "RO",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "塞內加爾",
+      "mapName": "Senegal",
+      "countryCode": "SN",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "塞爾維亞",
+      "mapName": "Serbia",
+      "countryCode": "RS",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "突尼西亞",
+      "mapName": "Tunisia",
+      "countryCode": "TN",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "烏茲別克",
+      "mapName": "Uzbekistan",
+      "countryCode": "UZ",
+      "sessions": 1,
+      "share": 0
+    },
+    {
+      "name": "葉門",
+      "mapName": "Yemen",
+      "countryCode": "YE",
+      "sessions": 1,
+      "share": 0
     }
   ]
 }
