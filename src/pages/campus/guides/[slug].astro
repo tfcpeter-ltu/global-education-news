@@ -10,6 +10,6 @@ const {guide}=Astro.props;
  <section class="campus-section"><h2>依序完成三個步驟</h2><ol class="campus-steps">{guide.steps.map(([title,body]:string[])=><li><h3>{title}</h3><p>{body}</p></li>)}</ol></section>
  <section class="campus-section"><h2>我的準備清單</h2><p class="campus-meta">可在本頁勾選檢視進度；重新載入後不保留，也不會傳送個人資料。</p><ul class="campus-checks">{guide.checks.map((item:string)=><li><label><input type="checkbox"/><span>{item}</span></label></li>)}</ul></section>
  <section class="campus-section"><h2>費用怎麼看？</h2><p>{guide.costs}</p><aside class="campus-note"><strong>申請前再確認</strong><p>{guide.pitfall}</p></aside></section>
- <section class="campus-section"><h2>接著可以做什麼？</h2><div class="campus-actions"><a class="primary" href={`/topics/taiwan/?level=${guide.level}#schools`}>找學校官方入口 →</a><a href="/scholarships/">查找獎學金 →</a><a href="/study-abroad/">探索目的地與科系 →</a></div><p class="campus-meta">環球教育新聞網編輯整理 · 2026 年 9 月 28 日</p></section>
+ <section class="campus-section"><h2>接著可以做什麼？</h2><div class="campus-actions"><a class="primary" href={`/topics/taiwan/?level=${guide.level}#schools`}>找學校官方入口 →</a><a href="/scholarships/">查找獎學金 →</a><a href="/study-abroad/">探索目的地與科系 →</a></div><p class="campus-meta">環球國際教育新聞網編輯整理 · 2026 年 9 月 28 日</p></section>
  </div>
 </BaseLayout>

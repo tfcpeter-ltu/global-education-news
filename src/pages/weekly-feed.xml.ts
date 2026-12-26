@@ -88,7 +88,7 @@ export const GET: APIRoute = () => {
   <channel>
     <title>Global Education Weekly｜環球教育週報</title>
     <link>${siteRoot}/</link>
-    <description>環球教育新聞 Global Education News 每週精選 6 篇國際教育新聞、大學招生、留學政策與深度專題，另附台灣國際獎學金本週新增項目的摘要與連結。</description>
+    <description>環球國際教育新聞網 Global Education News 每週精選 6 篇國際教育新聞、大學招生、留學政策與深度專題，另附台灣國際獎學金本週新增項目的摘要與連結。</description>
     <language>zh-TW</language>
     <pubDate>${latestDate}</pubDate>
     <lastBuildDate>${lastBuild}</lastBuildDate>

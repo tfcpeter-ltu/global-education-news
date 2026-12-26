@@ -4,7 +4,7 @@ import '../../../styles/campus.css';
 const modules = import.meta.glob('../../news/*.md', { eager: true });
 const reports = Object.values(modules).map((m:any)=>({...m.frontmatter,url:m.url})).filter((a:any)=>a.campusFeature===true).sort((a:any,b:any)=>new Date(b.date).getTime()-new Date(a.date).getTime());
 ---
-<BaseLayout title="校園 × 出國特別報導｜環球教育新聞網" description="以校名找到海外升學、交換與研究所路徑，閱讀學長姐故事、校園國際交流及有來源可查的合作紀錄。">
+<BaseLayout title="校園 × 出國特別報導｜環球國際教育新聞網" description="以校名找到海外升學、交換與研究所路徑，閱讀學長姐故事、校園國際交流及有來源可查的合作紀錄。">
  <main class="container campus">
   <nav class="campus-breadcrumb" aria-label="麵包屑"><a href="/topics/taiwan/">台灣校園國際新聞</a> / 特別報導</nav>
   <div class="kicker">CAMPUS SPECIAL REPORTS</div><h1>校園 × 出國特別報導</h1>

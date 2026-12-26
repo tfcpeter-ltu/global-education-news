@@ -9,7 +9,7 @@ const outDir = path.join('public/images/social', date);
 await fs.mkdir(outDir, { recursive: true });
 const dataDir = path.join('docs', 'social-posts', date);
 const files = (await fs.readdir(dataDir)).filter(name => name.endsWith('.json') && name !== 'publication-log.json');
-const labels = { news: '環球教育新聞', scholarship: '台灣國際獎學金雷達', 'study-abroad': '留學 DIY 導航', 'taiwan-universities': '國內大學選校選系資料庫' };
+const labels = { news: '環球國際教育新聞網', scholarship: '台灣國際獎學金雷達', 'study-abroad': '留學 DIY 導航', 'taiwan-universities': '國內大學選校選系資料庫' };
 const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 for (const file of files) {
   const item = JSON.parse(await fs.readFile(path.join(dataDir, file), 'utf8'));

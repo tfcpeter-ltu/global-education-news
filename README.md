@@ -4,7 +4,7 @@ A Taiwan-based international education news and analysis publication focused on 
 
 ## Working title
 
-**Global Education News｜國際教育新聞網**
+**Global Education News｜環球國際教育新聞網**
 
 This repository contains the publication website, editorial pages, SEO/news structured data, and article archive.
 

@@ -23,10 +23,10 @@ const absolute = (path = '') => new URL(`${base}${path}`, origin).toString();
 const isHomepage = Astro.url.pathname === base || Astro.url.pathname === base.replace(/\/$/, '');
 const isScholarshipRadar = Astro.url.pathname === '/scholarships/' || Astro.url.pathname === '/scholarships';
 
-const brandDescription = '環球教育新聞網追蹤全球教育政策、大學招生、留學費用與獎學金，提供台灣及海外繁體中文讀者具來源的新聞、制度解析與升學指南。';
+const brandDescription = '環球國際教育新聞網追蹤全球教育政策、大學招生、留學費用與獎學金，提供台灣及海外繁體中文讀者具來源的新聞、制度解析與升學指南。';
 
 const {
-  title = '環球教育新聞網｜國際教育新聞、留學政策與全球升學資訊',
+  title = '環球國際教育新聞網｜國際教育新聞、留學政策與全球升學資訊',
   description = brandDescription,
   image = `${base}images/news-og.jpg`,
   type = 'website',
@@ -57,7 +57,7 @@ const publisherLd = {
   '@context': 'https://schema.org',
   '@type': 'NewsMediaOrganization',
   '@id': publisherId,
-  name: '環球教育新聞網',
+  name: '環球國際教育新聞網',
   alternateName: ['Global Education News', 'LTU Global Education News'],
   description: brandDescription,
   url: absolute(),
@@ -82,7 +82,7 @@ const websiteLd = {
   '@context': 'https://schema.org',
   '@type': 'WebSite',
   '@id': websiteId,
-  name: '環球教育新聞網',
+  name: '環球國際教育新聞網',
   alternateName: 'Global Education News',
   description: brandDescription,
   url: absolute(),
@@ -104,7 +104,7 @@ const websiteLd = {
     <link rel="icon" href={faviconUrl} type="image/svg+xml" sizes="any" />
     <link rel="shortcut icon" href={faviconUrl} />
     <link rel="alternate" type="application/rss+xml" title="Global Education Weekly｜環球教育週報" href={weeklyFeedUrl} />
-    <meta property="og:site_name" content="環球教育新聞網 | Global Education News" />
+    <meta property="og:site_name" content="環球國際教育新聞網 | Global Education News" />
     <meta property="og:locale" content="zh_TW" />
     <meta property="og:type" content={type} />
     <meta property="og:title" content={title} />

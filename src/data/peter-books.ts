@@ -52,7 +52,7 @@ export const peterBooks = [
     isbn: null,
     sourceLabel: '閱讀第一集目錄與文章',
     sourceUrl: '/peter/volume-1/',
-    sourceOrganization: '環球教育新聞網', evidenceLevel: 'D',
+    sourceOrganization: '環球國際教育新聞網', evidenceLevel: 'D',
     schema: {
       '@type': 'CollectionPage', '@id': 'https://globalednews.com/peter/volume-1/#collection',
       name: '看懂制度，選對世界｜Peter 的國際教育講座 第一集',

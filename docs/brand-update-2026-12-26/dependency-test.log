@@ -1,0 +1,12 @@
+✔ known advisory is blocked without verified patch (0.5079ms)
+✔ only exact advisory and patched versions can be locally mitigated (0.5899ms)
+✔ new critical advisory remains blocking alongside local mitigation (0.0902ms)
+✔ malformed, failed and incomplete audits fail closed (0.1854ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 77.0252

@@ -93,7 +93,8 @@ const analyticsUrl = `${base}data/analytics-summary.json`;
 
         if (articleList && articles.length) {
           articleList.innerHTML = articles.map((item, index) => {
-            const title = esc(item.title || '未命名文章');
+            const normalizedTitle = String(item.title || '').replace(/\u74b0\u7403(?:\u570b\u969b)?\u6559\u80b2\u65b0\u805e(?:\u7db2)?/g, '\u74b0\u7403\u570b\u969b\u6559\u80b2\u65b0\u805e\u7db2');
+            const title = esc(normalizedTitle || '未命名文章');
             const path = esc(item.path || '#');
             return `<li><span class="popular-rank">${String(index + 1).padStart(2, '0')}</span><a href="${path}">${title}</a></li>`;
           }).join('');

@@ -12,13 +12,13 @@ const sections = [
 const price = (weekly: number, days: number, multiplier: number) => `NT$${Math.round(weekly / 7 * days * multiplier).toLocaleString('en-US')}`;
 const bundlePrice = (slots: [string,string,number][]) => `NT$${Math.round(slots.reduce((total, slot) => total + slot[2], 0) / 7 * 30 * .9 * .8).toLocaleString('en-US')}`;
 ---
-<BaseLayout title="廣告合作與刊例｜環球國際教育新聞" description="環球國際教育新聞六大專區廣告版位、刊例及合作洽詢。">
+<BaseLayout title="廣告合作與刊例｜環球國際教育新聞網" description="環球國際教育新聞網六大專區廣告版位、刊例及合作洽詢。">
   <main class="advertise-page">
     <header class="advertise-hero"><div class="shell">
       <div class="eyebrow">GLOBAL EDUCATION NEWS · ADVERTISING</div>
       <h1>廣告合作</h1>
       <p class="hero-summary">讓學校的招生資訊出現在學生閱讀國際教育新聞、比較大學、規劃留學與查找獎學金的頁面。</p>
-      <p>環球國際教育新聞提供繁體中文與英文網站。新聞首頁、最新新聞、國內選校、海外留學、獎學金與 Peter 專欄各有獨立版位。</p>
+      <p>環球國際教育新聞網提供繁體中文與英文網站。新聞首頁、最新新聞、國內選校、海外留學、獎學金與 Peter 專欄各有獨立版位。</p>
       <a class="button" href="#rates">查看六大專區刊例 ↓</a>
     </div></header>
 
@@ -67,7 +67,7 @@ const bundlePrice = (slots: [string,string,number][]) => `NT$${Math.round(slots.
 
     <section class="contact"><div class="shell"><div class="eyebrow">CONTACT</div><h2>洽談學校廣告合作</h2>
       <p>來信請註明機構名稱、希望刊登的專區、語言、預計檔期與聯絡方式。</p>
-      <a class="button" href={`mailto:${email}?subject=${encodeURIComponent('環球國際教育新聞｜廣告合作洽詢')}`}>{email} ↗</a>
+      <a class="button" href={`mailto:${email}?subject=${encodeURIComponent('環球國際教育新聞網｜廣告合作洽詢')}`}>{email} ↗</a>
     </div></section>
   </main>
 </BaseLayout>

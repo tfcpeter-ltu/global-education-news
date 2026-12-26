@@ -15,7 +15,7 @@ def check(item):
  schemas=[json.loads(s) for s in doc.xpath('//script[@type="application/ld+json"]/text()')];assert schemas
  matched=0
  for pair in a['body']:
-  value=pair[idx];assert value in text,(url,'paragraph mismatch',value[:90]);matched+=1
+  value=pair[idx].removeprefix("## ");assert value in text,(url,'paragraph mismatch',value[:90]);matched+=1
  if idx==1:assert not re.search(r'[\u4e00-\u9fff]',text),(url,'Chinese in English main')
  return {'url':url,'status':'PASS','http':status,'canonical':canonical,'ogImage':og,'imageHttp':imageStatus,'schema':'PASS','matchedLongParagraphs':matched}
 with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:pages=list(pool.map(check,items))

@@ -1,0 +1,11 @@
+✔ reviewed complete report passes (96.6617ms)
+✔ brief cannot count as a complete new report (65.3474ms)
+✔ changed body invalidates previous review (59.7735ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 297.3328

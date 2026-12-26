@@ -15,7 +15,7 @@ const schema = {
   isBasedOn: article.sourceUrl, inLanguage: 'zh-Hant-TW'
 };
 ---
-<BaseLayout title={article.title + '｜Peter 專欄｜環球教育新聞'} description={article.description} image={article.image} type="article">
+<BaseLayout title={article.title + '｜Peter 專欄｜環球國際教育新聞網'} description={article.description} image={article.image} type="article">
   <script slot="head" type="application/ld+json" set:html={JSON.stringify(schema)} />
   <article class="peter-article">
     <nav aria-label="麵包屑"><a href="/peter/">Peter的國際教育講座</a> ／ {article.topic}</nav>

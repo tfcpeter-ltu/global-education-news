@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 77,
+  "remaining": 74,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -22,18 +22,6 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/canada-work-permit-short-study-exemption-2026.md",
-      "date": "\"2026-09-29T06:20:00+08:00\"",
-      "bodyCjk": 316,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/philippines-eduphil-international-students-2026.md",
-      "date": "\"2026-09-28T05:40:00+08:00\"",
-      "bodyCjk": 333,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/canada-international-student-arrivals-july-2026.md",
       "date": "\"2026-09-28T05:35:00+08:00\"",
       "bodyCjk": 278,
@@ -43,12 +31,6 @@
       "path": "src/pages/news/australia-windsor-college-tps-closure-2026.md",
       "date": "\"2026-09-27T10:50:00+08:00\"",
       "bodyCjk": 273,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/us-duke-und-foreign-funding-investigations-2026.md",
-      "date": "\"2026-09-27T10:40:00+08:00\"",
-      "bodyCjk": 403,
       "needsEditorialReview": true
     },
     {
@@ -733,5 +715,6 @@
       "src/pages/news/us-stanford-daily-f1-free-speech-ruling-2026.md"
     ],
     "note": "Completed three bilingual rewrites verified live. Remaining legacy issues are not claimed resolved."
-  }
+  },
+  "lastUpdated": "2026-12-26"
 }

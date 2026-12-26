@@ -1,4 +1,9 @@
-# AGENTS.md — Global Education News｜環球教育新聞
+# AGENTS.md — Global Education News｜環球國際教育新聞網
+
+## 正式品牌名稱（使用者 2026-12-26 明示）
+
+網站各版面、SEO、訂閱頁及今後新製作內容統一使用「環球國際教育新聞網」。英文名稱維持 Global Education News，網域維持 globalednews.com。歷史發布證據保留原貌，不因更名重發貼文。此規則優先於下方舊品牌稱呼。
+
 
 本文件適用於整個 repository。所有維護工作以使用者當次明確任務為範圍；不要把本文件當成啟動額外發稿、社群貼文或排程搬遷的指令。
 
