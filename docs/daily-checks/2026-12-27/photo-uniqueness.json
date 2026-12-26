@@ -1,0 +1,54 @@
+{
+  "checkedAt": "2026-12-27T05:40:31.400523+08:00",
+  "photos": [
+    {
+      "key": "us",
+      "image": "/images/daily/2026-12-27/us.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Doheny_Memorial_Library_of_USC.jpg",
+      "sha256": "46118e5d91a2b3d5dec0895c10d67a8109b481b5d3588f402e48cfe8100a73d5"
+    },
+    {
+      "key": "uk",
+      "image": "/images/daily/2026-12-27/uk.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Annie_Lennox_Building_-_geograph.org.uk_-_7651429.jpg",
+      "sha256": "7f144417541773bdb050825ddcac856bf70715418c28cd5e4cf4959e84d109ce"
+    },
+    {
+      "key": "hk",
+      "image": "/images/daily/2026-12-27/hk.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:C01-086.jpg",
+      "sha256": "ac91861c1ed4188652b4f48785bd1228d1a3efd78dbf6e36e5947a9e161f05a9"
+    },
+    {
+      "key": "telme",
+      "image": "/images/daily/2026-12-27/telme.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Hospital_del_Rey,_University_of_Burgos_campus.jpg",
+      "sha256": "f885b8dd1f75e87810211bc32e9c1a93d3e3fc493c55f8972e5bb52645bec034"
+    },
+    {
+      "key": "ect",
+      "image": "/images/daily/2026-12-27/ect.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Campus_of_Sart-Tilman_Building_B32.jpg",
+      "sha256": "6bcee941cea215e769ef40c999767e3c1baaa3c0e79ab453f6dbc2b80282643f"
+    },
+    {
+      "key": "sucat",
+      "image": "/images/daily/2026-12-27/sucat.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Espace_Chaboureau_-_Universit%C3%A9_de_Poitiers.jpg",
+      "sha256": "bbe07dd4bf5e759acd9d2e446d2806f3cd1a4aafb846f39e0c6daad5be393f86"
+    },
+    {
+      "key": "study-abroad",
+      "image": "/images/daily/2026-12-27/study-abroad.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Templeman_Library_-_UKC.JPG",
+      "sha256": "77fa09912a09dacdc8406e9803bcc939e37db1310ed20bb5e7b0a34a4f004213"
+    },
+    {
+      "key": "taiwan-universities",
+      "image": "/images/daily/2026-12-27/taiwan-universities.jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Library_of_National_Central_University.jpg",
+      "sha256": "ffe3c1016dfb66803a8f322ec84750b5d7261f3ed87dc81fd9e9c82a9148a408"
+    }
+  ],
+  "result": "Eight distinct original photos; three news source URLs each occur only in their own new article."
+}

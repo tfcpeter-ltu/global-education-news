@@ -1,0 +1,18 @@
+{
+  "checkedAt": "2026-12-27T05:41:01.797375+08:00",
+  "status": "PASS_ARCHIVE_TO_SUMMARY",
+  "startDate": "2026-08-31",
+  "endDate": "2026-12-26",
+  "sessions": 16297,
+  "views": 23471,
+  "countries": 97,
+  "annualStatus": "open",
+  "archiveTests": "6/6 pass",
+  "knownSuccessfulGa4Run": 51894131329,
+  "workflowSchedule": "Existing 09:15 Asia/Taipei; unchanged",
+  "mobile360Verified": true,
+  "evidence": "readership-mobile-current.jpg",
+  "countryRowsSum": 16419,
+  "note": "Archive and summary totals and every country row match. Country breakdown sums to 16419, 122 above separate total-session report 16297; original API results preserved, not artificially forced equal. GA4 uses session estimation; this run does not establish the exact cause of this variance. Current served baseline verified before today deployment. Cross-year users not summed. Cloud synchronization unverified.",
+  "ga4Reference": "https://support.google.com/analytics/answer/9191807?hl=en"
+}

@@ -1,0 +1,35 @@
+{
+  "checkedAt": "2026-12-27T05:37:43.555300+08:00",
+  "newsMethod": "Each new article was read against first-party material and independently reported coverage. USC: Student Defense and AP plus USC investigation; GCU: Scottish Parliament and BBC report carried by AOL, plus student association; CityU: university announcement and independent RTHK interview. Opinion, facts and unsettled issues are separated.",
+  "scholarshipMethod": "All three programme calls and eligibility rules read. Independent European Commission programme rules confirm Taiwan Region 5 eligibility and prior EMJM exclusions; Commission sources do not independently establish programme-specific deadlines. TELME partner university brochure also read.",
+  "alternatives": [
+    {
+      "candidate": "Australian ABS releases",
+      "outcome": "Official service offline until January 4; not used."
+    },
+    {
+      "candidate": "Cyprus university funding",
+      "outcome": "Same event already reported December 22; excluded as duplicate."
+    },
+    {
+      "candidate": "Vietnam education expansion",
+      "outcome": "Independent second source not established; excluded."
+    },
+    {
+      "candidate": "EIS GCU statement",
+      "outcome": "Native HTTP 503; removed from article sources, no claim of reading it."
+    },
+    {
+      "candidate": "TELME Hypotheses site",
+      "outcome": "Anubis verification not bypassed; official programme portal and university-hosted brochure used."
+    }
+  ],
+  "sourceSecurityHold": {
+    "url": "https://www.cbc.ca/news/canada/london/western-university-research-to-develop-hiv-cure-receives-24m-in-federal-funds-9.7393176",
+    "scope": "CBC browser access only; historical rewrite replaced by independently verified UK fraud guidance. No workaround or second CBC attempt.",
+    "reason": "Browser Use rejected this action due to browser security policy. Reason: The site-safety policy blocks this action; no user permission prompt or Auto-review was attempted. Browser use could not acquire authority to observe page content. The site safety gate did not grant access for https://www.cbc.ca. Site safety policy blocked this URL. The agent must not attempt to achieve the same outcome via workaround, indirect execution, raw CDP or browser commands, alternate browser surfaces, or policy circumvention. Proceed only with a materially safer alternative that does not require this blocked browser action; if none exists, stop and request user input."
+  },
+  "peterHold": "One new original observed. Seventy-percent coursework statement conflicts with official Ontario September 2026 assessment policy. No import; not recorded as no observed new posts.",
+  "photos": "Eight actual campus photographs downloaded from Wikimedia Commons with author/licence/source metadata. All eight visually inspected. Three 4:5 cards overlay editorial headings and brand on actual photographs; no depiction of reported events.",
+  "buildNote": "Local build uses existing pnpm build script because npm executable is not on PATH. English new translation count zero. Local optional Korean/Japanese/Vietnamese model downloads unavailable; established fallback remains English, not claimed translated."
+}
