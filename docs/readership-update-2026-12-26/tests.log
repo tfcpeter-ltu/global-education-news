@@ -1,0 +1,11 @@
+✔ all-time countries are paginated, use the first recorded day and the same total denominator (13.6933ms)
+✔ an empty property stays pending; API failure does not produce fabricated data (0.3523ms)
+✔ legacy weekly data is never shown as all-time; all countries reach the list and map (5.6603ms)
+ℹ tests 3
+ℹ suites 0
+ℹ pass 3
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 78.6062

@@ -7,7 +7,7 @@ const analyticsUrl = `${base}data/analytics-summary.json`;
   <div class="section-heading">
     <div>
       <h2>讀者數據</h2>
-      <p class="readership-status">累計瀏覽人數：<strong>資料累積中</strong></p>
+      <p class="readership-status">累計瀏覽人數：<strong id="reader-total-users">資料累積中</strong></p>
     </div>
     <span class="muted">READERSHIP INSIGHTS · GA4 AGGREGATED DATA</span>
   </div>
@@ -30,13 +30,14 @@ const analyticsUrl = `${base}data/analytics-summary.json`;
           <div class="map-legend"><span>較少</span><i></i><span>較多</span></div>
         </div>
         <div class="country-ranking">
-          <div class="country-ranking-title">讀者來源 TOP 10</div>
-          <div class="country-list" id="reader-countries">
+          <div class="country-ranking-title">讀者來源（全部國家／地區）</div>
+          <div class="country-list" id="reader-countries" tabindex="0" role="region" aria-label="全部讀者來源國家／地區">
             <div class="insights-loading">資料累積中</div>
           </div>
         </div>
       </div>
-      <p class="insights-note">資料來源：Google Analytics 4（GA4），顯示近 7 日彙整資料。地圖使用 Google GeoChart，藍色深淺代表相對讀者量；不公開個別讀者資料。</p>
+      <p class="insights-note">統計期間：<span id="reader-period">資料累積中</span></p>
+      <p class="insights-note">資料來源：Google Analytics 4（GA4），從最早有紀錄的日期累計至今，每日更新。國家／地區占比依累計造訪次數計算；地圖呈現所有可識別地區，不公開個別讀者資料。</p>
     </div>
   </div>
 </section>
@@ -56,8 +57,8 @@ const analyticsUrl = `${base}data/analytics-summary.json`;
       if (!target || !window.google?.charts) return;
       google.charts.load('current', { packages: ['geochart'] });
       google.charts.setOnLoadCallback(() => {
-        const rows = [['Country', 'Readers']];
-        countries.forEach((item) => rows.push([String(item.mapName || item.name || ''), Number(item.sessions || 0)]));
+        const rows = [['Country', 'Sessions']];
+        countries.filter((item) => /^[A-Z]{2}$/.test(item.countryCode || '')).forEach((item) => rows.push([item.countryCode, Number(item.sessions || 0)]));
         const data = google.visualization.arrayToDataTable(rows);
         const chart = new google.visualization.GeoChart(target);
         const options = {
@@ -89,7 +90,12 @@ const analyticsUrl = `${base}data/analytics-summary.json`;
         const articleList = document.getElementById('popular-articles');
         const countryList = document.getElementById('reader-countries');
         const articles = Array.isArray(data.popularArticles) ? data.popularArticles.slice(0, 5) : [];
-        const countries = Array.isArray(data.countries) ? data.countries.slice(0, 10) : [];
+        const cumulativeReady = data.audiencePeriod === 'all-time' && data.audienceDisplay === 'ready' && /^\d{4}-\d{2}-\d{2}$/.test(data.startDate || '') && /^\d{4}-\d{2}-\d{2}$/.test(data.endDate || '');
+        const countries = cumulativeReady && Array.isArray(data.countries) ? data.countries : [];
+        if (cumulativeReady) {
+          document.getElementById('reader-period').textContent = `${data.startDate} – ${data.endDate} (${data.timeZone})`;
+          document.getElementById('reader-total-users').textContent = Number(data.totalUsers || 0).toLocaleString(document.documentElement.lang || 'zh-TW');
+        }
 
         if (articleList && articles.length) {
           articleList.innerHTML = articles.map((item, index) => {
@@ -147,11 +153,12 @@ const analyticsUrl = `${base}data/analytics-summary.json`;
   .map-legend { display: flex; align-items: center; gap: 8px; margin-top: 7px; color: #5f6368; font-family: Arial, "Noto Sans TC", sans-serif; font-size: .62rem; }
   .map-legend i { display: block; width: 110px; height: 6px; background: linear-gradient(90deg, #d2e3fc, #8ab4f8, #4285f4, #1a73e8, #174ea6); }
   .country-ranking-title { margin-bottom: 9px; padding-bottom: 7px; border-bottom: 1px solid var(--line-dark); font-family: Arial, "Noto Sans TC", sans-serif; font-weight: 800; font-size: .68rem; letter-spacing: .12em; color: var(--burgundy); }
-  .country-list { margin-top: 0; }
-  .country-row { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; column-gap: 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--line); font-family: Arial, "Noto Sans TC", sans-serif; font-size: .72rem; }
-  .country-rank { color: var(--muted); }
-  .country-name { min-width: 0; padding-right: 8px; }
-  .country-share { text-align: right; color: var(--burgundy); white-space: nowrap; }
+  .country-list { margin-top: 0; max-height: 340px; overflow-y: auto; padding-right: 8px; }
+  .country-list:focus-visible { outline: 2px solid var(--burgundy); outline-offset: 3px; }
+  .country-list :global(.country-row) { display: grid; grid-template-columns: 30px minmax(0, 1fr) auto; column-gap: 12px; align-items: baseline; padding: 7px 0; border-bottom: 1px solid var(--line); font-family: Arial, "Noto Sans TC", sans-serif; font-size: .72rem; }
+  .country-list :global(.country-rank) { color: var(--muted); }
+  .country-list :global(.country-name) { min-width: 0; padding-right: 8px; }
+  .country-list :global(.country-share) { text-align: right; color: var(--burgundy); white-space: nowrap; }
   .insights-loading { padding: 18px 0 !important; color: var(--muted); font-family: Arial, "Noto Sans TC", sans-serif; font-size: .78rem; }
   .insights-note { margin: 17px 0 0; color: var(--muted); font-size: .72rem; line-height: 1.55; }
 

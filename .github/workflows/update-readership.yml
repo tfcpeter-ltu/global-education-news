@@ -6,6 +6,8 @@ on:
     paths:
       - '.github/workflows/update-readership.yml'
       - 'scripts/update-ga4-summary.mjs'
+      - 'scripts/lib/readership-summary.mjs'
+      - 'scripts/test-readership-summary.mjs'
   schedule:
     - cron: '15 1 * * *' # 09:15 Asia/Taipei
 
@@ -26,6 +28,9 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: 22
+
+      - name: Verify cumulative readership reports
+        run: node --test scripts/test-readership-summary.mjs
 
       - name: Build GA4 readership summary
         env:

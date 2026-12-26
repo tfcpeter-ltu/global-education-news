@@ -987,10 +987,13 @@
     }
   ],
   "brandUpdate": {
-    "requestedAt": "2026-12-26T11:18:24.794712+08:00",
-    "newName": "環球國際教育新聞網",
-    "status": "BUILDING",
-    "scope": "All website layouts and future copy; previous successful publications preserved."
+    "name": "環球國際教育新聞網",
+    "status": "DEPLOYED",
+    "commit": "bc787dc57dad9d9a96e8108cd95437b33f7aa365",
+    "workflowRunId": 51890495480,
+    "desktopVerified": true,
+    "mobileVerified": true,
+    "evidence": "docs/brand-update-2026-12-26/"
   },
   "archiveRemediation": {
     "status": "complete",
@@ -1022,5 +1025,10 @@
     ],
     "commit": "38192ecf5ab7b54f78623858d3f38e7503e38407",
     "liveEvidence": "docs/daily-checks/2026-12-26/live-acceptance.json"
+  },
+  "readershipUpdate": {
+    "requestedPeriod": "all-time",
+    "status": "LOCAL_CHECKS_PASSED",
+    "evidence": "docs/readership-update-2026-12-26/"
   }
 }

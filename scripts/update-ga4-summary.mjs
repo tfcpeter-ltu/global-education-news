@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import crypto from 'node:crypto';
+import { buildReadershipSummary } from './lib/readership-summary.mjs';
 
 const propertyId = process.env.GA4_PROPERTY_ID;
 const serviceAccountRaw = process.env.GA4_SERVICE_ACCOUNT_JSON;
@@ -47,62 +48,7 @@ async function runReport(body) {
   return response.json();
 }
 
-const dateRanges = [{ startDate: '6daysAgo', endDate: 'today' }];
-
-const articleReport = await runReport({
-  dateRanges,
-  dimensions: [{ name: 'pageTitle' }, { name: 'pagePath' }],
-  metrics: [{ name: 'screenPageViews' }],
-  dimensionFilter: { filter: { fieldName: 'pagePath', stringFilter: { matchType: 'BEGINS_WITH', value: '/news/' } } },
-  orderBys: [{ metric: { metricName: 'screenPageViews' }, desc: true }],
-  limit: 5
-});
-
-const countryReport = await runReport({
-  dateRanges,
-  dimensions: [{ name: 'country' }],
-  metrics: [{ name: 'sessions' }],
-  orderBys: [{ metric: { metricName: 'sessions' }, desc: true }],
-  limit: 10
-});
-
-const totalReport = await runReport({ dateRanges, metrics: [{ name: 'sessions' }] });
-const totalSessions = Number(totalReport.rows?.[0]?.metricValues?.[0]?.value || 0);
-
-const countryNames = {
-  Taiwan: '台灣', 'United States': '美國', Canada: '加拿大', 'United Kingdom': '英國', Australia: '澳洲',
-  'Hong Kong': '香港', Japan: '日本', Singapore: '新加坡', Malaysia: '馬來西亞', India: '印度', China: '中國',
-  'South Korea': '南韓', Germany: '德國', France: '法國', 'New Zealand': '紐西蘭', Vietnam: '越南', Thailand: '泰國',
-  Indonesia: '印尼', Philippines: '菲律賓', Sweden: '瑞典', Ireland: '愛爾蘭'
-};
-
-const cleanTitle = (title = '') => title.replace(/\s*[｜|]\s*Global Education News.*$/i, '').trim();
-
-const popularArticles = (articleReport.rows || []).map((row) => ({
-  title: cleanTitle(row.dimensionValues?.[0]?.value || '未命名文章'),
-  path: row.dimensionValues?.[1]?.value || '#',
-  views: Number(row.metricValues?.[0]?.value || 0)
-}));
-
-const countries = (countryReport.rows || []).map((row) => {
-  const rawName = row.dimensionValues?.[0]?.value || 'Other';
-  const sessions = Number(row.metricValues?.[0]?.value || 0);
-  return {
-    name: countryNames[rawName] || rawName,
-    mapName: rawName,
-    sessions,
-    share: totalSessions > 0 ? Number(((sessions / totalSessions) * 100).toFixed(1)) : 0
-  };
-});
-
-const summary = {
-  status: popularArticles.length || countries.length ? 'ready' : 'pending',
-  updatedAt: new Date().toISOString(),
-  period: 'rolling-7-days',
-  audienceDisplay: 'accumulating',
-  popularArticles,
-  countries
-};
+const summary = await buildReadershipSummary(runReport);
 
 fs.mkdirSync('public/data', { recursive: true });
 fs.writeFileSync(outputPath, `${JSON.stringify(summary, null, 2)}\n`, 'utf8');
