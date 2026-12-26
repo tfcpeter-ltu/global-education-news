@@ -1,0 +1,4 @@
+PASS: official 2.3 CBC/SHA format, approved server prices, fixed merchant, signature and receipt guards, return cannot grant membership, closed checkout, owner identity, tier expiry and SQL atomic/idempotent constraints; no external calls
+PASS: all 12 feature flags for each paid tier, expired/future denial and correctly signed notifications for all three amounts
+PASS: real checkout UI loads all tier entitlements from server, correct totals and disabled production payment; zero external calls
+PASS: IELTS admin requires verified server identity and scoped database authorization; normal members denied

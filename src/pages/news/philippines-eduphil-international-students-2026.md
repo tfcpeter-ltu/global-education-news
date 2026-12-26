@@ -1,29 +1,44 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "菲律賓成立 EduPhil：整合國際學生入境、留學與政府服務"
-description: "菲律賓總統於2026年9月8日簽署第124號行政命令，成立Education Philippines計畫與跨部會工作小組，並規劃EduPhil Portal。"
+title: "菲律賓EduPhil整合留學服務：單一窗口的規劃，與實際申請規則要分開"
+description: "補讀第124號行政命令與獨立報導，釐清跨部會任務、五年推廣策略、既有規則延續，以及台灣學生選校時仍須查證的事項。"
 category: "國際教育政策"
 topic: "asia"
 image: "/images/news/philippines-eduphil-international-students-2026.jpg"
 imageAlt: "菲律賓大學 Diliman 校區 Quezon Hall 資料照"
 imageCredit: "patrickroque01／CC BY-SA 4.0（https://creativecommons.org/licenses/by-sa/4.0/）；資料照，縮圖壓縮及版面裁切"
 imageSource: "https://commons.wikimedia.org/wiki/File:University_of_the_Philippines_-_Quezon_Hall_(Diliman%2C_Quezon_City%3B_07-27-2020).jpg"
-sources: [{"label":"菲律賓總統通訊辦公室｜EduPhil 公告","url":"https://pco.gov.ph/news_releases/pbbm-establishes-eduphil-program-to-promote-ph-as-destination-for-intl-students/"},{"label":"菲律賓最高法院電子圖書館｜Executive Order No. 124","url":"https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/102878"}]
+sources: [{"label": "菲律賓總統通訊辦公室｜2026年9月11日官方公告", "url": "https://pco.gov.ph/news_releases/pbbm-establishes-eduphil-program-to-promote-ph-as-destination-for-intl-students/"}, {"label": "Philstar｜Cristina Chi對制度與執行資源的獨立報導", "url": "https://www.philstar.com/headlines/2026/09/11/2555571/marcos-rebrands-foreign-students-committee-market-philippine-schools-abroad"}, {"label": "Lawphil｜Executive Order 124全文", "url": "https://lawphil.net/executive/execord/eo2026/eo_124_2026.html"}]
 date: "2026-09-28T05:40:00+08:00"
 author: "LTU Global Education News 編輯部"
-tags: ["Philippines","EduPhil","international-students","higher-education"]
+tags: ["Philippines", "EduPhil", "international-students", "higher-education"]
+updated: "2026-12-26T08:28:42.658035+08:00"
 ---
 
-菲律賓政府正式成立 **Education Philippines（EduPhil）Program**。總統 Ferdinand Marcos Jr. 於 2026 年 9 月 8 日簽署 Executive Order No. 124，指定高等教育委員會（CHED）為主責機關，推動菲律賓成為國際學生的高教、研究與培訓目的地。
+考慮菲律賓高等教育的台灣家庭，可能在招生資訊中看到EduPhil這個新名稱。它來自2026年9月8日簽署的第124號行政命令，目標是把國際學生相關服務與海外推廣放進政府共同協調架構。本文12月26日補讀命令與獨立報導，保留9月原刊日期；重點是釐清制度設計，而不是宣稱所有新服務今天已上線，或每位申請人都能獲得更快核准。
 
-## 政策新增什麼？
+## 不只是替網站換一個名字
 
-行政命令建立跨部會 EduPhil Task Force，協調國際學生的推廣、入境、停留、學習與政府服務；同時規劃 **EduPhil Portal**，集中提供相關政府服務。CHED 須在命令發布後一年內評估執行情況。
+總統通訊辦公室說明，高等教育委員會是計畫主責機關，工作涵蓋學術合作、研究連結、吸引與支援國際學生。命令也重組原有外國學生跨機關協調組織，形成EduPhil工作小組。這表示政府希望把原本散在不同機關的程序連起來；對學生而言，值得觀察的是辦理路徑能否更清楚，而非單憑新品牌就認定任何一所學校的課程品質已提升。
 
-這項制度重點在建立政府層級的協調與服務架構。行政命令本身沒有承諾自動核發學生簽證、保證錄取或提供統一獎學金，申請人仍須遵守各校招生與菲律賓移民規定。
+工作小組由CHED主持、外交部擔任副主席，成員還包括移民、數位治理、觀光及專業規管等機關。命令要求規劃五年國際教育推廣策略，同時提出改善簽證與相關政府服務的建議。五年是策略規劃範圍，不是學生簽證效期，也不是一項五年獎學金。把政府的推廣時間表誤讀成個人的居留或補助承諾，會讓家庭在預算與選校上產生錯誤期待。
 
-## 對台灣學生的影響
+## 單一入口不等於所有審查合而為一
 
-對考慮英語授課、醫療健康、商管或區域研究的台灣家庭，EduPhil 可望讓官方資訊與辦理窗口更集中。不過，平台仍在建置階段，選校時應先核對學校認可、課程授課語言、學位承認、學生簽證與住宿安全，不能只依宣傳作決定。
+EduPhil Portal的設計是共同數位窗口，處理文件、學校背書追蹤、跨機關轉介與資訊服務。法律文字同時保留各機關原有法定權責，並要求資料分享與系統整合遵守適用規範。因此，『在一個入口辦理』不等於每個機關都不再審核，更不等於申請資料只要送進去就會自動通過。網站使用方便與法律上符合資格，是需要分別驗證的兩件事。
 
-本文查核 [菲律賓總統通訊辦公室公告](https://pco.gov.ph/news_releases/pbbm-establishes-eduphil-program-to-promote-ph-as-destination-for-intl-students/) 與 [最高法院電子圖書館收錄的行政命令全文](https://elibrary.judiciary.gov.ph/thebookshelf/showdocs/5/102878)。兩者分別提供政策摘要與法律原文。
+命令還設有過渡安排，既有紀錄、待辦案件與系統由新工作小組接續處理，原有規則在不牴觸命令的範圍內繼續適用。這對正在申請的人特別重要：看到政策新聞，不應自行停止補件、略過既定報到或假設舊程序已全部取消。若收到與校方說明不同的新指示，應回到負責該項程序的官方窗口查證，並保留書面通知和日期。
+
+Philstar記者Cristina Chi的報導提供另一個觀察角度：學生原本要在不同階段接觸不同機關，而改革初期經費仍由既有預算支應。報導也引用教育改革評估，提醒CHED的監督人力與課程監測能力存在壓力。這些資料讓讀者看到，行政命令寫出目標不等於執行資源已充分到位；是否縮短流程、減少重複提交，仍須後續實際成效支持。
+
+## 台灣學生仍要逐項確認課程與資格
+
+對台灣學生而言，可以先從學校是否合法設立、所選課程是否獲適當認可、實際授課語言與修業安排開始。若涉及醫療或其他受管制專業，還要另向預定執業地的主管機關確認學歷與考試資格。命令要求研議學位與資格相互承認，不代表所有外國學位從此自動獲台灣承認，也不能用一則國際合作新聞替代個別專業認定。
+
+費用比較也應回到學校當期文件。學費、住宿、保險、交通與文件辦理成本應分列，付款對象與退費條件須能追溯；本文沒有把國家推廣計畫寫成新增統一補助。若代辦或學校以EduPhil名稱宣稱保證入學、保證簽證或保證就業，申請人應要求指出對應的正式規則，而不是把政府品牌當成商業承諾的擔保。
+
+下一步可觀察施行指引、入口的正式啟用範圍、各機關責任及個資處理說明。命令要求在生效後一百二十天內制定指引，並於發布後一年評估執行情形；本文不把這些期限當成已達成的成果。對正在做留學決策的人，較穩健的用法是把EduPhil當成值得追蹤的服務改革，同時保留逐校、逐課程、逐項資格查核，而不因資訊將整合就省略自己的確認。
+
+## 資料與報導方法
+
+本篇於2026年12月26日實質修訂，保留原刊日期。依所列原始文件與獨立報導整理，未進行現場採訪；歷史事件、後續資料及編輯分析已分別說明。

@@ -1,30 +1,44 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "加拿大工作許可持有人可免學簽短期進修：最長6個月、有效至2027年底"
-description: "加拿大自2026年9月4日起允許合格工作許可持有人修讀最長6個月課程而免另申請學習許可，但全日制就讀期間的工作經驗不計入CEC與CRS加拿大經驗分數。"
+title: "加拿大持工作許可短期進修：六個月免學簽，仍要核對效期與工作經驗"
+description: "重讀IRCC現行規則與2026年臨時政策：有效工作許可、課程長度、實習及全日制就讀的移民計分必須分開確認。"
 category: "國際學生政策"
 topic: "canada"
 image: "/images/news/canada-parliament-hill-2026.jpg"
 imageAlt: "加拿大渥太華國會山莊資料照"
 imageCredit: "Robert Linsdell／Wikimedia Commons／CC BY 2.0；資料照，版面可能裁切"
 imageSource: "https://commons.wikimedia.org/wiki/File:Parliament_Hill,_Wellington_St,_Ottawa_(480392)_(9447372951).jpg"
-sources: [{"label":"加拿大 IRCC｜工作許可持有人免學簽短期進修政策","url":"https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/workers-study-without-study-permit.html"},{"label":"CIC News｜政策條件與實務影響","url":"https://www.cicnews.com/2026/09/canada-expands-foreign-workers-authorization-to-study-without-a-permit-0980163.html/amp"}]
+sources: [{"label": "IRCC｜現行資格與實務規則，2026年12月11日更新", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/workers-study-without-study-permit.html"}, {"label": "CIC News｜Derek Shank獨立政策解析，2026年9月9日", "url": "https://www.cicnews.com/2026/09/canada-expands-foreign-workers-authorization-to-study-without-a-permit-0980163.html"}, {"label": "IRCC｜2026年臨時公共政策全文", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/mandate/policies-operational-instructions-agreements/public-policies/study-without-study-permit-2026-2.html"}]
 date: "2026-09-29T06:20:00+08:00"
 author: "LTU Global Education News 編輯部"
-tags: ["Canada","work-permit","study-permit","short-course"]
+tags: ["Canada", "work-permit", "study-permit", "short-course"]
+updated: "2026-12-26T08:28:42.658035+08:00"
 ---
 
-加拿大移民、難民及公民部（IRCC）公布臨時公共政策：自 **2026 年 9 月 4 日**起，持有效加拿大工作許可的合格外國人，可修讀 **6 個月或以下**的課程而免另申請學習許可。政策效期至 **2027 年 12 月 31 日**。
+已在加拿大工作的台灣人若想加修短期課程，不能只看『六個月免學簽』這句話。加拿大移民、難民及公民部的現行說明指出，2026年9月4日起的臨時政策適用於持有效工作許可、修讀六個月或以下課程的合格外國人。本文12月26日重讀12月11日更新的官方頁面，補上效期、實習與工作經驗限制；原始新聞發布日保留，並非今天新推出另一項政策。
 
-## 適用範圍與限制
+## 放寬的是哪一道限制
 
-- 必須持有效工作許可；可就讀時間以 6 個月或工作許可到期日兩者較早者為準。
-- 魁北克的合格工作許可持有人也適用，短期課程免另辦 CAQ。
-- 若課程包含不同雇主或職業的實習，可能仍須新的雇主限定工作許可。
-- 全日制就讀期間取得的工作經驗，不計入 Canadian Experience Class 資格，也不計入 Express Entry 的加拿大工作經驗分數。
+CIC News記者Derek Shank的解析指出，一般短期免學簽規則還涉及課程須在入境時獲准停留期間內完成的要求。新政策處理的是這道限制，讓符合條件且工作許可仍有效的人有較大進修彈性。它沒有把長期學位課程全部變成免學簽，也沒有取消其他入境與資格規定。讀者應把『免除特定要求』與『完全不受留學規則約束』清楚分開。
 
-## 對台灣申請者的意義
+正式政策在2026年8月5日簽署，規定簽署後三十天生效，效期至2027年12月31日，亦可提前撤回。這幾個日期分別是簽署、生效與政策終點，不等於個人一律能讀到2027年底。家庭編列預算時，要先看課程開始與結束日期，再與工作許可效期逐一對照；政策存在本身不會自動延長個人的加拿大身分。
 
-這項措施主要協助已在加拿大工作的外國人短期進修，並不是新的赴加留學或永久居留管道。台灣申請者若規劃超過 6 個月的學位或證書課程，仍須依一般規定申請學習許可；選擇短期課程前，也應先核對工作許可效期與實習安排。
+## 有效許可與續件不能混為一談
 
-本文交叉閱讀 [IRCC 官方資格說明](https://www.canada.ca/en/immigration-refugees-citizenship/services/work-canada/special-instructions/workers-study-without-study-permit.html) 與 [CIC News 的獨立政策解析](https://www.cicnews.com/2026/09/canada-expands-foreign-workers-authorization-to-study-without-a-permit-0980163.html/amp)。
+IRCC現行頁面明確要求有效工作許可，並說明許可已到期、或會在就讀期間到期時，不能依這項措施繼續免學簽就讀。即使已申請延長工作許可、新工作許可、學習許可或訪客停留，也不能只靠送件證明當成資格。CIC News對照舊措施指出，2023年政策曾涵蓋不同申請日期與維持身分情形；舊網文的條件不能直接移到2026年版本。
+
+學生可以全日制或部分時間修讀，但課程本身仍須不超過六個月。若學校要求資格證明，官方指向有效工作許可。編輯部建議報名前把學校對課程起訖、修讀型態與退費的書面說明留存，並向校方確認其接受的文件；繳學費或收到錄取通知，不代表學校已替申請人確認所有移民條件。遇效期重疊或課程延長時，應另取合格專業意見。
+
+魁北克也在現行官方說明範圍內，符合本政策資格者可免另辦就學用的魁北克接受證書。但這是依資格成立的例外，不是所有外國人到魁北克上課都不需文件。另方面，工作許可的其他條件仍應遵守；如果進修需要減少工時，IRCC提醒須自行與雇主協調契約安排。免學簽不會自動改寫勞動契約或給予帶薪讀書時間。
+
+## 實習與移民計分要另做一張表
+
+課程若含合作實習，應先確認實習雇主與職業是否和現有許可一致。IRCC表示，雇主限定許可持有人在不同雇主或職業實習時，可能需先取得另一張符合該實習條件的工作許可；開放式工作許可持有人不需因此另辦新許可。不要把『學校說這是必修實習』當成可以直接開始工作的充分依據，應在實習開始前把身分與工作條件核對清楚。
+
+另一項容易被忽略的限制是全日制就讀期間的工作經驗。官方說明，這段期間取得的經驗不計入加拿大經驗類別資格，也不計入快速通道綜合排名系統的加拿大工作經驗分數。這不等於所有移民資格都失效，但足以改變某些人的時間規劃。對同時安排進修與移民申請的人，課程選擇與經驗累積不能分開決策，更不能只聽『邊工作邊讀書』的宣傳。
+
+對台灣讀者最可行的下一步，是把課程長度、許可到期日、是否全日制、有無實習、移民經驗需求列在同一份清單，再由學校及適當專業窗口分別確認。本文提供政策辨識與選課前查核方向，不替個人判定資格，也不承諾永久居留結果。後續若官方修訂效期或撤回措施，應以最新正式文件重新評估，不能把今天的查核視為整段學程的保證。
+
+## 資料與報導方法
+
+本篇於2026年12月26日實質修訂，保留原刊日期。依所列原始文件與獨立報導整理，未進行現場採訪；歷史事件、後續資料及編輯分析已分別說明。
