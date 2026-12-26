@@ -1,6 +1,6 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-26T03:49:49.586Z",
+  "updatedAt": "2026-12-26T04:03:50.813Z",
   "period": "all-time",
   "articlePeriod": "rolling-7-days",
   "audiencePeriod": "all-time",
@@ -8,8 +8,8 @@
   "startDate": "2026-08-31",
   "endDate": "2026-12-26",
   "timeZone": "Asia/Taipei",
-  "totalSessions": 15992,
-  "totalUsers": 14262,
+  "totalSessions": 15996,
+  "totalUsers": 14266,
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
@@ -49,7 +49,7 @@
       "name": "新加坡",
       "mapName": "Singapore",
       "countryCode": "SG",
-      "sessions": 4921,
+      "sessions": 4924,
       "share": 30.8
     },
     {
@@ -207,17 +207,17 @@
       "share": 0.3
     },
     {
-      "name": "菲律賓",
-      "mapName": "Philippines",
-      "countryCode": "PH",
+      "name": "智利",
+      "mapName": "Chile",
+      "countryCode": "CL",
       "sessions": 39,
       "share": 0.2
     },
     {
-      "name": "智利",
-      "mapName": "Chile",
-      "countryCode": "CL",
-      "sessions": 38,
+      "name": "菲律賓",
+      "mapName": "Philippines",
+      "countryCode": "PH",
+      "sessions": 39,
       "share": 0.2
     },
     {
@@ -717,5 +717,8 @@
       "sessions": 1,
       "share": 0
     }
-  ]
+  ],
+  "aggregation": "archived-years-plus-current-year",
+  "totalViews": 23125,
+  "uniqueUsersStatus": "ga4-full-period"
 }

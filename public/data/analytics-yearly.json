@@ -1,0 +1,508 @@
+{
+  "schemaVersion": 1,
+  "source": "GA4",
+  "firstDataDate": "2026-08-31",
+  "timeZone": "Asia/Taipei",
+  "updatedAt": "2026-12-26T04:03:50.813Z",
+  "userCountNote": "Yearly users are unique within each year only; adding them does not produce cross-year unique users.",
+  "years": {
+    "2026": {
+      "year": 2026,
+      "startDate": "2026-08-31",
+      "endDate": "2026-12-26",
+      "status": "open",
+      "updatedAt": "2026-12-26T04:03:50.813Z",
+      "totalSessions": 15996,
+      "totalUsers": 14266,
+      "views": 23125,
+      "countries": [
+        {
+          "mapName": "Taiwan",
+          "countryCode": "TW",
+          "sessions": 5246
+        },
+        {
+          "mapName": "Singapore",
+          "countryCode": "SG",
+          "sessions": 4924
+        },
+        {
+          "mapName": "United States",
+          "countryCode": "US",
+          "sessions": 2286
+        },
+        {
+          "mapName": "China",
+          "countryCode": "CN",
+          "sessions": 605
+        },
+        {
+          "mapName": "Canada",
+          "countryCode": "CA",
+          "sessions": 482
+        },
+        {
+          "mapName": "United Kingdom",
+          "countryCode": "GB",
+          "sessions": 324
+        },
+        {
+          "mapName": "Netherlands",
+          "countryCode": "NL",
+          "sessions": 182
+        },
+        {
+          "mapName": "Ireland",
+          "countryCode": "IE",
+          "sessions": 155
+        },
+        {
+          "mapName": "Sweden",
+          "countryCode": "SE",
+          "sessions": 155
+        },
+        {
+          "mapName": "Hong Kong",
+          "countryCode": "HK",
+          "sessions": 127
+        },
+        {
+          "mapName": "Australia",
+          "countryCode": "AU",
+          "sessions": 115
+        },
+        {
+          "mapName": "India",
+          "countryCode": "IN",
+          "sessions": 115
+        },
+        {
+          "mapName": "United Arab Emirates",
+          "countryCode": "AE",
+          "sessions": 114
+        },
+        {
+          "mapName": "Indonesia",
+          "countryCode": "ID",
+          "sessions": 112
+        },
+        {
+          "mapName": "Germany",
+          "countryCode": "DE",
+          "sessions": 101
+        },
+        {
+          "mapName": "Vietnam",
+          "countryCode": "VN",
+          "sessions": 77
+        },
+        {
+          "mapName": "Colombia",
+          "countryCode": "CO",
+          "sessions": 73
+        },
+        {
+          "mapName": "Japan",
+          "countryCode": "JP",
+          "sessions": 72
+        },
+        {
+          "mapName": "Nigeria",
+          "countryCode": "NG",
+          "sessions": 57
+        },
+        {
+          "mapName": "Cambodia",
+          "countryCode": "KH",
+          "sessions": 55
+        },
+        {
+          "mapName": "Spain",
+          "countryCode": "ES",
+          "sessions": 43
+        },
+        {
+          "mapName": "France",
+          "countryCode": "FR",
+          "sessions": 42
+        },
+        {
+          "mapName": "Iraq",
+          "countryCode": "IQ",
+          "sessions": 42
+        },
+        {
+          "mapName": "Thailand",
+          "countryCode": "TH",
+          "sessions": 42
+        },
+        {
+          "mapName": "Chile",
+          "countryCode": "CL",
+          "sessions": 39
+        },
+        {
+          "mapName": "Philippines",
+          "countryCode": "PH",
+          "sessions": 39
+        },
+        {
+          "mapName": "Bangladesh",
+          "countryCode": "BD",
+          "sessions": 37
+        },
+        {
+          "mapName": "Peru",
+          "countryCode": "PE",
+          "sessions": 35
+        },
+        {
+          "mapName": "South Korea",
+          "countryCode": "KR",
+          "sessions": 28
+        },
+        {
+          "mapName": "Brazil",
+          "countryCode": "BR",
+          "sessions": 26
+        },
+        {
+          "mapName": "Saudi Arabia",
+          "countryCode": "SA",
+          "sessions": 25
+        },
+        {
+          "mapName": "(not set)",
+          "countryCode": "(not set)",
+          "sessions": 22
+        },
+        {
+          "mapName": "Kenya",
+          "countryCode": "KE",
+          "sessions": 22
+        },
+        {
+          "mapName": "Mexico",
+          "countryCode": "MX",
+          "sessions": 18
+        },
+        {
+          "mapName": "Belgium",
+          "countryCode": "BE",
+          "sessions": 15
+        },
+        {
+          "mapName": "Laos",
+          "countryCode": "LA",
+          "sessions": 14
+        },
+        {
+          "mapName": "Oman",
+          "countryCode": "OM",
+          "sessions": 14
+        },
+        {
+          "mapName": "New Zealand",
+          "countryCode": "NZ",
+          "sessions": 13
+        },
+        {
+          "mapName": "Iran",
+          "countryCode": "IR",
+          "sessions": 12
+        },
+        {
+          "mapName": "Malaysia",
+          "countryCode": "MY",
+          "sessions": 12
+        },
+        {
+          "mapName": "Kazakhstan",
+          "countryCode": "KZ",
+          "sessions": 11
+        },
+        {
+          "mapName": "Macao",
+          "countryCode": "MO",
+          "sessions": 10
+        },
+        {
+          "mapName": "Türkiye",
+          "countryCode": "TR",
+          "sessions": 10
+        },
+        {
+          "mapName": "Bahrain",
+          "countryCode": "BH",
+          "sessions": 9
+        },
+        {
+          "mapName": "Nepal",
+          "countryCode": "NP",
+          "sessions": 9
+        },
+        {
+          "mapName": "Pakistan",
+          "countryCode": "PK",
+          "sessions": 9
+        },
+        {
+          "mapName": "Austria",
+          "countryCode": "AT",
+          "sessions": 7
+        },
+        {
+          "mapName": "Morocco",
+          "countryCode": "MA",
+          "sessions": 6
+        },
+        {
+          "mapName": "Argentina",
+          "countryCode": "AR",
+          "sessions": 5
+        },
+        {
+          "mapName": "Belize",
+          "countryCode": "BZ",
+          "sessions": 4
+        },
+        {
+          "mapName": "Bulgaria",
+          "countryCode": "BG",
+          "sessions": 4
+        },
+        {
+          "mapName": "Egypt",
+          "countryCode": "EG",
+          "sessions": 4
+        },
+        {
+          "mapName": "Italy",
+          "countryCode": "IT",
+          "sessions": 4
+        },
+        {
+          "mapName": "Paraguay",
+          "countryCode": "PY",
+          "sessions": 4
+        },
+        {
+          "mapName": "Poland",
+          "countryCode": "PL",
+          "sessions": 4
+        },
+        {
+          "mapName": "Russia",
+          "countryCode": "RU",
+          "sessions": 4
+        },
+        {
+          "mapName": "Albania",
+          "countryCode": "AL",
+          "sessions": 3
+        },
+        {
+          "mapName": "Bhutan",
+          "countryCode": "BT",
+          "sessions": 3
+        },
+        {
+          "mapName": "Guam",
+          "countryCode": "GU",
+          "sessions": 3
+        },
+        {
+          "mapName": "Hungary",
+          "countryCode": "HU",
+          "sessions": 3
+        },
+        {
+          "mapName": "Jordan",
+          "countryCode": "JO",
+          "sessions": 3
+        },
+        {
+          "mapName": "Latvia",
+          "countryCode": "LV",
+          "sessions": 3
+        },
+        {
+          "mapName": "Myanmar (Burma)",
+          "countryCode": "MM",
+          "sessions": 3
+        },
+        {
+          "mapName": "Norway",
+          "countryCode": "NO",
+          "sessions": 3
+        },
+        {
+          "mapName": "South Africa",
+          "countryCode": "ZA",
+          "sessions": 3
+        },
+        {
+          "mapName": "Switzerland",
+          "countryCode": "CH",
+          "sessions": 3
+        },
+        {
+          "mapName": "Afghanistan",
+          "countryCode": "AF",
+          "sessions": 2
+        },
+        {
+          "mapName": "Azerbaijan",
+          "countryCode": "AZ",
+          "sessions": 2
+        },
+        {
+          "mapName": "Croatia",
+          "countryCode": "HR",
+          "sessions": 2
+        },
+        {
+          "mapName": "Ecuador",
+          "countryCode": "EC",
+          "sessions": 2
+        },
+        {
+          "mapName": "Guatemala",
+          "countryCode": "GT",
+          "sessions": 2
+        },
+        {
+          "mapName": "Slovenia",
+          "countryCode": "SI",
+          "sessions": 2
+        },
+        {
+          "mapName": "Syria",
+          "countryCode": "SY",
+          "sessions": 2
+        },
+        {
+          "mapName": "Armenia",
+          "countryCode": "AM",
+          "sessions": 1
+        },
+        {
+          "mapName": "Belarus",
+          "countryCode": "BY",
+          "sessions": 1
+        },
+        {
+          "mapName": "Bolivia",
+          "countryCode": "BO",
+          "sessions": 1
+        },
+        {
+          "mapName": "Cameroon",
+          "countryCode": "CM",
+          "sessions": 1
+        },
+        {
+          "mapName": "Czechia",
+          "countryCode": "CZ",
+          "sessions": 1
+        },
+        {
+          "mapName": "Dominican Republic",
+          "countryCode": "DO",
+          "sessions": 1
+        },
+        {
+          "mapName": "El Salvador",
+          "countryCode": "SV",
+          "sessions": 1
+        },
+        {
+          "mapName": "Estonia",
+          "countryCode": "EE",
+          "sessions": 1
+        },
+        {
+          "mapName": "Georgia",
+          "countryCode": "GE",
+          "sessions": 1
+        },
+        {
+          "mapName": "Greece",
+          "countryCode": "GR",
+          "sessions": 1
+        },
+        {
+          "mapName": "Honduras",
+          "countryCode": "HN",
+          "sessions": 1
+        },
+        {
+          "mapName": "Israel",
+          "countryCode": "IL",
+          "sessions": 1
+        },
+        {
+          "mapName": "Kuwait",
+          "countryCode": "KW",
+          "sessions": 1
+        },
+        {
+          "mapName": "Kyrgyzstan",
+          "countryCode": "KG",
+          "sessions": 1
+        },
+        {
+          "mapName": "Moldova",
+          "countryCode": "MD",
+          "sessions": 1
+        },
+        {
+          "mapName": "Panama",
+          "countryCode": "PA",
+          "sessions": 1
+        },
+        {
+          "mapName": "Portugal",
+          "countryCode": "PT",
+          "sessions": 1
+        },
+        {
+          "mapName": "Qatar",
+          "countryCode": "QA",
+          "sessions": 1
+        },
+        {
+          "mapName": "Romania",
+          "countryCode": "RO",
+          "sessions": 1
+        },
+        {
+          "mapName": "Senegal",
+          "countryCode": "SN",
+          "sessions": 1
+        },
+        {
+          "mapName": "Serbia",
+          "countryCode": "RS",
+          "sessions": 1
+        },
+        {
+          "mapName": "Tunisia",
+          "countryCode": "TN",
+          "sessions": 1
+        },
+        {
+          "mapName": "Uzbekistan",
+          "countryCode": "UZ",
+          "sessions": 1
+        },
+        {
+          "mapName": "Yemen",
+          "countryCode": "YE",
+          "sessions": 1
+        }
+      ]
+    }
+  },
+  "propertyId": "552079571"
+}
