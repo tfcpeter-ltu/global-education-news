@@ -48,8 +48,15 @@ async function runReport(body) {
   return response.json();
 }
 
-const summary = await buildReadershipSummary(runReport);
+const archivePath = 'public/data/analytics-yearly.json';
+const previousArchive = fs.existsSync(archivePath) ? JSON.parse(fs.readFileSync(archivePath, 'utf8')) : null;
+if (previousArchive && previousArchive.propertyId !== String(propertyId)) throw new Error('GA4 property differs from the saved annual archive.');
+const { annualArchive, ...summary } = await buildReadershipSummary(runReport, new Date(), previousArchive);
 
 fs.mkdirSync('public/data', { recursive: true });
+if (annualArchive) {
+  annualArchive.propertyId = String(propertyId);
+  fs.writeFileSync(archivePath, `${JSON.stringify(annualArchive, null, 2)}\n`, 'utf8');
+}
 fs.writeFileSync(outputPath, `${JSON.stringify(summary, null, 2)}\n`, 'utf8');
 console.log(`Updated ${outputPath}`);

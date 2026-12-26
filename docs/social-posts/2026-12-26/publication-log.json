@@ -159,6 +159,90 @@
       "mediaEvidence": "docs/social-posts/2026-12-26/linkedin-taiwan-universities-readback.jpg",
       "timestampSource": "LinkedIn public activity ID timestamp and native relative time",
       "copyVersion": "2026-12-26-v1"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "id": "DhZcKYmAtMR",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhZcKYmAtMR/",
+      "publishedAt": "2026-12-26T03:57:50.000Z",
+      "verifiedAt": "2026-12-26T03:59:14.964Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T03:59:14.964Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-26/instagram-scholarship-readback.jpg",
+      "timestampSource": "native time datetime",
+      "copyVersion": "2026-12-26-v2-brand"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "id": "DhZcKTMiLZJ",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhZcKTMiLZJ",
+      "publishedAt": "2026-12-26T03:57:47.000Z",
+      "verifiedAt": "2026-12-26T03:59:14.964Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T03:59:14.964Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-26/threads-scholarship-readback.jpg",
+      "timestampSource": "native time datetime",
+      "copyVersion": "2026-12-26-v2-brand",
+      "threadReplies": [
+        {
+          "id": "DhZcLfNiGrd",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhZcLfNiGrd",
+          "publishedAt": "2026-12-26T03:57:57.000Z",
+          "verifiedAt": "2026-12-26T03:59:14.964Z",
+          "status": "PUBLISHED"
+        },
+        {
+          "id": "DhZcMcmiKvg",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhZcMcmiKvg",
+          "publishedAt": "2026-12-26T03:58:05.000Z",
+          "verifiedAt": "2026-12-26T03:59:14.964Z",
+          "status": "PUBLISHED"
+        },
+        {
+          "id": "DhZcNVyiDTo",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhZcNVyiDTo",
+          "publishedAt": "2026-12-26T03:58:12.000Z",
+          "verifiedAt": "2026-12-26T03:59:14.964Z",
+          "status": "PUBLISHED"
+        },
+        {
+          "id": "DhZcOWICPpr",
+          "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhZcOWICPpr",
+          "publishedAt": "2026-12-26T03:58:20.000Z",
+          "verifiedAt": "2026-12-26T03:59:14.964Z",
+          "status": "PUBLISHED"
+        }
+      ]
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "id": "7542438505210236928",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7542438505210236928/",
+      "publishedAt": "2026-12-26T03:57:51.373000+00:00",
+      "verifiedAt": "2026-12-26T03:59:14.964Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-26T03:59:14.964Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-26/linkedin-scholarship-readback.jpg",
+      "timestampSource": "LinkedIn observed activity ID timestamp and native relative time",
+      "copyVersion": "2026-12-26-v2-brand"
     }
   ],
   "additionalFacebook": []
