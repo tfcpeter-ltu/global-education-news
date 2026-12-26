@@ -1,0 +1,20 @@
+{
+  "date": "2026-12-26",
+  "baseline": "e85cf05e0d6d24687b385ecfa936f42b571fd041",
+  "before": 392,
+  "after": 398,
+  "added": 6,
+  "all392ExistingEntriesPreserved": true,
+  "allSixEnglishOverridesNoChinese": true,
+  "catalogTest": true,
+  "build": "passed",
+  "socialPrepared": 10,
+  "socialPublished": 0,
+  "cloudSyncVerified": false,
+  "builtVlog": true,
+  "fullEnglishSummariesPresent": true,
+  "bilingualPageGroups": 1173,
+  "bilingualTests": "passed on local preintegration build",
+  "integrationMain": "8b330cde592aa4dcf8b4b7a41caf197da8e863f6",
+  "integration": "Rebased with12taskEnglishkeys merged; concurrent analytics and all5upstreamtranslationchanges retained. Catalogrechecked398; finalfullintegratedbuildgatedbyCI."
+}

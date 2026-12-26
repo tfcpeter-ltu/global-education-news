@@ -1,0 +1,902 @@
+{
+  "date": "2026-12-26",
+  "baseline": "e85cf05e0d6d24687b385ecfa936f42b571fd041",
+  "before": 392,
+  "after": 398,
+  "baselineIds": [
+    "8-zSAurL2hY",
+    "nBD6XJWkaPk",
+    "8PCtk9OV-sk",
+    "fhxXy0P7gkc",
+    "QdWNTNuOxso",
+    "zM3H-bUNvUg",
+    "5AeDNw4kxu4",
+    "70D3Legd1kc",
+    "lEJ-qc82YG4",
+    "HpHE4oPReO4",
+    "nlCvYs1BrMo",
+    "7c7Exh_PRn8",
+    "p0Lk-mkOOow",
+    "ZS3Ez_mHsqo",
+    "uc6Q1l11MhY",
+    "b2Az7_lLh3g",
+    "Hsgx4IVyIEA",
+    "9bxccQwHyro",
+    "UF8uR6Z6KLc",
+    "lLC75gPigTQ",
+    "LuJKrTGKFpI",
+    "Iw9u5XO2uf0",
+    "wuUK-mmpiZY",
+    "S2aqST-Fbqk",
+    "KQG282CRC5k",
+    "LlCwHnp3kL4",
+    "1RyQjF7cH2Y",
+    "Di0mvQAX8dE",
+    "Jr4GyBOhWrI",
+    "4mjPt7cZW1k",
+    "Ump6rmktf3k",
+    "UibfDUPJAEU",
+    "_VKIsD3MYNA",
+    "8Rgn-TskeQI",
+    "vu-_XMeo1tk",
+    "vrDAInX2KxQ",
+    "Y_H1reEGV0E",
+    "RDDDlBReyjI",
+    "JdKukj8yn0c",
+    "1jlZwuedH-8",
+    "YScfNNBNSZE",
+    "WIYpkGJCGdw",
+    "svhqSyrUl1Q",
+    "JrXECILbeUg",
+    "m3m7cUuJqW8",
+    "0FGlsuTnt_U",
+    "97hq9hrzXDU",
+    "KGoMpPW_y0Q",
+    "0oI64NONYkk",
+    "1VBw__D1UFE",
+    "7EhcGw5A13k",
+    "Jr4LC1q1N_g",
+    "el7hxpsFaQ8",
+    "4npS2JMGQa8",
+    "hpJnqGf2p9Q",
+    "YcMtyo2pYXo",
+    "xUolVTrixqE",
+    "pqWUuYTcG-o",
+    "fK_w3hcSCeI",
+    "1CN_oOl3uPE",
+    "SHsXnOlbVK8",
+    "PIbV8ux2FkA",
+    "VvbXisqYFKU",
+    "OeQf-eXBbzE",
+    "wZ1SSZP3w0w",
+    "zcScv_MVj2Y",
+    "IsfRRADxqBQ",
+    "lpzhRyUsGTE",
+    "iPqzTbK3ydU",
+    "--WWvrwrIp0",
+    "jDaZu_KEMCY",
+    "bQ9TYrkHWDo",
+    "JWE4ba_0was",
+    "jhUeCIWlFmc",
+    "G1qD4r2QL9Y",
+    "ELC_e2QBQMk",
+    "rkurboo-4-Y",
+    "WFzdf0eCbZE",
+    "s_awnXxt17U",
+    "rn9w21GUxcc",
+    "RBQIO5lyfuE",
+    "baIlinqoExQ",
+    "qD8NzzzeAp0",
+    "O7XBDYy8Eew",
+    "7l72QC0UwCc",
+    "iA7B06-3PM8",
+    "dcZQqST3vsE",
+    "Bpd3raj8xww",
+    "yhhuSXlzi_c",
+    "yt97AoJYTL8",
+    "6Pd6DmIoq5c",
+    "kkLUneUgiI8",
+    "s2rrYwI72jw",
+    "OXu0VrmvO9M",
+    "K7yxuQ8ZMc4",
+    "3NalKesnp1I",
+    "efpUpU55s5A",
+    "9ge2LQdtIRE",
+    "EDs-UOoU6zQ",
+    "npfQcvUcQYM",
+    "QtpJ2krLO-Y",
+    "MfNapDOG_gU",
+    "WIf_YUpp-vE",
+    "aZplMJMOfNg",
+    "3lIUVGLkJKA",
+    "IvbhVPLS2fM",
+    "ivZe7ZjDOR8",
+    "tO0HlWpxV8M",
+    "cKgvjDRKa7w",
+    "rBzz72tBN5Y",
+    "cvB0pT2Eo-Y",
+    "q4eqjE6ZLaE",
+    "GJ53htckLZc",
+    "ft42fIka-qc",
+    "xY6Wh_Znljs",
+    "QuM-zrCJTGU",
+    "YJMHu126yB4",
+    "EBM2wxw_834",
+    "GpR_xk-DWsQ",
+    "BmYv8XGl-YU",
+    "yCKgL42RG74",
+    "xnw-QUnSWts",
+    "Cs5E2LcH4G4",
+    "8EUX0DzJmKM",
+    "-hm9RzZOpYY",
+    "oXEQ8r-8C9Y",
+    "wFIo795BXb4",
+    "L3gZplooDV0",
+    "eTjBgHIHaHU",
+    "TFCChM2fliE",
+    "6licLESffrk",
+    "pEPLWygiRJk",
+    "oknlDjUio0Y",
+    "gW9kR_VA7ZQ",
+    "GFg0rqWE9O0",
+    "IhDaSKWEzwA",
+    "ckAwNx5XBhQ",
+    "lTHplvVXik8",
+    "rBt-r3QeIK0",
+    "mQyOqiTWE_8",
+    "PjYC2PjCimo",
+    "NgzcOUz2yp8",
+    "DptFY_MszQs",
+    "RrJL_JibHQQ",
+    "Mx1rpgn4wG8",
+    "qpfM1mVkIk4",
+    "C4LqyanLSTI",
+    "PPQ83oD8w68",
+    "duW9YWQz1fI",
+    "BheBbnWtaRc",
+    "bXPcptTs5gE",
+    "1b2LfAGkkpk",
+    "bkh-oLCaXSY",
+    "CsF9q1H_a-s",
+    "OURrEmTnX50",
+    "qcmJuK9u7pk",
+    "F2EUshsTILQ",
+    "DFyJgOAap2c",
+    "JiHidcFG7fA",
+    "utwfvRQLwwo",
+    "wEL11GbwRNE",
+    "yxatHoVI7JU",
+    "pHmFGjjbyPQ",
+    "F3fCktnkBbc",
+    "SGbSH5dJDfE",
+    "LZfmM5ha8V8",
+    "sS1psyud7AU",
+    "U6M2b5ZID_c",
+    "Wiymp51L8pA",
+    "wzhsT3ojyzo",
+    "E5uhafwbHbo",
+    "R2EvtV2Zv9o",
+    "y558VFY4frg",
+    "LcZMk_73fzA",
+    "OZl4ckH5Sc0",
+    "Uw3Q6vIjnzA",
+    "d54wWnSfJWU",
+    "dERxplKRGuQ",
+    "IPh74wReu-Y",
+    "sXZseZ82Wlg",
+    "NieWG7UgFWY",
+    "_Nq4Z5i7lcs",
+    "bnJm0C4SJKI",
+    "oA7KSmBVF2I",
+    "r7R8ewU1Wqc",
+    "uoIVGSqtS3o",
+    "IQuBEfxcD1s",
+    "JETjrBMhjlU",
+    "CVPGNbkFx8A",
+    "AkndNlkj2xo",
+    "k7u5O7DJ6JU",
+    "XUme3-gV8wE",
+    "nL3tF2hl7ho",
+    "t53HghVhSnI",
+    "gCKAYv76fFY",
+    "d_M4CCx4J3U",
+    "Z-9TJB7x0L8",
+    "OBG50aoUwlI",
+    "cv4G6eBMB58",
+    "6VpE3FuH2h0",
+    "K-aBtWowinI",
+    "m160sOqUip8",
+    "waWZoUL7PvM",
+    "WYH02K0stHE",
+    "2C2VJwGBRRw",
+    "okh8DiRBNwI",
+    "wii-EWgHNv8",
+    "BO1hINodxwQ",
+    "Pf6Cx7yQ97E",
+    "907yEkALaAY",
+    "n7nH6KYbFuw",
+    "hwGNV2XkaVI",
+    "IIRedj0m_qc",
+    "qWHMvLLpEek",
+    "4h3sOg8lt4Y",
+    "RkdXaCpPpE0",
+    "zPx5N6Lh3sw",
+    "Mk_3nHupnWg",
+    "PAEfh_xlBrw",
+    "k6-VxRCxH5s",
+    "PSwItM6ojYI",
+    "DvakVP8T9v0",
+    "nRN9FwWQY8w",
+    "JA7xpOOwwJE",
+    "kt1_PqhkaAg",
+    "RuapqMaWrH4",
+    "ddlzIh_qr2o",
+    "TWO7wTWaWAE",
+    "qT6ScftAtLc",
+    "VQCZJm2ZsLg",
+    "wC2Eq_XDnB4",
+    "Cy3KbmQ2UZM",
+    "kep2oGX5LVw",
+    "Ip6elrhBquw",
+    "_D1X236iG44",
+    "hRERx_q-nFM",
+    "i99zRuiCgIU",
+    "ady66V5Ua8U",
+    "gTiTt3sDDXU",
+    "2XibKJgLNMs",
+    "qtUSJ2k9l_A",
+    "M0c5oscVHEI",
+    "A1x7YsQmXxc",
+    "8xHbIpuK9GA",
+    "9ACD7b7qOyI",
+    "nZSHaelZd0E",
+    "uj0jzLYuPKs",
+    "rsDOnph6SLE",
+    "w49J8ED04-w",
+    "QJqtgtI0NzM",
+    "A0aC64PBigQ",
+    "P5umZXVZdyo",
+    "95N_spFNEkY",
+    "JfSG9G4KJUc",
+    "qqAfIf_SgEc",
+    "7bjSB_bl4so",
+    "wINVEBiCxMw",
+    "ZjkggAVPYWs",
+    "aF9vyPytuzQ",
+    "MM8Dca-QZSU",
+    "oibugfjsYt4",
+    "969i7d4g_ZE",
+    "MTZESy1Q9Ec",
+    "LphzDlYlqpk",
+    "jYjLrcozUjM",
+    "YXOZU9AIDNI",
+    "CerMUvEKEtU",
+    "OZ2S5qSE0F8",
+    "Q9kQZm955Yw",
+    "CZ-Bu3mcufM",
+    "r-ksS1FwCmE",
+    "R2xB8wJH808",
+    "hne-vfqB1VA",
+    "SS_vT5huox8",
+    "cHuNvoZzIkg",
+    "AzeStTJfL2M",
+    "JeAqNmyiQjo",
+    "ivR9vBVPVQE",
+    "xGHiCNG6GFE",
+    "rVkJhxeD6Lk",
+    "_NshpVB6rik",
+    "a3VDdlFaytk",
+    "ZJFg7eopln4",
+    "qQcV-pUO5pw",
+    "4ZyYui6oQHA",
+    "Yq8JHDspgMw",
+    "-ref66IgVQ4",
+    "E_HX6lhtXY4",
+    "Drvzw8o7w1A",
+    "OU1XDJsVOTs",
+    "BUN0sSa2e9c",
+    "Vz8nTXFL1lc",
+    "PGr0omGu5zA",
+    "yoCGLnA3XDQ",
+    "cjop49Ba_34",
+    "7kKjRQQ8hMI",
+    "ziF5uHUOD3k",
+    "vgx1VR3XHQ4",
+    "8DuxYmwmgUM",
+    "u_VDerhPBpc",
+    "nFlgR9Ro650",
+    "gSEkmlML1ek",
+    "030tVbNxQOQ",
+    "VfORrYGIoCQ",
+    "-ZoY2tulB5o",
+    "TRgO2l5ApIY",
+    "sO47LUtyunc",
+    "3tpnJmCCBdw",
+    "Lsg4UpixdUs",
+    "9UW6jnkiRQE",
+    "hUe0cGHOOo8",
+    "zIqP9I-CMBg",
+    "MzvAVD8y8vw",
+    "6C39FDaNXy8",
+    "Av7urfSgh8Y",
+    "bEllkUyQLC4",
+    "ZxqvOODccxQ",
+    "FwqdB7FMVFg",
+    "aFF6Oduqj28",
+    "VfniP8DMFG0",
+    "RclQrCegc0Y",
+    "XgbCj2QJc28",
+    "mybIGDKeWoE",
+    "edWPU2OLtp8",
+    "tYjHngOT4Gs",
+    "r5G610E-rQ0",
+    "DbZALsDfLuU",
+    "uDYh3LjZZdY",
+    "W4uBByb4R4k",
+    "AFPeVrw2iR0",
+    "LigMEU_w3IU",
+    "tean4Mwejw8",
+    "HpWY-dGY6Hk",
+    "a6nKw5FYHuU",
+    "JVL4xyvqU3A",
+    "3YN6asK2ixw",
+    "CQVoXVLin7o",
+    "FN2WE6B2LEs",
+    "ShQQi-e-wAA",
+    "xbprRn8bgU4",
+    "iMgWJD8a2Xc",
+    "T2Bw0D460wQ",
+    "2w8C2Y0ppH4",
+    "AEpVTWGrDzc",
+    "doSavATy0dg",
+    "kZr-VE8r88U",
+    "GRV5gTRjan0",
+    "eQHOcISxPII",
+    "gBP7_BNj7NY",
+    "7cYt9JC1hKA",
+    "9foPV3IGWhY",
+    "_kFexLYRGrA",
+    "mKCp3Y8rFPU",
+    "4RLZWWjtKSE",
+    "RitoybPdTQ0",
+    "EmM6P1E4_kY",
+    "E8YnnN2YH68",
+    "qgLDfUm4y_o",
+    "yHTNvLC1c4A",
+    "MkQToKsUsts",
+    "JNuNWqVP3jM",
+    "sPEQQriAh3Y",
+    "1UFqxS_OEa0",
+    "BX7BeTj5ubU",
+    "3Kdlyc48aM4",
+    "Lsc_83Jjpng",
+    "sacvcQN9_VM",
+    "dSj2CZMNskY",
+    "ktWQU0mg0Xk",
+    "_ATv-h794RI",
+    "bLR0S6yUVYY",
+    "wCm6EkloHEg",
+    "YV87R54LYtc",
+    "uJNiTxNBcP4",
+    "jyWC890nP5w",
+    "sovjfABcx9s",
+    "XFFgvWwcptk",
+    "RDDZgpY8iZM",
+    "9DDNZJI1wxs",
+    "bFxFA5IJGH0",
+    "q86BluxipWI",
+    "WfdsLFc9CQ0",
+    "9KKZemMdGUs",
+    "CL8-MBe_9Oo",
+    "Iy7DjozrXcg",
+    "end02JFaN00",
+    "JgUDjixWB5I",
+    "iqm-XEqpayc",
+    "rjQkGLJnZFM",
+    "uLkUoeMNeeY",
+    "RcehZ3CjedU",
+    "T7mDzhs6mSI"
+  ],
+  "additions": [
+    {
+      "id": "gjPrG6hjwzE",
+      "title": "Jennie Teasdale的UNE 2023致詞：學習不在畢業時停止",
+      "originalTitle": "Jennie Teasdale addresses a UNE graduation ceremony",
+      "description": "澳洲新英格蘭大學官方影片，記錄Jennie Teasdale在2023年秋季畢典的致詞；官方說明指該批典禮於4月28至29日在Armidale舉行，影片6月上架。她以持續學習、看見機會與珍惜人際連結為主軸，適合台灣學生思考大學之外還想參與什麼。這是歷史演講與個人觀點，並非當期招生或職涯成果保證。",
+      "country": "澳洲",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "University of New England, Australia",
+      "channelId": "UCrseezvM_IFGLwkH706XHnw",
+      "publishedAt": "2023-06-13T21:01:56-07:00",
+      "duration": "PT861S",
+      "thumbnail": "https://i.ytimg.com/vi/gjPrG6hjwzE/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gjPrG6hjwzE",
+      "featured": false,
+      "recommended": false,
+      "priority": 600,
+      "verifiedAt": "2026-12-26T04:00:55.762Z",
+      "collectedAt": "2026-12-26",
+      "status": "published"
+    },
+    {
+      "id": "8Fzrcja2Abg",
+      "title": "Aiden的愛丁堡2026畢業致詞：在提問與友誼中找到歸屬",
+      "originalTitle": "Graduations summer 2026 - Aiden's reflective speech to fellow graduates",
+      "description": "愛丁堡大學官方2026年暑期畢業影片中，Aiden Lyons回顧初到校園時對交友與課業的不安，以及同儕、導師與共同完成專題帶來的連結。適合台灣學生思考出發後想如何參與學習社群，而不只比較城市距離。這是校方發布的畢業生個人分享，非本刊新訪談；不保證每位學生相同的住宿、友誼或適應結果。",
+      "country": "英國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "The University of Edinburgh",
+      "channelId": "UCZv8UXOfXHaQaalmp7AMLwg",
+      "publishedAt": "2026-07-14T03:47:53-07:00",
+      "duration": "PT472S",
+      "thumbnail": "https://i.ytimg.com/vi/8Fzrcja2Abg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=8Fzrcja2Abg",
+      "featured": false,
+      "recommended": false,
+      "priority": 601,
+      "verifiedAt": "2026-12-26T03:58:11.721Z",
+      "collectedAt": "2026-12-26",
+      "status": "published"
+    },
+    {
+      "id": "tugtRd0pz48",
+      "title": "Ellen的愛丁堡2025畢業致詞：成長不必和別人同速",
+      "originalTitle": "Graduations summer 2025 - Ellen’s inspirational speech to fellow graduates",
+      "description": "愛丁堡大學官方2025年暑期影片，收錄神學院畢業生Ellen Breen向同屆同學的致詞。她談到與他人成就比較、經過挑戰與累積成長，也感謝支持學生的人。適合台灣學生把觀看後的問題留給自己：哪些進展值得記下，而不必照著別人的時間表？這是2025年歷史分享，不是新的就業統計或成功承諾，也不以名校校友故事推定個人結果。",
+      "country": "英國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "The University of Edinburgh",
+      "channelId": "UCZv8UXOfXHaQaalmp7AMLwg",
+      "publishedAt": "2025-07-09T05:26:44-07:00",
+      "duration": "PT434S",
+      "thumbnail": "https://i.ytimg.com/vi/tugtRd0pz48/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tugtRd0pz48",
+      "featured": false,
+      "recommended": false,
+      "priority": 602,
+      "verifiedAt": "2026-12-26T03:58:10.958Z",
+      "collectedAt": "2026-12-26",
+      "status": "published"
+    },
+    {
+      "id": "_Hsfp1GQa-U",
+      "title": "Hsieh Tsun-yan的NUS 2012致詞：對新經驗保持開放",
+      "originalTitle": "I wish for you to be open to new experiences - Hsieh Tsun-yan Commencement Address",
+      "description": "NUS商學院官方影片記錄Hsieh Tsun-yan於2012年7月6日向畢業班致詞，影片8月上架。他談到認識自己的盲點、對新經驗保持開放、參考不同利害關係人的觀點，以及行動中的倫理。適合台灣學生練習從不同角度提出問題。這是歷史商學演講的個人觀點，不能把片中當年的職稱、職場案例或書籍預購資訊當成現況。",
+      "country": "新加坡",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "NUS Business School",
+      "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+      "publishedAt": "2012-08-14T23:16:24-07:00",
+      "duration": "PT1029S",
+      "thumbnail": "https://i.ytimg.com/vi/_Hsfp1GQa-U/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=_Hsfp1GQa-U",
+      "featured": false,
+      "recommended": false,
+      "priority": 603,
+      "verifiedAt": "2026-12-26T03:58:10.361Z",
+      "collectedAt": "2026-12-26",
+      "status": "published"
+    },
+    {
+      "id": "Bst4I-KpRDs",
+      "title": "Christopher Wong的NUS 2023致詞：努力，也要守住誠信",
+      "originalTitle": "Commencement Guest Speaker Speech by Christopher Wong",
+      "description": "NUS商學院官方2023年上架的Christopher Wong畢業致詞，以毅力、誠信與勇於嘗試為三個主題，從職場觀察談選擇與責任。適合台灣學生思考，團體目標與個人原則出現張力時，還需要詢問哪些問題。這是講者的歷史職場觀點，非就業、升遷或收入保證，也不將他的職涯建議視為每位學生都必須遵循的規則。",
+      "country": "新加坡",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "NUS Business School",
+      "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+      "publishedAt": "2023-07-26T18:32:42-07:00",
+      "duration": "PT686S",
+      "thumbnail": "https://i.ytimg.com/vi/Bst4I-KpRDs/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=Bst4I-KpRDs",
+      "featured": false,
+      "recommended": false,
+      "priority": 604,
+      "verifiedAt": "2026-12-26T03:58:13.070Z",
+      "collectedAt": "2026-12-26",
+      "status": "published"
+    },
+    {
+      "id": "tsWu_Og5mn8",
+      "title": "LTU校園體驗短片：先問自己想了解哪一種學習",
+      "originalTitle": "想在高中階段就領略頂尖學府的魅力嗎？大學校園體驗不僅是參訪，更是深入國際學術殿堂的契機。透過實際參與校園生活、與全球學生互動，你能親身感受多元文化激盪，開拓未來升學的國際視野。這份親身體驗將成為你成長",
+      "description": "Peter頻道2026年12月26日發布的LTU商業關聯短片，以大學校園體驗與國際交流為題，說明導向索取最新方案。適合先列出想了解的課堂、互動與行前支援，再查當期正式內容。原頁標示AI，非經核實的學生實拍或見證；影片沒有可查核的日期、費用、學分與名額，不據此宣稱招生開放或保證成長。",
+      "country": "跨國",
+      "topic": "遊學體驗",
+      "sourceType": "peter",
+      "channelTitle": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "publishedAt": "2026-12-25T19:04:36-08:00",
+      "duration": "PT5S",
+      "thumbnail": "https://i.ytimg.com/vi/tsWu_Og5mn8/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=tsWu_Og5mn8",
+      "featured": false,
+      "recommended": false,
+      "priority": 605,
+      "verifiedAt": "2026-12-26T04:00:54.347Z",
+      "collectedAt": "2026-12-26",
+      "status": "published",
+      "format": "short"
+    }
+  ],
+  "label": "編輯精選",
+  "popularity": "Public lifetime views only: UNE149, Aiden1222, Ellen6695, Hsieh7281, Christopher1886, LTU7. No reliable recent velocity or global ranking. Historical speech collection covers Australia, UK and Singapore; Edinburgh and NUS each appear twice, geographic/institutional diversity limited and explicitly recorded.",
+  "captionReview": "Full native captions reviewed for all five external selected speeches. Source descriptions and captions support each brief, no new interviews or unsupported career claims. LTU has no captions; brief limited to title/description and visible AI label.",
+  "excluded": [
+    {
+      "id": "qUt1aCNzY4g",
+      "reason": "Captioned music interval; not embedded."
+    },
+    {
+      "id": "yoEezZD71sc",
+      "reason": "Caption coverage ends well before video duration; not used for this batch."
+    },
+    {
+      "id": "ZFCd4SCzJ_0",
+      "reason": "Alternative official speech retained as candidate, not selected."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "gjPrG6hjwzE",
+      "title": "Jennie Teasdale addresses a UNE graduation ceremony",
+      "channel": "University of New England, Australia",
+      "channelId": "UCrseezvM_IFGLwkH706XHnw",
+      "description": "UNE held its autumn 2023 graduation ceremonies on the Armidale campus from April 28-29.\n\nJennie Teasdale AM gave the occasional address at a ceremony for graduates of the UNE faculty of Humanities, Arts, Social Sciences and Education. \n\nJennie is a UNE alumna, educator and community leader who received an AM in 2019 for significant service to education, and to international relations. She has had a rich and varied career in the fields of education and sociology, with a particular focus on cross-cultural education, Indigenous development and sustainable development across the Pacific and Asia. \n\n#UNEgraduation\n\nConnect with the University of New England:\nWeb ► https://www.une.edu.au/​​ \nFacebook ► https://www.facebook.com/UniNewEngland​​ \nTwitter ► https://twitter.com/UniNewEngland\nInstagram ► https://www.instagram.com/UniNewEngland\nLinkedIn  ► https://www.linkedin.com/school/UniNewEngland",
+      "views": "149",
+      "publishedAt": "2023-06-13T21:01:56-07:00",
+      "seconds": "861",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/gjPrG6hjwzE",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "en"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-26T04:00:55.762Z"
+    },
+    {
+      "id": "8Fzrcja2Abg",
+      "title": "Graduations summer 2026 - Aiden's reflective speech to fellow graduates",
+      "channel": "The University of Edinburgh",
+      "channelId": "UCZv8UXOfXHaQaalmp7AMLwg",
+      "description": "Graduate Aiden Lyons delivers his student oration at our summer 2026 graduation ceremony 🎓\n\nSpeaking on behalf of his fellow graduates, Aiden reflects on the journey from first arriving at the University of Edinburgh - excited, uncertain, and full of questions - to becoming part of a community shaped by friendship, challenge and shared ambition.\n\nHe highlights what it took to get here: relearning how to learn after COVID, tackling projects that once seemed impossible (from code and systems to dissertations), and collecting the everyday moments that made Edinburgh feel like home.\n\nJoin us in celebrating the journey and successes of these new graduates as they step boldly into the next chapter of their lives 👏\n\nTake the first step in your extraordinary journey ➡️ https://study.ed.ac.uk/\n\n#university #universityofedinburgh #graduation #inspiration #alumni \n\n@edinschoolofinformatics",
+      "views": "1222",
+      "publishedAt": "2026-07-14T03:47:53-07:00",
+      "seconds": "472",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/8Fzrcja2Abg",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "ja",
+          "kind": "asr"
+        },
+        {
+          "language": "id",
+          "kind": "asr"
+        },
+        {
+          "language": "hi",
+          "kind": "asr"
+        },
+        {
+          "language": "es-US",
+          "kind": "asr"
+        },
+        {
+          "language": "iw",
+          "kind": "asr"
+        },
+        {
+          "language": "ta",
+          "kind": "asr"
+        },
+        {
+          "language": "bn",
+          "kind": "asr"
+        },
+        {
+          "language": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "language": "pl",
+          "kind": "asr"
+        },
+        {
+          "language": "ar",
+          "kind": "asr"
+        },
+        {
+          "language": "ru",
+          "kind": "asr"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "en-GB"
+        },
+        {
+          "language": "pa",
+          "kind": "asr"
+        },
+        {
+          "language": "te",
+          "kind": "asr"
+        },
+        {
+          "language": "uk",
+          "kind": "asr"
+        },
+        {
+          "language": "ml",
+          "kind": "asr"
+        },
+        {
+          "language": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "language": "it",
+          "kind": "asr"
+        },
+        {
+          "language": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "language": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "language": "ko",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-26T03:58:11.721Z"
+    },
+    {
+      "id": "tugtRd0pz48",
+      "title": "Graduations summer 2025 - Ellen’s inspirational speech to fellow graduates",
+      "channel": "The University of Edinburgh",
+      "channelId": "UCZv8UXOfXHaQaalmp7AMLwg",
+      "description": "Graduate Ellen Breen from the School of Divinity delivers her inspirational graduation oration at our summer 2025 ceremony in McEwan Hall 🎓\n\nCelebrating the extraordinary history and the unique spirit of Edinburgh, Ellen highlights the remarkable alumni who came before them. \n\nDiscussing the common thread of dedication and perseverance that binds all successful individuals she encourages her fellow graduates to envision their own potential for greatness. \n\nJoin us in celebrating our new class of graduates, poised to become the next generation of groundbreakers and legends!\n\nTake the first step in your extraordinary journey ➡️ https://study.ed.ac.uk/\n\n#university #universityofedinburgh #graduation #inspiration #alumni #futurelegends \n\n@uoedivinity",
+      "views": "6695",
+      "publishedAt": "2025-07-09T05:26:44-07:00",
+      "seconds": "434",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/tugtRd0pz48",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "en-GB"
+        }
+      ],
+      "verifiedAt": "2026-12-26T03:58:10.958Z"
+    },
+    {
+      "id": "_Hsfp1GQa-U",
+      "title": "I wish for you to be open to new experiences - Hsieh Tsun-yan Commencement Address",
+      "channel": "NUS Business School",
+      "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+      "description": "Former McKinsey MD (SEA and Canada), Chairman and Lead Counsellor of LinHart Group, and Provost Chair Professor (Practice Track) of Management Hsieh Tsun-yan, addresses NUS Business School's Class of 2012 graduates during their commencement ceremony on July 6.",
+      "views": "7281",
+      "publishedAt": "2012-08-14T23:16:24-07:00",
+      "seconds": "1029",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/_Hsfp1GQa-U",
+        "width": 480,
+        "height": 360
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "ja",
+          "kind": "asr"
+        },
+        {
+          "language": "id",
+          "kind": "asr"
+        },
+        {
+          "language": "hi",
+          "kind": "asr"
+        },
+        {
+          "language": "es-US",
+          "kind": "asr"
+        },
+        {
+          "language": "iw",
+          "kind": "asr"
+        },
+        {
+          "language": "ta",
+          "kind": "asr"
+        },
+        {
+          "language": "bn",
+          "kind": "asr"
+        },
+        {
+          "language": "fr-FR",
+          "kind": "asr"
+        },
+        {
+          "language": "pl",
+          "kind": "asr"
+        },
+        {
+          "language": "ar",
+          "kind": "asr"
+        },
+        {
+          "language": "ru",
+          "kind": "asr"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "pa",
+          "kind": "asr"
+        },
+        {
+          "language": "ml",
+          "kind": "asr"
+        },
+        {
+          "language": "nl-NL",
+          "kind": "asr"
+        },
+        {
+          "language": "it",
+          "kind": "asr"
+        },
+        {
+          "language": "pt-BR",
+          "kind": "asr"
+        },
+        {
+          "language": "de-DE",
+          "kind": "asr"
+        },
+        {
+          "language": "ko",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-26T03:58:10.361Z"
+    },
+    {
+      "id": "Bst4I-KpRDs",
+      "title": "Commencement Guest Speaker Speech by Christopher Wong",
+      "channel": "NUS Business School",
+      "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+      "description": "Full speech by Mr Christopher Wong, Head of Assurance at Ernst & Young Singapore.",
+      "views": "1886",
+      "publishedAt": "2023-07-26T18:32:42-07:00",
+      "seconds": "686",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/Bst4I-KpRDs",
+        "width": 1280,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "verifiedAt": "2026-12-26T03:58:13.070Z"
+    },
+    {
+      "id": "tsWu_Og5mn8",
+      "title": "想在高中階段就領略頂尖學府的魅力嗎？大學校園體驗不僅是參訪，更是深入國際學術殿堂的契機。透過實際參與校園生活、與全球學生互動，你能親身感受多元文化激盪，開拓未來升學的國際視野。這份親身體驗將成為你成長",
+      "channel": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "description": "想在高中階段就領略頂尖學府的魅力嗎？大學校園體驗不僅是參訪，更是深入國際學術殿堂的契機。透過實際參與校園生活、與全球學生互動，你能親身感受多元文化激盪，開拓未來升學的國際視野。這份親身體驗將成為你成長路上最珍貴的養分，幫助你評估職涯方向，探索未來的無限可能。想了解更多海外學習方案，歡迎私訊索取最新活動簡章，或直接加入官方 LINE 諮詢\n\n國際交換 海外學習 短期交換 美國公立高中交換生 寒暑假課程 海外入班 大學校園體驗 寄宿家庭 國際交流 英文學習 青少年遊學 學習歷程 行前準備 海外生活 加拿大遊學 英國遊學 美國高中 交換學生 國際教育 LTU",
+      "views": "7",
+      "publishedAt": "2026-12-25T19:04:36-08:00",
+      "seconds": "5",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/tsWu_Og5mn8",
+        "width": 405,
+        "height": 720
+      },
+      "thumbnailStatus": 200,
+      "captions": [],
+      "verifiedAt": "2026-12-26T04:00:54.347Z"
+    }
+  ]
+}
