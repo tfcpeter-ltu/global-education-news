@@ -1,0 +1,24 @@
+{
+  "businessDate": "2026-12-27",
+  "actualReviewDateTaipei": "2026-12-28",
+  "beforeScholarshipSubmit": {
+    "method": "Native official-page DOM readback; snapshots retained in OneDrive resume-20261228 artifact directory",
+    "total": 376,
+    "totalUrl": "https://globalednews.com/scholarships/",
+    "sources": [
+      {"url": "https://master-telme.fr/", "finding": "Cohort 2027-2029 campaign October3 2026 through January10 2027 at12:00 France time."},
+      {"url": "https://www.ectplus.eu/application-enrolment/timeline-application-process/", "finding": "Eligibility deadline January15 precedes March1 scholarship deadline; mandatory first stage retained in copy."},
+      {"url": "https://www.master-sucat.eu/how-to-apply/", "finding": "2027-2029 intake marked OPEN; February19 2027 23:59 Brussels; degree fields and English B2 retained."}
+    ],
+    "copyAdjustment": "Replace 今日收錄 with 12月27日查核收錄 in Instagram/LinkedIn catchup copy; keep business-date card and original successful Threads text."
+  },
+  "afterPublicationSupplement": {
+    "method": "Official web pages read December28 Taipei; this supplementary review is not backdated as prepublication evidence",
+    "sources": [
+      {"url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries", "finding": "Taiwan remains in Region5 high-income countries and territories; specific action conditions apply."},
+      {"url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-b/key-action-2/erasmus-mundus-action", "finding": "EMJM students recruited worldwide; selection belongs to programme consortium and awards are competitive."},
+      {"url": "https://www.ectplus.eu/costs-funding/erasmus-mundus-scholarships-erasmus/", "finding": "Worldwide applicants; fees, participation costs, insurance and monthly EUR1400; residence/activity conditions retained."}
+    ],
+    "limitations": "Supplementary TELME application guide showed bot check; SuCat fee page unavailable through web search tool. Do not claim these pages were freshly read in this supplement; original December27 funding-source evidence remains preserved."
+  }
+}

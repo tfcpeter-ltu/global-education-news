@@ -1,0 +1,40 @@
+{
+  "checkedAt": "2026-12-27T19:24:22.439Z",
+  "businessDate": "2026-12-27",
+  "status": "BLOCKED_MONTHLY_LINK_QUOTA",
+  "remaining": 4,
+  "mainPage": "LTUOSSDTaiwan",
+  "newPageId": "61595164194381",
+  "observedMessage": "你這個月已用完全部8個 Facebook 連結",
+  "remainingLinks": 0,
+  "attempts": [
+    {
+      "page": "LTUOSSDTaiwan",
+      "campaign": "news",
+      "result": "Returned to composer with 0 links remaining; no success ID; refreshed public history shows no matching post."
+    },
+    {
+      "page": "61595164194381",
+      "campaign": "new-facebook-page",
+      "result": "Returned to composer with 0 links remaining; no success ID; refreshed public history shows no matching post."
+    }
+  ],
+  "notAttempted": [
+    "main scholarship",
+    "main study-abroad"
+  ],
+  "photoFirst": {
+    "main": {
+      "photoReadyAt": "2026-12-27T19:15:27.257Z",
+      "copyFilledAt": "2026-12-27T19:15:27.522Z"
+    },
+    "newPage": {
+      "photoReadyAt": "2026-12-27T19:21:09.805Z",
+      "copyFilledAt": "2026-12-27T19:21:21.124Z"
+    }
+  },
+  "formatApproval": "PENDING: prior date-specific no-link approvals do not extend to this batch.",
+  "autoReview": "Earlier composer-read holds resolved by explicit user 都要发布 and successful native access. Transient control-target reviews resolved by fresh read-only state; no current approval-review block on social access.",
+  "evidenceDirectory": "OneDrive deliverables/2026-12-27/resume-20261228",
+  "noRetry": true
+}

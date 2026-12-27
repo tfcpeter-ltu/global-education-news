@@ -2,7 +2,7 @@
   "date": "2026-12-27",
   "startedAt": "2026-12-27T04:57:38+08:00",
   "status": "INCOMPLETE",
-  "currentPhase": "BLOCKED_NATIVE_FACEBOOK_INSTAGRAM_LINKEDIN",
+  "currentPhase": "BLOCKED_FACEBOOK_MONTHLY_LINK_QUOTA",
   "baselineCommit": "76d112044c6081dc44a6f6a8675597279b8087db",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -604,6 +604,163 @@
           "copy": "最新環球教育新聞\n留學選校別只看排名：南加大排名資料案陪審團裁賠，校方將上訴。先核對統計母體、授課方式與費用，不把學院名次直接當成每個課程的保證。\nhttps://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/"
         }
       ]
+    },
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "id": "DhdpIPUAoMY",
+      "publicUrl": "https://www.instagram.com/p/DhdpIPUAoMY/",
+      "publishedAt": "2026-12-27T19:08:08.000Z",
+      "verifiedAt": "2026-12-27T19:12:00.770Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/instagram-news.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:12:00.770Z",
+      "mediaKind": "uploaded-photo",
+      "copyVersion": "2026-12-27-v2",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "id": "7543030676556558336",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543030676556558336/",
+      "publishedAt": "2026-12-27T19:10:56.024Z",
+      "publishedAtSource": "LinkedIn activity ID timestamp; native UI shows just now",
+      "verifiedAt": "2026-12-27T19:12:00.771Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/linkedin-news.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "account": "peter-chen-26a754228",
+      "articleUrl": "https://globalednews.com/news/usc-rossier-rankings-verdict-student-choice-2026/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:12:00.771Z",
+      "mediaKind": "uploaded-photo",
+      "copyVersion": "2026-12-27-v2",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "id": "DhdplfMAOVg",
+      "publicUrl": "https://www.instagram.com/p/DhdplfMAOVg/",
+      "publishedAt": "2026-12-27T19:12:07.000Z",
+      "verifiedAt": "2026-12-27T19:13:39.905Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/instagram-study-abroad.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:13:39.905Z",
+      "mediaKind": "uploaded-photo",
+      "copyVersion": "2026-12-27-v2",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "id": "7543031376166711296",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E8%A9%95%E4%BC%B0%E8%8B%B1%E5%9C%8B%E7%95%99%E5%AD%B8%E8%B3%87%E6%BA%90%E5%8F%AF%E4%BB%A5%E5%BE%9E%E5%9C%96%E6%9B%B8%E9%A4%A8%E7%9A%84%E5%AF%A6%E9%9A%9B%E4%BD%BF%E7%94%A8%E6%A2%9D%E4%BB%B6%E9%96%8B%E5%A7%8B-%E8%82%AF%E7%89%B9%E5%A4%A7%E5%AD%B8templeman-library-share-7543031376166711296-m7Ky/",
+      "publishedAt": "2026-12-27T19:13:42.824Z",
+      "publishedAtSource": "LinkedIn share ID timestamp",
+      "verifiedAt": "2026-12-27T19:15:00.929Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/linkedin-study-abroad.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "account": "peter-chen-26a754228",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:15:00.929Z",
+      "mediaKind": "uploaded-photo",
+      "copyVersion": "2026-12-27-v2",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "id": "Dhdp9IlAc3E",
+      "publicUrl": "https://www.instagram.com/p/Dhdp9IlAc3E/",
+      "publishedAt": "2026-12-27T19:15:21.000Z",
+      "verifiedAt": "2026-12-27T19:18:01.857Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/instagram-taiwan-universities.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:18:01.857Z",
+      "mediaKind": "uploaded-photo",
+      "copyVersion": "2026-12-27-v2",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "id": "7543032468145324034",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E6%A0%A1%E5%9C%92%E5%8F%83%E8%A8%AA%E7%9A%84%E7%AC%AC%E4%B8%80%E6%AD%A5%E6%98%AF%E6%8A%8A%E5%AD%B8%E6%A0%A1%E5%90%8D%E7%A8%B1%E6%8F%9B%E6%88%90%E4%B8%80%E6%A2%9D%E5%8F%AF%E8%B5%B0%E7%9A%84%E8%B7%AF%E7%B7%9A-%E4%B8%AD%E5%A4%AE%E5%A4%A7%E5%AD%B8%E5%AD%B8%E7%B3%BB%E5%9C%B0%E5%9C%96%E6%B8%85%E8%8F%AF%E6%A0%A1%E5%8D%80%E5%9C%B0%E5%9C%96%E8%88%87%E9%99%BD%E6%98%8E%E4%BA%A4%E5%A4%A7%E9%99%BD%E6%98%8E%E6%A0%A1%E5%8D%80%E5%9C%96-share-7543032468145324034-JkDk/",
+      "publishedAt": "2026-12-27T19:18:03.172Z",
+      "publishedAtSource": "derived from native share ID",
+      "verifiedAt": "2026-12-27T19:20:58.291Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/linkedin-taiwan-universities.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "account": "peter-chen-26a754228",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:20:58.291Z",
+      "mediaKind": "uploaded-photo",
+      "copyVersion": "2026-12-27-v2",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "id": "DhdqlUXgapX",
+      "publicUrl": "https://www.instagram.com/p/DhdqlUXgapX/",
+      "publishedAt": "2026-12-27T19:20:49.000Z",
+      "verifiedAt": "2026-12-27T19:21:38.043Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/instagram-scholarship.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "copyVersion": "2026-12-27-v3-catchup",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:21:38.043Z",
+      "mediaKind": "uploaded-photo",
+      "businessDate": "2026-12-27",
+      "latePublication": true
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "id": "7543033587265351682",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543033587265351682/",
+      "publishedAt": "2026-12-27T19:22:29.991Z",
+      "publishedAtSource": "derived from native activity ID",
+      "verifiedAt": "2026-12-27T19:22:49.453Z",
+      "mediaEvidence": "docs/social-posts/2026-12-27/linkedin-scholarship.jpg",
+      "status": "PUBLISHED",
+      "mediaStatus": "VERIFIED",
+      "copyVersion": "2026-12-27-v3-catchup",
+      "account": "peter-chen-26a754228",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "imageCount": 1,
+      "mediaVerifiedAt": "2026-12-27T19:22:49.453Z",
+      "mediaKind": "uploaded-photo",
+      "businessDate": "2026-12-27",
+      "latePublication": true,
+      "additionalMediaEvidence": "docs/social-posts/2026-12-27/linkedin-scholarship-photo.jpg"
     }
   ],
   "preflight": {
@@ -936,13 +1093,20 @@
   "externalBlockers": [
     {
       "kind": "automatic-approval-review",
-      "status": "PENDING_REAUTHORIZATION",
-      "evidence": "docs/daily-checks/2026-12-27/platform-review-rejection.json"
+      "status": "RESOLVED_BY_EXPLICIT_REAUTHORIZATION",
+      "evidence": "docs/daily-checks/2026-12-27/platform-review-rejection.json",
+      "resolvedAt": "2026-12-27T19:24:22.439Z"
     },
     {
       "kind": "automatic-approval-review",
-      "status": "PENDING_REAUTHORIZATION",
-      "evidence": "docs/daily-checks/2026-12-27/facebook-review-rejection.json"
+      "status": "RESOLVED_BY_EXPLICIT_REAUTHORIZATION",
+      "evidence": "docs/daily-checks/2026-12-27/facebook-review-rejection.json",
+      "resolvedAt": "2026-12-27T19:24:22.439Z"
+    },
+    {
+      "kind": "facebook-monthly-link-quota",
+      "status": "BLOCKED",
+      "evidence": "docs/daily-checks/2026-12-27/resume-facebook-quota.json"
     }
   ],
   "deployment": {
@@ -993,21 +1157,24 @@
     "uiEvidence": "docs/daily-checks/2026-12-27/ui-acceptance.json",
     "rss": "weekly-feed.xml PASS; three new scholarships and news included"
   },
-  "nativeMainPostsPublished": 4,
+  "nativeMainPostsPublished": 12,
   "newFacebookPagePost": {
     "pageId": "61595164194381",
     "status": "NOT_PUBLISHED",
-    "reason": "Native Facebook composer read rejected by automatic approval review; no submit attempted"
+    "reason": "Native Facebook monthly quota 8/8 used, 0 links remaining; submission did not produce a success ID.",
+    "photoAttachedAt": "2026-12-27T19:21:09.805Z",
+    "copyAddedAt": "2026-12-27T19:21:21.124Z",
+    "photoReadyEvidence": "OneDrive deliverables/2026-12-27/resume-20261228/new-facebook-photo-ready.jpg"
   },
   "remainingNativePosts": {
     "facebook": 4,
-    "instagram": 4,
-    "linkedin": 4,
+    "instagram": 0,
+    "linkedin": 0,
     "threads": 0
   },
   "threadsScholarshipChain": "docs/social-posts/2026-12-27/threads-scholarship-chain.json",
   "websiteCompletedAt": "2026-12-27T06:05:32.779022+08:00",
-  "blockingSummary": "Automatic approval review rejected native Facebook, Instagram and LinkedIn composer reads. Exact reasons retained; no retry/bypass. Threads unaffected: all four main posts plus four scholarship continuation segments verified; one community reply verified.",
+  "blockingSummary": "Instagram4 and LinkedIn4 published and native text/photos verified on December28 Taipei. Existing Threads4 +4 scholarship children +QA1 preserved. Only Facebook4 remain: both pages monthly link quota 8/8 exhausted; batch-specific link-free format approval pending.",
   "privateHandoff": {
     "status": "PENDING_PREVIOUS_APPEND_REVIEW_HOLD",
     "readAt": "2026-12-27T06:05:32.779022+08:00",
@@ -1017,8 +1184,18 @@
   },
   "verification": {
     "status": "INCOMPLETE",
-    "checkedAt": "2026-12-27T06:05:57.995921+08:00",
-    "evidence": "docs/daily-checks/2026-12-27/verify-daily-delivery.log",
-    "remaining": "11 regular Facebook/Instagram/LinkedIn posts plus new Facebook page post; Threads4 and website pass"
+    "checkedAt": "2026-12-27T19:24:22.439Z",
+    "evidence": "docs/daily-checks/2026-12-27/verify-daily-delivery-resume.log",
+    "remaining": "3 main Facebook posts and 1 new Facebook page post only"
+  },
+  "resume": {
+    "authorization": "User explicitly: 都要发布。",
+    "businessDate": "2026-12-27",
+    "actualPublicationDateTaipei": "2026-12-28",
+    "checkedAt": "2026-12-27T19:24:22.439Z",
+    "baseCommit": "0a743f3",
+    "newVerifiedPosts": 8,
+    "latePublication": true,
+    "sourceReviewEvidence": "docs/daily-checks/2026-12-27/resume-source-review.json"
   }
 }
