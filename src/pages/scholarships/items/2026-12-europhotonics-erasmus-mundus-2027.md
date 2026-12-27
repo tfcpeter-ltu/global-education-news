@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "台灣相關理工學士可申請；2027年2月4日17:00巴黎時間截止，等於台北2月5日00:00。須符合課程與英語條件，競爭型獎學金不保證獲選。"
 country: "法國／德國／西班牙／芬蘭／立陶宛（依學程路徑）"
-level: "master"
+level: "碩士"
 funding: "學費及註冊費豁免；每月1,400歐元，最長24個月"
 deadline: "2027-02-04 17:00 巴黎（台北2027-02-05 00:00）"
 ---

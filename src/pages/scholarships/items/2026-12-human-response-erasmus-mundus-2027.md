@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "台灣相關學士可競爭跨葡萄牙、挪威及烏干達的人道應變碩士獎學金；須已完成學位並符合英語與文件條件。官方僅列截止日期，應提早送件。"
 country: "葡萄牙／挪威／烏干達"
-level: "master"
+level: "碩士"
 funding: "獎學金生免學程費用；每月1,400歐元；最長24個月"
 deadline: "2027-01-07（官方未標明時間／時區，請提早送件）"
 ---

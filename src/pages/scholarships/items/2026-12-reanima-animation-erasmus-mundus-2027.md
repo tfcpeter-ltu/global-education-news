@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "台灣動畫、影像等背景可競爭；現行合作地點為比利時、愛爾蘭與葡萄牙。2027年1月27日23:59 WET截止，台北為1月28日07:59。"
 country: "比利時／愛爾蘭／葡萄牙"
-level: "master"
+level: "碩士"
 funding: "全額學費與每月1,400歐元，最長24個月"
 deadline: "2027-01-27 23:59 WET（台北2027-01-28 07:59）"
 ---

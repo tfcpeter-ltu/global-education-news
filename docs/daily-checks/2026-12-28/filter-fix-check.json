@@ -1,0 +1,22 @@
+{
+  "checkedAt": "2026-12-28T05:59:36.336690+08:00",
+  "status": "PASS",
+  "cards": [
+    {
+      "slug": "2026-12-europhotonics-erasmus-mundus-2027",
+      "degree": "碩士",
+      "status": "開放中"
+    },
+    {
+      "slug": "2026-12-reanima-animation-erasmus-mundus-2027",
+      "degree": "碩士",
+      "status": "開放中"
+    },
+    {
+      "slug": "2026-12-human-response-erasmus-mundus-2027",
+      "degree": "碩士",
+      "status": "開放中"
+    }
+  ],
+  "method": "Built HTML article data attributes match actual degree/status filter option values; full bilingual and search regression will run in unchanged CI before deployment."
+}
