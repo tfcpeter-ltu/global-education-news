@@ -66,7 +66,7 @@
       "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543078200076300288/",
       "publishedAt": "2026-12-27T22:19:46.514Z",
       "publishedTimeSource": "LinkedIn native activity ID timestamp; native public readback shows just now",
-      "verifiedAt": "2026-12-27T22:20:08.432Z",
+      "verifiedAt": "2026-12-27T22:28:55.358Z",
       "articleUrl": "https://globalednews.com/scholarships/",
       "status": "PUBLISHED",
       "imageCount": 1,
@@ -74,8 +74,9 @@
       "mediaVerifiedAt": "2026-12-27T22:20:08.432Z",
       "mediaKind": "uploaded-photo",
       "mediaEvidence": "docs/social-posts/2026-12-28/linkedin-scholarship-image.png",
-      "textEvidence": "Full native public text and image read back",
-      "copyVersion": "2026-12-28-v1"
+      "textEvidence": "Full native public text reloaded after in-place degree clarification; ID and image preserved",
+      "copyVersion": "2026-12-28-v2-degree-clarification",
+      "qualificationClarifiedAt": "2026-12-27T22:28:55.358Z"
     }
   ],
   "newFacebookPagePost": null
