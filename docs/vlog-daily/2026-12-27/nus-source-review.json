@@ -1,0 +1,151 @@
+[
+  {
+    "id": "zmyIUMTSFeI",
+    "title": "C25 2026 Valedictorian Miss Koh Wen Si Gladys",
+    "channel": "NUS Business School",
+    "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+    "description": "",
+    "views": "32",
+    "publishedAt": "2026-10-20T18:26:56-07:00",
+    "seconds": "271",
+    "playability": {
+      "status": "OK",
+      "playableInEmbed": true,
+      "miniplayer": {
+        "miniplayerRenderer": {
+          "playbackMode": "PLAYBACK_MODE_PAUSED_ONLY",
+          "minimizedEndpoint": {
+            "clickTrackingParams": "CAAQu2kiEwjrrZbn2fKYAxVLSg8CHZWLLqvKAQTH3AdU",
+            "openPopupAction": {
+              "popup": {
+                "notificationActionRenderer": {
+                  "responseText": {
+                    "simpleText": "兒童專屬影片無法使用迷你播放器，輕觸播放鍵即可繼續播放內容"
+                  },
+                  "actionButton": {
+                    "buttonRenderer": {
+                      "text": {
+                        "simpleText": "瞭解詳情"
+                      },
+                      "trackingParams": "CAIQ8FsiEwjrrZbn2fKYAxVLSg8CHZWLLqs=",
+                      "command": {
+                        "clickTrackingParams": "CAIQ8FsiEwjrrZbn2fKYAxVLSg8CHZWLLqvKAQTH3AdU",
+                        "commandMetadata": {
+                          "webCommandMetadata": {
+                            "url": "//support.google.com/youtube/bin/answer.py?answer=9632097&nohelpkit=1&hl=zh-TW",
+                            "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                            "rootVe": 83769
+                          }
+                        },
+                        "urlEndpoint": {
+                          "url": "//support.google.com/youtube/bin/answer.py?answer=9632097&nohelpkit=1&hl=zh-TW",
+                          "target": "TARGET_NEW_WINDOW"
+                        }
+                      }
+                    }
+                  },
+                  "trackingParams": "CAEQuWoiEwjrrZbn2fKYAxVLSg8CHZWLLqs="
+                }
+              },
+              "popupType": "TOAST"
+            }
+          }
+        }
+      },
+      "contextParams": "Q0FJU0FnZ0M="
+    },
+    "embed": {
+      "iframeUrl": "https://www.youtube.com/embed/zmyIUMTSFeI",
+      "width": 1280,
+      "height": 720
+    },
+    "captions": [
+      {
+        "language": "ja",
+        "kind": "asr"
+      },
+      {
+        "language": "id",
+        "kind": "asr"
+      },
+      {
+        "language": "hi",
+        "kind": "asr"
+      },
+      {
+        "language": "es",
+        "kind": "asr"
+      },
+      {
+        "language": "iw",
+        "kind": "asr"
+      },
+      {
+        "language": "ta",
+        "kind": "asr"
+      },
+      {
+        "language": "bn",
+        "kind": "asr"
+      },
+      {
+        "language": "fr",
+        "kind": "asr"
+      },
+      {
+        "language": "pl",
+        "kind": "asr"
+      },
+      {
+        "language": "ar",
+        "kind": "asr"
+      },
+      {
+        "language": "ru",
+        "kind": "asr"
+      },
+      {
+        "language": "en",
+        "kind": "asr"
+      },
+      {
+        "language": "pa",
+        "kind": "asr"
+      },
+      {
+        "language": "te",
+        "kind": "asr"
+      },
+      {
+        "language": "uk",
+        "kind": "asr"
+      },
+      {
+        "language": "ml",
+        "kind": "asr"
+      },
+      {
+        "language": "nl",
+        "kind": "asr"
+      },
+      {
+        "language": "it",
+        "kind": "asr"
+      },
+      {
+        "language": "pt",
+        "kind": "asr"
+      },
+      {
+        "language": "de",
+        "kind": "asr"
+      },
+      {
+        "language": "ko",
+        "kind": "asr"
+      }
+    ],
+    "thumbnailStatus": 200,
+    "verifiedAt": "2026-12-27T04:01:34.370Z"
+  }
+]

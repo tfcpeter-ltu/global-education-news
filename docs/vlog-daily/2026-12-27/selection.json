@@ -1,0 +1,950 @@
+{
+  "date": "2026-12-27",
+  "baseline": "21803c29d09398ee25a4c6309631a1c270049b82",
+  "before": 398,
+  "after": 404,
+  "baselineIds": [
+    "8-zSAurL2hY",
+    "nBD6XJWkaPk",
+    "8PCtk9OV-sk",
+    "fhxXy0P7gkc",
+    "QdWNTNuOxso",
+    "zM3H-bUNvUg",
+    "5AeDNw4kxu4",
+    "70D3Legd1kc",
+    "lEJ-qc82YG4",
+    "HpHE4oPReO4",
+    "nlCvYs1BrMo",
+    "7c7Exh_PRn8",
+    "p0Lk-mkOOow",
+    "ZS3Ez_mHsqo",
+    "uc6Q1l11MhY",
+    "b2Az7_lLh3g",
+    "Hsgx4IVyIEA",
+    "9bxccQwHyro",
+    "UF8uR6Z6KLc",
+    "lLC75gPigTQ",
+    "LuJKrTGKFpI",
+    "Iw9u5XO2uf0",
+    "wuUK-mmpiZY",
+    "S2aqST-Fbqk",
+    "KQG282CRC5k",
+    "LlCwHnp3kL4",
+    "1RyQjF7cH2Y",
+    "Di0mvQAX8dE",
+    "Jr4GyBOhWrI",
+    "4mjPt7cZW1k",
+    "Ump6rmktf3k",
+    "UibfDUPJAEU",
+    "_VKIsD3MYNA",
+    "8Rgn-TskeQI",
+    "vu-_XMeo1tk",
+    "vrDAInX2KxQ",
+    "Y_H1reEGV0E",
+    "RDDDlBReyjI",
+    "JdKukj8yn0c",
+    "1jlZwuedH-8",
+    "YScfNNBNSZE",
+    "WIYpkGJCGdw",
+    "svhqSyrUl1Q",
+    "JrXECILbeUg",
+    "m3m7cUuJqW8",
+    "0FGlsuTnt_U",
+    "97hq9hrzXDU",
+    "KGoMpPW_y0Q",
+    "0oI64NONYkk",
+    "1VBw__D1UFE",
+    "7EhcGw5A13k",
+    "Jr4LC1q1N_g",
+    "el7hxpsFaQ8",
+    "4npS2JMGQa8",
+    "hpJnqGf2p9Q",
+    "YcMtyo2pYXo",
+    "xUolVTrixqE",
+    "pqWUuYTcG-o",
+    "fK_w3hcSCeI",
+    "1CN_oOl3uPE",
+    "SHsXnOlbVK8",
+    "PIbV8ux2FkA",
+    "VvbXisqYFKU",
+    "OeQf-eXBbzE",
+    "wZ1SSZP3w0w",
+    "zcScv_MVj2Y",
+    "IsfRRADxqBQ",
+    "lpzhRyUsGTE",
+    "iPqzTbK3ydU",
+    "--WWvrwrIp0",
+    "jDaZu_KEMCY",
+    "bQ9TYrkHWDo",
+    "JWE4ba_0was",
+    "jhUeCIWlFmc",
+    "G1qD4r2QL9Y",
+    "ELC_e2QBQMk",
+    "rkurboo-4-Y",
+    "WFzdf0eCbZE",
+    "s_awnXxt17U",
+    "rn9w21GUxcc",
+    "RBQIO5lyfuE",
+    "baIlinqoExQ",
+    "qD8NzzzeAp0",
+    "O7XBDYy8Eew",
+    "7l72QC0UwCc",
+    "iA7B06-3PM8",
+    "dcZQqST3vsE",
+    "Bpd3raj8xww",
+    "yhhuSXlzi_c",
+    "yt97AoJYTL8",
+    "6Pd6DmIoq5c",
+    "kkLUneUgiI8",
+    "s2rrYwI72jw",
+    "OXu0VrmvO9M",
+    "K7yxuQ8ZMc4",
+    "3NalKesnp1I",
+    "efpUpU55s5A",
+    "9ge2LQdtIRE",
+    "EDs-UOoU6zQ",
+    "npfQcvUcQYM",
+    "QtpJ2krLO-Y",
+    "MfNapDOG_gU",
+    "WIf_YUpp-vE",
+    "aZplMJMOfNg",
+    "3lIUVGLkJKA",
+    "IvbhVPLS2fM",
+    "ivZe7ZjDOR8",
+    "tO0HlWpxV8M",
+    "cKgvjDRKa7w",
+    "rBzz72tBN5Y",
+    "cvB0pT2Eo-Y",
+    "q4eqjE6ZLaE",
+    "GJ53htckLZc",
+    "ft42fIka-qc",
+    "xY6Wh_Znljs",
+    "QuM-zrCJTGU",
+    "YJMHu126yB4",
+    "EBM2wxw_834",
+    "GpR_xk-DWsQ",
+    "BmYv8XGl-YU",
+    "yCKgL42RG74",
+    "xnw-QUnSWts",
+    "Cs5E2LcH4G4",
+    "8EUX0DzJmKM",
+    "-hm9RzZOpYY",
+    "oXEQ8r-8C9Y",
+    "wFIo795BXb4",
+    "L3gZplooDV0",
+    "eTjBgHIHaHU",
+    "TFCChM2fliE",
+    "6licLESffrk",
+    "pEPLWygiRJk",
+    "oknlDjUio0Y",
+    "gW9kR_VA7ZQ",
+    "GFg0rqWE9O0",
+    "IhDaSKWEzwA",
+    "ckAwNx5XBhQ",
+    "lTHplvVXik8",
+    "rBt-r3QeIK0",
+    "mQyOqiTWE_8",
+    "PjYC2PjCimo",
+    "NgzcOUz2yp8",
+    "DptFY_MszQs",
+    "RrJL_JibHQQ",
+    "Mx1rpgn4wG8",
+    "qpfM1mVkIk4",
+    "C4LqyanLSTI",
+    "PPQ83oD8w68",
+    "duW9YWQz1fI",
+    "BheBbnWtaRc",
+    "bXPcptTs5gE",
+    "1b2LfAGkkpk",
+    "bkh-oLCaXSY",
+    "CsF9q1H_a-s",
+    "OURrEmTnX50",
+    "qcmJuK9u7pk",
+    "F2EUshsTILQ",
+    "DFyJgOAap2c",
+    "JiHidcFG7fA",
+    "utwfvRQLwwo",
+    "wEL11GbwRNE",
+    "yxatHoVI7JU",
+    "pHmFGjjbyPQ",
+    "F3fCktnkBbc",
+    "SGbSH5dJDfE",
+    "LZfmM5ha8V8",
+    "sS1psyud7AU",
+    "U6M2b5ZID_c",
+    "Wiymp51L8pA",
+    "wzhsT3ojyzo",
+    "E5uhafwbHbo",
+    "R2EvtV2Zv9o",
+    "y558VFY4frg",
+    "LcZMk_73fzA",
+    "OZl4ckH5Sc0",
+    "Uw3Q6vIjnzA",
+    "d54wWnSfJWU",
+    "dERxplKRGuQ",
+    "IPh74wReu-Y",
+    "sXZseZ82Wlg",
+    "NieWG7UgFWY",
+    "_Nq4Z5i7lcs",
+    "bnJm0C4SJKI",
+    "oA7KSmBVF2I",
+    "r7R8ewU1Wqc",
+    "uoIVGSqtS3o",
+    "IQuBEfxcD1s",
+    "JETjrBMhjlU",
+    "CVPGNbkFx8A",
+    "AkndNlkj2xo",
+    "k7u5O7DJ6JU",
+    "XUme3-gV8wE",
+    "nL3tF2hl7ho",
+    "t53HghVhSnI",
+    "gCKAYv76fFY",
+    "d_M4CCx4J3U",
+    "Z-9TJB7x0L8",
+    "OBG50aoUwlI",
+    "cv4G6eBMB58",
+    "6VpE3FuH2h0",
+    "K-aBtWowinI",
+    "m160sOqUip8",
+    "waWZoUL7PvM",
+    "WYH02K0stHE",
+    "2C2VJwGBRRw",
+    "okh8DiRBNwI",
+    "wii-EWgHNv8",
+    "BO1hINodxwQ",
+    "Pf6Cx7yQ97E",
+    "907yEkALaAY",
+    "n7nH6KYbFuw",
+    "hwGNV2XkaVI",
+    "IIRedj0m_qc",
+    "qWHMvLLpEek",
+    "4h3sOg8lt4Y",
+    "RkdXaCpPpE0",
+    "zPx5N6Lh3sw",
+    "Mk_3nHupnWg",
+    "PAEfh_xlBrw",
+    "k6-VxRCxH5s",
+    "PSwItM6ojYI",
+    "DvakVP8T9v0",
+    "nRN9FwWQY8w",
+    "JA7xpOOwwJE",
+    "kt1_PqhkaAg",
+    "RuapqMaWrH4",
+    "ddlzIh_qr2o",
+    "TWO7wTWaWAE",
+    "qT6ScftAtLc",
+    "VQCZJm2ZsLg",
+    "wC2Eq_XDnB4",
+    "Cy3KbmQ2UZM",
+    "kep2oGX5LVw",
+    "Ip6elrhBquw",
+    "_D1X236iG44",
+    "hRERx_q-nFM",
+    "i99zRuiCgIU",
+    "ady66V5Ua8U",
+    "gTiTt3sDDXU",
+    "2XibKJgLNMs",
+    "qtUSJ2k9l_A",
+    "M0c5oscVHEI",
+    "A1x7YsQmXxc",
+    "8xHbIpuK9GA",
+    "9ACD7b7qOyI",
+    "nZSHaelZd0E",
+    "uj0jzLYuPKs",
+    "rsDOnph6SLE",
+    "w49J8ED04-w",
+    "QJqtgtI0NzM",
+    "A0aC64PBigQ",
+    "P5umZXVZdyo",
+    "95N_spFNEkY",
+    "JfSG9G4KJUc",
+    "qqAfIf_SgEc",
+    "7bjSB_bl4so",
+    "wINVEBiCxMw",
+    "ZjkggAVPYWs",
+    "aF9vyPytuzQ",
+    "MM8Dca-QZSU",
+    "oibugfjsYt4",
+    "969i7d4g_ZE",
+    "MTZESy1Q9Ec",
+    "LphzDlYlqpk",
+    "jYjLrcozUjM",
+    "YXOZU9AIDNI",
+    "CerMUvEKEtU",
+    "OZ2S5qSE0F8",
+    "Q9kQZm955Yw",
+    "CZ-Bu3mcufM",
+    "r-ksS1FwCmE",
+    "R2xB8wJH808",
+    "hne-vfqB1VA",
+    "SS_vT5huox8",
+    "cHuNvoZzIkg",
+    "AzeStTJfL2M",
+    "JeAqNmyiQjo",
+    "ivR9vBVPVQE",
+    "xGHiCNG6GFE",
+    "rVkJhxeD6Lk",
+    "_NshpVB6rik",
+    "a3VDdlFaytk",
+    "ZJFg7eopln4",
+    "qQcV-pUO5pw",
+    "4ZyYui6oQHA",
+    "Yq8JHDspgMw",
+    "-ref66IgVQ4",
+    "E_HX6lhtXY4",
+    "Drvzw8o7w1A",
+    "OU1XDJsVOTs",
+    "BUN0sSa2e9c",
+    "Vz8nTXFL1lc",
+    "PGr0omGu5zA",
+    "yoCGLnA3XDQ",
+    "cjop49Ba_34",
+    "7kKjRQQ8hMI",
+    "ziF5uHUOD3k",
+    "vgx1VR3XHQ4",
+    "8DuxYmwmgUM",
+    "u_VDerhPBpc",
+    "nFlgR9Ro650",
+    "gSEkmlML1ek",
+    "030tVbNxQOQ",
+    "VfORrYGIoCQ",
+    "-ZoY2tulB5o",
+    "TRgO2l5ApIY",
+    "sO47LUtyunc",
+    "3tpnJmCCBdw",
+    "Lsg4UpixdUs",
+    "9UW6jnkiRQE",
+    "hUe0cGHOOo8",
+    "zIqP9I-CMBg",
+    "MzvAVD8y8vw",
+    "6C39FDaNXy8",
+    "Av7urfSgh8Y",
+    "bEllkUyQLC4",
+    "ZxqvOODccxQ",
+    "FwqdB7FMVFg",
+    "aFF6Oduqj28",
+    "VfniP8DMFG0",
+    "RclQrCegc0Y",
+    "XgbCj2QJc28",
+    "mybIGDKeWoE",
+    "edWPU2OLtp8",
+    "tYjHngOT4Gs",
+    "r5G610E-rQ0",
+    "DbZALsDfLuU",
+    "uDYh3LjZZdY",
+    "W4uBByb4R4k",
+    "AFPeVrw2iR0",
+    "LigMEU_w3IU",
+    "tean4Mwejw8",
+    "HpWY-dGY6Hk",
+    "a6nKw5FYHuU",
+    "JVL4xyvqU3A",
+    "3YN6asK2ixw",
+    "CQVoXVLin7o",
+    "FN2WE6B2LEs",
+    "ShQQi-e-wAA",
+    "xbprRn8bgU4",
+    "iMgWJD8a2Xc",
+    "T2Bw0D460wQ",
+    "2w8C2Y0ppH4",
+    "AEpVTWGrDzc",
+    "doSavATy0dg",
+    "kZr-VE8r88U",
+    "GRV5gTRjan0",
+    "eQHOcISxPII",
+    "gBP7_BNj7NY",
+    "7cYt9JC1hKA",
+    "9foPV3IGWhY",
+    "_kFexLYRGrA",
+    "mKCp3Y8rFPU",
+    "4RLZWWjtKSE",
+    "RitoybPdTQ0",
+    "EmM6P1E4_kY",
+    "E8YnnN2YH68",
+    "qgLDfUm4y_o",
+    "yHTNvLC1c4A",
+    "MkQToKsUsts",
+    "JNuNWqVP3jM",
+    "sPEQQriAh3Y",
+    "1UFqxS_OEa0",
+    "BX7BeTj5ubU",
+    "3Kdlyc48aM4",
+    "Lsc_83Jjpng",
+    "sacvcQN9_VM",
+    "dSj2CZMNskY",
+    "ktWQU0mg0Xk",
+    "_ATv-h794RI",
+    "bLR0S6yUVYY",
+    "wCm6EkloHEg",
+    "YV87R54LYtc",
+    "uJNiTxNBcP4",
+    "jyWC890nP5w",
+    "sovjfABcx9s",
+    "XFFgvWwcptk",
+    "RDDZgpY8iZM",
+    "9DDNZJI1wxs",
+    "bFxFA5IJGH0",
+    "q86BluxipWI",
+    "WfdsLFc9CQ0",
+    "9KKZemMdGUs",
+    "CL8-MBe_9Oo",
+    "Iy7DjozrXcg",
+    "end02JFaN00",
+    "JgUDjixWB5I",
+    "iqm-XEqpayc",
+    "rjQkGLJnZFM",
+    "uLkUoeMNeeY",
+    "RcehZ3CjedU",
+    "T7mDzhs6mSI",
+    "gjPrG6hjwzE",
+    "8Fzrcja2Abg",
+    "tugtRd0pz48",
+    "_Hsfp1GQa-U",
+    "Bst4I-KpRDs",
+    "tsWu_Og5mn8"
+  ],
+  "additions": [
+    {
+      "id": "6hNyxnrSG1k",
+      "title": "Joshua的AUT 2015畢業致詞：帶著自己的背景向前走",
+      "originalTitle": "Joshua Iosefo AUT Graduation Speech",
+      "description": "紐西蘭奧克蘭理工大學官方影片，收錄傳播學畢業生Joshua Iosefo在2015年設計與創意科技學院畢典的致詞。他以行走的意象回望自我認同、同學陪伴與家庭支持，適合台灣學生思考出國後想帶著哪些價值向前走。這是歷史個人分享，非本刊新訪談，也不保證每位學生有相同適應或學習結果。",
+      "country": "紐西蘭",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "AUT - Auckland University of Technology",
+      "channelId": "UCAhC-ufgtoTQHTjSuYrGc9w",
+      "publishedAt": "2015-12-17T23:06:30.000Z",
+      "duration": "PT6M28S",
+      "thumbnail": "https://i.ytimg.com/vi/6hNyxnrSG1k/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=6hNyxnrSG1k",
+      "featured": false,
+      "recommended": false,
+      "priority": 610,
+      "verifiedAt": "2026-12-27T03:57:33.670Z",
+      "collectedAt": "2026-12-27",
+      "status": "published"
+    },
+    {
+      "id": "ZyRH47GzOqI",
+      "title": "Gregory的AUT 2024致詞：較晚回到大學，也有自己的步調",
+      "originalTitle": "Summer Graduation Speaker 2024: Gregory Mark David Allen",
+      "description": "奧克蘭理工大學官方2024年夏季畢業影片中，電子工程技術畢業生Gregory Mark David Allen回顧較晚開始大學、兼顧工作家庭與課業的歷程，並提醒同學休息、慶祝與感謝支持者。適合正在重新評估學習時程的台灣讀者，把自己的責任與支援需求列清楚。個人故事不代表所有成人學生的經驗，也不是錄取、修課或職涯保證。",
+      "country": "紐西蘭",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "AUT - Auckland University of Technology",
+      "channelId": "UCAhC-ufgtoTQHTjSuYrGc9w",
+      "publishedAt": "2024-12-12T20:23:04.000Z",
+      "duration": "PT5M54S",
+      "thumbnail": "https://i.ytimg.com/vi/ZyRH47GzOqI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=ZyRH47GzOqI",
+      "featured": false,
+      "recommended": false,
+      "priority": 611,
+      "verifiedAt": "2026-12-27T04:00:27.703Z",
+      "collectedAt": "2026-12-27",
+      "status": "published"
+    },
+    {
+      "id": "mUWcYNBVXEA",
+      "title": "唐家成的教大2023謝辭：讓不同需要的人都有學習機會",
+      "originalTitle": "Honorary Doctorate Conferment Ceremony 2023: Thank You Address by Dr Carlson Tong Ka-shing 唐家成博士謝辭",
+      "description": "香港教育大學官方2023年榮譽博士頒授典禮影片，收錄唐家成的謝辭。他回顧運動與學業銜接的歷史合作，並談到教育應回應不同能力、背景與人生階段的需要。觀看時可思考：選校除了科系名稱，還應詢問哪些學習支援？這是歷史演講觀點，片中舊計畫不等於現在的申請資格、名額或支援承諾。",
+      "country": "香港",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "The Education University of Hong Kong, EdUHK",
+      "channelId": "UCRDY9KmeoKt0IuX1T9Faktg",
+      "publishedAt": "2023-12-12T08:29:53.000Z",
+      "duration": "PT4M59S",
+      "thumbnail": "https://i.ytimg.com/vi/mUWcYNBVXEA/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=mUWcYNBVXEA",
+      "featured": false,
+      "recommended": false,
+      "priority": 612,
+      "verifiedAt": "2026-12-27T03:57:35.307Z",
+      "collectedAt": "2026-12-27",
+      "status": "published"
+    },
+    {
+      "id": "gd1eUyyHCjg",
+      "title": "Max的愛丁堡2026致詞：出錯之後，怎麼一起把問題解開",
+      "originalTitle": "Graduations winter 2026 – Max’s reflective speech to fellow graduates",
+      "description": "愛丁堡大學官方2026年冬季畢業影片中，Maximilian McCourt以小組專題出錯的回憶，談耐心、合作與面對不確定的選擇。重點不只是找到答案，也在辨認值得追問的問題。適合台灣學生觀看後練習說明自己卡在哪一步，並思考如何與同伴協作。這是畢業生的個人回顧，非本刊採訪，不以最後關頭完成作業作為時間管理建議。",
+      "country": "英國",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "The University of Edinburgh",
+      "channelId": "UCZv8UXOfXHaQaalmp7AMLwg",
+      "publishedAt": "2026-12-02T10:30:10.000Z",
+      "duration": "PT4M16S",
+      "thumbnail": "https://i.ytimg.com/vi/gd1eUyyHCjg/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=gd1eUyyHCjg",
+      "featured": false,
+      "recommended": false,
+      "priority": 613,
+      "verifiedAt": "2026-12-27T03:57:36.016Z",
+      "collectedAt": "2026-12-27",
+      "status": "published"
+    },
+    {
+      "id": "zmyIUMTSFeI",
+      "title": "Gladys的NUS 2026致詞：跨國同學教我的，不只課本知識",
+      "originalTitle": "C25 2026 Valedictorian Miss Koh Wen Si Gladys",
+      "description": "NUS商學院官方2026年畢業致詞影片，收錄房地產碩士畢業生Koh Wen Si Gladys回顧與不同國籍同學學習、建立友誼，以及對下一階段仍未確定的心情。她也感謝教師、行政人員與家人的支持。適合台灣學生思考想如何參與同儕社群。這是個人分享；片中對職場與科技的感受不作為當期就業統計，也不保證跨文化交流必然帶來成果。",
+      "country": "新加坡",
+      "topic": "畢業演講",
+      "sourceType": "official",
+      "channelTitle": "NUS Business School",
+      "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+      "publishedAt": "2026-10-21T01:26:56.000Z",
+      "duration": "PT4M31S",
+      "thumbnail": "https://i.ytimg.com/vi/zmyIUMTSFeI/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=zmyIUMTSFeI",
+      "featured": false,
+      "recommended": false,
+      "priority": 614,
+      "verifiedAt": "2026-12-27T04:01:34.370Z",
+      "collectedAt": "2026-12-27",
+      "status": "published"
+    },
+    {
+      "id": "szGdlygRuCU",
+      "title": "LTU短期海外學習介紹：先列出想確認的課程與照顧安排",
+      "originalTitle": "想在寒暑假體驗不一樣的學習生活嗎？透過 LTU Global Mobility Academy 的海外短期課程，學生能踏出舒適圈，走進英國、美國或加拿大的校園。我們專注於跨文化互動、城市探索與深度校園",
+      "description": "Peter頻道2026年12月25日台北日期上架的LTU商業關聯短片，介紹海外短期學習與校園交流，並引導索取當期方案。觀看後可先列出課程內容、住宿、學生照顧與行前支援等問題，再查正式簡章。原頁標示AI，非經核實的學生實拍或見證；影片沒有足以核定的梯次、費用、名額或學分資訊，不據此宣稱招生開放或保證成長。",
+      "country": "跨國",
+      "topic": "遊學體驗",
+      "sourceType": "peter",
+      "channelTitle": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "publishedAt": "2026-12-25T02:49:32.000Z",
+      "duration": "PT5S",
+      "thumbnail": "https://i.ytimg.com/vi/szGdlygRuCU/hqdefault.jpg",
+      "url": "https://www.youtube.com/watch?v=szGdlygRuCU",
+      "featured": false,
+      "recommended": false,
+      "priority": 615,
+      "verifiedAt": "2026-12-27T03:57:37.133Z",
+      "collectedAt": "2026-12-27",
+      "status": "published",
+      "format": "short"
+    }
+  ],
+  "label": "編輯精選",
+  "popularity": "Public lifetime views at source-review timestamps: Joshua84041, Gregory205, Carlson211, Max690, Gladys32, LTU3. No comparable recent velocity or global rank. Four external countries/regions, AUT appears twice; diversity limited and explicitly recorded.",
+  "captionReview": "Five external native transcript exports read in full; no music markers in selected external captions. LTU no usable captions: title/description and visible AI label only. No transcript or video/audio reproduced in repository.",
+  "excluded": [
+    {
+      "id": "U-4MQZGXxJ8",
+      "reason": "Captioned music interval3:42–4:31, excluded from embed."
+    },
+    {
+      "id": "12OpP9ryRUA",
+      "reason": "Captioned music ending7:06, excluded."
+    },
+    {
+      "id": "UgUntNCldAY",
+      "reason": "Official description includes dancing; not selected, no clip reconstructed."
+    },
+    {
+      "id": "ijXl3v0oD74",
+      "reason": "Alternative retained, not selected."
+    }
+  ],
+  "evidence": [
+    {
+      "id": "6hNyxnrSG1k",
+      "title": "Joshua Iosefo AUT Graduation Speech",
+      "channel": "AUT - Auckland University of Technology",
+      "channelId": "UCAhC-ufgtoTQHTjSuYrGc9w",
+      "description": "Bachelor of Communication Studies graduate Joshua Iosefo addresses the 2015 Design and Creative Technologies graduation ceremony.",
+      "views": "84041",
+      "publishedAt": "2015-12-17T15:06:30-08:00",
+      "seconds": "388",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/6hNyxnrSG1k",
+        "width": 1280,
+        "height": 720
+      },
+      "captions": [
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "thumbnailStatus": 200,
+      "verifiedAt": "2026-12-27T03:57:33.670Z"
+    },
+    {
+      "id": "ZyRH47GzOqI",
+      "title": "Summer Graduation Speaker 2024: Gregory Mark David Allen",
+      "channel": "AUT - Auckland University of Technology",
+      "channelId": "UCAhC-ufgtoTQHTjSuYrGc9w",
+      "description": "Gregory Mark David Allen delivers the graduation speech at the Auckland University of Technology’s summer graduation ceremony for the faculty of Design and Creative Technologies.\n\nGregory graduated with a Bachelor of Engineering Technology in Electronic Engineering.",
+      "views": "205",
+      "publishedAt": "2024-12-12T12:23:04-08:00",
+      "seconds": "354",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/ZyRH47GzOqI",
+        "width": 1280,
+        "height": 720
+      },
+      "captions": [
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "thumbnailStatus": 200,
+      "verifiedAt": "2026-12-27T04:00:27.703Z"
+    },
+    {
+      "id": "mUWcYNBVXEA",
+      "title": "Honorary Doctorate Conferment Ceremony 2023: Thank You Address by Dr Carlson Tong Ka-shing 唐家成博士謝辭",
+      "channel": "The Education University of Hong Kong, EdUHK",
+      "channelId": "UCRDY9KmeoKt0IuX1T9Faktg",
+      "description": "",
+      "views": "211",
+      "publishedAt": "2023-12-12T00:29:53-08:00",
+      "seconds": "299",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/mUWcYNBVXEA",
+        "width": 1280,
+        "height": 720
+      },
+      "captions": [
+        {
+          "language": "en",
+          "kind": "asr"
+        }
+      ],
+      "thumbnailStatus": 200,
+      "verifiedAt": "2026-12-27T03:57:35.307Z"
+    },
+    {
+      "id": "gd1eUyyHCjg",
+      "title": "Graduations winter 2026 – Max’s reflective speech to fellow graduates",
+      "channel": "The University of Edinburgh",
+      "channelId": "UCZv8UXOfXHaQaalmp7AMLwg",
+      "description": "Graduate Maximilian McCourt delivers his student oration at our winter 2026 graduation ceremony 🎓 \n\nSpeaking on behalf of his fellow graduates, Max reflects on the challenges, triumphs, and friendships formed at Edinburgh. He shares how choosing to be a mathematician or engineer means choosing to challenge yourself, developing resilience and patience, even when things go wrong. \n\nPointing out that it’s not just about finding the right answers, but about learning how to ask the right questions.  \n\nJoin us in celebrating the journey and successes of these new graduates as they step boldly into the next chapter of their lives 👏  \n\nTake the first step in your extraordinary journey ➡️ https://study.ed.ac.uk/  \n\n#university #universityofedinburgh #graduation #inspiration #alumni",
+      "views": "690",
+      "publishedAt": "2026-12-02T02:30:10-08:00",
+      "seconds": "256",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/gd1eUyyHCjg",
+        "width": 1280,
+        "height": 720
+      },
+      "captions": [
+        {
+          "language": "ja",
+          "kind": "asr"
+        },
+        {
+          "language": "id",
+          "kind": "asr"
+        },
+        {
+          "language": "hi",
+          "kind": "asr"
+        },
+        {
+          "language": "es",
+          "kind": "asr"
+        },
+        {
+          "language": "iw",
+          "kind": "asr"
+        },
+        {
+          "language": "ta",
+          "kind": "asr"
+        },
+        {
+          "language": "bn",
+          "kind": "asr"
+        },
+        {
+          "language": "fr",
+          "kind": "asr"
+        },
+        {
+          "language": "pl",
+          "kind": "asr"
+        },
+        {
+          "language": "ar",
+          "kind": "asr"
+        },
+        {
+          "language": "ru",
+          "kind": "asr"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "en-GB"
+        },
+        {
+          "language": "pa",
+          "kind": "asr"
+        },
+        {
+          "language": "te",
+          "kind": "asr"
+        },
+        {
+          "language": "uk",
+          "kind": "asr"
+        },
+        {
+          "language": "ml",
+          "kind": "asr"
+        },
+        {
+          "language": "nl",
+          "kind": "asr"
+        },
+        {
+          "language": "it",
+          "kind": "asr"
+        },
+        {
+          "language": "pt",
+          "kind": "asr"
+        },
+        {
+          "language": "de",
+          "kind": "asr"
+        },
+        {
+          "language": "ko",
+          "kind": "asr"
+        }
+      ],
+      "thumbnailStatus": 200,
+      "verifiedAt": "2026-12-27T03:57:36.016Z"
+    },
+    {
+      "id": "zmyIUMTSFeI",
+      "title": "C25 2026 Valedictorian Miss Koh Wen Si Gladys",
+      "channel": "NUS Business School",
+      "channelId": "UCSUlOiARTXYCGyeAqP_DUGQ",
+      "description": "",
+      "views": "32",
+      "publishedAt": "2026-10-20T18:26:56-07:00",
+      "seconds": "271",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_PAUSED_ONLY",
+            "minimizedEndpoint": {
+              "clickTrackingParams": "CAAQu2kiEwjrrZbn2fKYAxVLSg8CHZWLLqvKAQTH3AdU",
+              "openPopupAction": {
+                "popup": {
+                  "notificationActionRenderer": {
+                    "responseText": {
+                      "simpleText": "兒童專屬影片無法使用迷你播放器，輕觸播放鍵即可繼續播放內容"
+                    },
+                    "actionButton": {
+                      "buttonRenderer": {
+                        "text": {
+                          "simpleText": "瞭解詳情"
+                        },
+                        "trackingParams": "CAIQ8FsiEwjrrZbn2fKYAxVLSg8CHZWLLqs=",
+                        "command": {
+                          "clickTrackingParams": "CAIQ8FsiEwjrrZbn2fKYAxVLSg8CHZWLLqvKAQTH3AdU",
+                          "commandMetadata": {
+                            "webCommandMetadata": {
+                              "url": "//support.google.com/youtube/bin/answer.py?answer=9632097&nohelpkit=1&hl=zh-TW",
+                              "webPageType": "WEB_PAGE_TYPE_UNKNOWN",
+                              "rootVe": 83769
+                            }
+                          },
+                          "urlEndpoint": {
+                            "url": "//support.google.com/youtube/bin/answer.py?answer=9632097&nohelpkit=1&hl=zh-TW",
+                            "target": "TARGET_NEW_WINDOW"
+                          }
+                        }
+                      }
+                    },
+                    "trackingParams": "CAEQuWoiEwjrrZbn2fKYAxVLSg8CHZWLLqs="
+                  }
+                },
+                "popupType": "TOAST"
+              }
+            }
+          }
+        },
+        "contextParams": "Q0FJU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/zmyIUMTSFeI",
+        "width": 1280,
+        "height": 720
+      },
+      "captions": [
+        {
+          "language": "ja",
+          "kind": "asr"
+        },
+        {
+          "language": "id",
+          "kind": "asr"
+        },
+        {
+          "language": "hi",
+          "kind": "asr"
+        },
+        {
+          "language": "es",
+          "kind": "asr"
+        },
+        {
+          "language": "iw",
+          "kind": "asr"
+        },
+        {
+          "language": "ta",
+          "kind": "asr"
+        },
+        {
+          "language": "bn",
+          "kind": "asr"
+        },
+        {
+          "language": "fr",
+          "kind": "asr"
+        },
+        {
+          "language": "pl",
+          "kind": "asr"
+        },
+        {
+          "language": "ar",
+          "kind": "asr"
+        },
+        {
+          "language": "ru",
+          "kind": "asr"
+        },
+        {
+          "language": "en",
+          "kind": "asr"
+        },
+        {
+          "language": "pa",
+          "kind": "asr"
+        },
+        {
+          "language": "te",
+          "kind": "asr"
+        },
+        {
+          "language": "uk",
+          "kind": "asr"
+        },
+        {
+          "language": "ml",
+          "kind": "asr"
+        },
+        {
+          "language": "nl",
+          "kind": "asr"
+        },
+        {
+          "language": "it",
+          "kind": "asr"
+        },
+        {
+          "language": "pt",
+          "kind": "asr"
+        },
+        {
+          "language": "de",
+          "kind": "asr"
+        },
+        {
+          "language": "ko",
+          "kind": "asr"
+        }
+      ],
+      "thumbnailStatus": 200,
+      "verifiedAt": "2026-12-27T04:01:34.370Z"
+    },
+    {
+      "id": "szGdlygRuCU",
+      "title": "想在寒暑假體驗不一樣的學習生活嗎？透過 LTU Global Mobility Academy 的海外短期課程，學生能踏出舒適圈，走進英國、美國或加拿大的校園。我們專注於跨文化互動、城市探索與深度校園",
+      "channel": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "description": "想在寒暑假體驗不一樣的學習生活嗎？透過 LTU Global Mobility Academy 的海外短期課程，學生能踏出舒適圈，走進英國、美國或加拿大的校園。我們專注於跨文化互動、城市探索與深度校園生活體驗，讓孩子在真實場景中建立獨立性與國際視野。無論是入班學習或是參與國際交流，都能為學習歷程增添獨特亮點。想了解更多海外學習方案與規劃建議？立即私訊索取詳細簡章，或加入官方 LINE 預約\n\n國際交換 海外學習 短期交換 美國公立高中交換生 寒暑假課程 海外入班 大學校園體驗 寄宿家庭 國際交流 英文學習 青少年遊學 學習歷程 行前準備 海外生活 加拿大遊學 英國遊學 美國高中 交換學生 國際教育 LTU",
+      "views": "3",
+      "publishedAt": "2026-12-24T18:49:32-08:00",
+      "seconds": "5",
+      "playability": {
+        "status": "OK",
+        "playableInEmbed": true,
+        "miniplayer": {
+          "miniplayerRenderer": {
+            "playbackMode": "PLAYBACK_MODE_ALLOW"
+          }
+        },
+        "contextParams": "Q0FFU0FnZ0M="
+      },
+      "embed": {
+        "iframeUrl": "https://www.youtube.com/embed/szGdlygRuCU",
+        "width": 405,
+        "height": 720
+      },
+      "captions": [],
+      "thumbnailStatus": 200,
+      "verifiedAt": "2026-12-27T03:57:37.133Z"
+    }
+  ]
+}
