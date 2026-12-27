@@ -1,0 +1,27 @@
+{
+  "verifiedAt": "2026-12-28T05:48:34.419147+08:00",
+  "exitCode": 0,
+  "status": "PASS",
+  "astroPages": 921,
+  "canonicalPages": 7494,
+  "photoPreviews": 7512,
+  "originalImages": 630,
+  "bilingualGroups": 1259,
+  "newMissingTranslations": 0,
+  "searchIndex": "PASS",
+  "bilingual": "PASS",
+  "educationSeo": {
+    "entryPages": 11,
+    "NewsArticleSchemas": 321,
+    "ArticleSchemas": 1,
+    "localLinks": "PASS",
+    "sitemap": "PASS",
+    "robots": "PASS"
+  },
+  "logs": [
+    "final-astro.log",
+    "final-bilingual.log",
+    "regression-checks.log"
+  ],
+  "note": "Final rerun includes Wu Chung Library English alt correction. Secondary ko/ja/vi model downloads unavailable locally; new phrases use English fallback. Chinese and English complete."
+}

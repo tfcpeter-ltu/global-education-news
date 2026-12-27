@@ -1,40 +1,46 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "荷蘭國際學位生總數微降：研究型大學與應用科學大學走勢不同"
-description: "Nuffic 2026 年統計列出 129,764 名國際學位生；研究型大學減少、應用科學大學增加，選校仍須逐課程查核語言與資格。"
+title: "荷蘭國際生微降背後：在學、新註冊與學校類型必須分開讀"
+description: "補強Nuffic 2025／26學年統計與獨立報導：129,764為學位生總數，不是新生或錄取名額；全國趨勢不能代替課程語言與住宿查核。"
 date: "2026-09-21T21:14:58.447Z"
 author: "LTU Global Education News 編輯部"
 category: "歐洲高等教育"
 topic: "global"
-tags: ["global","higher-education"]
+tags: ["global", "higher-education"]
 image: "https://upload.wikimedia.org/wikipedia/commons/c/ca/Leiden_Academiegebouw.jpg"
 imageAlt: "荷蘭萊頓大學學術樓資料照，非 Nuffic 報告發表現場"
 imageCredit: "CHEN Dadi／Wikimedia Commons，CC BY-SA 3.0 NL；原圖，版面可能裁切"
 imageSource: "https://commons.wikimedia.org/wiki/File:Leiden_Academiegebouw.jpg"
-sources: [{"label":"Nuffic｜Internationale studenten in Nederland 2026","url":"https://www.nuffic.nl/onderzoek-en-cijfers/onderzoeken/internationale-studenten-in-nederland-2026"},{"label":"The PIE News｜荷蘭國際學生財政與招生背景報導","url":"https://thepienews.com/international-students-prove-a-fiscal-win-for-the-netherlands-cpb-finds/"}]
+sources: [{"label": "Nuffic｜2026國際學生統計整理", "url": "https://www.nuffic.nl/onderzoek-en-cijfers/onderzoeken/internationale-studenten-in-nederland-2026"}, {"label": "The PIE News｜獨立報導與財政研究背景", "url": "https://thepienews.com/international-students-prove-a-fiscal-win-for-the-netherlands-cpb-finds/"}]
+updated: "2026-12-28T05:24:26.127897+08:00"
 ---
 
-荷蘭 Nuffic 的 **2026 年 9 月 4 日**統計整理顯示，2025／26 學年公費支持高等教育體系共有 **129,764 名國際學士與碩士學位生**，約占學生總數 17%。這是完整學位學生的統計，不能與交換或實習人數混算。
+荷蘭國際學生數在2025至2026學年略為下降，但一個全國總數無法描述每種學校的變化。Nuffic 9月4日公布的整理列出129,764名國際學位生；The PIE News 的獨立報導把微幅下降與經濟及教育政策討論放在一起。本文保留9月原刊日期，12月28日補強統計定義與對台灣選校的意義。
 
-## 背景與主要變化
+## 先確認129,764到底在數誰
 
-研究型大學（WO）的國際學位生較前一學年減少 647 人；應用科學大學（HBO）則增加 514 人。合計淨減 133 人，顯示不同類型學校的方向並不一致。《The PIE News》9 月 2 日獨立報導亦引用總數與約 0.1% 的降幅。
+這項總數涵蓋政府資助高等教育中的國際學士與碩士學位生，約占整體學生17%。Nuffic對國際學生有國籍及先前教育的定義，並將完成整個學位者與短期交換、實習者分開。不能把所有跨境學習活動都加入同一數字，也不能把在學生總量當成當年新發出的錄取通知。
 
-## 怎麼閱讀這些數字
+研究型大學的國際學位生比前一學年少647人，應用科學大學則多514人，合計淨減133人。The PIE News 亦報導約0.1%的整體降幅。這種相反方向的變化說明：即使全國略降，也不能推論每所學校、每個科系都在縮減，更不能把總量變化直接當成個別台灣學生的錄取機率。
 
-上述是「在學總數」，不是今年新增錄取名額，也不是申請成功率。Nuffic 另區分新註冊、學位生與交換生；將不同口徑相加，會誤讀趨勢。
+Nuffic另外統計新註冊，判定方式依學位層級與學校類型的組合。新進學生、在學生與畢業離校者在不同時間進出，因此新註冊減少和總在學增加可以同時出現。比較兩年資料時，至少應保持群體、期間與學制一致，否則看似矛盾的標題可能只是用了不同分母。
 
-《The PIE News》在財政研究背景中訪問高教人士，指出國際學生帶來的經濟效益仍須與住房、校園容量等議題一起討論。整體效益不能等同某個學生必然獲得工作或居留。
+## 經濟效益與生活壓力是不同問題
 
-## 對台灣學生與家長的影響
+The PIE News 在報導中引述荷蘭經濟政策分析局的研究，討論畢業後留在當地工作的國際學生如何影響政府財政；也呈現海牙應用科學大學研究者呼籲以證據討論國際化的意見。這是整體及長期分析，不是對每位畢業生的薪資、居留或工作機會作保證。
 
-**編輯分析：**先確認自己要找的是研究型或應用科學型課程，再核對授課語言、入學要求、實習安排與畢業後路徑。學生人數微降不代表每個課程都更容易申請，也不能據此推定住宿較好找。
+同一份討論也承認住房與教學容量的實務壓力。編輯部分析，對國家財政有正面效益，不代表學生到校當天就能找到合適房間；某城市房源緊張，也不能單憑這點推出所有國際學生對整體經濟都是負擔。公共政策評估與家庭的居住安排，應各自使用適合的證據。
 
-將學費、住宿與語言準備列入同一份比較清單，會比僅看全國人數更接近個人決策需要。本文不以統計趨勢替任何學校提供錄取或就業保證。
+## 語言選擇不能由國際生占比代替
 
-## 來源與圖片
+研究型大學與應用科學大學有不同課程結構，學士與碩士的語言分布也不能混在一起。學生看到大量國際同學，仍要回到所申請學程確認授課、評量及實習使用的語言。本文沒有將某一年度的全國語言比例當成所有未來課程的固定規則；招生頁與正式課程資料才是個別申請的查核起點。
 
-- [Nuffic｜Internationale studenten in Nederland 2026](https://www.nuffic.nl/onderzoek-en-cijfers/onderzoeken/internationale-studenten-in-nederland-2026)
-- [The PIE News｜荷蘭國際學生財政與招生背景報導](https://thepienews.com/international-students-prove-a-fiscal-win-for-the-netherlands-cpb-finds/)
+台灣申請人可先列出課程名稱、學校類型、學位層級、授課語言與招生年度，再比較入學條件及費用身分。不要先按國家總人數排序，再假設較多人去的地方一定較適合自己。若課程採選拔或名額限制，應閱讀該期程序，而不是用全國人數增減猜測是否比較容易錄取。
 
-圖片：[原始來源](https://commons.wikimedia.org/wiki/File:Leiden_Academiegebouw.jpg)；[授權條款](https://creativecommons.org/licenses/by-sa/3.0/nl/)。CHEN Dadi／Wikimedia Commons，CC BY-SA 3.0 NL；原圖，版面可能裁切。
+住宿規劃則應另外查詢：學校是否提供媒合、什麼時候能確認房源、租約與付款由誰負責，以及通勤是否可行。這是編輯部建議的決策清單，不是說本文已替任何讀者找到房子。若尚無確認住宿，也應把這個不確定性寫進出發計畫，避免把錄取信當成生活安排全數完成。
+
+本次重寫保留原統計期間，沒有把2025至2026學年的數字標成2027最新招生結果。下一步可追蹤後續年度的新註冊、在學與畢業資料，以及學程正式變更。對學生最有用的讀法，是先辨識數字回答哪個問題，再決定它能否幫助自己的選校，而不是把所有變化都濃縮成「荷蘭不歡迎留學生」。
+
+## 資料與報導方法
+
+本篇於2026年12月28日實質修訂，保留原刊日期。依所列原始文件與獨立報導整理，未進行現場採訪；歷史事件、後續資料及編輯分析已分別說明。

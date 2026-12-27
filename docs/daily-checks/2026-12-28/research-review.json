@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-28",
+  "timeZone": "Asia/Taipei",
+  "recordedAt": "2026-12-28T05:36:00+08:00",
+  "news": {
+    "count": 3,
+    "regions": [
+      "United States",
+      "Australia",
+      "Hong Kong"
+    ],
+    "review": "Official primary accounts and independently written THE reporting read. Nature page returned503; primary-team Berkeley account used, no claim of full Nature paper access. Australian roadmap distinguished from funding commitments. CUHK proposed amendment distinguished from current power and enacted law. Per-article source URLs and seven-part editorial reviews saved."
+  },
+  "scholarships": {
+    "baseline": 376,
+    "preparedTotal": 379,
+    "newSlugs": [
+      "2026-12-europhotonics-erasmus-mundus-2027",
+      "2026-12-reanima-animation-erasmus-mundus-2027",
+      "2026-12-human-response-erasmus-mundus-2027"
+    ],
+    "review": "Europhotonics live2027-2029 portal open; Feb4 17:00Europe/Paris equals Feb5 00:00Taipei. RE:Anima Jan27 23:59WET equals Jan28 07:59Taipei; current partners LUCA/IADT/Lusofona, not former Aalto route. HumanResponse Jan7 date only; no time or time zone invented, completed bachelor and first-payment cash-flow requirement stated. Each worldwide eligibility checked with programme and Commission Taiwan Region5 classification; no reserved regional funding or award guarantee asserted."
+  },
+  "archive": {
+    "prepared": [
+      "uk-esag-international-education-sector-action-plans-2026",
+      "ireland-university-budget-2027-funding-appeal",
+      "netherlands-nuffic-international-students-2026"
+    ],
+    "review": "Original dates preserved. UK government PDF plus PIE; IUA September original and budget submission plus PIE and October15 RTE follow-up; Nuffic official census plus PIE fiscal coverage. Canadian candidates abandoned after CBC safety denial. Queue removals await public readback."
+  },
+  "blockedSources": [
+    {
+      "host": "www.cbc.ca",
+      "action": "Read CBC source for candidate Canadian archive revisions",
+      "classification": "browser-site-safety",
+      "reason": "Browser Use rejected this action due to browser security policy. Reason: The site-safety policy blocks this action; no user permission prompt or Auto-review was attempted. Browser use could not acquire authority to observe page content.",
+      "resolution": "Stopped CBC access. Chose distinct UK, Ireland and Netherlands archive topics; no indirect access or bypass."
+    },
+    {
+      "url": "https://news.ltn.com.tw/news/life/breakingnews/5062658",
+      "action": "Open original LTU media source",
+      "classification": "browser-site-safety",
+      "reason": "Browser Use rejected this action due to browser security policy. Reason: The site-safety policy blocks this action; no user permission prompt or Auto-review was attempted. Browser use could not acquire authority to observe page content. The site safety gate did not grant access for https://news.ltn.com.tw. Site safety policy blocked this URL.",
+      "resolution": "Excluded this item; rotation0,2,6 uses fully read CTEE, NOWnews and UDN originals. No retry through another channel."
+    }
+  ],
+  "images": {
+    "count": 8,
+    "licenceEvidence": "new-photo-metadata.json",
+    "socialCards": 3,
+    "review": "Actual licensed Commons photos inspected; photo origins unique across news source records. Social cards preserve photographic content with title layout; source credits and applicable share-alike licences retained. Scholarship card waits for live total verification."
+  },
+  "sunmoon": {
+    "url": "https://www.sunmoonnews.com.tw/",
+    "qualifiedNewImports": 0,
+    "review": "Current homepage and recent headlines inspected; no newly corroborated international-education article selected."
+  },
+  "analytics": {
+    "propertyId": "552079571",
+    "latestSuccessfulRun": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52072926843",
+    "workflowCompletedAt": "2026-12-27T07:07:44Z",
+    "firstDataDate": "2026-08-31",
+    "latestDataEndDate": "2026-12-27",
+    "annualArchive": "public/data/analytics-yearly.json",
+    "totalSessions": 17468,
+    "totalUsers": 15776,
+    "annualViews": 24968,
+    "review": "Existing workflow succeeds; annual archive2026 remains open. Summary and archive session totals match. Yearly user totals are not summed across years. Existing09:15Taipei schedule unchanged; Dec28 run not yet due. Local OneDrive copy does not establish cloud synchronization."
+  },
+  "readershipReconciliation": {
+    "checkedAt": "2026-12-28T05:44:22.679057+08:00",
+    "annualAndHomepageTotalsMatch": true,
+    "allCountryRowsMatch": true,
+    "countryCount": 97,
+    "countryRowSessionSum": 17638,
+    "propertyTotalSessions": 17468,
+    "note": "Country dimension sum is not substituted for the independently queried property total. Exact cause of 170-session discrepancy not established; GA4 session estimation and dimension overlap can differ. Annual archive and homepage use identical totals and country rows. No data fabricated or normalized.",
+    "officialMethodology": "https://support.google.com/analytics/answer/9191807?hl=en"
+  }
+}

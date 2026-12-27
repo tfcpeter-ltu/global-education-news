@@ -1,0 +1,288 @@
+[
+  {
+    "slug": "ai-hallucinated-citations-nature-research-december-2026",
+    "key": "us",
+    "topic": "us",
+    "title": [
+      "AI 假引用進入學術論文：留學研究計畫不能只核對網址",
+      "AI-generated references enter scholarly papers: verify evidence before submitting a research proposal"
+    ],
+    "description": [
+      "Nature 研究與柏克萊說明指出，假引用可能通過審查；台灣申請者應同時核對文獻是否存在，以及是否支持自己的論點。",
+      "A Nature study and Berkeley account show that fabricated references can survive review. Applicants should check both existence and relevance."
+    ],
+    "alt": [
+      "加州大學柏克萊分校 Haas 商學院庭院",
+      "Courtyard at UC Berkeley Haas School of Business"
+    ],
+    "sources": [
+      {
+        "label": "UC Berkeley Haas｜研究團隊說明",
+        "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/"
+      },
+      {
+        "label": "Times Higher Education｜獨立報導",
+        "url": "https://www.timeshighereducation.com/news/hallucinated-references-reinforcing-inequities-science"
+      },
+      {
+        "label": "Nature｜原始研究",
+        "url": "https://www.nature.com/articles/s41586-026-11457-9"
+      }
+    ],
+    "body": [
+      [
+        "準備研究所申請或文獻回顧時，一串看似完整的作者、期刊與年份，未必對應真正存在的研究。12月23日刊於 Nature 的研究追查學術論文中的虛構引用；柏克萊 Haas 商學院同日介紹共同作者的發現，Times Higher Education 另行報導。對台灣學生而言，這項消息關係到研究計畫可信度，也提醒指導教師：文字流暢不能取代查證。",
+        "A reference that looks complete may still describe a paper that does not exist. A Nature study published on December 23 examined fabricated citations; Berkeley Haas described its co-authors’ findings that day, alongside separate coverage by Times Higher Education. The issue matters for Taiwanese applicants preparing research proposals and for supervisors evaluating apparently polished writing."
+      ],
+      [
+        "## 數字指向引用，不是十萬篇假論文",
+        "## The estimate concerns citations, not 100,000 fake papers"
+      ],
+      [
+        "研究涵蓋2020至2025年間約550萬篇論文，資料包括 arXiv、bioRxiv、SSRN 與 PubMed Central。研究團隊估計，2025年這些資料中的虛構引用超過十萬筆。這個單位是參考文獻條目，不能改寫成十萬篇論文完全造假，更不能當成所有學術資料庫的普查結果。",
+        "The research examined approximately 5.5 million papers from 2020–2025 across arXiv, bioRxiv, SSRN and PubMed Central. It estimated more than 100,000 hallucinated references in those collections in 2025. References are the unit: this does not establish that 100,000 entire papers were fabricated or that every academic database was surveyed."
+      ],
+      [
+        "柏克萊對方法的說明指出，研究者將題名與學術資料庫比對，並以生成式工具普及前的未匹配比例為基準。錯字、格式及難以搜尋的資料，本來就可能造成匹配失敗；研究關注的是其後增加的部分。因此，單一搜尋結果找不到，仍需進一步人工查證，不能立即指控作者造假。",
+        "Berkeley describes title matching against scholarly databases and comparison with a pre-generative-AI baseline of unmatched references. Typos, formatting and difficult-to-find publications can also produce unmatched results. The analysis focuses on the subsequent increase; a failed search alone is not sufficient grounds to accuse an individual author of fabrication."
+      ],
+      [
+        "研究也追蹤部分含假引用的預印本後續出版情況。柏克萊說明，在人工確認的134筆引用樣本中，約46%仍出現在正式期刊版本。這是特定樣本的存留比例，不是全部同儕審查有46%失敗，也不是所有期刊採用相同標準。預印本的刊前基本檢查與期刊同儕審查，同樣不能混為一談。",
+        "The study also followed selected preprints into journal publication. Berkeley reports that around 46% of a manually confirmed sample of 134 fabricated references remained in the published versions. This is a sample-specific persistence rate, not a failure rate for all peer review. Basic preprint screening and journal review are distinct processes."
+      ],
+      [
+        "## 學術信用如何被分配，也是問題",
+        "## Citation credit is another concern"
+      ],
+      [
+        "Times Higher Education 的報導把焦點放在學術不平等：被虛構引用歸功的對象，較偏向已具知名度的研究者及男性化姓名。這不是對每一位被點名學者的責任判斷；被寫進不存在的論文，不代表本人參與製造該引用。編輯部認為，引用檢查也應照顧證據來源的多樣性，避免只因名字熟悉就接受。",
+        "Times Higher Education highlights unequal attribution: fabricated references tended to credit already prominent researchers and people with masculine-coded names. Being named in a nonexistent paper does not imply involvement in producing the reference. Our editorial assessment is that evidence checks should also guard against treating familiar names as a substitute for relevant work."
+      ],
+      [
+        "對作者而言，最基本的責任仍是確認送出的內容。對學校與期刊而言，這項研究則提出流程層面的問題：繳交前是否有文獻核對步驟、審閱者能否查看原文、遇到疑點如何給當事人說明機會。研究沒有證明任何一套工具可以一次解決所有錯誤，也不支持把使用人工智慧與學術不端直接畫上等號。",
+        "Authors remain responsible for checking submissions. Institutions and journals can examine whether their processes verify references, give reviewers access to sources and allow authors to explain discrepancies. The study does not establish a universal technical solution or justify equating any use of AI with misconduct."
+      ],
+      [
+        "## 台灣學生可以把查核放進寫作順序",
+        "## Build verification into the writing process"
+      ],
+      [
+        "以下是編輯部的實務建議：先確認題名、作者、出版年與期刊是否互相吻合，再開啟原文閱讀支持論點的段落。若搜尋到同名論文，還要確認版本與研究對象；摘要談到某個主題，不表示全文支持你寫下的因果結論。遇到無法取得的原文，應縮小陳述或換用能讀取的可信資料。",
+        "Our practical recommendation is to match the title, authors, year and journal, then read the passage that supports the claim. Check the version and study population as well. An abstract mentioning a subject does not necessarily support a causal conclusion. If the original cannot be obtained, narrow the statement or use a credible source that can be read."
+      ],
+      [
+        "可以另做一張簡單的證據表：左欄是研究計畫的一項主張，右欄記錄支持它的頁碼、研究限制與自己的解讀。這不是要求堆更多參考文獻，而是讓每一筆引用都有工作可做。家長或老師協助校對時，也可以請學生用自己的話解釋，為什麼這篇資料與申請方向有關。",
+        "A simple evidence table can connect each proposal claim with a page reference, limitations and the applicant’s interpretation. The aim is not a longer bibliography, but references that perform a clear function. A parent or teacher helping review the proposal can ask the student to explain why each source matters to the intended research."
+      ],
+      [
+        "查核還應保留時間與版本：預印本可能更新，期刊也可能更正或撤稿。提交前再看一次目前狀態，比把第一次搜尋結果一直沿用更可靠。這些步驟是學術寫作管理建議，並非任何大學新增的統一入學規則；各校對人工智慧使用與揭露的要求，仍須回到當期課程或申請說明。",
+        "Retain version and check-date information: preprints change, and journals may issue corrections or retractions. Rechecking before submission helps avoid relying indefinitely on an early search result. These are writing-management recommendations, not a newly imposed common admissions rule; applicants must consult each institution’s current AI-use and disclosure requirements."
+      ],
+      [
+        "本次資料主要描述截至2025年的研究紀錄，不能據此判定2026年底所有模型的表現。原始研究題名與連結保留於來源區；本文交叉核對可讀的校方說明及獨立報導，不把網站暫時載入失敗寫成研究不存在。最值得帶走的判準仍是：引用存在，只完成查核的一半；它是否真的支持論點，還要自己閱讀。",
+        "The evidence primarily covers records through 2025 and cannot establish how every model performs at the end of 2026. The original study is linked below; this report cross-checks the accessible university account and independent coverage. A temporary loading failure is not proof that a paper is nonexistent. Existence and support for a claim remain separate questions."
+      ]
+    ],
+    "review": {
+      "newsValue": "The December 23 study creates a timely admissions-writing and research-integrity story rather than a generic AI warning.",
+      "background": "Explains the study period, four corpora and the distinction between fabricated reference counts and whole manuscripts.",
+      "development": "Describes title matching, baseline uncertainty and the restricted 134-reference persistence sample with correct denominators.",
+      "perspectives": "Separates Berkeley co-author explanations from independent THE reporting about unequal attribution, without alleging named researchers fabricated material.",
+      "taiwanImpact": "Gives practical original evidence-table and pre-submission checks useful to Taiwanese postgraduate applicants and families.",
+      "uncertainty": "Does not extrapolate 2025 observations to all 2026 models or equate AI use with misconduct; inaccessible Nature full page acknowledged.",
+      "independence": "Berkeley is a first-party co-author account and THE is a separately edited report; Nature is the underlying research, not a second independent newsroom."
+    }
+  },
+  {
+    "slug": "australia-research-infrastructure-roadmap-funding-2026",
+    "key": "au",
+    "topic": "australia",
+    "title": [
+      "澳洲研究設施新藍圖出爐：選研究所要追問設備與團隊能否持續運作",
+      "Australia releases research infrastructure roadmap: applicants should examine operational continuity"
+    ],
+    "description": [
+      "2026研究設施路線圖提出長期方向，科學團體要求及早處理經費落差；策略文件不等於每個實驗室已取得新預算。",
+      "The 2026 roadmap sets a long-term direction, while science groups call for funding certainty. A strategy is not a new budget for every laboratory."
+    ],
+    "alt": [
+      "澳洲維多利亞州 Clayton 的 Australian Synchrotron 建築外觀",
+      "Exterior of the Australian Synchrotron in Clayton, Victoria"
+    ],
+    "sources": [
+      {
+        "label": "澳洲教育部｜2026路線圖",
+        "url": "https://www.education.gov.au/national-research-infrastructure/2026-national-research-infrastructure-roadmap"
+      },
+      {
+        "label": "Times Higher Education｜經費與落實報導",
+        "url": "https://www.timeshighereducation.com/news/research-roadmap-kicks-funding-cliff-problem-down-road"
+      },
+      {
+        "label": "Science & Technology Australia｜12月18日回應",
+        "url": "https://scienceandtechnologyaustralia.org.au/research-infrastructure-roadmap-sets-the-direction-but-funding-cliff-demands-action-now/"
+      },
+      {
+        "label": "ATSE｜長期投資意見",
+        "url": "https://www.atse.org.au/news/research-infrastructure-roadmap-must-be-backed-by-long-term-investment/"
+      }
+    ],
+    "body": [
+      [
+        "澳洲教育部12月18日公布2026年國家研究設施路線圖，為未來研究設備、資料與專業服務的發展提出方向。12月23日 Times Higher Education 報導的焦點則是：藍圖發布之後，仍需回答長期經費如何銜接。對準備赴澳攻讀研究型學位的台灣學生，兩件事必須分開看：國家重視某領域，不代表個別實驗室的設備使用與人力已經獲得保障。",
+        "Australia’s Department of Education released its 2026 National Research Infrastructure Roadmap on December 18. Times Higher Education’s December 23 coverage examines unresolved funding continuity. For Taiwanese research-degree applicants, a national priority and a laboratory’s assured access to equipment and staff are separate matters."
+      ],
+      [
+        "## 藍圖談的是整個研究系統",
+        "## A roadmap for a research system"
+      ],
+      [
+        "官方把路線圖定位為未來十年的策略方向，涉及跨機構合作、研究能力及長期規劃。這類設施不只是一棟建築或一台儀器，也包含資料、數位服務與操作所需的專業人員。學生看到大型設備照片時，仍應確認自己的課題實際需要什麼服務，而不是把設備規模直接當成研究訓練品質。",
+        "The official account presents a strategic direction for the coming decade, including collaboration, capability and long-term planning. Infrastructure encompasses data, digital services and specialist staff as well as buildings and instruments. Applicants should identify the services their project actually needs instead of treating the size of a facility as a measure of training quality."
+      ],
+      [
+        "路線圖經過多階段諮詢。教育部列出早期徵詢、議題文件與公開草案等程序，也說明專家小組的角色。這提供了政策形成的背景，卻不代表所有受訪機構都贊成每個建議；不同階段的回覆數也不能直接當成互不重複的支持人數。本文以公布後的正式文件與各團體回應為準，沒有把草案建議寫成已完成投資。",
+        "The department describes several consultation stages and an expert group. That history explains the process but does not establish unanimous support. Responses across stages should not be treated as unique supporters. This report distinguishes the final published direction from investments that have actually been committed."
+      ],
+      [
+        "Science & Technology Australia 歡迎規劃方向，但主張不能等待經費問題自行解決。該團體指出，若沒有新的投資，NCRIS 年度經費自2029年7月起將面臨約減半的落差，並要求在2027至2028年度預算處理。這是團體對現有安排的警告與政策訴求，不是政府已宣布全面關閉研究設施。",
+        "Science & Technology Australia welcomes the direction but warns that, without renewed investment, annual NCRIS funding faces an approximately halved level from July 2029. It calls for action in the 2027–28 budget. This is an attributed warning and funding request, not an announcement of nationwide facility closures."
+      ],
+      [
+        "## 專業人力不能只用設備預算代替",
+        "## Equipment funding does not replace expertise"
+      ],
+      [
+        "STA 也支持十年人力發展規劃，同時認為長期經費不確定會影響技術、工程與資料人才的留任。ATSE 的回應同樣強調持續投資與研究系統的協調。兩個團體支持的是把方向落實所需的條件；他們的評論不能當成各大學已確定加薪、招聘或提供研究生名額的證據。",
+        "STA supports a ten-year workforce-development approach while stressing how funding uncertainty affects technical, engineering and data expertise. ATSE likewise calls for sustained investment and coordination. These views identify implementation conditions; they do not confirm recruitment, pay increases or funded postgraduate places at individual universities."
+      ],
+      [
+        "獨立媒體把延後決策的風險帶入討論：新的投資架構仍需要後續工作，而設施營運有自己的採購、維護與聘用時程。編輯部分析，研究訓練可能同時仰賴學校、國家設施及合作單位，因此招生頁寫有合作網絡，與學生能在預定時間取得實際服務之間，仍有需要確認的環節。",
+        "Independent coverage raises the timing problem: further investment planning must coexist with procurement, maintenance and staffing schedules. Our assessment is that research training may depend on several institutions. A listed collaboration does not by itself establish when an individual student can access a required service."
+      ],
+      [
+        "## 台灣申請人可向指導團隊問三件事",
+        "## Questions for a prospective supervisor"
+      ],
+      [
+        "第一，課題需要哪些設施，使用權是校內配額、競爭申請還是另付費服務？第二，實驗排程與資料取得若延遲，是否有可行替代方案？第三，研究所提供的資助涵蓋哪些項目、到哪個日期？這些是編輯部建議的溝通題目，答案應由個別課程與研究團隊提供，不能從一份國家藍圖替他們推定。",
+        "Ask which facilities are required and how access is allocated; what alternatives exist if experiments or data access are delayed; and which costs and dates the offered funding covers. These are editorial planning questions whose answers must come from the programme and research team, rather than being inferred from a national roadmap."
+      ],
+      [
+        "學生也可把課程所需設備、人員支援、資料管理與合作地點放進比較表。若兩個研究方向看起來相近，實際方法可能需要完全不同的訓練與資源。和指導老師討論一個可完成的問題、確認所需條件，比只記住學校排名更能幫助判斷適合度；這不等於要求申請人自行評估整個國家的財政狀況。",
+        "A comparison table can cover equipment, staff support, data management and partner locations. Similar research topics may require different methods and resources. Discussing a feasible question and its requirements helps assess fit alongside institutional rankings; applicants need not evaluate the country’s entire fiscal position."
+      ],
+      [
+        "對家長來說，經費新聞最需要避免的誤讀，是把整體政策警訊直接換算成孩子一定會延畢或失去獎學金。現有資料沒有提供這種個別預測。應回到正式錄取與資助文件，分清學費減免、生活補助、研究經費及設施服務；若承諾含有期限或續約條件，就在決定接受前請校方說明。",
+        "Families should avoid converting a sector-level funding concern into a prediction that their child will lose support or graduate late. The sources do not support individual forecasts. Read the offer and funding documents separately for tuition, living support, research costs and facility access, and ask about duration or renewal conditions before accepting."
+      ],
+      [
+        "截至本次12月28日查核，本文所依據的是已公布路線圖及公開回應，沒有把倡議中的新增經費標為到位。下一個值得追蹤的證據，是政府預算、執行計畫與設施端的具體公告。對正在選校的人，最實用的行動則是把「有設備」追問成「我的研究何時、如何、在什麼條件下能使用」。",
+        "At the December 28 check, the evidence consists of the published roadmap and public responses; requested additional funding is not presented as secured. Future budgets, implementation plans and facility announcements will provide further evidence. Applicants can now turn “equipment exists” into a precise question about when and on what terms their project can use it."
+      ]
+    ],
+    "review": {
+      "newsValue": "The final December 18 roadmap and December 23 reporting are timely for Australian postgraduate choices and research continuity.",
+      "background": "Explains infrastructure as services, staff and data rather than simply buildings, with consultation context and no invented consensus.",
+      "development": "Distinguishes ten-year direction, subsequent investment framework and advocacy for a future budget from committed funding.",
+      "perspectives": "Juxtaposes department scope, STA and ATSE responses and independent THE timing criticism with attribution and no fabricated interviews.",
+      "taiwanImpact": "Provides programme-specific questions about access, contingencies and offer funding rather than implying blanket university failure.",
+      "uncertainty": "No claim that facilities will close or students lose scholarships; future budget and implementation decisions remain open.",
+      "independence": "Government primary document is separate from THE newsroom; STA and ATSE provide identified sector views, not duplicate government releases."
+    }
+  },
+  {
+    "slug": "cuhk-degree-revocation-ordinance-proposal-2026",
+    "key": "hk",
+    "topic": "hong-kong",
+    "title": [
+      "港中大擬釐清撤銷學位條文：哪些是現有權力，哪些仍待修例？",
+      "CUHK proposes clearer degree-revocation provisions: existing powers and pending changes"
+    ],
+    "description": [
+      "港中大稱撤銷學位權力早已存在；修例討論涉及適用理由及申訴安排。台灣申請人應區分提案、現行規定與個案決定。",
+      "CUHK says revocation powers already exist. The proposal raises questions about grounds and appeals; applicants should distinguish proposals from current rules and individual decisions."
+    ],
+    "alt": [
+      "香港中文大學聯合書院吳鍾圖書館",
+      "Wu Chung Library at CUHK United College"
+    ],
+    "sources": [
+      {
+        "label": "香港中文大學｜修例問答",
+        "url": "https://www.cpr.cuhk.edu.hk/en/news-centre/ordinance-amendment-faqs/"
+      },
+      {
+        "label": "Times Higher Education｜不同觀點報導",
+        "url": "https://www.timeshighereducation.com/news/cuhk-graduates-face-losing-degree-if-they-get-criminal-conviction"
+      },
+      {
+        "label": "香港中文大學｜立法程序紀錄",
+        "url": "https://www.cpr.cuhk.edu.hk/en/news-centre/ordinance-amendment-legislative-process/"
+      }
+    ],
+    "body": [
+      [
+        "香港中文大學的條例修訂討論，把「大學能在什麼情況撤銷學位」帶進公共視野。Times Higher Education 12月21日報導相關爭議；校方公開問答則強調，撤銷學位並非這次才新增的權力。對考慮赴港升學的台灣家庭，閱讀時最重要的是把現有制度、擬議文字與尚未發生的個案分開，不能把新聞標題當成已生效的自動處分。",
+        "Proposed changes to CUHK’s ordinance have prompted debate about the circumstances in which a university may revoke a degree. Times Higher Education covered the issue on December 21; CUHK’s public FAQ stresses that the power is not newly created. Taiwanese families should distinguish current rules, proposed wording and hypothetical individual cases."
+      ],
+      [
+        "## 校方說明：現有制度已有撤銷權力",
+        "## CUHK says the power already exists"
+      ],
+      [
+        "校方指出，現行條例與規程已提供相關權力，處理涉及教務會的集體決定及申訴機制。擬議修訂希望把可考慮的理由寫得更明確，包括學術不端、虛假資格、違反道德或專業標準、刑事定罪及損害大學聲譽的行為。這些是校方對提案的說明，並不表示一旦出現其中任何詞彙，就必然撤銷某人的學位。",
+        "The university says the existing ordinance and statutes already provide powers involving collective Senate decisions and appeal mechanisms. It proposes specifying grounds including academic misconduct, fraudulent qualifications, breaches of moral or professional standards, criminal conviction and reputational harm. Listing proposed grounds does not establish an automatic outcome in every case."
+      ],
+      [
+        "校方的整體修例說明，也談到現行法制篇幅與治理安排的整理。因此，撤銷學位只是提案的一部分，不能用一個爭議條款概括所有制度變動。其立法程序頁列出12月4日立法會教育事務委員會會議及建議議員條例草案的資料入口；本次查核沒有取得可據以宣稱整套新規已正式生效的證據。",
+        "CUHK also describes broader changes to its statutory and governance arrangements, of which revocation is one part. Its legislative-process page links the December 4 Education Panel meeting and proposed members’ bill material. This check did not establish that the complete proposed regime has entered into force."
+      ],
+      [
+        "## 爭點包括範圍與程序",
+        "## Scope and procedure are central questions"
+      ],
+      [
+        "Times Higher Education 採訪的不同觀點指出，與學術欺詐有關的處分，和與學術成果無直接關係的行為，可能引出不同的正當性問題。報導中的受訪者關心較寬泛的標準如何運用，以及理由、陳述機會與申訴是否清楚。這些是對制度設計的批評與要求，不是已證實發生的個別不當處分。",
+        "Views reported by Times Higher Education distinguish academic fraud from conduct unrelated to the work underlying a qualification. Interviewees raise questions about broad standards, reasons, opportunities to respond and meaningful appeals. These are concerns about institutional design, not proof that a particular wrongful decision has occurred."
+      ],
+      [
+        "校方則將修訂定位為釐清既有權力，而非交由單一行政人員任意決定。理解這個回應，仍需閱讀程序的實際文字：由誰提出案件、誰參與決定、當事人如何獲知理由、可以向哪個單位申訴。編輯部認為，支持或質疑修例的人，都不宜省略程序條件後才討論可能後果。",
+        "CUHK presents the proposal as clarification of existing powers rather than unrestricted discretion for one administrator. Assessing that response requires attention to who initiates a case, decides it, communicates reasons and handles appeals. Our view is that discussion of possible outcomes should retain the relevant procedural conditions."
+      ],
+      [
+        "問答另提及擬調整向校監申訴的法定安排，並說明校監仍有一般覆核職能。這不能簡化成所有原有申訴階段完全不變，也不能反過來說所有救濟途徑都已取消。現行條文、提案及最終獲通過版本的比較，會是後續查核重點；本文不替尚未確定的適用情境作法律結論。",
+        "The FAQ separately discusses changes to the specific statutory appeal to the Chancellor while describing retained general review powers. It would be inaccurate to say every existing appeal stage is unchanged or that all remedies have disappeared. Comparing current provisions, proposals and any eventual enacted text remains essential."
+      ],
+      [
+        "## 台灣家庭可以如何讀校規",
+        "## Reading university rules as an applicant"
+      ],
+      [
+        "對申請者而言，第一步是確認資料屬於哪個時點。招生頁、學生手冊、正式規章與媒體報導各有用途；提案新聞不能直接替換現行手冊，舊手冊也不能回答未來所有變動。把查核日期與版本記在選校資料旁，能在新文件出現時辨識到底改了什麼，而不是只記住一個容易引起焦慮的標題。",
+        "Start by identifying the date and status of each document. Admissions pages, handbooks, formal regulations and reporting serve different purposes. A proposal cannot simply replace the current handbook, and an old handbook cannot resolve future changes. Recording dates and versions makes later comparisons more reliable."
+      ],
+      [
+        "第二步是把問題問具體。例如，已在學學生與未來入學者的適用安排是否相同？規章更新如何通知？申訴管道由誰受理？若校方尚未公布最終文字，應記為待確認事項，不能自行填入保證。這些是選校時的資訊整理方法，不是鼓勵學生預先判斷任何尚未發生的個案。",
+        "Ask specific questions: do arrangements differ for current and future students, how are rule changes communicated, and who handles an appeal? If final wording is unavailable, record that uncertainty instead of assuming a guarantee. This is an information-management approach, not an invitation to decide hypothetical cases in advance."
+      ],
+      [
+        "第三步是把治理資訊和實際課程評估並列。師資、課程內容、學費與生活安排仍須分別查核；一則修例新聞既不能證明所有課程失去價值，也不能因學校聲望而省略制度閱讀。若家庭已面臨具體權益爭議，應帶著相關正式文件尋求有資格的專業協助，而不是依賴一般新聞自行作出法律判斷。",
+        "Consider governance alongside teaching, curriculum, fees and living arrangements. A proposed rule does not establish that every course has lost value, while institutional reputation is no reason to skip regulations. Anyone facing an actual rights dispute should seek qualified assistance using the relevant formal documents rather than treating general reporting as individual legal advice."
+      ],
+      [
+        "本篇12月28日更新查核重點，是校方的公開說明與獨立報導如何描述提案。沒有證據支持把它寫成台灣學生一旦犯罪就必定被撤銷學位，也沒有證據支持保證新舊制度毫無差異。後續應追蹤立法進度、正式公布文本及實施日期，再判斷哪些規定已改變。",
+        "This December 28 check examines how the university and independent reporting describe the proposal. It supports neither an automatic-revocation claim about Taiwanese students nor a guarantee that old and new arrangements are identical. Legislative progress, published text and commencement dates are the next evidence to follow."
+      ]
+    ],
+    "review": {
+      "newsValue": "December 21 independent coverage makes the proposed ordinance changes timely for Hong Kong education applicants.",
+      "background": "Clarifies existing revocation powers and broader governance proposal instead of falsely presenting a wholly new power.",
+      "development": "Separates current law, proposed grounds and the December 4 panel process; no assertion of enactment or automatic revocation.",
+      "perspectives": "Contrasts university clarification with attributed independent interview concerns about relevance, proportionality and meaningful appeals.",
+      "taiwanImpact": "Gives document-version and procedure questions for Taiwanese families without predicting admissions or individual legal outcomes.",
+      "uncertainty": "Acknowledges specific Chancellor-appeal changes and unresolved final text; avoids saying all appeals remain identical or disappear.",
+      "independence": "CUHK provides primary institutional explanations; THE supplies independently edited reporting and interview perspectives."
+    }
+  }
+]
