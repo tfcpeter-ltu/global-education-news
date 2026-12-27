@@ -3,58 +3,58 @@
   "source": "GA4",
   "firstDataDate": "2026-08-31",
   "timeZone": "Asia/Taipei",
-  "updatedAt": "2026-12-26T07:13:42.436Z",
+  "updatedAt": "2026-12-27T07:07:37.307Z",
   "userCountNote": "Yearly users are unique within each year only; adding them does not produce cross-year unique users.",
   "years": {
     "2026": {
       "year": 2026,
       "startDate": "2026-08-31",
-      "endDate": "2026-12-26",
+      "endDate": "2026-12-27",
       "status": "open",
-      "updatedAt": "2026-12-26T07:13:42.436Z",
-      "totalSessions": 16297,
-      "totalUsers": 14551,
-      "views": 23471,
+      "updatedAt": "2026-12-27T07:07:37.307Z",
+      "totalSessions": 17468,
+      "totalUsers": 15776,
+      "views": 24968,
       "countries": [
-        {
-          "mapName": "Taiwan",
-          "countryCode": "TW",
-          "sessions": 5257
-        },
         {
           "mapName": "Singapore",
           "countryCode": "SG",
-          "sessions": 5145
+          "sessions": 6032
+        },
+        {
+          "mapName": "Taiwan",
+          "countryCode": "TW",
+          "sessions": 5274
         },
         {
           "mapName": "United States",
           "countryCode": "US",
-          "sessions": 2332
+          "sessions": 2442
         },
         {
           "mapName": "China",
           "countryCode": "CN",
-          "sessions": 611
+          "sessions": 641
         },
         {
           "mapName": "Canada",
           "countryCode": "CA",
-          "sessions": 485
+          "sessions": 510
         },
         {
           "mapName": "United Kingdom",
           "countryCode": "GB",
-          "sessions": 326
+          "sessions": 329
         },
         {
           "mapName": "Netherlands",
           "countryCode": "NL",
-          "sessions": 186
+          "sessions": 212
         },
         {
           "mapName": "Sweden",
           "countryCode": "SE",
-          "sessions": 158
+          "sessions": 164
         },
         {
           "mapName": "Ireland",
@@ -62,19 +62,24 @@
           "sessions": 155
         },
         {
-          "mapName": "Hong Kong",
-          "countryCode": "HK",
-          "sessions": 128
+          "mapName": "United Arab Emirates",
+          "countryCode": "AE",
+          "sessions": 133
         },
         {
           "mapName": "Indonesia",
           "countryCode": "ID",
-          "sessions": 118
+          "sessions": 131
         },
         {
-          "mapName": "United Arab Emirates",
-          "countryCode": "AE",
-          "sessions": 117
+          "mapName": "Hong Kong",
+          "countryCode": "HK",
+          "sessions": 129
+        },
+        {
+          "mapName": "India",
+          "countryCode": "IN",
+          "sessions": 121
         },
         {
           "mapName": "Australia",
@@ -82,53 +87,58 @@
           "sessions": 115
         },
         {
-          "mapName": "India",
-          "countryCode": "IN",
-          "sessions": 115
-        },
-        {
           "mapName": "Germany",
           "countryCode": "DE",
-          "sessions": 103
-        },
-        {
-          "mapName": "Vietnam",
-          "countryCode": "VN",
-          "sessions": 78
+          "sessions": 109
         },
         {
           "mapName": "Colombia",
           "countryCode": "CO",
-          "sessions": 77
+          "sessions": 88
+        },
+        {
+          "mapName": "Vietnam",
+          "countryCode": "VN",
+          "sessions": 83
         },
         {
           "mapName": "Japan",
           "countryCode": "JP",
-          "sessions": 73
+          "sessions": 81
         },
         {
           "mapName": "Nigeria",
           "countryCode": "NG",
-          "sessions": 60
+          "sessions": 68
         },
         {
           "mapName": "Cambodia",
           "countryCode": "KH",
-          "sessions": 55
+          "sessions": 57
         },
         {
           "mapName": "Iraq",
           "countryCode": "IQ",
-          "sessions": 45
+          "sessions": 52
         },
         {
-          "mapName": "France",
-          "countryCode": "FR",
-          "sessions": 43
+          "mapName": "Chile",
+          "countryCode": "CL",
+          "sessions": 49
         },
         {
           "mapName": "Spain",
           "countryCode": "ES",
+          "sessions": 46
+        },
+        {
+          "mapName": "France",
+          "countryCode": "FR",
+          "sessions": 44
+        },
+        {
+          "mapName": "Philippines",
+          "countryCode": "PH",
           "sessions": 43
         },
         {
@@ -137,24 +147,14 @@
           "sessions": 42
         },
         {
-          "mapName": "Chile",
-          "countryCode": "CL",
-          "sessions": 41
-        },
-        {
-          "mapName": "Philippines",
-          "countryCode": "PH",
+          "mapName": "Bangladesh",
+          "countryCode": "BD",
           "sessions": 40
         },
         {
           "mapName": "Peru",
           "countryCode": "PE",
-          "sessions": 38
-        },
-        {
-          "mapName": "Bangladesh",
-          "countryCode": "BD",
-          "sessions": 37
+          "sessions": 40
         },
         {
           "mapName": "South Korea",
@@ -169,7 +169,12 @@
         {
           "mapName": "Saudi Arabia",
           "countryCode": "SA",
-          "sessions": 25
+          "sessions": 26
+        },
+        {
+          "mapName": "Kenya",
+          "countryCode": "KE",
+          "sessions": 24
         },
         {
           "mapName": "(not set)",
@@ -177,14 +182,19 @@
           "sessions": 22
         },
         {
-          "mapName": "Kenya",
-          "countryCode": "KE",
-          "sessions": 22
-        },
-        {
           "mapName": "Mexico",
           "countryCode": "MX",
-          "sessions": 19
+          "sessions": 21
+        },
+        {
+          "mapName": "Laos",
+          "countryCode": "LA",
+          "sessions": 16
+        },
+        {
+          "mapName": "Oman",
+          "countryCode": "OM",
+          "sessions": 16
         },
         {
           "mapName": "Belgium",
@@ -192,14 +202,9 @@
           "sessions": 15
         },
         {
-          "mapName": "Laos",
-          "countryCode": "LA",
-          "sessions": 14
-        },
-        {
-          "mapName": "Oman",
-          "countryCode": "OM",
-          "sessions": 14
+          "mapName": "Iran",
+          "countryCode": "IR",
+          "sessions": 13
         },
         {
           "mapName": "New Zealand",
@@ -207,8 +212,8 @@
           "sessions": 13
         },
         {
-          "mapName": "Iran",
-          "countryCode": "IR",
+          "mapName": "Bahrain",
+          "countryCode": "BH",
           "sessions": 12
         },
         {
@@ -220,11 +225,6 @@
           "mapName": "Kazakhstan",
           "countryCode": "KZ",
           "sessions": 11
-        },
-        {
-          "mapName": "Bahrain",
-          "countryCode": "BH",
-          "sessions": 10
         },
         {
           "mapName": "Macao",
