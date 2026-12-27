@@ -1,0 +1,38 @@
+{
+  "verifiedAt": "2026-12-27T21:59:16.167Z",
+  "homeDesktop": true,
+  "homeMobile": true,
+  "radarDesktop": true,
+  "radarMobile": true,
+  "mobileDim": {
+    "width": 360,
+    "client": 345,
+    "scroll": 345
+  },
+  "note": "Homepage refreshed after deployment. Scholarship degree-filter regression pending corrected deployment.",
+  "radarCard360": true,
+  "checkedAt": "2026-12-27T22:10:20.196Z",
+  "deploymentCommit": "aed55930d5f55fedfedbb9b49d0730c24a467381",
+  "filterChecks": {
+    "europhotonicsMastersOpen": 1,
+    "humanResponseMastersOpen": 1,
+    "reanimaMastersOpen": 1,
+    "zeroResultMessage": true,
+    "clearRestores": 379,
+    "showMoreVisibleArticles": [
+      27,
+      51
+    ]
+  },
+  "radarDesktopViewport": {
+    "width": 1280,
+    "client": 1265,
+    "scroll": 1265
+  },
+  "radarMobileViewport": {
+    "width": 360,
+    "client": 345,
+    "scroll": 345
+  },
+  "viewportReset": true
+}

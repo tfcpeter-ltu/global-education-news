@@ -1,8 +1,8 @@
 {
   "date": "2026-12-28",
   "startedAt": "2026-12-28T05:03:37.232590+08:00",
-  "status": "in-progress",
-  "currentPhase": "COMMIT_DEPLOY",
+  "status": "blocked",
+  "currentPhase": "VERIFY",
   "baselineCommit": "5e6b41b1e14259636506ccc13afb21c4dfb7d199",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -382,7 +382,81 @@
     "sucat-sustainable-catalysis-erasmus-mundus-2027",
     "telme-language-education-erasmus-mundus-2027"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "ai-hallucinated-citations-nature-research-december-2026",
+      "path": "src/pages/news/ai-hallucinated-citations-nature-research-december-2026.md",
+      "url": "https://globalednews.com/news/ai-hallucinated-citations-nature-research-december-2026/",
+      "kind": "news",
+      "key": "us",
+      "sources": [
+        {
+          "label": "UC Berkeley Haas｜研究團隊說明",
+          "url": "https://newsroom.haas.berkeley.edu/fake-citations-are-spreading-through-academic-research-and-peer-review-misses-nearly-half-of-them/"
+        },
+        {
+          "label": "Times Higher Education｜獨立報導",
+          "url": "https://www.timeshighereducation.com/news/hallucinated-references-reinforcing-inequities-science"
+        },
+        {
+          "label": "Nature｜原始研究",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-28T05:24:25.571449+08:00",
+      "verifiedAt": "2026-12-28T06:10:45.628171+08:00"
+    },
+    {
+      "slug": "australia-research-infrastructure-roadmap-funding-2026",
+      "path": "src/pages/news/australia-research-infrastructure-roadmap-funding-2026.md",
+      "url": "https://globalednews.com/news/australia-research-infrastructure-roadmap-funding-2026/",
+      "kind": "news",
+      "key": "au",
+      "sources": [
+        {
+          "label": "澳洲教育部｜2026路線圖",
+          "url": "https://www.education.gov.au/national-research-infrastructure/2026-national-research-infrastructure-roadmap"
+        },
+        {
+          "label": "Times Higher Education｜經費與落實報導",
+          "url": "https://www.timeshighereducation.com/news/research-roadmap-kicks-funding-cliff-problem-down-road"
+        },
+        {
+          "label": "Science & Technology Australia｜12月18日回應",
+          "url": "https://scienceandtechnologyaustralia.org.au/research-infrastructure-roadmap-sets-the-direction-but-funding-cliff-demands-action-now/"
+        },
+        {
+          "label": "ATSE｜長期投資意見",
+          "url": "https://www.atse.org.au/news/research-infrastructure-roadmap-must-be-backed-by-long-term-investment/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-28T05:24:25.571449+08:00",
+      "verifiedAt": "2026-12-28T06:10:45.628171+08:00"
+    },
+    {
+      "slug": "cuhk-degree-revocation-ordinance-proposal-2026",
+      "path": "src/pages/news/cuhk-degree-revocation-ordinance-proposal-2026.md",
+      "url": "https://globalednews.com/news/cuhk-degree-revocation-ordinance-proposal-2026/",
+      "kind": "news",
+      "key": "hk",
+      "sources": [
+        {
+          "label": "香港中文大學｜修例問答",
+          "url": "https://www.cpr.cuhk.edu.hk/en/news-centre/ordinance-amendment-faqs/"
+        },
+        {
+          "label": "Times Higher Education｜不同觀點報導",
+          "url": "https://www.timeshighereducation.com/news/cuhk-graduates-face-losing-degree-if-they-get-criminal-conviction"
+        },
+        {
+          "label": "香港中文大學｜立法程序紀錄",
+          "url": "https://www.cpr.cuhk.edu.hk/en/news-centre/ordinance-amendment-legislative-process/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-28T05:24:25.571449+08:00",
+      "verifiedAt": "2026-12-28T06:10:45.628171+08:00"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2026-12-europhotonics-erasmus-mundus-2027",
@@ -418,7 +492,8 @@
       "verifiedAt": "2026-12-28T05:24:25.571449+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     },
     {
       "slug": "2026-12-reanima-animation-erasmus-mundus-2027",
@@ -454,7 +529,8 @@
       "verifiedAt": "2026-12-28T05:24:25.571449+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     },
     {
       "slug": "2026-12-human-response-erasmus-mundus-2027",
@@ -486,7 +562,8 @@
       "verifiedAt": "2026-12-28T05:24:25.571449+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     }
   ],
   "scholarshipChecks": [
@@ -524,7 +601,8 @@
       "verifiedAt": "2026-12-28T05:24:25.571449+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     },
     {
       "slug": "2026-12-reanima-animation-erasmus-mundus-2027",
@@ -560,7 +638,8 @@
       "verifiedAt": "2026-12-28T05:24:25.571449+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     },
     {
       "slug": "2026-12-human-response-erasmus-mundus-2027",
@@ -592,7 +671,8 @@
       "verifiedAt": "2026-12-28T05:24:25.571449+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment."
+      "updateSummary": "Net-new open 2027 intake. Programme terms cross-checked against Commission Taiwan classification and prior-EMJM exclusion. Europhotonics Feb4 17:00 Paris; RE:Anima Jan27 23:59 WET; Human Response Jan7 date only, no time invented. Pending deployment.",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     }
   ],
   "peterImports": [
@@ -602,23 +682,119 @@
       "url": "https://globalednews.com/peter/harvard-mit-midyear-report-fun-submission-20261227/",
       "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid036T5DP9z7mUAg2GhUJYWESk6utAKeQSfYVaKJJKueXYZrqTRC2G34BoRPJQxeF8Q5l&id=61585164670358",
       "verifiedAt": "2026-12-28T05:27:38.902038+08:00",
-      "status": "PREPARED_PENDING_LIVE"
+      "status": "PUBLISHED",
+      "publishedVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
     }
   ],
-  "socialPosts": [],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543073360239378432",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8D%94%E5%8A%A9%E5%AD%B8%E7%94%9F%E6%BA%96%E5%82%99%E7%A0%94%E7%A9%B6%E8%A8%88%E7%95%AB%E5%8F%83%E8%80%83%E6%96%87%E7%8D%BB%E6%87%89%E6%9C%89%E5%8F%AF%E8%BF%BD%E6%BA%AF%E7%9A%84%E9%96%B1%E8%AE%80%E7%B4%80%E9%8C%84-%E6%A0%B8%E5%B0%8D%E4%BD%9C%E8%80%85%E7%AF%87%E5%90%8D%E8%88%87%E5%B9%B4%E4%BB%BD%E4%B9%8B%E5%BE%8C%E9%82%84%E8%A6%81%E7%A2%BA%E8%AA%8D%E5%8E%9F%E6%96%87%E7%A2%BA%E5%AF%A6%E6%94%AF%E6%8C%81%E7%94%B3%E8%AB%8B%E4%BA%BA%E6%8F%90%E5%87%BA%E7%9A%84%E8%AB%96%E9%BB%9E-share-7543073360239378432-uiNa/",
+      "publishedAt": "2026-12-27T22:00:32.607Z",
+      "publishedTimeSource": "LinkedIn native share ID timestamp; native public readback shows 1 min",
+      "verifiedAt": "2026-12-27T22:03:02.383Z",
+      "articleUrl": "https://globalednews.com/news/ai-hallucinated-citations-nature-research-december-2026/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-27T22:03:02.385Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-28/linkedin-news-image.png",
+      "textEvidence": "Full native text and globe public audience read back",
+      "copyVersion": "2026-12-28-v1"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543077371810136064",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543077371810136064/",
+      "publishedAt": "2026-12-27T22:16:29.040Z",
+      "publishedTimeSource": "LinkedIn native activity ID timestamp; native public readback shows just now",
+      "verifiedAt": "2026-12-27T22:17:04.216Z",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-27T22:17:04.216Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-28/linkedin-study-abroad-image.png",
+      "textEvidence": "Full native public text and image read back",
+      "copyVersion": "2026-12-28-v1"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543077659178672129",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543077659178672129/",
+      "publishedAt": "2026-12-27T22:17:37.554Z",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "copyVersion": "2026-12-28-v1",
+      "verifiedAt": "2026-12-27T22:19:07.551Z",
+      "mediaVerifiedAt": "2026-12-27T22:19:07.551Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-28/linkedin-taiwan-universities-image.png",
+      "textEvidence": "Full native public text verified after in-place repair and page reload",
+      "textRepairedAt": "2026-12-27T22:19:07.551Z"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543078200076300288",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543078200076300288/",
+      "publishedAt": "2026-12-27T22:19:46.514Z",
+      "publishedTimeSource": "LinkedIn native activity ID timestamp; native public readback shows just now",
+      "verifiedAt": "2026-12-27T22:20:08.432Z",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "imageCount": 1,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-27T22:20:08.432Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-28/linkedin-scholarship-image.png",
+      "textEvidence": "Full native public text and image read back",
+      "copyVersion": "2026-12-28-v1"
+    }
+  ],
   "newFacebookPagePost": null,
-  "gaps": [],
+  "gaps": [
+    {
+      "scope": "Instagram 4 posts",
+      "reason": "ltuossdtw native two-step verification requires account-holder factor",
+      "firstNotifiedAt": "2026-12-28T05:05:00+08:00"
+    },
+    {
+      "scope": "Threads 4 main posts, scholarship children and community reply candidate",
+      "reason": "Current authenticated author is ltupeter; target ltuossdtw session not restored; nothing posted from wrong account"
+    },
+    {
+      "scope": "Facebook main 3 posts plus new page 1 post",
+      "reason": "Both pages show monthly 8/8 external links used; ordinary native submit attempted once each for news, no successful receipt; concrete link-free versions await format exception",
+      "record": "docs/social-posts/2026-12-28/facebook-platform-quota.json"
+    }
+  ],
   "preflight": {
     "checkedAt": "2026-12-28T05:03:37.232590+08:00",
     "facebookMain": "Correct asset101904929207004 and composer observed; crossposting selected by default, must deselect",
     "facebookNew": "Correct asset1355044634361784 and brand observed; unrelated IG selected by default, must deselect",
-    "instagram": "ltuossdtw saved account requires passkey identity verification after normal login attempt; cannot complete biometric or device unlock",
-    "threads": "Authenticated as ltupeter, target ltuossdtw not yet restored",
+    "instagram": "Saved ltuossdtw login accepted normal step; native Two Step Verification requires face/fingerprint/screen-lock passkey, or account-held authenticator/backup factor. Cannot complete without account holder.",
+    "threads": "Native reply composer still shows ltupeter. No current-day post or reply submitted from wrong account.",
     "linkedin": "Peter Chen /in/peter-chen-26a754228/ and photo/post composer entry verified",
-    "notification": "User notified at approximately05:05 Taipei; continue unaffected work"
+    "notification": "User notified at approximately05:05 Taipei; continue unaffected work",
+    "instagramRecheckedAt": "2026-12-27T22:23:08.142Z",
+    "instagramRecoveryOptions": "Passkey, authenticator app, or backup code. All require account-holder-held factor; no email recovery option shown."
   },
   "manualActions": [
-    "Complete Instagram ltuossdtw passkey identity verification; then verify Threads target account."
+    "Complete native Instagram ltuossdtw Two Step Verification, then restore/verify Threads ltuossdtw.",
+    "Confirm whether today four prepared Facebook posts may omit external links and direct readers to website search."
   ],
   "baselineCorrection": "Includes 70 generated catalog entries before any new additions.",
   "preparedNews": [
@@ -808,5 +984,112 @@
       "public-service-safety",
       "readership-summary"
     ]
+  },
+  "scholarshipTotal": 379,
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2026-12-28T06:10:51.078026+08:00",
+    "httpEvidence": "docs/daily-checks/2026-12-28/live-acceptance.json",
+    "uiEvidence": "docs/daily-checks/2026-12-28/ui-acceptance.json",
+    "rss": "weekly-feed.xml PASS; today three news and three new scholarships included"
+  },
+  "archiveRemediation": {
+    "status": "complete",
+    "articles": [
+      {
+        "slug": "uk-esag-international-education-sector-action-plans-2026",
+        "url": "https://globalednews.com/news/uk-esag-international-education-sector-action-plans-2026/",
+        "englishUrl": "https://globalednews.com/en/news/uk-esag-international-education-sector-action-plans-2026/",
+        "originalPublishedAt": "2026-09-26T06:21:25.800069+08:00",
+        "updatedAt": "2026-12-28T05:24:26.127897+08:00",
+        "verifiedAt": "2026-12-28T06:10:45.628171+08:00"
+      },
+      {
+        "slug": "ireland-university-budget-2027-funding-appeal",
+        "url": "https://globalednews.com/news/ireland-university-budget-2027-funding-appeal/",
+        "englishUrl": "https://globalednews.com/en/news/ireland-university-budget-2027-funding-appeal/",
+        "originalPublishedAt": "2026-09-25T05:20:00+08:00",
+        "updatedAt": "2026-12-28T05:24:26.127897+08:00",
+        "verifiedAt": "2026-12-28T06:10:45.628171+08:00"
+      },
+      {
+        "slug": "netherlands-nuffic-international-students-2026",
+        "url": "https://globalednews.com/news/netherlands-nuffic-international-students-2026/",
+        "englishUrl": "https://globalednews.com/en/news/netherlands-nuffic-international-students-2026/",
+        "originalPublishedAt": "2026-09-21T21:14:58.447Z",
+        "updatedAt": "2026-12-28T05:24:26.127897+08:00",
+        "verifiedAt": "2026-12-28T06:10:45.628171+08:00"
+      }
+    ],
+    "commit": "aed55930d5f55fedfedbb9b49d0730c24a467381",
+    "liveEvidence": "docs/daily-checks/2026-12-28/live-acceptance.json"
+  },
+  "threadsCommunityReplies": {
+    "count": 0,
+    "status": "PENDING_CORRECT_ACCOUNT",
+    "record": "docs/social-posts/2026-12-28/threads-community-replies.json",
+    "urls": []
+  },
+  "deployment": {
+    "status": "success",
+    "commit": "aed55930d5f55fedfedbb9b49d0730c24a467381",
+    "workflowRunId": 52177806823,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52177806823",
+    "verifiedAt": "2026-12-28T06:15:35.624938+08:00"
+  },
+  "facebookPlatformBlocker": {
+    "detectedAt": "2026-12-28T06:15:35.624938+08:00",
+    "type": "PLATFORM_LINK_QUOTA",
+    "scope": [
+      "facebook:LTUOSSDTaiwan:news",
+      "facebook:LTUOSSDTaiwan:scholarship",
+      "facebook:LTUOSSDTaiwan:study-abroad",
+      "facebook:61595164194381:news"
+    ],
+    "nativeMessage": "你這個月已用完全部8個 Facebook 連結",
+    "remaining": 0,
+    "limit": 8,
+    "attempted": [
+      "main-news",
+      "new-page-news"
+    ],
+    "result": "No published post found in either native published history after submission; composer retains copy and photo",
+    "retryRule": "Do not retry same linked copy; link-free concrete proposal pending format exception",
+    "automaticReviewRejection": false
+  },
+  "lastUpdatedAt": "2026-12-28T06:25:07.185895+08:00",
+  "phaseResults": {
+    "A_PREFLIGHT": "DONE_WITH_AUTHENTICATION_BLOCKERS",
+    "B_RESEARCH": "PASS",
+    "C_PREPARE": "PASS",
+    "D_BUILD": "PASS",
+    "E_COMMIT_DEPLOY": "PASS",
+    "F_PUBLISH": "BLOCKED_4_OF_16_VERIFIED",
+    "G_ACCEPTANCE": "PASS",
+    "H_VERIFY": "INCOMPLETE"
+  },
+  "socialSummary": {
+    "regularPublished": 4,
+    "regularRequired": 15,
+    "newFacebookPublished": 0,
+    "newFacebookRequired": 1,
+    "linkedin": 4,
+    "instagram": 0,
+    "threads": 0,
+    "facebookMain": 0,
+    "communityReplies": 0
+  },
+  "verification": {
+    "status": "INCOMPLETE",
+    "checkedAt": "2026-12-28T06:25:07.185895+08:00",
+    "command": "node scripts/verify-daily-delivery.mjs 2026-12-28",
+    "remaining": "11 regular posts plus 1 new Facebook page post; authenticated account/FB quota blockers. Website content and acceptance evidence passed."
+  },
+  "handoff": {
+    "status": "PENDING_LOCAL",
+    "reason": "Prior actual private Pages append approval-review hold retained; current exact business-date event key absent. No blocked write retried.",
+    "eventKey": "GEN-2026-12-28-05-website-and-linkedin"
   }
 }

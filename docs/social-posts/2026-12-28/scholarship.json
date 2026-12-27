@@ -15,7 +15,7 @@
   ],
   "nativeTopic": "獎學金",
   "expectedTotal": 379,
-  "totalStatus": "PENDING_LIVE_VERIFICATION",
+  "totalStatus": "VERIFIED",
   "sources": [
     {
       "slug": "2026-12-europhotonics-erasmus-mundus-2027",
@@ -95,5 +95,6 @@
   "status": "PREPARED_PENDING_LIVE",
   "category": "scholarship",
   "topic": "scholarship",
-  "verifiedAt": "2026-12-28T05:27:39.069392+08:00"
+  "verifiedAt": "2026-12-28T05:27:39.069392+08:00",
+  "totalVerifiedAt": "2026-12-28T06:10:45.628171+08:00"
 }

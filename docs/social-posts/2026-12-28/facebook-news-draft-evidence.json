@@ -1,9 +1,13 @@
 {
   "account": "LTUOSSDTaiwan",
   "assetId": "101904929207004",
-  "campaign": "news",
-  "photoAttachedAt": "2026-12-27T21:29:58.601Z",
-  "copyAddedAt": "2026-12-27T21:29:58.881Z",
-  "status": "DRAFT_NOT_SENT",
-  "photoReadyEvidence": "facebook-news-photo-ready.png"
+  "photoAttachedAt": "2026-12-27T22:12:36.464Z",
+  "copyAddedAt": "2026-12-27T22:13:28.295Z",
+  "image": "public/images/daily/2026-12-28/news-card.png",
+  "mediaKind": "uploaded-photo",
+  "crossPostInstagram": false,
+  "crossPostThreads": false,
+  "public": true,
+  "status": "BLOCKED_PLATFORM_LINK_QUOTA",
+  "submissionAttemptAt": "2026-12-28T06:15:35.624938+08:00"
 }

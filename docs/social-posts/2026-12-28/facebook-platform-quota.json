@@ -1,0 +1,20 @@
+{
+  "detectedAt": "2026-12-28T06:15:35.624938+08:00",
+  "type": "PLATFORM_LINK_QUOTA",
+  "scope": [
+    "facebook:LTUOSSDTaiwan:news",
+    "facebook:LTUOSSDTaiwan:scholarship",
+    "facebook:LTUOSSDTaiwan:study-abroad",
+    "facebook:61595164194381:news"
+  ],
+  "nativeMessage": "你這個月已用完全部8個 Facebook 連結",
+  "remaining": 0,
+  "limit": 8,
+  "attempted": [
+    "main-news",
+    "new-page-news"
+  ],
+  "result": "No published post found in either native published history after submission; composer retains copy and photo",
+  "retryRule": "Do not retry same linked copy; link-free concrete proposal pending format exception",
+  "automaticReviewRejection": false
+}

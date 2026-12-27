@@ -1950,6 +1950,27 @@
           "publishedAt": "2026-12-25T06:16:00+08:00"
         }
       ]
+    },
+    {
+      "date": "2026-12-28",
+      "country": "New Zealand",
+      "schoolName": "University of Otago",
+      "storyAngle": "1869 legal foundation versus 1871 teaching and original Princes Street site",
+      "contentFile": "docs/social-posts/2026-12-28/study-abroad.json",
+      "status": "PARTIALLY_PUBLISHED",
+      "posts": [
+        {
+          "network": "linkedin",
+          "id": "7543077371810136064",
+          "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543077371810136064/",
+          "publishedAt": "2026-12-27T22:16:29.040Z"
+        }
+      ],
+      "pendingPlatforms": [
+        "facebook",
+        "instagram",
+        "threads"
+      ]
     }
   ]
 }

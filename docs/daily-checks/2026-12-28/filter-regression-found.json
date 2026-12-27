@@ -5,5 +5,8 @@
   "degreeFilter": "碩士",
   "statusFilter": "開放中",
   "afterFilters": 0,
-  "status": "FAILED_PENDING_FIX"
+  "status": "RESOLVED",
+  "resolvedCommit": "aed55930d5f55fedfedbb9b49d0730c24a467381",
+  "resolvedAt": "2026-12-28T06:25:07.185895+08:00",
+  "liveUiEvidence": "docs/daily-checks/2026-12-28/ui-acceptance.json"
 }
