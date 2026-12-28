@@ -15,7 +15,7 @@
   ],
   "nativeTopic": "獎學金",
   "expectedTotal": 382,
-  "totalStatus": "PENDING_LIVE_VERIFICATION",
+  "totalStatus": "VERIFIED_LIVE",
   "sources": [
     {
       "slug": "2026-12-imatec-tuition-waiver-2027",
@@ -77,11 +77,22 @@
       ]
     }
   ],
-  "socialImage": "/images/daily/2026-12-29/scholarship-card.png",
+  "socialImage": "/images/daily/2026-12-29/scholarship-radar-card.png",
   "imageAlt": "台灣學生國際獎學金雷達｜2026-12-29 IMATEC、FRP++、GLODEP",
   "copyVersion": "2026-12-29-v1",
   "status": "PREPARED_PENDING_LIVE",
   "category": "scholarship",
   "topic": "scholarship",
-  "verifiedAt": "2026-12-29T05:35:44.240512+08:00"
+  "verifiedAt": "2026-12-29T05:35:44.240512+08:00",
+  "socialImages": [
+    "/images/daily/2026-12-29/scholarship-radar-card.png"
+  ],
+  "liveTotalVerifiedAt": "2026-12-29T06:19:20.5557387+08:00",
+  "mobilePreview": {
+    "width": 360,
+    "height": 450,
+    "status": "PASS",
+    "evidence": "docs/social-posts/2026-12-29/radar-mobile-360.png",
+    "verifiedAt": "2026-12-29T06:32:13.365232+08:00"
+  }
 }

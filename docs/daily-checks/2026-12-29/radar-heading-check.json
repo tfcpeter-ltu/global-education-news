@@ -1,0 +1,10 @@
+{
+  "verifiedAt": "2026-12-29T07:13:01.161610+08:00",
+  "status": "PASS",
+  "astroPages": 929,
+  "extractedPages": 1268,
+  "newTranslations": 0,
+  "sourceHeading": "獎學金資料庫，同樣採用新聞編輯室的查核標準。",
+  "reviewedEnglish": "Scholarship information follows the same verification standards as our newsroom.",
+  "note": "Built heading exactly matches the existing reviewed translation. Initial local assertion treated strings.json as all strings; corrected test reads its documented missing-only semantics. Production nine-language build and regressions run through unchanged CI."
+}

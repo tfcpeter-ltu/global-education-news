@@ -1,0 +1,285 @@
+{
+  "verifiedAt": "2026-12-29T07:07:45.784866+08:00",
+  "commit": "0fa8cffc43a194bd0c69e40db0dab6dd294dab9c",
+  "pages": [
+    {
+      "url": "https://globalednews.com/news/japan-university-capacity-student-continuity-december-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/news/japan-university-capacity-student-continuity-december-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/88d445764faf93f7a5329b96.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/en/news/japan-university-capacity-student-continuity-december-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/news/japan-university-capacity-student-continuity-december-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/88d445764faf93f7a5329b96.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/news/spain-csic-overseas-centres-research-training-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/news/spain-csic-overseas-centres-research-training-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/090cf5cbeb4c00379f1ea87b.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/en/news/spain-csic-overseas-centres-research-training-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/news/spain-csic-overseas-centres-research-training-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/090cf5cbeb4c00379f1ea87b.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/news/harvard-dataverse-outage-research-planning-january-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/news/harvard-dataverse-outage-research-planning-january-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/b7394d6e4fa20e9b8ac433f5.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/en/news/harvard-dataverse-outage-research-planning-january-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/news/harvard-dataverse-outage-research-planning-january-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/b7394d6e4fa20e9b8ac433f5.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/scholarships/items/2026-12-imatec-tuition-waiver-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/scholarships/items/2026-12-imatec-tuition-waiver-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/6e558ac73c978ce0e6dbfb0f.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 7
+    },
+    {
+      "url": "https://globalednews.com/en/scholarships/items/2026-12-imatec-tuition-waiver-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/scholarships/items/2026-12-imatec-tuition-waiver-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/6e558ac73c978ce0e6dbfb0f.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 7
+    },
+    {
+      "url": "https://globalednews.com/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/51014a2f3b11086ce5510109.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 7
+    },
+    {
+      "url": "https://globalednews.com/en/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/51014a2f3b11086ce5510109.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 7
+    },
+    {
+      "url": "https://globalednews.com/scholarships/items/2026-12-glodep-global-development-policy-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/scholarships/items/2026-12-glodep-global-development-policy-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/5c3967fcdf863a112b075d0c.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 7
+    },
+    {
+      "url": "https://globalednews.com/en/scholarships/items/2026-12-glodep-global-development-policy-2027/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/scholarships/items/2026-12-glodep-global-development-policy-2027/",
+      "ogImage": "https://globalednews.com/images/share-photos/5c3967fcdf863a112b075d0c.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 7
+    },
+    {
+      "url": "https://globalednews.com/news/australia-windsor-college-tps-closure-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/news/australia-windsor-college-tps-closure-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/2a0c5fd2d3da62d54cf95204.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/en/news/australia-windsor-college-tps-closure-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/news/australia-windsor-college-tps-closure-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/2a0c5fd2d3da62d54cf95204.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/news/australia-international-student-june-2026-data/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/news/australia-international-student-june-2026-data/",
+      "ogImage": "https://globalednews.com/images/share-photos/56e4cbe05790ffb373a03962.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/en/news/australia-international-student-june-2026-data/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/news/australia-international-student-june-2026-data/",
+      "ogImage": "https://globalednews.com/images/share-photos/56e4cbe05790ffb373a03962.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/news/coventry-almaty-campus-opening-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/news/coventry-almaty-campus-opening-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/6a8410d09a413ba532cbfa84.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/en/news/coventry-almaty-campus-opening-2026/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/news/coventry-almaty-campus-opening-2026/",
+      "ogImage": "https://globalednews.com/images/share-photos/6a8410d09a413ba532cbfa84.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 13
+    },
+    {
+      "url": "https://globalednews.com/peter/adult-learning-weekly-time-plan-20261228/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/peter/adult-learning-weekly-time-plan-20261228/",
+      "ogImage": "https://globalednews.com/images/share-photos/6ad2c21ba5b0e19a158e3f77.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 4
+    },
+    {
+      "url": "https://globalednews.com/en/peter/adult-learning-weekly-time-plan-20261228/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/peter/adult-learning-weekly-time-plan-20261228/",
+      "ogImage": "https://globalednews.com/images/share-photos/6ad2c21ba5b0e19a158e3f77.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 4
+    },
+    {
+      "url": "https://globalednews.com/peter/group-project-help-message-20261228/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/peter/group-project-help-message-20261228/",
+      "ogImage": "https://globalednews.com/images/share-photos/6ad2c21ba5b0e19a158e3f77.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 4
+    },
+    {
+      "url": "https://globalednews.com/en/peter/group-project-help-message-20261228/",
+      "status": "PASS",
+      "http": 200,
+      "canonical": "https://globalednews.com/en/peter/group-project-help-message-20261228/",
+      "ogImage": "https://globalednews.com/images/share-photos/6ad2c21ba5b0e19a158e3f77.jpg",
+      "imageHttp": 200,
+      "schema": "PASS",
+      "matchedLongParagraphs": 4
+    }
+  ],
+  "feeds": [
+    {
+      "url": "https://globalednews.com/news-sitemap.xml",
+      "http": 200,
+      "status": "PASS",
+      "requiredSlugs": [
+        "japan-university-capacity-student-continuity-december-2026",
+        "spain-csic-overseas-centres-research-training-2026",
+        "harvard-dataverse-outage-research-planning-january-2027"
+      ]
+    },
+    {
+      "url": "https://globalednews.com/sitemap-0.xml",
+      "http": 200,
+      "status": "PASS",
+      "requiredSlugs": [
+        "japan-university-capacity-student-continuity-december-2026",
+        "spain-csic-overseas-centres-research-training-2026",
+        "harvard-dataverse-outage-research-planning-january-2027",
+        "2026-12-imatec-tuition-waiver-2027",
+        "2026-12-frp-composite-materials-erasmus-mundus-2027",
+        "2026-12-glodep-global-development-policy-2027",
+        "australia-windsor-college-tps-closure-2026",
+        "australia-international-student-june-2026-data",
+        "coventry-almaty-campus-opening-2026"
+      ]
+    },
+    {
+      "url": "https://globalednews.com/english-sitemap.xml",
+      "http": 200,
+      "status": "PASS",
+      "requiredSlugs": [
+        "japan-university-capacity-student-continuity-december-2026",
+        "spain-csic-overseas-centres-research-training-2026",
+        "harvard-dataverse-outage-research-planning-january-2027",
+        "2026-12-imatec-tuition-waiver-2027",
+        "2026-12-frp-composite-materials-erasmus-mundus-2027",
+        "2026-12-glodep-global-development-policy-2027",
+        "australia-windsor-college-tps-closure-2026",
+        "australia-international-student-june-2026-data",
+        "coventry-almaty-campus-opening-2026"
+      ]
+    },
+    {
+      "url": "https://globalednews.com/weekly-feed.xml",
+      "http": 200,
+      "status": "PASS",
+      "requiredSlugs": [
+        "japan-university-capacity-student-continuity-december-2026",
+        "spain-csic-overseas-centres-research-training-2026",
+        "harvard-dataverse-outage-research-planning-january-2027",
+        "2026-12-imatec-tuition-waiver-2027",
+        "2026-12-frp-composite-materials-erasmus-mundus-2027",
+        "2026-12-glodep-global-development-policy-2027"
+      ]
+    }
+  ],
+  "scholarshipTotal": 382,
+  "status": "PASS"
+}

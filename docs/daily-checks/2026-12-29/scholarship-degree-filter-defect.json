@@ -1,0 +1,16 @@
+{
+  "foundAt": "2026-12-28T22:41:06.132Z",
+  "query": "IMATEC",
+  "country": "捷克／西班牙／芬蘭",
+  "status": "開放中",
+  "withoutDegree": 1,
+  "withChineseMasters": 0,
+  "renderedDegree": "Master",
+  "statusText": "CONFIRMED_NEEDS_FIX",
+  "resolution": {
+    "status": "FIXED_LIVE",
+    "commit": "0fa8cffc43a194bd0c69e40db0dab6dd294dab9c",
+    "verifiedAt": "2026-12-29T07:10:35.462528+08:00",
+    "threeChineseAndEnglishMastersOpenFilters": "PASS"
+  }
+}

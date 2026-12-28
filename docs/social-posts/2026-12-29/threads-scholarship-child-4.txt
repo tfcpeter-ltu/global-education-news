@@ -1,0 +1,352 @@
+- navigation:
+  - link "Threads":
+    - /url: /
+    - img "Threads"
+  - button "更多":
+    - img "更多"
+  - link "為你推薦":
+    - /url: /
+    - generic: 為你推薦
+  - link "搜尋 搜尋":
+    - /url: /search
+    - img "搜尋"
+    - generic: 搜尋
+  - link "訊息 訊息":
+    - /url: /messages/
+    - img "訊息"
+    - generic: 訊息
+  - link "通知 動態":
+    - /url: /activity
+    - img "通知"
+    - generic: 動態
+  - link "個人檔案 個人檔案":
+    - /url: /@ltuossdtw
+    - img "個人檔案"
+    - generic: 個人檔案
+  - link "洞察報告 洞察報告":
+    - /url: /insights/
+    - img "洞察報告"
+    - generic: 洞察報告
+  - generic: 探索社群
+  - link "台股":
+    - /url: /search?q=%E5%8F%B0%E8%82%A1&serp_type=tags&tag_id=18280855960087606
+    - generic: 台股
+  - link "美食":
+    - /url: /search?q=%E7%BE%8E%E9%A3%9F&serp_type=tags&tag_id=18407468278002529
+    - generic: 美食
+  - link "健身":
+    - /url: /search?q=%E5%81%A5%E8%BA%AB&serp_type=tags&tag_id=18396807922041782
+    - generic: 健身
+  - link "顯示更多":
+    - /url: /communities/
+    - generic: 顯示更多
+  - generic: 其他動態消息
+  - button "編輯動態消息":
+    - generic: 編輯
+  - link "追蹤中":
+    - /url: /following/
+    - generic: 追蹤中
+  - link "已儲存 已儲存":
+    - /url: /saved/
+    - img "已儲存"
+    - generic: 已儲存
+  - link "已說讚 已說讚":
+    - /url: /liked/
+    - img "已說讚"
+    - generic: 已說讚
+  - button "顯示更多":
+    - generic: 顯示更多
+  - button "新串文":
+    - generic: 新串文
+- button "返回":
+  - img "返回"
+- link "直欄標題":
+  - /url: /@ltuossdtw/post/Dhgm0eSkzJP
+  - heading "串文" [level=1]:
+    - generic: 串文
+- button "更多":
+  - img "更多"
+- region "直欄內文":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "6分鐘前":
+    - /url: /@ltuossdtw/post/DhgmGDqEzvT
+    - time:
+      - generic "6分鐘前": 6分鐘
+  - button "更多":
+    - img "更多"
+  - generic: 台灣學生國際獎學金雷達 找留學補助，想一次看懂自己能申請哪些機會？
+  - text: 環球國際教育新聞網提供免費開放、具公益性質的資訊整理，今日收錄382筆獎學金資料。可依國家、學位及申請狀態查找，了解補助、資格、期限與官方來源；全庫總量不代表全部開放。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - text: 下方依序接三項新獎學金與最新新聞；追蹤並免費加入會員，每週收新聞與新增獎學金摘要、連結：
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - generic: "1"
+  - generic: /
+  - generic: "5"
+  - link "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 28, 2026. 可能是報紙、海報、雜誌和文字的圖像.":
+    - /url: /@ltuossdtw/post/DhgmGDqEzvT/media
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 28, 2026. 可能是報紙、海報、雜誌和文字的圖像."
+  - button "AI 內容":
+    - generic: AI 內容
+  - button "讚":
+    - img "讚"
+  - button "已回覆 4":
+    - img "已回覆"
+    - generic: "4"
+  - button "轉發":
+    - img "轉發"
+  - button "分享 1":
+    - img "分享"
+    - generic: "1"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "5分鐘前":
+    - /url: /@ltuossdtw/post/DhgmLtzkxxa
+    - time:
+      - generic "5分鐘前": 5分鐘
+  - button "更多":
+    - img "更多"
+  - text: 2026-12-29 最新獎學金消息 1. IMATEC環境技術｜捷克、西班牙、芬蘭聯合碩士：7個競爭名額免兩年14,800歐元學費，沒有每月生活津貼。台灣相關理工學士可申請，須符合化學、物理、數學學分及英語要求。2027/1/31 23:59 CET截止（台北2/1 06:59），另須依規定寄Excel表。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-imatec-tuition-waiver-2027%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - generic: "2"
+  - generic: /
+  - generic: "5"
+  - link "IMATEC 2027循環經濟碩士學費減免：台灣學生可競爭7個名額｜國際獎學金雷達 globalednews.com IMATEC 2027循環經濟碩士學費減免：台灣學生可競爭7個名額｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-imatec-tuition-waiver-2027%2F&e=AUCGTbo2XhlCQ_w80xLAywY4Pw0lTw_cY2brORVx6G2RYEr5Z4gRbdM19iZqwXTAz67HXEIAThMhTO2TCu13f0vMTuMX83Q0n4rqC0HKjLeeKuUJrnZf2u-GBRwHvCDZmtTV-fA
+    - img "IMATEC 2027循環經濟碩士學費減免：台灣學生可競爭7個名額｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: IMATEC 2027循環經濟碩士學費減免：台灣學生可競爭7個名額｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "4分鐘前":
+    - /url: /@ltuossdtw/post/DhgmRbWk8dm
+    - time:
+      - generic "4分鐘前": 4分鐘
+  - button "更多":
+    - img "更多"
+  - text: 2. FRP++複合材料｜歐洲聯合碩士：獎學金含9,000歐元學費及每月1,400歐元，總值最高25,800歐元，並非一次領現金。須相關工程學位，一般240 ECTS；選UNINA路線須300 ECTS，另有英語要求。獎學金第一輪2027/1/31 23:59 UTC截止（台北2/1 07:59）。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-frp-composite-materials-erasmus-mundus-2027%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - generic: "3"
+  - generic: /
+  - generic: "5"
+  - link "FRP++ 2027複合材料結構碩士：學費與每月€1,400補助機會｜國際獎學金雷達 globalednews.com FRP++ 2027複合材料結構碩士：學費與每月€1,400補助機會｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-frp-composite-materials-erasmus-mundus-2027%2F&e=AUDquptpePfoN1B-ozK8lXD6Rxk0dww3fn1xUgeYbSzrV7fh8FzFKjtfbcjjUAlR0p6aF2Zo3HP_wNTD0soLVrT4dqOQzt8zv4y4Z_8ymxyRSwm4A5PbZ1JhyW7Kysnl12ySNds
+    - img "FRP++ 2027複合材料結構碩士：學費與每月€1,400補助機會｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: FRP++ 2027複合材料結構碩士：學費與每月€1,400補助機會｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DhgmxTWEzDR
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 3. GLODEP全球發展｜捷克、德國、法國聯合碩士：EMJM含參與費及每月1,400歐元；另一種GLODEP減免不含生活津貼。須符合學位、至少60 ECTS經濟學分、成績與英語要求。獎學金輪2027/1/31截止，官方未明列時間／時區，請提早送件。
+  - link "globalednews.com/schol…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-glodep-global-development-policy-2027%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - generic: "4"
+  - generic: /
+  - generic: "5"
+  - link "GLODEP 2027全球發展政策碩士：跨三國研讀，EMJM提供學費與生活補助｜國際獎學金雷達 globalednews.com GLODEP 2027全球發展政策碩士：跨三國研讀，EMJM提供學費與生活補助｜國際獎學金雷達":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2Fitems%2F2026-12-glodep-global-development-policy-2027%2F&e=AUA-df6q7ml_SD3aPoABiDjFN4rRht82yMyrOwzb8gR7nsutruH7Z4bMdTqOobxnnUNBgKieqEogR6yhzo8iM60XKdUh6BRVOHEi3Iq1sSg-7kWNKSTItIBValOQrJajZG-JIv8
+    - img "GLODEP 2027全球發展政策碩士：跨三國研讀，EMJM提供學費與生活補助｜國際獎學金雷達"
+    - generic: globalednews.com
+    - generic: GLODEP 2027全球發展政策碩士：跨三國研讀，EMJM提供學費與生活補助｜國際獎學金雷達
+  - button "讚":
+    - img "讚"
+  - button "已回覆 1":
+    - img "已回覆"
+    - generic: "1"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "獎學金":
+    - /url: /search?q=%E7%8D%8E%E5%AD%B8%E9%87%91&serp_type=tags&tag_id=18430439218010302
+    - generic: 獎學金
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/Dhgm0eSkzJP
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 最新環球國際教育新聞 日本研議限制大學擴張與加強經營預警；選校時除了排名，也要問課程能否延續至畢業。這是改革方向，不是全面停招。
+  - link "globalednews.com/news…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Fjapan-university-capacity-student-continuity-december-2026%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - text: 追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUBzgYX_B9g8FnrWHYhclrolsKruBlhvgIOZU60Q8nV6njylSfZf-lDzf-6qH1rPf_RWCX9uiiKWdhj7kCiRsJHylrS_ESmxLQY4uRVySXYhbn_s7vo7AcviIzm6oSWyuM-Mgzs
+  - generic: "5"
+  - generic: /
+  - generic: "5"
+  - link "日本研議限制大學擴張：留學選校也要看能否穩定讀到畢業｜環球國際教育新聞網 Global Education News globalednews.com 日本研議限制大學擴張：留學選校也要看能否穩定讀到畢業｜環球國際教育新聞網 Global Education News":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Fjapan-university-capacity-student-continuity-december-2026%2F&e=AUBfosSz0p9yFONiXU7RzTBBHMWCtz-zYnM9gvGWa33TgIZbM6E8uimXAaf_z2PYZL5DCwFjzWOQv6nZhgAwZ0KfFDPOH_FHegoHGtStKIGCUl5gsVsbVC0JAKISLUynI_FYc-o
+    - img "日本研議限制大學擴張：留學選校也要看能否穩定讀到畢業｜環球國際教育新聞網 Global Education News"
+    - generic: globalednews.com
+    - generic: 日本研議限制大學擴張：留學選校也要看能否穩定讀到畢業｜環球國際教育新聞網 Global Education News
+  - button "讚":
+    - img "讚"
+  - button "回覆":
+    - img "回覆"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - generic: 尚無回覆
+  - img "ltuossdtw的大頭貼照"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph
+  - generic: 回覆ltuossdtw……
+  - button "附加影音內容":
+  - button "新增 GIF":
+  - button "展開撰寫工具":
+- img "搜尋"
+- searchbox "搜尋"
+- button "進階搜尋":
+  - img "進階搜尋"
+- generic: 最新趨勢話題
+- button "大家討論的話題，由 AI 整理成摘要":
+  - generic: 大家討論的話題，由 AI 整理成摘要
+- link "局勢緊張民眾準備避難包 因應局勢隱憂，民眾紛紛整理訂購避難包並儲備糧水藥品以緩解焦慮 881 則貼文":
+  - /url: /search?q=%E9%81%BF%E9%9B%A3%E5%8C%85&serp_type=trends&trend_fbid=2759970234473001
+  - generic: 局勢緊張民眾準備避難包
+  - generic: 因應局勢隱憂，民眾紛紛整理訂購避難包並儲備糧水藥品以緩解焦慮
+  - generic: 881 則貼文
+- link "藝人林玉書離世享年33歲 曾參與《全明星運動會4》的林玉書於12月27日在台北租屋處離世，享年33歲 1 千則貼文":
+  - /url: /search?q=%E6%9E%97%E7%8E%89%E6%9B%B8&serp_type=trends&trend_fbid=1513414550731566
+  - generic: 藝人林玉書離世享年33歲
+  - generic: 曾參與《全明星運動會4》的林玉書於12月27日在台北租屋處離世，享年33歲
+  - generic: 1 千則貼文
+- link "美軍空襲古巴哈瓦那港 美軍對古巴哈瓦那港軍事設施發動空襲，部分海外僑民上街慶祝 735 則貼文":
+  - /url: /search?q=%E7%BE%8E%E8%BB%8D%E7%A9%BA%E8%A5%B2&serp_type=trends&trend_fbid=1698657215237966
+  - generic: 美軍空襲古巴哈瓦那港
+  - generic: 美軍對古巴哈瓦那港軍事設施發動空襲，部分海外僑民上街慶祝
+  - generic: 735 則貼文
+- link "顯示更多":
+  - /url: /search
+  - generic: 顯示更多
+- heading "追蹤建議" [level=2]
+- img "q0502_03_04的大頭貼照"
+- link "q0502_03_04":
+  - /url: /@q0502_03_04
+  - generic: q0502_03_04
+- generic: 嘉義布袋嘉應廟官網
+- button "追蹤":
+  - generic: 追蹤
+- generic: 本廟開基三公爺自清康熙元年(西元1662年)渡臺開基至今已有三百六十餘年歷史。本廟為嘉南沿海地區少數不以主祀媽祖之廟宇，其奉祀主神九龍三公乃唯一由大陸最早期來台開基三公爺，亦為布袋庄庄主及全庄信仰中心。本廟相關廟務、活動資訊將與同步更新。 📍嘉義縣布袋鎮九龍里入船路32號
+- generic: 854位粉絲
+- img "c02121988的大頭貼照"
+- link "c02121988":
+  - /url: /@c02121988
+  - generic: c02121988
+- generic: 陳思哲
+- button "追蹤":
+  - generic: 追蹤
+- generic: 110位粉絲
+- img "toca33102的大頭貼照"
+- link "toca33102":
+  - /url: /@toca33102
+  - generic: toca33102
+- generic: 塔可娃
+- button "追蹤":
+  - generic: 追蹤
+- generic: 看東西用ㄉ
+- generic: 52位粉絲
+- img "cindy777777777777的大頭貼照"
+- link "cindy777777777777":
+  - /url: /@cindy777777777777
+  - generic: cindy777777777777
+- generic: 方魚🐟
+- button "追蹤":
+  - generic: 追蹤
+- generic: "全球人壽🌍壽險顧問 百萬圓桌MDRT會員年年入會🥇 亞太IFPA頂尖保險菁英獎🥇 傑出新秀銀球獎🥇 傑出主管銅球獎🥇 #全球人壽 #法律稅務不動產諮詢 美金保單💰 醫療實支🏥 資產信託📝 旅平險車險🚗 法律稅務🧸 法律背景🐟歡迎諮詢🥳"
+- generic: 280位粉絲
+- img "jo_poke20251222的大頭貼照"
+- link "jo_poke20251222":
+  - /url: /@jo_poke20251222
+  - generic: jo_poke20251222
+- generic: 喬波奇 JO-POKE
+- button "追蹤":
+  - generic: 追蹤
+- generic: 🥣主打餐盒內容可自由選擇/ 自由搭配 🍲提供鍋燒系列 / 會議餐盒訂購 ☎️08-7353858（每週四公休） ⏰11:00-14:30 （最後收客至14:00） 17:30-20:30（最後收客至20:00 ） 有訂購會議餐盒/大訂單需求歡迎來電詢問🥰
+- generic: 199位粉絲
+- contentinfo:
+  - list:
+    - generic: © 2026
+    - link "《Threads 使用條款》":
+      - /url: https://help.instagram.com/769983657850450
+    - link "《隱私政策》":
+      - /url: https://help.instagram.com/515230437301944
+    - link "《Cookie 政策》":
+      - /url: https://help.instagram.com/1896641480634370/
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

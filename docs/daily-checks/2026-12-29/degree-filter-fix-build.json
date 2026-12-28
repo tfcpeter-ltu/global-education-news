@@ -1,0 +1,37 @@
+{
+  "verifiedAt": "2026-12-29T06:57:07.570644+08:00",
+  "status": "PASS",
+  "commit": "0fa8cffc43a194bd0c69e40db0dab6dd294dab9c",
+  "changed": "Three Dec29 new scholarship level fields normalized from Master to 碩士",
+  "astroPages": 929,
+  "languages": [
+    "zh",
+    "zh-hans",
+    "en",
+    "ko",
+    "ja",
+    "vi",
+    "th",
+    "hi",
+    "ar"
+  ],
+  "translatedPages": 1267,
+  "translationNewStrings": 0,
+  "sitemapCanonicalPages": 11322,
+  "bilingualPageGroups": 1268,
+  "educationSeo": {
+    "entryPages": 11,
+    "NewsArticle": 324,
+    "Article": 1,
+    "localLinks": "PASS",
+    "sitemap": "PASS",
+    "robots": "PASS"
+  },
+  "builtThreeRecords": {
+    "level": "碩士",
+    "status": "開放中",
+    "count": 3
+  },
+  "productionRegression": "PASS",
+  "productionVerifiedAt": "2026-12-29T07:10:35.462528+08:00"
+}

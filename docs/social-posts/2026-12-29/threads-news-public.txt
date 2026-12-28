@@ -1,0 +1,204 @@
+- navigation:
+  - link "Threads":
+    - /url: /
+    - img "Threads"
+  - button "更多":
+    - img "更多"
+  - link "為你推薦":
+    - /url: /
+    - generic: 為你推薦
+  - link "搜尋 搜尋":
+    - /url: /search
+    - img "搜尋"
+    - generic: 搜尋
+  - link "訊息 訊息":
+    - /url: /messages/
+    - img "訊息"
+    - generic: 訊息
+  - link "通知 動態":
+    - /url: /activity
+    - img "通知"
+    - generic: 動態
+  - link "個人檔案 個人檔案":
+    - /url: /@ltuossdtw
+    - img "個人檔案"
+    - generic: 個人檔案
+  - link "洞察報告 洞察報告":
+    - /url: /insights/
+    - img "洞察報告"
+    - generic: 洞察報告
+  - generic: 探索社群
+  - link "台股":
+    - /url: /search?q=%E5%8F%B0%E8%82%A1&serp_type=tags&tag_id=18280855960087606
+    - generic: 台股
+  - link "美食":
+    - /url: /search?q=%E7%BE%8E%E9%A3%9F&serp_type=tags&tag_id=18407468278002529
+    - generic: 美食
+  - link "健身":
+    - /url: /search?q=%E5%81%A5%E8%BA%AB&serp_type=tags&tag_id=18396807922041782
+    - generic: 健身
+  - link "顯示更多":
+    - /url: /communities/
+    - generic: 顯示更多
+  - generic: 其他動態消息
+  - button "編輯動態消息":
+    - generic: 編輯
+  - link "追蹤中":
+    - /url: /following/
+    - generic: 追蹤中
+  - link "已儲存 已儲存":
+    - /url: /saved/
+    - img "已儲存"
+    - generic: 已儲存
+  - link "已說讚 已說讚":
+    - /url: /liked/
+    - img "已說讚"
+    - generic: 已說讚
+  - button "顯示更多":
+    - generic: 顯示更多
+  - button "新串文":
+    - generic: 新串文
+- button "返回":
+  - img "返回"
+- link "直欄標題":
+  - /url: /@ltuossdtw/post/Dhgj5hQk-fD
+  - heading "串文" [level=1]:
+    - generic: 串文
+- button "通知設定":
+  - img "通知設定"
+- button "更多":
+  - img "更多"
+- region "直欄內文":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/Dhgj5hQk-fD
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 赴日選校，能穩定讀到畢業嗎？ 日本研議限制大學擴張、加強經營預警；不是全面停招。台灣家庭除了排名，也可查必修課、師資、轉學分與紀錄保存的書面安排。
+  - link "globalednews.com/news…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Fjapan-university-capacity-student-continuity-december-2026%2F&e=AUAjg_FCygJKQnKPJarvrVAwFImpkR42C37lIIzi5emEWf5xO_l83gCMe2WaOs_4CYwvsaAyCHp1SFQHIuYozs-p1tMU-dVbaFD245a3LNLYl-g_b3lwJLlifaFIaylBVGM9dfU
+  - text: 免費會員每週收新聞與新增獎學金：
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUAjg_FCygJKQnKPJarvrVAwFImpkR42C37lIIzi5emEWf5xO_l83gCMe2WaOs_4CYwvsaAyCHp1SFQHIuYozs-p1tMU-dVbaFD245a3LNLYl-g_b3lwJLlifaFIaylBVGM9dfU
+  - text: 照片：Miyuki Meinaka / Public domain；授權
+  - link "globalednews.com/image…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fimages%2Fdaily%2F2026-12-29%2Fcredits.html%23jp&e=AUAjg_FCygJKQnKPJarvrVAwFImpkR42C37lIIzi5emEWf5xO_l83gCMe2WaOs_4CYwvsaAyCHp1SFQHIuYozs-p1tMU-dVbaFD245a3LNLYl-g_b3lwJLlifaFIaylBVGM9dfU
+  - button "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 28, 2026. 可能是街道、摩天大樓、雲、道路、建築物、塔樓和文字的圖像.":
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 28, 2026. 可能是街道、摩天大樓、雲、道路、建築物、塔樓和文字的圖像."
+  - button "將影音內容合併為全景"
+  - button "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 28, 2026. 可能是報紙和文字的圖像.":
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 28, 2026. 可能是報紙和文字的圖像."
+  - button "AI 內容":
+    - generic: AI 內容
+  - button "讚":
+    - img "讚"
+  - button "回覆":
+    - img "回覆"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "查看洞察報告":
+    - /url: /insights/post/Dhgj5hQk-fD
+    - img "查看洞察報告"
+  - generic: 尚無回覆
+  - img "ltuossdtw的大頭貼照"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph
+  - generic: 回覆ltuossdtw……
+  - button "附加影音內容":
+  - button "新增 GIF":
+  - button "展開撰寫工具":
+- img "搜尋"
+- searchbox "搜尋"
+- button "進階搜尋":
+  - img "進階搜尋"
+- generic: 最新趨勢話題
+- button "大家討論的話題，由 AI 整理成摘要":
+  - generic: 大家討論的話題，由 AI 整理成摘要
+- link "局勢緊張民眾準備避難包 因應局勢隱憂，民眾紛紛整理訂購避難包並儲備糧水藥品以緩解焦慮 865 則貼文":
+  - /url: /search?q=%E9%81%BF%E9%9B%A3%E5%8C%85&serp_type=trends&trend_fbid=2759970234473001
+  - generic: 局勢緊張民眾準備避難包
+  - generic: 因應局勢隱憂，民眾紛紛整理訂購避難包並儲備糧水藥品以緩解焦慮
+  - generic: 865 則貼文
+- link "藝人林玉書離世享年33歲 曾參與《全明星運動會4》的林玉書於12月27日在台北租屋處離世，享年33歲 1 千則貼文":
+  - /url: /search?q=%E6%9E%97%E7%8E%89%E6%9B%B8&serp_type=trends&trend_fbid=1513414550731566
+  - generic: 藝人林玉書離世享年33歲
+  - generic: 曾參與《全明星運動會4》的林玉書於12月27日在台北租屋處離世，享年33歲
+  - generic: 1 千則貼文
+- link "粉絲瘋玩《防彈換乘戀愛》 網友透過ChatGPT設計《防彈換乘戀愛》，讓玩家體驗與BTS成員約會互動 157 則貼文":
+  - /url: /search?q=%E9%98%B2%E5%BD%88%E6%8F%9B%E4%B9%98%E6%88%80%E6%84%9B&serp_type=trends&trend_fbid=1975149953466626
+  - generic: 粉絲瘋玩《防彈換乘戀愛》
+  - generic: 網友透過ChatGPT設計《防彈換乘戀愛》，讓玩家體驗與BTS成員約會互動
+  - generic: 157 則貼文
+- link "顯示更多":
+  - /url: /search
+  - generic: 顯示更多
+- heading "追蹤建議" [level=2]
+- img "paper_with_pen的大頭貼照"
+- link "paper_with_pen":
+  - /url: /@paper_with_pen
+  - generic: paper_with_pen
+- generic: Paper with Pen｜紙 • 筆
+- button "追蹤":
+  - generic: 追蹤
+- generic: 用筆墨記錄大城小事🖋️ 香港製造 | Made in Hong Kong
+- generic: 2,085位粉絲
+- img "jo_poke20251222的大頭貼照"
+- link "jo_poke20251222":
+  - /url: /@jo_poke20251222
+  - generic: jo_poke20251222
+- generic: 喬波奇 JO-POKE
+- button "追蹤":
+  - generic: 追蹤
+- generic: 🥣主打餐盒內容可自由選擇/ 自由搭配 🍲提供鍋燒系列 / 會議餐盒訂購 ☎️08-7353858（每週四公休） ⏰11:00-14:30 （最後收客至14:00） 17:30-20:30（最後收客至20:00 ） 有訂購會議餐盒/大訂單需求歡迎來電詢問🥰
+- generic: 199位粉絲
+- img "jimstudio2014的大頭貼照"
+- link "jimstudio2014":
+  - /url: /@jimstudio2014
+  - generic: jimstudio2014
+- generic: Jimstudio 吉米好站
+- button "追蹤":
+  - generic: 追蹤
+- generic: 彰化咖啡廳，我們今年營業第十二年了！ 歡迎大家有機會來彰化找我們～～～😆🫶🏻
+- generic: 613位粉絲
+- img "heziyang98的大頭貼照"
+- link "heziyang98":
+  - /url: /@heziyang98
+  - generic: heziyang98
+- generic: Herzion
+- button "追蹤":
+  - generic: 追蹤
+- generic: 小仙女
+- generic: 84位粉絲
+- img "amoretaiwan的大頭貼照"
+- link "amoretaiwan":
+  - /url: /@amoretaiwan
+  - generic: amoretaiwan
+- generic: amoretaiwan
+- button "追蹤":
+  - generic: 追蹤
+- generic: a-more 創意商城 專營小夜燈、 自拍桿及潮流小物
+- generic: 421位粉絲
+- contentinfo:
+  - list:
+    - generic: © 2026
+    - link "《Threads 使用條款》":
+      - /url: https://help.instagram.com/769983657850450
+    - link "《隱私政策》":
+      - /url: https://help.instagram.com/515230437301944
+    - link "《Cookie 政策》":
+      - /url: https://help.instagram.com/1896641480634370/
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

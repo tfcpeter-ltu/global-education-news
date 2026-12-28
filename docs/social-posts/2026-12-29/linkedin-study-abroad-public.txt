@@ -1,0 +1,272 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+- heading "0 則通知" [level=2]
+- generic "略過導覽選單":
+  - button "前往搜尋":
+    - generic: 前往搜尋
+  - button "前往內容":
+    - generic: 前往內容
+  - button "前往側邊欄":
+    - generic: 前往側邊欄
+  - button "前往主要內容":
+    - generic: 前往主要內容
+  - button "前往側邊":
+    - generic: 前往側邊
+  - button "關閉選單":
+- banner:
+  - button "LinkedIn":
+    - img "LinkedIn"
+  - status
+  - search:
+    - textbox "搜尋"
+  - figure
+  - navigation:
+    - list:
+      - button "首頁，1 則新通知":
+        - generic: 首頁
+      - link "我的人脈，0 則新通知":
+        - /url: https://www.linkedin.com/mynetwork
+        - generic: 我的人脈
+      - link "職缺，0 則新通知":
+        - /url: https://www.linkedin.com/jobs/
+        - generic: 職缺
+      - button "訊息，3 則新通知":
+        - generic: "3"
+        - generic: 訊息
+      - link "通知，25 則新通知":
+        - /url: https://www.linkedin.com/notifications/
+        - generic: "25"
+        - generic: 通知
+      - button "我":
+        - figure
+        - text: 我
+  - navigation:
+    - list:
+      - button "商務功能":
+        - text: 商務功能
+      - link "Learning，0 則新通知":
+        - /url: https://www.linkedin.com/learning/?trk=nav_neptune_learning
+        - generic: Learning
+- main:
+  - complementary "側邊欄":
+    - link "Premium":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - figure:
+      - paragraph: Premium
+      - figure:
+        - img "Peter Chen"
+    - link "查看Peter Chen的個人檔案":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - paragraph: Peter Chen
+      - img "Premium 檔案"
+      - paragraph: LTU Education Center CEO
+      - paragraph: 臺北市 台北
+    - link "LTU Education Center Co.,":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - figure:
+      - paragraph: LTU Education Center Co.,
+    - menu:
+      - menuitem "個人檔案訪客人數 11":
+        - paragraph: 個人檔案訪客人數
+        - paragraph: "11"
+      - menuitem "貼文曝光次數 229":
+        - paragraph: 貼文曝光次數
+        - paragraph: "229"
+    - menu:
+      - menuitem "LinkedIn Premium 功能":
+        - paragraph: LinkedIn Premium 功能
+  - region "主要內容":
+    - heading "動態消息" [level=2]:
+      - generic: 動態消息
+    - paragraph: 宣傳此貼文，觸及您所重視的受眾。
+    - link "宣傳":
+      - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/?origin=memberPostDetails&content=urn%3Ali%3AugcPost%3A7543441764833984513&isNileReferrer=true
+      - generic: 宣傳
+    - link:
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - figure:
+        - img "查看Peter Chen的個人檔案"
+    - link "Peter Chen Premium個人檔案 您":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - generic "Peter Chen Premium個人檔案 您":
+        - paragraph: Peter Chen
+        - paragraph:
+          - text: • 您
+    - paragraph: LTU Education Center CEO
+    - paragraph:
+      - link "前往我的網站":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fglobalednews%2Ecom%2Fen%2F&urlhash=VSWE&mt=xW_OLSGxg7liilctQZ-Ha0pKFM-Toi27e7QZMkX2aFtLPoc7im_kXexqW2piTGumPxZN14OMe-GB5zkDEQYzDtxIKRA-RWGpIwO5ry0nHrUlBbkpc8vGjcLSR9ghdRWOA7Mt-Y33i_ahIeXHWdIm18CRYIAUKQRMgegQjMLBvCr3NE1vkQ&isSdui=true
+    - paragraph:
+      - text: 2 分 •
+      - img "公開度：全球"
+    - link "Peter Chen Premium個人檔案 您":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+    - button "開啟Peter Chen貼文的控制選單":
+    - paragraph:
+      - text: 用校史協助學生選校，先釐清成立、遷校與改名。
+      - text: 赫爾辛基大學的歷史，也提醒我們另查今天的學程與實際校區。
+      - text: 赫爾辛基大學源於1640年的圖爾庫皇家學院，1828年遷至赫爾辛基，1919年才使用今天的名稱。校方校史與芬蘭世界記憶名錄中的檔案說明可互相核對這條時間線。
+      - text: 校史能幫助理解一所學校，卻不能代替當年的課程與校區資訊。到留學DIY導航搜尋University of Helsinki，再依所選學程確認授課語言、實際校區、學位、費用與期限；不要只憑一張市中心建築照，就假設所有科系都在同一地點上課。
+      - link "開啟 https://lnkd.in/gMYyDTPc":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgMYyDTPc&urlhash=0Vp3&mt=IjNSMe9txoM1l-oYH4LnzmgVAS6GpcEhbKvPrTBScG7bTqzOj0mz6bWvZGUQ1YED_STfOj_hT7hn4JZU_-5ThG6w41fD-4M0xWf2ZXq8TIzgOoquLDQ42OBzUwNwKgLpczPQav83BmfkyfMf099x8kxF0yK0hwCmmlJfciRKgHhzg_RpNOB4FF1lWbTtWo4SAw&isSdui=true
+        - strong: https://lnkd.in/gMYyDTPc
+      - text: 追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：
+      - link "開啟 https://lnkd.in/g8qTgA39":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fg8qTgA39&urlhash=q1ph&mt=rQ8tKN276vsF8Q-DDA0Mubq6pdD7zoY8idQlIRehlazBSQWiAH2b9xcKTVuiJgA0xCqZAh-y13IaShjAoGrsz-GDnDcyfEcbf5EVJDPDBCx8PatfxZuDAwk7jRSTwnhG_tUBaw_PW4Z9MQxTM-ylWikEnWWwvDDOve97FSvyaNSl3Hpc_dX1TObiqjE3xOopfA&isSdui=true
+        - strong: https://lnkd.in/g8qTgA39
+      - text: 照片：Marty B / CC BY-SA 2.0；授權
+      - link "開啟 https://lnkd.in/g6NaQNdr":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fg6NaQNdr&urlhash=hXb8&mt=bHmktYesTb67NvWwVdUltOhicGGLlMnGresPPRorhVguvRDdZVZY8hLNqElsSQLfkp7GgD-dFovzDcDFSYHMWYUhdhv_TU6TECQtGM0atoxLx7_CHCYbRGJOV-dJ7g_XaVqAHUM5WBoKxK3JSCNTe2Um49V9aQ6FB63vgr2ipFnPFBK5vuFPsLnzILgNfl_G1w&isSdui=true
+        - strong: https://lnkd.in/g6NaQNdr
+    - link:
+      - /url: https://www.linkedin.com/
+      - figure:
+        - img "查看圖片"
+    - link:
+      - /url: https://www.linkedin.com/
+      - figure:
+        - img "查看圖片"
+    - button "感受按鈕狀態：無感受":
+    - button "開啟感受選單":
+    - button "回應":
+    - button "轉發":
+    - link "傳送":
+      - /url: https://www.linkedin.com/
+    - figure
+    - status
+    - textbox "用於建立回應的文字編輯器":
+      - paragraph
+    - button "顯示表情符號選擇工具":
+    - button "開啟 GIF 選擇工具":
+    - button "分享照片":
+    - link:
+      - /url: https://www.linkedin.com/
+  - complementary "側邊":
+    - iframe:
+      - banner:
+        - link "促銷內容":
+          - /url: https://www.linkedin.com/ads/start?src=en-all-ad-li-ads_by_li&trk=ads_by_li&utm_medium=ad&utm_source=li&utm_campaign=ads_by_li
+        - button:
+      - link "廣告圖片：1,584,861,443 Start the workday smarter Save over 50% on the business news and market data that impact your work.":
+        - /url: https://www.linkedin.com/li/tscp/sct?destinationUrl=https%3A%2F%2Fwww.bloomberg.com%2Fsubscriptions%2Fuspaid%3Futm_source%3Dlinkedin%26utm_medium%3Dcpc_social%26utm_campaign%3DIN_BLUM_OFF_ACQN_SOC_FY26_Q1-Q4_Linkedin_BRN_PrismaID_ProspectingConversions%26utm_term%3D%257B%257BAD_NAME%257D%257D%26li_fat_id%3Dc22dfffe-3777-4e70-8a68-89beb2d474df&trackingEvent=%5B%7B%22eventInfo%22%3A%7B%22appId%22%3A%22com.linkedin.ads.rendering.d_web%22%2C%22eventName%22%3A%22SponsoredRightRailContentActionEvent%22%2C%22topicName%22%3A%22SponsoredRightRailContentActionEvent%22%7D%2C%22eventBody%22%3A%7B%22sponsoredEventHeader%22%3A%7B%22encryptedTrackingData%22%3A%22CwEAAAGivsPTvUBKwUsFoj4x_fXVGlZbzl8o34tFuG9dTPHBi1K8iXsMZH9o82gEpIeN8yBSgQ9d76m6kiAlnxkginOn1GRVc6LnKHCAHM5S3wjHhtUbSPdPd4XAVwcgUsg37SiRrtDVVQ8ZD8YBkRd8JEPx2eKl2f4K4NC_rd1O4yydI1cZJ6x7CeV4Lt3c_0GctyCcSv1juwsq7GLf042pyqfLH2bQN4TOiK0vZCvyoB869ap1mGzg5aKWR6doaP5Gc0ivKLXsDynwIWOxVOUJS_nT7iwvzL1Cm29rPLKDvMbk_z2cphvMxpbHvqOstMppGmHUOAoZ0BB7NMRLI9SiPr7v9w8zBM-ubDpMXG_XSci2RwgUHPW6ryr_0iF4BnH7G4sz1pbHqF8P7yUFsrdbDrPi9l4tmu66r_n3kw1D3Q3DM_Ltk5d6RI4rFUjHv-Fg8i8mlxuo9fszTFrXU5lQbtHDbAmQzmDvJO5LGm3IjpgatS7Ym82LHPHiS9ozBY6aEUnudkU6IYAgIYD8jfWITrf5CIHtP5nqLdmwlqbl-T-dY9CmpltCM7503g1RqzlaYVMdPyjBEofPv4yVPZaLa29-Ewx2SJkqbH0KHv8P7DpTql_g0ia_qDTyDOMRY_cGzihBUdYQOFTBkfs8fDOBtD_wvmkal9JSBcjxUA037V-_C1KnSWhasPO5YaSczdLd1jWQLAc4nMbIbPBrOkbSbj9G3AHGduaNrEXWeqNCnOVC5-Ree6ZcUEf6Ps2tUODWAOZTIP1IJJDZg3O-57c9BYdSCmPnLn51vcOQ430VOJoESLKI6OVPh9jVT2Fa7Cim4SZtMJZVISA-bRVczqFp_FvVhjJYVO2SR1mYBJ5pTawkVF1wYX8FL9NOM1B4_Y_GCj9kEx86cmgULokRdRleg0BUDbz0yT4owBnCwCO-UPySKbWLHXfL2klCp0U2MqCY_qP0Zi6VZOnDAMIe5Wy5BZJlmSco36b0TFOnAR3xOrPCg8v10FH3OTwTIfpUJLwyxwMko4k1i_NOxibruW5y9ecdqwWU3Q%22%7D%2C%22header%22%3A%7B%22pageInstance%22%3A%7B%22pageUrn%22%3A%22urn%3Ali%3Apage%3Ad_flagship3_detail_base%22%2C%22trackingId%22%3A%228f0d4325-96c3-4694-b42c-5afc416ad7cc%22%7D%2C%22time%22%3A1798496834493%2C%22version%22%3A%220.0.0%22%7D%2C%22requestHeader%22%3A%7B%22pageKey%22%3A%22d_flagship3_detail_base%22%2C%22interfaceLocale%22%3A%22zh-TW%22%7D%7D%7D%5D&csrfToken=ajax%3A7856694392726645923
+        - img "廣告圖片：1,584,861,443"
+        - heading "Start the workday smarter" [level=4]
+        - paragraph: Save over 50% on the business news and market data that impact your work.
+      - 'link "廣告圖片：1,497,405,706 Rated #1 on G2 One platform for projects, docs, goals & AI. See why teams are switching."':
+        - /url: https://www.linkedin.com/li/tscp/sct?destinationUrl=https%3A%2F%2Fclickup.com%2Flp%2Fget-started%3Fli_fat_id%3Dc22dfffe-3777-4e70-8a68-89beb2d474df%26utm_campaign%3Dli_cpc_ap_nnc_pro_trial_all-devices_text_lp_x_jf-int_x_consolidated-jf%26utm_medium%3Dcpc%26utm_content%3Dli_cpc_ap_nnc_pro_trial_all-devices_text_lp_x_jf-int_x_consolidated-jf%26cai_group%3D860731176%26utm_source%3Dlinkedin%26cai_acc%3D506785781%26cai_camp%3D616133156%26cai_ad%3D1497405706%26utm_term%3Dtext_rated-1-on-g2_v1&trackingEvent=%5B%7B%22eventInfo%22%3A%7B%22appId%22%3A%22com.linkedin.ads.rendering.d_web%22%2C%22eventName%22%3A%22SponsoredRightRailContentActionEvent%22%2C%22topicName%22%3A%22SponsoredRightRailContentActionEvent%22%7D%2C%22eventBody%22%3A%7B%22sponsoredEventHeader%22%3A%7B%22encryptedTrackingData%22%3A%22CwEAAAGivsPTvvOExUHgNYf82dZwqfMsziu2Yq4dh6pSoPzzCaLvXK50yFUJnl6wVZmUU7h5GZkgvSNbAcER_d1YFhEa5t0KMlf3wsT-L_hQldfkxmR_-EhImOWA_zwxQ9KRXjFSVE_pDkKDCZqVNeMfve-BBEpnSxzrrGSwxlFDy3-gRtwRDgwzUzqGfIEFFJStWrRziv4tsXGURFWIV1--2vbG6iGgp2PJM55-UUXWIblNF9YFP-RpcjLpA6osmeH6vsrahspJPzva2SAAhUpA5FNByAqcb3XXHA4IbEhm_7sBiuSqBnXCQC1AUPxeyD9_oeb_LDVPvmY0J6Ke89aEdQu2-5yd5N_AqnVVWe90GiUGcqUMfh0o3IPdKX2b8rn34ReuB4gPz1Il8oL_W4iCLKKqsS_0YmpuPBNmAmwNuggt_RRDmbOiSJti-8X9nAEADfp9B--LlypbceYOLKhS6YHSaPVM-zyoIJFEf3uan32Qadi2v3IfTTKqNzL0RKchFnxKQ_i00sue87GSgAzz1az7909ez-3CdocFVgP1dh-xPQnBgF2rqKOhd6sGvC9gjADoadb8JeAMA-FvzmnJQkMEh-snNjmHif3qrAkg1LL2sCngJKM2G-xKpxgDqjGNKxrCVycEuj2_oflFTq-KUzEIYAXNsMlSzQoI_IKOi3aHJX0rfYjuq83f4_6cnfUNq0AmEeP1rkkXu6FAcBpoGfA0zJeVdFbrVT7xy_RElWGTGOFMPFikkCPv-MkKMAY74i9TX9FKI4ELaiAmjfyMQYRtt8vOfSBZSpWvgYrHKlR529SGeH2XkcpX1Y6gJfASnxgjOW9z9JrOvgyABx1-jZR6Ti7631-FW4yOtbfKg0Ths7I5IY6TNA_lSRpotbfzFgPoZGk4j0i9YfXAK7xruaFeIT_Zsbuz1KKvbN3pV3dQ59rf_IPyNi-peRf5ENYynq3J8rwkuJ8x07knh0JbT_8C_HFwIKRqayMBoT9_AKTiRUO9AG_ISLjCkmjV0hLm%22%7D%2C%22header%22%3A%7B%22pageInstance%22%3A%7B%22pageUrn%22%3A%22urn%3Ali%3Apage%3Ad_flagship3_detail_base%22%2C%22trackingId%22%3A%222a4223cf-c92a-4e7e-9335-2db3dc3ce25f%22%7D%2C%22time%22%3A1798496834494%2C%22version%22%3A%220.0.0%22%7D%2C%22requestHeader%22%3A%7B%22pageKey%22%3A%22d_flagship3_detail_base%22%2C%22interfaceLocale%22%3A%22zh-TW%22%7D%7D%7D%5D&csrfToken=ajax%3A7856694392726645923
+        - img "廣告圖片：1,497,405,706"
+        - 'heading "Rated #1 on G2" [level=4]'
+        - paragraph: One platform for projects, docs, goals & AI. See why teams are switching.
+      - link "廣告圖片：1,628,757,946 讓新客戶一眼看見你 從首次曝光到最終點擊，讓 Google Ads 助你出現在關鍵行銷觸點。":
+        - /url: https://www.linkedin.com/li/tscp/sct?destinationUrl=https%3A%2F%2Fad.doubleclick.net%2Fddm%2Ftrackclk%2FN5295.linkedin.com%2FB34685212.457507045%3Bdc_trk_aid%3D644286479%3Bdc_trk_cid%3D246337853%3Bdc_lat%3D%3Bdc_rdid%3D%3Btag_for_child_directed_treatment%3D%3Btfua%3D%3Bltd%3D%3Bdc_tdv%3D1%3Fli_fat_id%3Dc22dfffe-3777-4e70-8a68-89beb2d474df%26utm_medium%3Dpaid-social%26utm_id%3D907063776%26utm_source%3Dlinkedin&trackingEvent=%5B%7B%22eventInfo%22%3A%7B%22appId%22%3A%22com.linkedin.ads.rendering.d_web%22%2C%22eventName%22%3A%22SponsoredRightRailContentActionEvent%22%2C%22topicName%22%3A%22SponsoredRightRailContentActionEvent%22%7D%2C%22eventBody%22%3A%7B%22sponsoredEventHeader%22%3A%7B%22encryptedTrackingData%22%3A%22CwEAAAGivsPTvzKk5do7GjN1Dxpov2bW7_gAmpcFAAmD5IWDipSj96o30qnm0kA9r0oHhbv-bHJXizjk5Po-2LUet-jXq93v2F3EfDDP4V5Id9ZX9utBFySQSC4CNcl1wwXcoNJYVVzX2lB3tep6E0kPrZuO8Wr48wcLX6EiEgQScceJmj5XGqNBCp-2WYasOAGP_vXvgXKCRCkZzBIdOlwKxf6zhm0125b1nB1pfJin4zG0yCGL20GbeeI4iGnit3dLfvMFFCnDO8CZJUNCEKq_yNVI5XN5rjguhIqFL5q3aJwJ-1TyYmTOXIs1HXJqKFP3ae4bokuJc6yNLB7B6E05czVYprEA5_BaCz1GJrzWbn48onz1BGhLPqOf-mtQvw-wYU3H7nt8IJGfUWIZnjUjg4xcs8vYtJKa5mvurfWow2Tjvd7YUBeOD5cjtK9ZyTIwo2PWL_d-yG9X9ZqlK262f4ojv9YnhWcaoupH4Up-c3TONuvRzWbKtBtroDsGgEn8lLPTIfKRlyeJqxek5kr28RMq5A7PFS2wLCnkZDkmuhe6BSddnTahwT1GNzqjN0KHn0HU99pEL-Oo_qaPUFzXMcqbFh1VdeROKgWRM-x_o8XOu0s6styJKE12A6QmTyIAjgLEK-tNF_QfUJpBfYP6nnvmmCQQwONWeWT4ipDIlRQOPr8PCTNScbylk67uLPVIxQlTzV1ywrPEAWLRrzWFrZWEWeaQDN0DtPAu2kj40EuEtizEEkZWEk_457aOudf7S0ZKw4IIHx5sjy4gsPaNjENSm1vZCMJF3YAAEEsg7vyqy1CZ5lx1AQa-HYpvmxaiFcINnwNnzZO-A7oCZ9T3vEGT54K6tqRlJrv6qGnV6690NzFbjMycF6P9U6pIw43C5VDNIQTIMSYER0uJ63F9x_wC6OJlMUmGIZO2oeGjlSDwj5EJyOV0EHvoqdb6xSxxRiU5B6eL-ERvEBIi_icFYYAF0tdR_PN-XzpbsxltF2nbGWTIizhX3zwIwYkMV6liYrsLTwIZNW5atYVe58gFDA9OCkeXIK5nzQ%22%7D%2C%22header%22%3A%7B%22pageInstance%22%3A%7B%22pageUrn%22%3A%22urn%3Ali%3Apage%3Ad_flagship3_detail_base%22%2C%22trackingId%22%3A%22aae0e96e-b10c-4d70-827a-850f18245a45%22%7D%2C%22time%22%3A1798496834495%2C%22version%22%3A%220.0.0%22%7D%2C%22requestHeader%22%3A%7B%22pageKey%22%3A%22d_flagship3_detail_base%22%2C%22interfaceLocale%22%3A%22zh-TW%22%7D%7D%7D%5D&csrfToken=ajax%3A7856694392726645923
+        - img "廣告圖片：1,628,757,946"
+        - heading "讓新客戶一眼看見你" [level=4]
+        - paragraph: 從首次曝光到最終點擊，讓 Google Ads 助你出現在關鍵行銷觸點。
+    - link "關於":
+      - /url: https://about.linkedin.com/
+      - paragraph: 關於
+    - link "無障礙功能":
+      - /url: https://www.linkedin.com/accessibility/
+      - paragraph: 無障礙功能
+    - link "說明中心":
+      - /url: https://www.linkedin.com/help/linkedin/
+      - paragraph: 說明中心
+    - button "傳送意見反映":
+      - paragraph: 傳送意見反映
+    - button "隱私權及條款":
+      - paragraph: 隱私權及條款
+    - link "Ad Choices":
+      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+      - paragraph: Ad Choices
+    - link "廣告":
+      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+      - paragraph: 廣告
+    - button "商務服務":
+      - paragraph: 商務服務
+    - link "下載 LinkedIn App":
+      - /url: https://www.linkedin.com/mobile/
+      - paragraph: 下載 LinkedIn App
+    - link "更多":
+      - /url: https://www.linkedin.com/
+      - paragraph: 更多
+    - paragraph: LinkedIn Corporation © 2026 年
+- complementary:
+  - img "Peter Chen"
+  - generic: 狀態為已上線
+  - button "您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。":
+    - generic: 訊息
+    - generic: 您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。
+  - mark:
+    - generic: "3"
+  - button "開啟選單":
+    - img "開啟選單"
+  - button "撰寫訊息":
+    - generic: 撰寫訊息
+  - button "您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。":
+    - generic: 您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。
+- complementary "能為您的職涯發展、求職等提供協助的 AI 助理"
+- iframe:
+  - region "祝賀訊息":
+    - heading "0 則通知" [level=2]
+    - alert
+  - region
+  - button "前往搜尋":
+    - generic: 前往搜尋
+  - button "前往內容":
+    - generic: 前往內容
+  - button "鍵盤快捷鍵":
+    - generic: 鍵盤快捷鍵
+  - button "關閉選單":
+    - generic: 關閉選單
+  - banner "全域導覽":
+    - link "LinkedIn":
+      - /url: https://www.linkedin.com/feed/
+      - img "LinkedIn":
+    - combobox "搜尋"
+    - navigation "主選單":
+      - list:
+        - link "動態消息 新通知 首頁":
+          - /url: https://www.linkedin.com/feed/
+          - generic: 動態消息 新通知
+          - generic "首頁"
+        - link "我的人脈":
+          - /url: https://www.linkedin.com/mynetwork/?
+          - generic "我的人脈"
+        - link "職缺":
+          - /url: https://www.linkedin.com/jobs/?
+          - generic "職缺"
+        - link "3 個新通知訊息 訊息":
+          - /url: https://www.linkedin.com/messaging/?
+          - generic: "3"
+          - generic: 3 個新通知訊息
+          - generic "訊息"
+        - link "25 個新通知 通知":
+          - /url: https://www.linkedin.com/notifications/?
+          - generic: "25"
+          - generic: 25 個新通知
+          - generic "通知"
+        - button "Peter Chen 我":
+          - img "Peter Chen"
+          - text: 我
+        - button "商務功能":
+          - generic "商務功能":
+            - text: 商務功能
+        - link "Learning":
+          - /url: https://www.linkedin.com/learning/?trk=nav_neptune_learning&
+          - generic "Learning"
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

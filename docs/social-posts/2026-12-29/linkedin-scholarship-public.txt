@@ -1,0 +1,283 @@
+- button:
+- link:
+  - /url: https://www.signalhire.com
+- button
+- button
+- heading "Welcome to SignalHire!" [level=1]
+- paragraph: SignalHire is a great way to find contact information in a couple of clicks
+- link "Sign In":
+  - /url: https://www.signalhire.com/login?package=trial&utm_source=signin&utm_medium=extension
+  - generic: Sign In
+- paragraph:
+  - text: Don’t have an account yet?
+  - link "Sign up for free":
+    - /url: https://www.signalhire.com/registration?package=trial&utm_source=signup&utm_medium=extension
+- heading "0 則通知" [level=2]
+- generic "略過導覽選單":
+  - button "前往搜尋":
+    - generic: 前往搜尋
+  - button "前往內容":
+    - generic: 前往內容
+  - button "前往側邊欄":
+    - generic: 前往側邊欄
+  - button "前往主要內容":
+    - generic: 前往主要內容
+  - button "前往側邊":
+    - generic: 前往側邊
+  - button "關閉選單":
+- banner:
+  - button "LinkedIn":
+    - img "LinkedIn"
+  - status
+  - search:
+    - textbox "搜尋"
+  - figure
+  - navigation:
+    - list:
+      - button "首頁，1 則新通知":
+        - generic: 首頁
+      - link "我的人脈，0 則新通知":
+        - /url: https://www.linkedin.com/mynetwork
+        - generic: 我的人脈
+      - link "職缺，0 則新通知":
+        - /url: https://www.linkedin.com/jobs/
+        - generic: 職缺
+      - button "訊息，3 則新通知":
+        - generic: "3"
+        - generic: 訊息
+      - link "通知，25 則新通知":
+        - /url: https://www.linkedin.com/notifications/
+        - generic: "25"
+        - generic: 通知
+      - button "我":
+        - figure
+        - text: 我
+  - navigation:
+    - list:
+      - button "商務功能":
+        - text: 商務功能
+      - link "Learning，0 則新通知":
+        - /url: https://www.linkedin.com/learning/?trk=nav_neptune_learning
+        - generic: Learning
+- main:
+  - complementary "側邊欄":
+    - link "Premium":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - figure:
+      - paragraph: Premium
+      - figure:
+        - img "Peter Chen"
+    - link "查看Peter Chen的個人檔案":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - paragraph: Peter Chen
+      - img "Premium 檔案"
+      - paragraph: LTU Education Center CEO
+      - paragraph: 臺北市 台北
+    - link "LTU Education Center Co.,":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - figure:
+      - paragraph: LTU Education Center Co.,
+    - menu:
+      - menuitem "個人檔案訪客人數 11":
+        - paragraph: 個人檔案訪客人數
+        - paragraph: "11"
+      - menuitem "貼文曝光次數 235":
+        - paragraph: 貼文曝光次數
+        - paragraph: "235"
+    - menu:
+      - menuitem "LinkedIn Premium 功能":
+        - paragraph: LinkedIn Premium 功能
+  - region "主要內容":
+    - heading "動態消息" [level=2]:
+      - generic: 動態消息
+    - paragraph: 宣傳此貼文，觸及您所重視的受眾。
+    - link "宣傳":
+      - /url: https://www.linkedin.com/campaignmanager/boost/campaigns/new/details/?origin=memberPostDetails&content=urn%3Ali%3Ashare%3A7543443800933986304&isNileReferrer=true
+      - generic: 宣傳
+    - link:
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - figure:
+        - img "查看Peter Chen的個人檔案"
+    - link "Peter Chen Premium個人檔案 您":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+      - generic "Peter Chen Premium個人檔案 您":
+        - paragraph: Peter Chen
+        - paragraph:
+          - text: • 您
+    - paragraph: LTU Education Center CEO
+    - paragraph:
+      - link "前往我的網站":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Fglobalednews%2Ecom%2Fen%2F&urlhash=VSWE&mt=WrjU4h5-xZItrxuJs9D89ZujMBxwMx0gjFStwNIeWsjXfHTRQY5PfZKu7hYuTVulZBIUi_kkcJ2s-6eOX7tRFEwTIByuoJIMlYouWCNrccmRhK3zp9dE6bf-T4IG7coNS9R9XOMeU5Qq1Dfn_ubw_GljqqTPMTfDnZaR-YD7t3lqotNB-A&isSdui=true
+    - paragraph:
+      - text: 剛剛 •
+      - img "公開度：全球"
+    - link "Peter Chen Premium個人檔案 您":
+      - /url: https://www.linkedin.com/in/peter-chen-26a754228/
+    - button "開啟Peter Chen貼文的控制選單":
+    - paragraph:
+      - text: 台灣學生國際獎學金雷達
+      - text: 協助學生比較補助，如何把資格、期限與官方依據放在一起？
+      - text: 環球國際教育新聞網提供免費開放、具公益性質的資訊整理，今日收錄382筆獎學金資料。可依國家、學位及申請狀態查找，了解補助、資格、期限與官方來源；全庫總量不代表全部開放。
+      - link "開啟 https://lnkd.in/gKQVT8iz":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgKQVT8iz&urlhash=jMV-&mt=88gZbf6Jy9HfdtGSA8EiWTKVmxXWNZ8KybRTpF89wsCADWCX6q8_aX-YDeHfltqt1L-3aN7pcCDr4DG-KbRYQliCAzZw03YotYJ0sZeqLNGV3_S88TI4_biCuzMRItGp4BxCoW-nU0ecZ5Bk8An_XUPe3sYL8fcJRaDIi_tkKzjbLx5sOIJp69BsGlXeUpv1aw&isSdui=true
+        - strong: https://lnkd.in/gKQVT8iz
+      - text: 2026-12-29 最新獎學金消息
+      - text: 1. IMATEC環境技術｜捷克、西班牙、芬蘭聯合碩士：7個競爭名額免兩年14,800歐元學費，沒有每月生活津貼。台灣相關理工學士可申請，須符合化學、物理、數學學分及英語要求。2027/1/31 23:59 CET截止（台北2/1 06:59），另須依規定寄Excel表。
+      - link "開啟 https://lnkd.in/grr8sVk5":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fgrr8sVk5&urlhash=wGip&mt=Vsp_cmanvht4have__CaIMUjd2njzIK7FtmRxVAgYotmj1aNSZ8OWtajZNgZ2TDqh17zu2bCd4CtVJ8u6VFcAnPRwbB0huMAMCeZ52yLSGjhWJLFaoxX7UqK_ctcQ4BfWD1U40nCx8qfBOD8hKlIXkNJUp1g9I2DOahnvATljT2XGRtTznpedAfrckuIDhw_fQ&isSdui=true
+        - strong: https://lnkd.in/grr8sVk5
+      - text: 2. FRP++複合材料｜歐洲聯合碩士：獎學金含9,000歐元學費及每月1,400歐元，總值最高25,800歐元，並非一次領現金。須相關工程學位，一般240 ECTS；選UNINA路線須300 ECTS，另有英語要求。獎學金第一輪2027/1/31 23:59 UTC截止（台北2/1 07:59）。
+      - link "開啟 https://lnkd.in/gzZG5YcE":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgzZG5YcE&urlhash=jD_D&mt=mC_KQDvbJXxJLoMPAeiQo5sIwLH_4LcLmUsyEKVkEbf6LerNjV8n6vvA1vccUhhMlChbkooLakZIu9xXL9dMt15NWexFcA83aIoHzzmgQWC9eddXzwNagNzsSFFkxtKu_fD3pZlk718Py-SlgEGbl_z_EEyEF4M0WWTjHpAt3-dWNb2YZiJN3Tz29RvfRIYuvA&isSdui=true
+        - strong: https://lnkd.in/gzZG5YcE
+      - text: 3. GLODEP全球發展｜捷克、德國、法國聯合碩士：EMJM含參與費及每月1,400歐元；另一種GLODEP減免不含生活津貼。須符合學位、至少60 ECTS經濟學分、成績與英語要求。獎學金輪2027/1/31截止，官方未明列時間／時區，請提早送件。
+      - link "開啟 https://lnkd.in/gY9nhqv2":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgY9nhqv2&urlhash=o16B&mt=TRjoJrtsf6-OJV7qLT7BZ0KG1HxK4qYBCNfzRfVeYqJUlR3DpHFxLYP2BPNB6sYJsEMvClPVgAKiXy4dPlFDx2z5IZ-SoKyYTuRwtZc9UVQuOYRjPr_qAvtU17cZkuOC748W1zfNbQGIxXS3e1rG6wHzuIPN-n22qXIJXifI0hTyQcSJKlD9hAzcOU3nb9A8cg&isSdui=true
+        - strong: https://lnkd.in/gY9nhqv2
+      - text: 最新環球國際教育新聞
+      - text: 日本研議限制大學擴張與加強經營預警；選校時除了排名，也要問課程能否延續至畢業。這是改革方向，不是全面停招。
+      - link "開啟 https://lnkd.in/gM7E-nH5":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2FgM7E-nH5&urlhash=h2m2&mt=J4x7tbUCtLeHhdapBfVzsJJI4Qy1oK-z_ShW--Yqlw9D8AHMTOsSqZKeve0Kib_yoemfpLEzkGwrfbYHgzGtycyzZepSn-W2N-NYMCHPD0r4hdWAwNd2K1tvY0mI-vKF4woOADPervROs7HaWdpRzA4rG5hbyRxJbQNygfawLytItBmMyNYoLtPkm_yVRO64hA&isSdui=true
+        - strong: https://lnkd.in/gM7E-nH5
+      - text: 追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：
+      - link "開啟 https://lnkd.in/g8qTgA39":
+        - /url: https://www.linkedin.com/safety/go/?url=https%3A%2F%2Flnkd%2Ein%2Fg8qTgA39&urlhash=q1ph&mt=aneJmyGymyLklP_1XvUnPk33V4pjc2f2Y3fpH_ZcUI9f18GvlbwrNAk3v-d1mYS8LZTPNegxXShlkROEB1U6Z-YLj_I97RLyVr8CF2JklAVOkHxlgsn3jxRJLIqcZ9_B6kRB9-PUVqmbuTXT3fM6J9lqtiJsoG0GwXK7NV0l6Y5cHp_SI9Rm-E7-iQumKZSNZA&isSdui=true
+        - strong: https://lnkd.in/g8qTgA39
+    - link:
+      - /url: https://www.linkedin.com/
+      - figure:
+        - img "查看圖片"
+    - button "此圖片有內容憑證。":
+      - figure:
+    - button "感受按鈕狀態：無感受":
+    - button "開啟感受選單":
+    - button "回應":
+    - button "轉發":
+    - link "傳送":
+      - /url: https://www.linkedin.com/
+    - figure
+    - status
+    - textbox "用於建立回應的文字編輯器":
+      - paragraph
+    - button "顯示表情符號選擇工具" [active]:
+    - button "開啟 GIF 選擇工具":
+    - button "分享照片":
+    - link:
+      - /url: https://www.linkedin.com/
+  - complementary "側邊":
+    - iframe:
+      - banner:
+        - link "促銷內容":
+          - /url: https://www.linkedin.com/ads/start?src=en-all-ad-li-ads_by_li&trk=ads_by_li&utm_medium=ad&utm_source=li&utm_campaign=ads_by_li
+        - button:
+      - link "廣告圖片：1,584,881,233 Your edge at work Stay ahead with Bloomberg business news, market tools, and expert analysis.":
+        - /url: https://www.linkedin.com/li/tscp/sct?destinationUrl=https%3A%2F%2Fwww.bloomberg.com%2Fsubscriptions%2Fuspaid%3Futm_source%3Dlinkedin%26utm_medium%3Dcpc_social%26utm_campaign%3DIN_BLUM_OFF_ACQN_SOC_FY26_Q1-Q4_Linkedin_BRN_PrismaID_ProspectingConversions%26utm_term%3D%257B%257BAD_NAME%257D%257D%26li_fat_id%3Dc22dfffe-3777-4e70-8a68-89beb2d474df&trackingEvent=%5B%7B%22eventInfo%22%3A%7B%22appId%22%3A%22com.linkedin.ads.rendering.d_web%22%2C%22eventName%22%3A%22SponsoredRightRailContentActionEvent%22%2C%22topicName%22%3A%22SponsoredRightRailContentActionEvent%22%7D%2C%22eventBody%22%3A%7B%22sponsoredEventHeader%22%3A%7B%22encryptedTrackingData%22%3A%22CwEAAAGivsljXHZNh2EMruZcE38qPx035gApMfxkZDoPRd43-eZHafE7n0g-UJE23FvyzQlrF2S0LMB3cuFT-ZpmABvUgZErF0Ae-qeloxsTt91gE6cxfbanZc3pl6XkjfEa2gg_rWALDASO92e171-nFnrtoC8do7rqvPe48Eai7ODTl97L6IeGjNkngkNEUQfDZ94lPLpBunC_04V5A1Kng6rnDkynP1F2LnXS9pImAHuSUEYaKqGEFyuEeqFLF8huLclsW95eqBxhQx2VwSjDODMBj-DonoNtRNeadLEPoMQ3segNd7zlg1w7zZtwpMpjnCV9ViYIlzVFuHAUMWlRe3x4p9mKa8KZHDFBGpI8a4Cg8hX69au-_NQcWBquJD3IURbN_IcFQE0Qh6sJppLfXMBdEHbA7-UmvOKl09ExpjTgJNm6lLskb1a57ZdpzwWRJmpNAI2qKabtfygwbwu_YZ8Ou11BUHSfd0qQHiIty5HbDP8bwt5ENx2I55D0TQay__mSnFeYMjR091BYX86Gv55h7_OzxR0luJD32EDQGWxhDMetYmoG6NqmKHokTm5mKHHsMlKRkGhrvVcNzOEOLKA_POQoTfXTCQqZjvcKmaWmMVzr9_3kEuJ-7wQ-MNUTWa0t28c8EcGoepnk-wBkNDzzMNPPKHNcT2BQyTg_UZFuqa82ydYyy01AymapJKpwp_9akOzBd_9jmkp_z73_IohhXqdSrxzYJZUKQ6ywH-06Y0bD7p77hZoKmS5VZgZc9lTEUYqg6cYfrnQY5IXtvNAXlS_VUVdw55CU9zY7dkADl_URD8giEcxdhNoOc1DNwRpzOuhHalT8fFarfAkXMDL1Y57OLeHGYurpzq1hhfWS3YfCFTU-2BpEsdxfJ7GjCCpZnRJWLnj0S3Ff4PHBfGBE5CEK_v1bTpZ_pbnv6SBcXgrdsx4KAZdKIUpJ8UX4OvuJmIlABnO7hWLM9MsKn55Iq7JcCMRZhfb1RubgH9piA03xxqhTGBINMNx5hG5MpdWv1CRQZB9IHQjZcu5AuUBkrIfWaw%22%7D%2C%22header%22%3A%7B%22pageInstance%22%3A%7B%22pageUrn%22%3A%22urn%3Ali%3Apage%3Ad_flagship3_detail_base%22%2C%22trackingId%22%3A%2270a81ed3-e39c-45c7-a23f-1a3b62a6e812%22%7D%2C%22time%22%3A1798497198940%2C%22version%22%3A%220.0.0%22%7D%2C%22requestHeader%22%3A%7B%22pageKey%22%3A%22d_flagship3_detail_base%22%2C%22interfaceLocale%22%3A%22zh-TW%22%7D%7D%7D%5D&csrfToken=ajax%3A7856694392726645923
+        - img "廣告圖片：1,584,881,233"
+        - heading "Your edge at work" [level=4]
+        - paragraph: Stay ahead with Bloomberg business news, market tools, and expert analysis.
+      - 'link "廣告圖片：1,497,405,706 Rated #1 on G2 One platform for projects, docs, goals & AI. See why teams are switching."':
+        - /url: https://www.linkedin.com/li/tscp/sct?destinationUrl=https%3A%2F%2Fclickup.com%2Flp%2Fget-started%3Fli_fat_id%3Dc22dfffe-3777-4e70-8a68-89beb2d474df%26utm_campaign%3Dli_cpc_ap_nnc_pro_trial_all-devices_text_lp_x_jf-int_x_consolidated-jf%26utm_medium%3Dcpc%26utm_content%3Dli_cpc_ap_nnc_pro_trial_all-devices_text_lp_x_jf-int_x_consolidated-jf%26cai_group%3D860731176%26utm_source%3Dlinkedin%26cai_acc%3D506785781%26cai_camp%3D616133156%26cai_ad%3D1497405706%26utm_term%3Dtext_rated-1-on-g2_v1&trackingEvent=%5B%7B%22eventInfo%22%3A%7B%22appId%22%3A%22com.linkedin.ads.rendering.d_web%22%2C%22eventName%22%3A%22SponsoredRightRailContentActionEvent%22%2C%22topicName%22%3A%22SponsoredRightRailContentActionEvent%22%7D%2C%22eventBody%22%3A%7B%22sponsoredEventHeader%22%3A%7B%22encryptedTrackingData%22%3A%22CwEAAAGivsljXs39AD0XqRDO4oHgnpny1sLZSTj5VJpJGv2erC5B6i-BVwK_WcIn7Bo7APuKfkKVpJTZx8AVii44OAF3Hg_Co_lrgjp_g14NNanw80cPH6YNhZlgx7xx1Zdxec6MAXJFU4ffRBxeYrypCVCLYCSq3FnuKokXv8mxyCDvdm72P5JtFWO4lNRvWdRTjCAX2G3M3LU054Yw3sVp06hyjsMQTSsmvxZIBA5zrPYQS93JBi5FMGBQHnv5EzmaVT3wkfWo6K4dhDc-PkWcYf1Jbeg_gbjMon9iVGQ4OI6g2q5AQY2cF9NRi4SCFC1qg6XATbUtb7uQAhHavYZlDdSUx7j_YGH3Jy6NCNurrJntiR-bIjfsRys0lyM15LjetGJoe6YV3V6QTVuP82pQFGUfQOQ3y7aBz4QJNU9K7bXITstivqcnqh4svJixfU0FsHsjbF9aWdRfrGYqtTgqESDmTsDpRrvxC_gaPdvsYzv98EA2i_jWomR7J_JFJYQiwIiNRRaLp-t1DQb3Y_aeE4aJS84QauaiRPju6uZWyPO0SkK9c6o2cw2dBgimdOcwLrInLU2uSOw5IKL0-mYoBUUvsG1QjehgyKM_YfTGee43ALsOxtHDhDuQktO8Sy0UwP1_BHm9J27c6qdd2u0lgP1aoRp7WyQAGoKoLFkBAFhM8rd8RRJdzszLr_K84IEQB1oVdlyCG2WoJ6ft55q0U95fkIKUNpmMqhXx6LAic653Psh6kCrlSQvRT7ls6eUrSRe6ptQgroD5ZR2OXGITewtWJ2Io9dpQxcVrY4raFc6RinUdDSoITMsfAuOhPWgDiSaDblAqrltu4gy-gYTVtoFPPWbVCooqU9KRhuiirRnFiYkzfhFTPYGp4_hZQ0wLVV5fZvxx9lFtG-5QuUUhnK2478ZlOWwH7-PAhvFGHVyuYOO_akZubdj4JUNLP8UkHNyVz-WYG18qu65dTV6P_4i5KAvMA_PQTnvpI0XZ6YyjpLAkV0rMqi9Q9_e4lzc5%22%7D%2C%22header%22%3A%7B%22pageInstance%22%3A%7B%22pageUrn%22%3A%22urn%3Ali%3Apage%3Ad_flagship3_detail_base%22%2C%22trackingId%22%3A%2236b39d39-2c67-46eb-bc2c-5ba63347303c%22%7D%2C%22time%22%3A1798497198941%2C%22version%22%3A%220.0.0%22%7D%2C%22requestHeader%22%3A%7B%22pageKey%22%3A%22d_flagship3_detail_base%22%2C%22interfaceLocale%22%3A%22zh-TW%22%7D%7D%7D%5D&csrfToken=ajax%3A7856694392726645923
+        - img "廣告圖片：1,497,405,706"
+        - 'heading "Rated #1 on G2" [level=4]'
+        - paragraph: One platform for projects, docs, goals & AI. See why teams are switching.
+      - link "廣告圖片：1,628,961,246 運用 Google AI ，最大化投資報酬率 佈局 Google AI 驅動的廣告活動，讓你的 ROI 最大化。":
+        - /url: https://www.linkedin.com/li/tscp/sct?destinationUrl=https%3A%2F%2Fad.doubleclick.net%2Fddm%2Ftrackclk%2FN5295.linkedin.com%2FB34685212.457782842%3Bdc_trk_aid%3D644286479%3Bdc_trk_cid%3D246337853%3Bdc_lat%3D%3Bdc_rdid%3D%3Btag_for_child_directed_treatment%3D%3Btfua%3D%3Bltd%3D%3Bdc_tdv%3D1%3Fli_fat_id%3Dc22dfffe-3777-4e70-8a68-89beb2d474df%26utm_medium%3Dpaid-social%26utm_id%3D907063776%26utm_source%3Dlinkedin&trackingEvent=%5B%7B%22eventInfo%22%3A%7B%22appId%22%3A%22com.linkedin.ads.rendering.d_web%22%2C%22eventName%22%3A%22SponsoredRightRailContentActionEvent%22%2C%22topicName%22%3A%22SponsoredRightRailContentActionEvent%22%7D%2C%22eventBody%22%3A%7B%22sponsoredEventHeader%22%3A%7B%22encryptedTrackingData%22%3A%22CwEAAAGivsljXjZYWwlYP8CHmNcbM9RXHJ9Avc459c-4sehrGVrCbZe6QXtDjW1m7nFHjICAvdLomfc0eYA6AdZ12yAouo9k4sVTwnO9hQJOreGJjuz_yG1dajGJHurNY84k1vxZ_jmGvmlrjk_XNN6wvAUPcugZwAnMw-Uq8JSyy5mtMqiFFNdzTtLHb99qBjKUDI1pjy7IRJfawB1HpBKkwG7HaYVRuQ-CM553CSlufHtV8hI0402yEeM_zaxD44-D0dyiAKe6v36qsEAn9Btb5it-Cb_6G8mWPWrzr8KpgK43Mb-EDLOAai9V-lHTyfXDWCxyWmiEGEKtRi0oHxR_R-wx1ZcE7ZqqCD-iIovZjmx93Fl0aox8ngcZmxWdcnkjMrVwNLV2VFzyovYy5XJsFF5vqgvrmmg_KGMHz660WQ_tzKVB90EHle2IVNEdjhyFUVen9ijBpPR_zGCxhTz-AgzT7WOp6JplTT9oXwYZ_J9hbecOhLdFtqgtfMRXjthuEQ38ZMDlBMcTdYezyGTt-G4sY893dtjDVw_vABMTvM-Qsv_dFIA1jVrg0RxrC69VkvekTz2FHHC6zrX6Iv-70djUER-7kv-napOQFqX7z2UdnBjA5XqEfBv-DWfAFXEQzbFu-WF4emQi9tiP7M-Z94vnwCWjaAzf4i_c2FutAl1eIQgq2PkiBgXvPwb_3CHmOFhOKmicYxe98-nBwmc0u95Wy4fNC5TFSXlqxDOLcEsXeylkHvHkqUaMxQIDyuQXRxmQF74LHrO8nG9bEu7EEQByO2-xR1wNwZos_mVTId_P5uW5mk8kfAuL9QEHCV2M46AcxMt_5R9yffMb2PSraEHa3huJICDf1A4Z2bDzJM9PhbUny49K9IA_cn3-iSHpwe2OAgOqBiAhZnjvnZ4p-heh7pgwEhuK3snhmuLs28Ps9CbT9ipJmZ8hpLdq4p1-RectlGgHzBkG3DNf5nms6rkPEGlnIFRtGpxhjeM7Xeo4KYWnecSZL0GVYzPZ_Dg4IVXd_3MklxqJIQiS2FBc6O9YcpMoFErpJA%22%7D%2C%22header%22%3A%7B%22pageInstance%22%3A%7B%22pageUrn%22%3A%22urn%3Ali%3Apage%3Ad_flagship3_detail_base%22%2C%22trackingId%22%3A%222b9c37ef-e06d-4a79-98e8-48de6f2dbc3f%22%7D%2C%22time%22%3A1798497198942%2C%22version%22%3A%220.0.0%22%7D%2C%22requestHeader%22%3A%7B%22pageKey%22%3A%22d_flagship3_detail_base%22%2C%22interfaceLocale%22%3A%22zh-TW%22%7D%7D%7D%5D&csrfToken=ajax%3A7856694392726645923
+        - img "廣告圖片：1,628,961,246"
+        - heading "運用 Google AI ，最大化投資報酬率" [level=4]
+        - paragraph: 佈局 Google AI 驅動的廣告活動，讓你的 ROI 最大化。
+    - link "關於":
+      - /url: https://about.linkedin.com/
+      - paragraph: 關於
+    - link "無障礙功能":
+      - /url: https://www.linkedin.com/accessibility/
+      - paragraph: 無障礙功能
+    - link "說明中心":
+      - /url: https://www.linkedin.com/help/linkedin/
+      - paragraph: 說明中心
+    - button "傳送意見反映":
+      - paragraph: 傳送意見反映
+    - button "隱私權及條款":
+      - paragraph: 隱私權及條款
+    - link "Ad Choices":
+      - /url: https://www.linkedin.com/help/linkedin/answer/62931/
+      - paragraph: Ad Choices
+    - link "廣告":
+      - /url: https://www.linkedin.com/ad/start/?trk=n_nav_ads_rr
+      - paragraph: 廣告
+    - button "商務服務":
+      - paragraph: 商務服務
+    - link "下載 LinkedIn App":
+      - /url: https://www.linkedin.com/mobile/
+      - paragraph: 下載 LinkedIn App
+    - link "更多":
+      - /url: https://www.linkedin.com/
+      - paragraph: 更多
+    - paragraph: LinkedIn Corporation © 2026 年
+- complementary:
+  - img "Peter Chen"
+  - generic: 狀態為已上線
+  - button "您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。":
+    - generic: 訊息
+    - generic: 您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。
+  - mark:
+    - generic: "3"
+  - button "開啟選單":
+    - img "開啟選單"
+  - button "撰寫訊息":
+    - generic: 撰寫訊息
+  - button "您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。":
+    - generic: 您正處於訊息重疊畫面。按下 Enter 即可開啟對話清單。
+- complementary "能為您的職涯發展、求職等提供協助的 AI 助理"
+- iframe:
+  - region "祝賀訊息":
+    - heading "0 則通知" [level=2]
+    - alert
+  - region
+  - button "前往搜尋":
+    - generic: 前往搜尋
+  - button "前往內容":
+    - generic: 前往內容
+  - button "鍵盤快捷鍵":
+    - generic: 鍵盤快捷鍵
+  - button "關閉選單":
+    - generic: 關閉選單
+  - banner "全域導覽":
+    - link "LinkedIn":
+      - /url: https://www.linkedin.com/feed/
+      - img "LinkedIn":
+    - combobox "搜尋"
+    - navigation "主選單":
+      - list:
+        - link "動態消息 新通知 首頁":
+          - /url: https://www.linkedin.com/feed/
+          - generic: 動態消息 新通知
+          - generic "首頁"
+        - link "我的人脈":
+          - /url: https://www.linkedin.com/mynetwork/?
+          - generic "我的人脈"
+        - link "職缺":
+          - /url: https://www.linkedin.com/jobs/?
+          - generic "職缺"
+        - link "3 個新通知訊息 訊息":
+          - /url: https://www.linkedin.com/messaging/?
+          - generic: "3"
+          - generic: 3 個新通知訊息
+          - generic "訊息"
+        - link "25 個新通知 通知":
+          - /url: https://www.linkedin.com/notifications/?
+          - generic: "25"
+          - generic: 25 個新通知
+          - generic "通知"
+        - button "Peter Chen 我":
+          - img "Peter Chen"
+          - text: 我
+        - button "商務功能":
+          - generic "商務功能":
+            - text: 商務功能
+        - link "Learning":
+          - /url: https://www.linkedin.com/learning/?trk=nav_neptune_learning&
+          - generic "Learning"
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

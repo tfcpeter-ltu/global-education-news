@@ -1,0 +1,67 @@
+{
+  "checkedAt": "2026-12-28T23:09:09.324Z",
+  "status": "PASS_FILTERS_ENGLISH_COPY_CORRECTION_PENDING",
+  "homeDesktop": true,
+  "homeMobile": true,
+  "homeDesktopViewport": {
+    "width": 1280,
+    "client": 1265,
+    "scroll": 1265
+  },
+  "homeMobileViewport": {
+    "width": 360,
+    "client": 345,
+    "scroll": 345
+  },
+  "mobileMenu": true,
+  "mobileSiteSearch": {
+    "query": "Dataverse",
+    "submit": "Enter",
+    "resultCount": 1,
+    "expectedTodayArticle": true
+  },
+  "radarMobileViewport": {
+    "client": 345,
+    "scroll": 345,
+    "width": 360
+  },
+  "radarMobileTop": true,
+  "radarCard360": true,
+  "homeThreeDistinctTodayImages": true,
+  "diyHelsinkiSearch": {
+    "results": 2,
+    "targetFound": true,
+    "history": "1640 Turku;1828 Helsinki;1919 current name",
+    "totalDatabase": 334,
+    "originalFiltersRestored": true
+  },
+  "readership": {
+    "from": "2026-08-31",
+    "through": "2026-12-28",
+    "countries": 97
+  },
+  "degreeFilterFix": "LIVE_VERIFIED",
+  "viewportReset": true,
+  "filterChecks": {
+    "zeroResultMessage": true,
+    "clearRestores": 382,
+    "showMoreVisibleArticles": [
+      27,
+      51
+    ],
+    "imatecMastersOpen": 1,
+    "imatecCountryMastersOpen": 1,
+    "frpMastersOpen": 1,
+    "glodepMastersOpen": 1,
+    "englishImatecMastersOpen": 1
+  },
+  "radarDesktop": true,
+  "radarMobile": true,
+  "radarDesktopViewport": {
+    "width": 1280,
+    "client": 1265,
+    "scroll": 1265
+  },
+  "deploymentCommit": "0fa8cffc43a194bd0c69e40db0dab6dd294dab9c",
+  "englishCopyObservation": "Existing verification-standards heading incorrectly translated as censorship standards; editorial correction pending."
+}
