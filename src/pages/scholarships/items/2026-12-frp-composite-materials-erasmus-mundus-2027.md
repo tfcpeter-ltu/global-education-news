@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "工程背景台灣學生可申請第一輪；獲選EMJM者涵蓋€9,000學費與每月€1,400，須注意240／300 ECTS及移動路線限制。"
 country: "葡萄牙／西班牙／法國／義大利（依路線）"
-level: "Master"
+level: "碩士"
 funding: "EMJM涵蓋€9,000學費＋每月€1,400，最長依一年學程"
 deadline: "2027-01-31 23:59 UTC（台北2027-02-01 07:59）"
 ---

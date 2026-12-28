@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "兩年跨捷克、西班牙、芬蘭學習；2027入學沒有預期的EMJM生活津貼，7個減免名額涵蓋€14,800學費，生活與旅費須另備。"
 country: "捷克／西班牙／芬蘭"
-level: "Master"
+level: "碩士"
 funding: "全學程學費€14,800減免；不含生活津貼"
 deadline: "2027-01-31 23:59 CET（台北2027-02-01 06:59）"
 ---

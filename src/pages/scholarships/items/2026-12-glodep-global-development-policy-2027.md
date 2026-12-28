@@ -25,7 +25,7 @@ sourceName: "Programme rules and European Commission country cross-check"
 sourceType: "官方獎學金"
 taiwanNote: "2027–2029第一輪至1月31日，台灣學生可按全球競爭申請；須注意至少60 ECTS經濟學與C1英文條件。"
 country: "捷克／德國／法國"
-level: "Master"
+level: "碩士"
 funding: "EMJM涵蓋每年€4,200參與費及每月€1,400；另有不含月津貼的GLODEP減免"
 deadline: "2027-01-31（官網未明列第一輪截止時刻）"
 ---
