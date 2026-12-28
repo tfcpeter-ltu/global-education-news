@@ -34,7 +34,7 @@ def sentences(value):
             yield sentence
 
 
-def translate_missing(strings, cache, locale):
+def translate_missing(strings, cache, locale, beam=1):
     directory, package, checksum = MODELS[locale]
     model = ROOT / ".bilingual/model" / directory
     import ctranslate2
@@ -66,27 +66,27 @@ def translate_missing(strings, cache, locale):
     for start in range(0, len(strings), 256):
         batch = strings[start:start + 256]
         tokens = encoder.encode(batch, out_type=str)
-        results = translator.translate_batch(tokens, beam_size=1, max_batch_size=32,
+        results = translator.translate_batch(tokens, beam_size=beam, max_batch_size=32,
             max_decoding_length=min(512, max(map(len, tokens))*2+16), repetition_penalty=1.08)
         for text, result in zip(batch, results):
             cache[text] = encoder.decode(result.hypotheses[0]).strip()
         if start % 4096 == 0:
             print(locale, start, "/", len(strings), flush=True)
-    if os.environ.get(f"UPDATE_{locale.upper()}_SEED") != "1":
+    if beam == 1 and os.environ.get(f"UPDATE_{locale.upper()}_SEED") != "1":
         (ROOT / f".bilingual/{locale}.json").write_text(json.dumps(cache, ensure_ascii=False), encoding="utf-8")
 
 
-def dictionaries(english, wanted):
+def dictionaries(english, wanted, news):
     simplified = OpenCC("t2s")
     # OpenCC handles character variants without rewriting Taiwan-specific terminology.
     hans = {s: simplified.convert(s) for s in wanted}
     for char in set("".join(wanted)):
         if "\u3400" <= char <= "\u9fff":
             hans.setdefault(char, simplified.convert(char))
-    return {"zh-hans": hans, **{code: edition(english, wanted, code) for code in MODELS}}
+    return {"zh-hans": hans, **{code: edition(english, wanted, code, news) for code in MODELS}}
 
 
-def edition(english, wanted, locale):
+def edition(english, wanted, locale, news):
     overrides = json.loads((ROOT / f"src/data/i18n/{locale}-overrides.json").read_text(encoding="utf-8"))
     path = ROOT / f".bilingual/{locale}.json"
     cache = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
@@ -117,5 +117,19 @@ def edition(english, wanted, locale):
         return result
 
     translated = {s: " ".join(render(v) for v in group) for s, group in segments.items()}
+    if locale in ('ar','th','hi'):
+        script = {'ar':'[ء-ي]', 'th':'[ก-๛]', 'hi':'[ऀ-ॿ]'}[locale]
+        retry = {v for k,group in segments.items() if k in news and not re.search(script, translated[k])
+                 for v in group if re.search('[A-Za-z]{3}', v) and not v.startswith('https://')}
+        if retry:
+            previous = cache
+            cache = {}
+            translate_missing(sorted(retry,key=len),cache,locale,beam=4)
+            for key,group in segments.items():
+                if key in news and not re.search(script, translated[key]) and any(v in retry for v in group):
+                    candidate = " ".join(render(v) for v in group)
+                    if re.search(script,candidate):
+                        translated[key] = candidate
+            cache = previous
     translated.update(overrides)
     return translated

@@ -88,6 +88,13 @@ jobs:
         run: node scripts/test-vlog.mjs
       - name: Build
         run: npm run build
+      - name: Save per-article translation review
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: news-translation-audit
+          path: .bilingual/news-audit.json
+          if-no-files-found: error
       - name: Verify bilingual routes and form values
         run: python scripts/test-bilingual.py
       - name: Verify education search entry points and article metadata

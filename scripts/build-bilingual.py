@@ -99,7 +99,16 @@ if missing:
  for s in missing:cache[s]=' '.join(cache.get(norm(p),norm(p)) for p in parts(s))
  cache.update(overrides);CACHE.write_text(json.dumps(cache,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 if '--translate-only' in sys.argv:sys.exit()
-editions={'en':cache, **dictionaries(cache,wanted)}
+from audit_news import audit
+articles={}
+for path,document in docs:
+ if path.relative_to(DIST).parts[0]!='news':continue
+ bodies=document.xpath('//*[contains(concat(" ",normalize-space(@class)," ")," article-body ")]')
+ if bodies:
+  articles[path.parent.name]=[norm(value) for body in bodies for el,attr,value in texts(body)
+                              if attr in ('text','tail') and CJK.search(value)]
+editions=dict(en=cache, **dictionaries(cache,wanted,set().union(*articles.values())))
+audit(articles,editions)
 asset_version=hashlib.sha256((json.dumps(editions,ensure_ascii=False,sort_keys=True)+(ROOT/'public/bilingual.js').read_text(encoding='utf-8')+(ROOT/'public/bilingual.css').read_text(encoding='utf-8')).encode()).hexdigest()[:12]
 def tr(s,locale):
  key=norm(s)
