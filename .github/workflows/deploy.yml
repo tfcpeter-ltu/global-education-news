@@ -63,6 +63,18 @@ jobs:
           key: argos-en-ko-1.1-v1-${{ hashFiles('src/data/i18n/*.json') }}
           restore-keys: |
             argos-en-ko-1.1-v1-
+      - name: Cache Thai, Hindi and Arabic translations
+        uses: actions/cache@v4
+        with:
+          path: |
+            .bilingual/th.json
+            .bilingual/hi.json
+            .bilingual/ar.json
+            .bilingual/model/translate-en_th-1_9
+            .bilingual/model/en_hi
+            .bilingual/model/en_ar
+          key: reading-th-hi-ar-v1-${{ github.sha }}
+          restore-keys: reading-th-hi-ar-v1-
       # Share previews crop existing photos and do not render text or require system fonts.
       - name: Verify Facebook native photo evidence rules
         run: node scripts/test-facebook-photo-evidence.mjs

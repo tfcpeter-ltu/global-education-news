@@ -12,11 +12,13 @@ for english in (dist/'en').rglob('*.html'):
  # third-party or private regions.
  for node in en.xpath('//text()[not(ancestor::script) and not(ancestor::style) and not(ancestor::code) and not(ancestor::pre) and not(ancestor::textarea) and not(ancestor::svg) and not(ancestor::*[@translate="no"]) and not(ancestor::*[contains(concat(" ",normalize-space(@class)," ")," notranslate ")])]'):
   if re.search(r'[\u3400-\u9fff]',str(node)):failures.append(str(english)+' visible Chinese '+str(node).strip()[:80])
- for locale,lang in [('zh','zh-Hant'),('zh-hans','zh-Hans'),('ko','ko'),('en','en'),('ja','ja'),('vi','vi')]:
+ for locale,lang in [('zh','zh-Hant'),('zh-hans','zh-Hans'),('ko','ko'),('en','en'),('ja','ja'),('vi','vi'),('th','th'),('hi','hi'),('ar','ar')]:
   rel=original.relative_to(dist)
   local=zh if locale=='zh' else en if locale=='en' else html.parse(str(dist/locale/rel))
-  switches=local.xpath('//div[@class="language-bar"]//nav/a')
-  assert [a.get('data-language') for a in switches]==['zh','zh-hans','en','ko','ja','vi'], rel
+  assert local.xpath('//nav/a[@lang="my" and contains(@href,"tl=my")]'),rel
+  if locale=='ar':assert local.getroot().get('dir')=='rtl',rel
+  switches=local.xpath('//div[@class="language-bar"]//nav/a[@data-language]')
+  assert [a.get('data-language') for a in switches]==['zh','zh-hans','en','ko','ja','vi','th','hi','ar'], rel
   assert [a.get('data-language') for a in switches if a.get('aria-current')=='page']==[locale],rel
   for switch in switches:
    code=switch.get('data-language')
@@ -26,7 +28,7 @@ for english in (dist/'en').rglob('*.html'):
   if locale in ('zh-hans','ko','ja','vi'):
    assert local.getroot().get('lang')==lang,rel
    assert [a.get('value') for a in local.xpath('//option')]==[a.get('value',a.text_content()) for a in zh.xpath('//option')],rel
-   assert len(local.xpath('//link[@hreflang]'))==7,rel
+   assert len(local.xpath('//link[@hreflang]'))==10,rel
    assert not local.xpath('//a[starts-with(@href,"/news/") and not(@data-language="zh")]'),rel
    if locale in ('ja','vi'):
     assert '▁' not in local.getroot().text_content(),rel
@@ -55,4 +57,4 @@ for name in ['sitemap.xml','english-sitemap.xml']:
  etree.parse(str(dist/name))
 assert count>400, count
 assert not failures,'\n'.join(failures[:40])
-print(f'PASS: {count} six-language page groups, language links, internal English URLs, unchanged option values, JSON-LD and XML sitemaps')
+print(f'PASS: {count} nine-language page groups, language links, internal English URLs, unchanged option values, JSON-LD and XML sitemaps')

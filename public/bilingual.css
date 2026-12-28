@@ -29,3 +29,18 @@ html[lang=ko] body{word-break:keep-all;overflow-wrap:anywhere}
   .language-bar .language-inner nav a[lang=zh-Hant] span{display:none}
   html[lang=en] .language-bar a[lang=zh-Hant]{white-space:normal;line-height:1.1;text-align:center}
 }
+
+.language-bar .language-inner nav{direction:ltr;flex-wrap:wrap;justify-content:flex-end;max-width:100%}
+.language-bar .language-inner nav a{letter-spacing:normal;text-transform:none}
+html[dir=rtl] main{direction:rtl;text-align:start;overflow-wrap:anywhere}
+html[dir=rtl] :is(input,textarea){unicode-bidi:plaintext}
+html:is([lang=th],[lang=hi],[lang=ar]) :is(h1,h2,h3,p,a){letter-spacing:normal;line-height:1.55;overflow-wrap:anywhere}
+@media(max-width:1100px){
+ .language-bar .language-inner nav{display:grid;width:100%;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px}
+ .language-bar .language-inner nav a{min-width:0;white-space:normal;text-align:center;padding:4px 1px!important;font-size:13px!important;line-height:1.35}
+}
+@media(max-width:500px){
+ .language-bar .language-inner nav{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .language-bar .language-inner nav a[lang=my]{grid-column:1/-1}
+ body .language-bar{position:relative}
+}

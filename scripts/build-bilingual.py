@@ -38,7 +38,7 @@ def schema_strings(v):
   for x in v:schema_strings(x)
  elif isinstance(v,dict):
   for x in v.values():schema_strings(x)
-files=sorted(p for p in DIST.rglob('*.html') if p.relative_to(DIST).parts[0] not in ('en','ko','zh-hans','ja','vi'))
+files=sorted(p for p in DIST.rglob('*.html') if p.relative_to(DIST).parts[0] not in ('en','ko','zh-hans','ja','vi','th','hi','ar'))
 docs=[]
 for p in files:
  doc=html.document_fromstring(p.read_bytes())
@@ -105,7 +105,7 @@ def tr(s,locale):
  key=norm(s)
  if not CJK.search(key):return s
  translated=editions[locale].get(key)
- if not translated and locale in ('ko','ja','vi'):translated=cache.get(key)
+ if not translated and locale in ('ko','ja','vi','th','hi','ar'):translated=cache.get(key)
  if not translated:raise ValueError('Untranslated static string: '+key[:150])
  # Older machine-generated cache entries used U+2047 as a placeholder for
  # punctuation and symbols. Never expose that broken glyph in English pages.
@@ -126,8 +126,8 @@ def local_link(value,original,locale):
  if u.netloc!='globalednews.com':return value
  if u.path in routes:return urlunsplit(('','','/'+locale+u.path,u.query,u.fragment))
  return urlunsplit(('','',u.path,u.query,u.fragment))
-LANG={'zh':'zh-Hant','zh-hans':'zh-Hans','en':'en','ko':'ko','ja':'ja','vi':'vi'}
-OG={'en':'en_US','zh-hans':'zh_CN','ko':'ko_KR','ja':'ja_JP','vi':'vi_VN'}
+LANG={'zh':'zh-Hant','zh-hans':'zh-Hans','en':'en','ko':'ko','ja':'ja','vi':'vi','th':'th','hi':'hi','ar':'ar'}
+OG={'en':'en_US','zh-hans':'zh_CN','ko':'ko_KR','ja':'ja_JP','vi':'vi_VN','th':'th_TH','hi':'hi_IN','ar':'ar_AR'}
 def schema_translate(v,original,locale):
  if isinstance(v,str):
   if v in ('zh-Hant-TW','zh-TW','zh-Hant'):return LANG[locale]
@@ -139,24 +139,31 @@ def schema_translate(v,original,locale):
  return v
 def decorate(doc,original,locale):
  head=doc.find('head');body=doc.find('body')
- labels={'zh':'Traditional Chinese' if locale=='en' else '繁體中文','zh-hans':'简体中文','en':'English','ko':'한국어','ja':'日本語','vi':'Tiếng Việt'}
+ if locale=='ar':doc.set('dir','rtl')
+ labels={'zh':'Traditional Chinese' if locale=='en' else '繁體中文','zh-hans':'简体中文','en':'English','ko':'한국어','ja':'日本語','vi':'Tiếng Việt','th':'ไทย','hi':'हिन्दी','ar':'العربية'}
  bar=html.fragment_fromstring('<div class="language-bar" translate="no"><div class="language-inner"><nav aria-label="Language"></nav></div></div>')
  nav=bar.find('.//nav')
- nav.set('aria-label',{'zh':'閱讀語言','zh-hans':'阅读语言','en':'Language','ko':'언어 선택','ja':'言語を選択','vi':'Chọn ngôn ngữ'}[locale])
+ nav.set('aria-label',{'zh':'閱讀語言','zh-hans':'阅读语言','en':'Language','ko':'언어 선택','ja':'言語を選択','vi':'Chọn ngôn ngữ','th':'เลือกภาษา','hi':'भाषा चुनें','ar':'اختر اللغة'}[locale])
  for code,lang in LANG.items():
   route=('' if code=='zh' else '/'+code)+original
   etree.SubElement(head,'link',rel='alternate',hreflang=lang,href=SITE+route)
   link=etree.SubElement(nav,'a',href=route,lang=lang,**{'data-language':code})
   link.text=labels[code]
   if code==locale:link.set('aria-current','page')
+ from urllib.parse import urlencode
+ url='https://translate.google.com/translate?'+urlencode({'sl':'zh-TW','tl':'my','u':SITE+original})
+ etree.SubElement(nav,'a',href=url,lang='my',title='Google Translate',rel='noreferrer',**{'data-external-language':'my'}).text='မြန်မာ ↗'
  etree.SubElement(head,'link',rel='alternate',hreflang='x-default',href=SITE+original)
  etree.SubElement(head,'link',rel='stylesheet',href='/bilingual.css?v='+asset_version)
  etree.SubElement(head,'script',src='/bilingual.js?v='+asset_version,defer='defer')
  body.insert(0,bar)
- if locale in ('ko','ja','vi'):
+ if locale in ('ko','ja','vi','th','hi','ar'):
   info,label={
    'ko':('자동 번역된 페이지입니다. 지원 자격과 마감일은 공식 자료를 확인하세요.','원문 보기'),
    'ja':('このページは自動翻訳です。応募資格や締切は公式情報をご確認ください。','繁体字の原文を読む'),
+   'ar':('ترجمة آلية. تحقّق من الشروط والمواعيد في المصدر الرسمي.','النص الأصلي'),
+   'th':('แปลอัตโนมัติ โปรดตรวจสอบเงื่อนไขและกำหนดเวลากับแหล่งข้อมูลทางการ','อ่านต้นฉบับ'),
+   'hi':('यह मशीन अनुवाद है। पात्रता और अंतिम तिथि आधिकारिक स्रोत से जाँचें।','मूल लेख पढ़ें'),
    'vi':('Trang này được dịch tự động. Vui lòng kiểm tra điều kiện và hạn nộp trên trang chính thức.','Đọc bản gốc tiếng Trung phồn thể')
   }[locale]
   notice=etree.Element('aside',{'class':'translation-note','translate':'no'})

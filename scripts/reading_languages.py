@@ -12,6 +12,9 @@ from opencc import OpenCC
 
 ROOT = Path(__file__).resolve().parents[1]
 MODELS = {
+    "th": ("translate-en_th-1_9", "translate-en_th-1_9", "b0fd94eceb04b967b91c2c7d8d1f7b5493c25362e43027a52649242385d0b2a3"),
+    "hi": ("en_hi", "translate-en_hi-1_1", "60470a003a9c7339db8c060ed8eafc7cf999ba90dfa5dceebd8d0a4f75f1d3f0"),
+    "ar": ("en_ar", "translate-en_ar-1_0", "e2a6e84337f7ebbb55f9dc61dcba3a861c0d786ae5a46fa198fd8d6473f5c775"),
     "ko": ("en_ko", "translate-en_ko-1_1", "e03d8e65e6d44525ec5808c3409fcf8728c76c2c76925372b6d3dc3278de17fc"),
     "ja": ("en_ja", "translate-en_ja-1_1", "16300cc4eaa85320520cabcf433b63d01be40ef6966251de72043a083408f716"),
     "vi": ("translate-en_vi-1_9", "translate-en_vi-1_9", "86957101aa4099aa9a1a7492e41987d938d3cf0fdaf4fb684c0797a9d567dd16"),
@@ -52,6 +55,7 @@ def translate_missing(strings, cache, locale):
             except (OSError, ValueError) as error:
                 errors.append(str(error))
         else:
+            if locale in ("th","hi","ar"): raise RuntimeError(errors)
             print(f"::warning::{locale} model unavailable. New phrases retain the English edition: " + "; ".join(errors))
             return
         with ZipFile(archive) as files:
@@ -103,7 +107,7 @@ def edition(english, wanted, locale):
 
     def render(v):
         result = cache.get(v, v).replace("⁇", "·")
-        if locale == "vi":
+        if locale in ("vi","th"):
             result = " ".join(result.replace("▁", " ").split())
         if locale == "ja":
             result = result.replace("。.", "。").replace("、,", "、")

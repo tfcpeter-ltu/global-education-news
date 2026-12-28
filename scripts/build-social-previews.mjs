@@ -90,9 +90,10 @@ for (const job of jobs) {
   html = html.replace(/<meta\b[^>]*(?:property|name)=["'](?:og:image(?::[\w]+)?|twitter:image(?::[\w]+)?)["'][^>]*>/gi, '');
   const tags = `<meta property="og:image" content="${image}"><meta property="og:image:secure_url" content="${image}"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="${escape(job.title)}"><meta name="twitter:image" content="${image}"><meta name="twitter:image:alt" content="${escape(job.title)}"><meta name="social-preview-kind" content="photograph">`;
   html = html.replace(/<\/head>/i, tags + '</head>');
-  const locale = html.match(/<html\b[^>]*\blang=["'](zh-Hans|ja|vi|ko|en)["']/i)?.[1].toLowerCase();
+  const locale = html.match(/<html\b[^>]*\blang=["'](zh-Hans|ja|vi|ko|en|th|hi|ar)["']/i)?.[1].toLowerCase();
   const prefix = locale ? '/' + locale : '';
   const creditLabel = ({
+    th:'แหล่งที่มาและสิทธิ์ภาพ',hi:'चित्र स्रोत और लाइसेंस',ar:'مصادر الصور والتراخيص',
     ja: '写真の出典とライセンス · 共有用にトリミング',
     vi: 'Nguồn ảnh và giấy phép · Ảnh được cắt để chia sẻ',
     ko: '사진 출처 및 라이선스 · 공유용으로 자름',
@@ -112,7 +113,10 @@ const languages = [
   ['en','en','English','Photo sources and licenses','Photographs are resized and cropped to 1200 × 630 for sharing. Adaptations retain the original photo license.','Original source'],
   ['ko','ko','한국어','사진 출처 및 라이선스','공유용 사진은 원본 라이선스를 유지하며 1200 × 630 크기로 조정하고 자른 것입니다.','원본 출처'],
   ['ja','ja','日本語','写真の出典とライセンス','共有用の画像は元のライセンスを維持し、1200 × 630 に調整してトリミングしています。','出典'],
-  ['vi','vi','Tiếng Việt','Nguồn ảnh và giấy phép','Ảnh chia sẻ được điều chỉnh và cắt thành 1200 × 630, giữ nguyên giấy phép gốc.','Nguồn gốc']
+  ['vi','vi','Tiếng Việt','Nguồn ảnh và giấy phép','Ảnh chia sẻ được điều chỉnh và cắt thành 1200 × 630, giữ nguyên giấy phép gốc.','Nguồn gốc'],
+  ['th','th','ไทย','แหล่งที่มาและสิทธิ์ภาพ','ปรับภาพเพื่อแชร์ตามใบอนุญาตเดิม','ต้นฉบับ'],
+  ['hi','hi','हिन्दी','चित्र स्रोत और लाइसेंस','साझा करने के लिए चित्र मूल लाइसेंस के अनुसार काटे गए हैं।','स्रोत'],
+  ['ar','ar','العربية','مصادر الصور والتراخيص','تم اقتصاص الصور للمشاركة وفق الترخيص الأصلي.','المصدر']
 ];
 for (const [code,lang,,title,note,sourceLabel] of languages) {
   const folder = path.join(root,code==='zh'?'':code,'image-credits');
@@ -120,8 +124,8 @@ for (const [code,lang,,title,note,sourceLabel] of languages) {
   const url = id => (id === 'zh' ? '' : '/' + id) + '/image-credits/';
   const alternates = languages.map(([id,tag]) => `<link rel="alternate" hreflang="${tag}" href="${origin}${url(id)}">`).join('') + `<link rel="alternate" hreflang="x-default" href="${origin}/image-credits/">`;
   const links = languages.map(([id,tag,label]) => `<a href="${url(id)}" data-language="${id}" lang="${tag}"${code===id?' aria-current="page"':''}>${code==='en' && id==='zh'?'Traditional Chinese':label}</a>`).join('');
-  const bar = `<div class="language-bar" translate="no"><div class="language-inner"><nav aria-label="Language">${links}</nav></div></div>`;
-  const page = `<!doctype html><html lang="${lang}"><head><meta charset="utf-8">${alternates}<meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><link rel="stylesheet" href="/bilingual.css"><script defer src="/bilingual.js"></script><title>${title}</title></head><body style="font:16px/1.6 sans-serif;max-width:900px;margin:40px auto;padding:16px">${bar}<h1>${title}</h1><p>${note}</p>${Object.entries(credits).map(([file, credit]) => `<section id="${file}"><h2>${file}</h2><p translate="no">${escape(credit.artist || credit.credit || '')}</p><p><a href="${escape(credit.source)}">${sourceLabel}</a> · ${credit.licenseUrl ? `<a href="${escape(credit.licenseUrl)}">${escape(credit.license)}</a>` : escape(credit.license || 'See original article credit')}</p></section>`).join('')}</body></html>`;
+  const bar = `<div class="language-bar" translate="no"><div class="language-inner"><nav aria-label="Language">${links}<a lang="my" title="Google Translate" rel="noreferrer" href="https://translate.google.com/translate?sl=zh-TW&amp;tl=my&amp;u=https%3A%2F%2Fglobalednews.com%2Fimage-credits%2F">မြန်မာ ↗</a></nav></div></div>`;
+  const page = `<!doctype html><html lang="${lang}"${lang==="ar"?' dir="rtl"':""}><head><meta charset="utf-8">${alternates}<meta name="viewport" content="width=device-width"><meta name="robots" content="noindex"><link rel="stylesheet" href="/bilingual.css"><script defer src="/bilingual.js"></script><title>${title}</title></head><body style="font:16px/1.6 sans-serif;max-width:900px;margin:40px auto;padding:16px">${bar}<h1>${title}</h1><p>${note}</p>${Object.entries(credits).map(([file, credit]) => `<section id="${file}"><h2>${file}</h2><p translate="no">${escape(credit.artist || credit.credit || '')}</p><p><a href="${escape(credit.source)}">${sourceLabel}</a> · ${credit.licenseUrl ? `<a href="${escape(credit.licenseUrl)}">${escape(credit.license)}</a>` : escape(credit.license || 'See original article credit')}</p></section>`).join('')}</body></html>`;
   await fs.writeFile(path.join(folder,'index.html'), page);
 }
 console.log(`Verified ${jobs.length} photo previews from ${photos.size} original images; no text-only cards.`);

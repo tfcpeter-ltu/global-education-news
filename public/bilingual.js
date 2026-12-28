@@ -1,6 +1,6 @@
 (() => {
   const version = new URL(document.currentScript.src).search;
-  const locale = location.pathname.match(/^\/(en|ko|zh-hans|ja|vi)\//)?.[1] || 'zh';
+  const locale = location.pathname.match(/^\/(en|ko|zh-hans|ja|vi|th|hi|ar)\//)?.[1] || 'zh';
   const english = locale === 'en';
   const korean = locale === 'ko';
   const storageKey = 'globalednews-language';
