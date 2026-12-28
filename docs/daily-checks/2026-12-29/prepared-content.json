@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "japan-university-capacity-student-continuity-december-2026",
+    "path": "src/pages/news/japan-university-capacity-student-continuity-december-2026.md",
+    "url": "https://globalednews.com/news/japan-university-capacity-student-continuity-december-2026/",
+    "kind": "news",
+    "key": "jp",
+    "sources": [
+      {
+        "label": "MEXT — higher education system reform, 23 December 2026",
+        "url": "https://www.mext.go.jp/content/20261223-mxt_koutou01-000054199_006.pdf"
+      },
+      {
+        "label": "CASRAI — independent analysis of capacity and closure proposals, 25 December 2026",
+        "url": "https://casrai.org/news/japan-restrain-new-universities-private-closure-advice-2026"
+      }
+    ],
+    "sourceCheckedAt": "2026-12-29T05:27:17.288988+08:00"
+  },
+  {
+    "slug": "spain-csic-overseas-centres-research-training-2026",
+    "path": "src/pages/news/spain-csic-overseas-centres-research-training-2026.md",
+    "url": "https://globalednews.com/news/spain-csic-overseas-centres-research-training-2026/",
+    "kind": "news",
+    "key": "es",
+    "sources": [
+      {
+        "label": "BOE — Royal Decree 1106/2026, published 24 December 2026",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27045&lang=es"
+      },
+      {
+        "label": "El Cotidiano — independent explanation of institutional reform, 25 December 2026",
+        "url": "https://elcotidiano.es/csic-reforma-estatuto-innovacion-centros-extranjero-diciembre-2026/"
+      },
+      {
+        "label": "BOE — 2024 BM25-SpLine agreement extension",
+        "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-26687"
+      },
+      {
+        "label": "CASRAI — analysis of overseas staffing history, 26 December 2026",
+        "url": "https://casrai.org/news/csic-statute-innovation-vice-presidency-foreign-centres-2026"
+      }
+    ],
+    "sourceCheckedAt": "2026-12-29T05:27:17.288988+08:00"
+  },
+  {
+    "slug": "harvard-dataverse-outage-research-planning-january-2027",
+    "path": "src/pages/news/harvard-dataverse-outage-research-planning-january-2027.md",
+    "url": "https://globalednews.com/news/harvard-dataverse-outage-research-planning-january-2027/",
+    "kind": "news",
+    "key": "us",
+    "sources": [
+      {
+        "label": "Harvard Dataverse — service status, updated 24 December 2026",
+        "url": "https://support.dataverse.harvard.edu/status"
+      },
+      {
+        "label": "CASRAI — independent outage reporting, 27 December 2026",
+        "url": "https://casrai.org/news/harvard-dataverse-offline-january-2027"
+      },
+      {
+        "label": "Harvard Dataverse — repository purpose",
+        "url": "https://support.dataverse.harvard.edu/about"
+      },
+      {
+        "label": "American Journal of Political Science — verification policy",
+        "url": "https://ajps.org/ajps-verification-policy/"
+      },
+      {
+        "label": "receipts-v2 — independent downstream failure report, 22 December 2026",
+        "url": "https://github.com/craigSochocki/receipts-v2/pull/311"
+      }
+    ],
+    "sourceCheckedAt": "2026-12-29T05:27:17.288988+08:00"
+  },
+  {
+    "slug": "2026-12-imatec-tuition-waiver-2027",
+    "path": "src/pages/scholarships/items/2026-12-imatec-tuition-waiver-2027.md",
+    "publishedPath": "src/pages/scholarships/items/2026-12-imatec-tuition-waiver-2027.md",
+    "url": "https://globalednews.com/scholarships/items/2026-12-imatec-tuition-waiver-2027/",
+    "kind": "scholarship",
+    "key": "imatec",
+    "sources": [
+      {
+        "label": "IMATEC — 2027 funding and Taiwan eligibility",
+        "url": "https://www.imatec-mundus.eu/scholarship/"
+      },
+      {
+        "label": "European Commission — eligible countries, Taiwan Region 5",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+      },
+      {
+        "label": "IMATEC — admissions and deadline",
+        "url": "https://www.imatec-mundus.eu/admissions/"
+      },
+      {
+        "label": "IMATEC — academic prerequisites",
+        "url": "https://www.imatec-mundus.eu/eligibility-requirements/"
+      }
+    ],
+    "eligibleTaiwan": true,
+    "open": true,
+    "verifiedAt": "2026-12-29T05:27:17.288988+08:00",
+    "isNew": true,
+    "baselineAbsent": true,
+    "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. IMATEC is tuition-only; FRP deadline UTC; GLODEP date only. Pending deployment."
+  },
+  {
+    "slug": "2026-12-frp-composite-materials-erasmus-mundus-2027",
+    "path": "src/pages/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027.md",
+    "publishedPath": "src/pages/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027.md",
+    "url": "https://globalednews.com/scholarships/items/2026-12-frp-composite-materials-erasmus-mundus-2027/",
+    "kind": "scholarship",
+    "key": "frp",
+    "sources": [
+      {
+        "label": "FRP++ — scholarships and explicit Taiwan Partner Country listing",
+        "url": "https://msc-frp.org/scholarships/"
+      },
+      {
+        "label": "European Commission — eligible countries",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+      },
+      {
+        "label": "FRP++ — 2027/28 first call and admission requirements",
+        "url": "https://msc-frp.org/applications/"
+      }
+    ],
+    "eligibleTaiwan": true,
+    "open": true,
+    "verifiedAt": "2026-12-29T05:27:17.288988+08:00",
+    "isNew": true,
+    "baselineAbsent": true,
+    "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. IMATEC is tuition-only; FRP deadline UTC; GLODEP date only. Pending deployment."
+  },
+  {
+    "slug": "2026-12-glodep-global-development-policy-2027",
+    "path": "src/pages/scholarships/items/2026-12-glodep-global-development-policy-2027.md",
+    "publishedPath": "src/pages/scholarships/items/2026-12-glodep-global-development-policy-2027.md",
+    "url": "https://globalednews.com/scholarships/items/2026-12-glodep-global-development-policy-2027/",
+    "kind": "scholarship",
+    "key": "glodep",
+    "sources": [
+      {
+        "label": "GLODEP — 2027/29 criteria and first-call requirements",
+        "url": "https://glodep.eu/admission/criteria-and-requirements/"
+      },
+      {
+        "label": "European Commission — Taiwan country classification",
+        "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+      },
+      {
+        "label": "GLODEP — fees and funding",
+        "url": "https://glodep.eu/admission/fees-and-funding/"
+      },
+      {
+        "label": "GLODEP — current FAQ confirms 2027–2029 EMJM availability",
+        "url": "https://glodep.eu/faq/"
+      }
+    ],
+    "eligibleTaiwan": true,
+    "open": true,
+    "verifiedAt": "2026-12-29T05:27:17.288988+08:00",
+    "isNew": true,
+    "baselineAbsent": true,
+    "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. IMATEC is tuition-only; FRP deadline UTC; GLODEP date only. Pending deployment."
+  }
+]

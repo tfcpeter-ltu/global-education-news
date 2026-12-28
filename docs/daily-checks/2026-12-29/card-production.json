@@ -1,0 +1,10 @@
+{
+  "method": "built-in image_gen",
+  "outputs": [
+    "news-card.png",
+    "study-abroad-card.png",
+    "taiwan-universities-card.png"
+  ],
+  "review": "All titles, dates and brand visually checked. Original real photographs accompany typography-only cards. Photographic generated derivative rejected, not used.",
+  "prompts": "4:5 typography-only cream/navy/gold editorial graphics; exact titles matching campaign JSON; date 2026.12.29; brand 環球國際教育新聞網. No photos or invented scenes."
+}

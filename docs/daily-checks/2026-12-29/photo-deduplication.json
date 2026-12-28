@@ -1,0 +1,29 @@
+[
+  {
+    "key": "jp",
+    "source": "https://commons.wikimedia.org/wiki/File:Kasumigaseki_1_and_2_chome,_Chiyoda.jpg",
+    "articleMatches": [
+      "japan-university-capacity-student-continuity-december-2026.md"
+    ],
+    "unique": true,
+    "sha256": "899e2c39bf10d183bc675c91802911257f5850df0a6e48da9dd42df4c5150f78"
+  },
+  {
+    "key": "es",
+    "source": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_European_photon_and_neutron_science_campus_-_Grenoble.JPG",
+    "articleMatches": [
+      "spain-csic-overseas-centres-research-training-2026.md"
+    ],
+    "unique": true,
+    "sha256": "129d82c0b85f5829c7c135b38cc8a997ef233b51953f8235aa2c6845546301dc"
+  },
+  {
+    "key": "us",
+    "source": "https://commons.wikimedia.org/wiki/File:BOS_07_2011_Harvard_two_oldest_buildings_2868.jpg",
+    "articleMatches": [
+      "harvard-dataverse-outage-research-planning-january-2027.md"
+    ],
+    "unique": true,
+    "sha256": "827fbdfe378e53d580f2bfdad325cac132281c0cc0643f41090ff0dc59cdf6bc"
+  }
+]

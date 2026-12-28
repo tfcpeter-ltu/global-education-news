@@ -1,0 +1,34 @@
+{
+  "checkedAt": "2026-12-29T06:08:54.232119+08:00",
+  "scope": "Current three news articles; English manual overrides complete. Other locales retain existing automatic-translation notices.",
+  "items": [
+    {
+      "slug": "japan-university-capacity-student-continuity-december-2026",
+      "segments": 15,
+      "flags": {
+        "hi:check-numbers": 3,
+        "ar:check-numbers": 3,
+        "th:check-numbers": 3
+      }
+    },
+    {
+      "slug": "spain-csic-overseas-centres-research-training-2026",
+      "segments": 15,
+      "flags": {
+        "hi:check-numbers": 2,
+        "ar:check-numbers": 2,
+        "th:check-numbers": 2
+      }
+    },
+    {
+      "slug": "harvard-dataverse-outage-research-planning-january-2027",
+      "segments": 15,
+      "flags": {
+        "hi:check-numbers": 4,
+        "ar:check-numbers": 4,
+        "th:check-numbers": 4
+      }
+    }
+  ],
+  "reviewNote": "Current article numeric flags include Chinese numeric month vs translated month words, Japanese population in ten-thousands vs 646000/455000/633000, and restated dates. No English script flags. Raw audit retained locally and uploaded by existing CI; not a claim that all automatic translations were human-certified."
+}

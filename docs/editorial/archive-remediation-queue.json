@@ -1,7 +1,7 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 68,
+  "remaining": 65,
   "items": [
     {
       "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
@@ -28,27 +28,9 @@
       "needsEditorialReview": true
     },
     {
-      "path": "src/pages/news/australia-windsor-college-tps-closure-2026.md",
-      "date": "\"2026-09-27T10:50:00+08:00\"",
-      "bodyCjk": 273,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/australia-international-student-june-2026-data.md",
-      "date": "\"2026-09-27T10:30:00+08:00\"",
-      "bodyCjk": 300,
-      "needsEditorialReview": true
-    },
-    {
       "path": "src/pages/news/canada-language-programs-2025-survey-decline.md",
       "date": "\"2026-09-25T05:19:00+08:00\"",
       "bodyCjk": 536,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/coventry-almaty-campus-opening-2026.md",
-      "date": "\"2026-09-24T07:55:00+08:00\"",
-      "bodyCjk": 490,
       "needsEditorialReview": true
     },
     {

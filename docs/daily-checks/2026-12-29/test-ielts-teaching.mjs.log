@@ -1,0 +1,9 @@
+PASS: reading answers grounded in passages, 10 original dialogues, model lengths, untrusted-input coaching, shared quota request and lesson validation
+PASS: speaking-specific language coaching does not inherit writing requirements or infer current delivery from narrated history
+PASS: five real classroom entries, honest catalogue, due-only recall, unseen answer grading, third spaced recall pauses known word, future words excluded, forgotten word reactivation
+PASS: external video loads only on consent; personal video vocabulary preserves notes and avoids duplicates
+PASS: expired auth 403 refreshes once; admin 403 never refreshes or grants access; current account shown
+PASS: inline writing preserves essay and URL, explicit consent, expired auth refresh, busy/double-click guard, real result renderer, notebook additions, cached/network retry idempotency, quota error and sign-in prompt; no external calls
+PASS: all three skill modes render inline with automatic notes; speaking/listening WAV bytes and consent use the same verified handler
+PASS: writing-only schema requires complete model word budget; spoken responses and minimum-length rejection remain unchanged
+PASS: reading/listening/speaking/retry stay on page; objective errors saved once, ten listening keys evidenced, known words retained, AI notes deduplicated and cached retries cannot advance recall twice

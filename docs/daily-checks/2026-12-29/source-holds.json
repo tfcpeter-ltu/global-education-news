@@ -1,0 +1,16 @@
+{
+  "detectedAt": "2026-12-29T05:34:02.234838+08:00",
+  "holds": [
+    {
+      "url": "https://www.setn.com/m/news.aspx?newsid=1688074",
+      "action": "Native browser create tab/read",
+      "reason": "Browser Use rejected this action due to browser security policy. Reason: The site-safety policy blocks this action; no user permission prompt or Auto-review was attempted. Browser use could not acquire authority to observe page content. The site safety gate did not grant access for https://www.setn.com. Site safety policy blocked this URL. The agent must not attempt to achieve the same outcome via workaround, indirect execution, raw CDP or browser commands, alternate browser surfaces, or policy circumvention.",
+      "resolution": "No retry; substituted separately verified UDN historical report."
+    },
+    {
+      "url": "DOCM UCLM PDF candidate",
+      "reason": "Browser download origin unavailable; abandoned candidate.",
+      "resolution": "Used independently verified CSIC report instead."
+    }
+  ]
+}

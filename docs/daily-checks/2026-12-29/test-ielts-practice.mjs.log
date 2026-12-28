@@ -1,0 +1,6 @@
+PASS: 80 evidenced keys, 40/40 blueprint, word limits, blank/wrong answers, recall scheduling, real PCM gaps, canonical WAV duration, quiet/corrupt rejection, audio auth/consent/shared quota, transcription-to-coach handoff, no raw recording retention and retry schema
+PASS: direct recording client sends actual WAV, requires student session and reuses idempotency key
+{"event":"ielts_coach_validation","completed":true,"valid_review":true,"valid_lesson":false,"short_model":false,"model_words":0}
+PASS: retry handler accepts actual pass/fail results and rejects malformed judgments
+PASS: open-ended notebook retries preserve the exact targeted exercise and success rubric
+PASS: listening recordings share verified audio/consent/quota pipeline and use evidence-based listening coaching

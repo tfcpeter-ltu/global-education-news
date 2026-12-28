@@ -1,0 +1,19 @@
+{
+  "checkedAt": "2026-12-29T05:57:06.215311+08:00",
+  "latestWorkflowId": 52252729971,
+  "latestWorkflowStatus": "success",
+  "propertyId": "552079571",
+  "period": [
+    "2026-08-31",
+    "2026-12-28"
+  ],
+  "sessions": 18538,
+  "views": 26896,
+  "countries": 97,
+  "countryRowsSum": 18880,
+  "archiveToSummaryTotalsAndAllCountries": "PASS",
+  "countryRowSumEqualsUndimensionedSessions": false,
+  "note": "Country-row estimates total 18880; separate undimensioned sessions report is 18538. Retain both original GA4 outputs. HLL++ estimates and dimension aggregation need not be additive; this is not proof of the exact cause. Do not replace totals or normalize source values. No extra workflow or schedule.",
+  "methodSource": "https://developers.google.com/analytics/devguides/reporting/data/v1/reporting-data-expectations",
+  "cloudSyncVerified": false
+}
