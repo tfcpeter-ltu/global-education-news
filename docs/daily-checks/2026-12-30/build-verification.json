@@ -1,0 +1,28 @@
+{
+  "verifiedAt": "2026-12-30T05:49:28.972980+08:00",
+  "status": "PASS",
+  "astroPages": 936,
+  "canonicalSitemapUrls": 11394,
+  "bilingualPageGroups": 1276,
+  "englishNewUntranslatedStrings": 0,
+  "checks": [
+    "dependency gate 0 high 0 critical",
+    "dependency audit regression",
+    "news depth tests and actual depth validation",
+    "Facebook photo evidence",
+    "scholarship freshness",
+    "weekly scholarship RSS",
+    "annual GA4 aggregation 6 tests",
+    "Astro",
+    "nine-language build",
+    "social photo previews 11421 from642 originals",
+    "search canonical sitemap",
+    "bilingual routes and option values",
+    "education SEO",
+    "vlog416",
+    "IELTS cloud,key,teaching,practice,academy,payment",
+    "public service safety"
+  ],
+  "translationAudit": "Machine-language warnings retained in news-audit.json; full editorial Chinese/English supplied for new and rewritten content.",
+  "sessionExitCode": 0
+}

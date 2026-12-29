@@ -1,0 +1,27 @@
+from pathlib import Path
+import json,datetime
+DATE='2026-12-30';D=Path('docs/daily-checks')/DATE;O=Path('docs/social-posts')/DATE;read=lambda p:json.loads(Path(p).read_text(encoding='utf-8-sig'))
+def save(p,v):Path(p).write_text(json.dumps(v,ensure_ascii=False,indent=2)+'\n',encoding='utf8')
+n=read(D/'content-news.json');a=read(D/'content-scholarships.json');photos=read(D/'photo-metadata.json');now=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).isoformat();member='https://globalednews.com/newsletter/';cta='追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：'+member
+nu='https://globalednews.com/news/'+n[0]['slug']+'/'
+def make(c,title,u,lead,benefit,body,short,key):
+ credit='照片：'+photos[key]['imageCredit']+'；授權 https://globalednews.com/images/daily/'+DATE+'/credits.html#'+key
+ full=lead+'\n'+benefit+'\n\n'+body+'\n'+u+'\n\n'+cta+'\n'+credit
+ return dict(campaign=c,articleTitle=title,articleUrl=u,shortHook=lead,facebookCopy=full,instagramCopy=full,linkedinCopy=full,threadsCopy=short+'\n'+u+'\n免費會員每週收新聞與新增獎學金：'+member+'\n'+credit,originalPhoto=photos[key]['image'])
+news=make('news',n[0]['title'][0],nu,'AI時代選大學，除了工具課，更要看判斷力。','給準備赴美的家庭：把「創新教學」問成看得見的課程與回饋。','MIT前校長12月29日的評論，強調基礎知識、實作、判斷與人際理解。這是教育主張，不是美國新招生規定。\n\n選校時可以問：學生是否需要解釋推理、比較證據？作品出錯後，誰會提供回饋？有研究中心，不代表每位大學生都能取得研究職位。\n\n本文對照MIT既有教學報告與Stanford就業研究，說明研究限制，避免把「AI曝險職類的相對變化」誤讀成全美青年失業率。','AI時代選大學，除了工具課，更要看判斷力。\nMIT前校長提出教育主張；不是新招生規定。準備赴美可問：課程如何要求解釋推理、比較證據？誰會回饋作品？本文也釐清Stanford就業研究的分母與限制。','us');news['sources']=n[0]['sources'];news['instagramCopy']=news['instagramCopy'].replace('本文對照','收藏這份選校提問。本文對照',1)
+diy=make('study-abroad','Aarhus大學：從租用校舍到跨地點學習','https://globalednews.com/study-abroad/','看懂校史，也要查真正的上課地點。','丹麥Aarhus大學的擴展故事，提醒選校不能只看一張校園照。','Aarhus University在1928年從租用校舍開始，1933年第一座校舍啟用，2006至2007年又透過多次整併擴展。校史能解釋學校如何形成，卻不能代替今天某個學程的授課地點。\n\n到留學DIY導航搜尋Aarhus University，再依當年度學程核對語言、校區、學費與期限。先知道一週要在哪裡上課，再比較住宿與通勤，比只憑照片想像生活更實際。','看懂校史，也要查真正的上課地點。\n丹麥Aarhus大學1928年從租用校舍開始，1933年首棟校舍啟用，2006–07年多次整併。到DIY搜尋Aarhus University，再核對學程語言、校區、費用與期限。','study-abroad');diy.update(country='Denmark',schoolName='Aarhus University',storyAngle='1928 rented premises,1933 first building,2006–07 mergers; verify actual teaching location',sources=['https://international.au.dk/about/profile/history','https://auhist.au.dk/en/history']);diy['linkedinCopy']=diy['linkedinCopy'].replace('到留學DIY導航','比較學程時，建議把授課地點與生活安排放在同一張表。到留學DIY導航',1)
+cs=read('docs/daily-reports/'+DATE+'.json')['campusLeads']
+campus=make('taiwan-universities','中興、海大、政大：選校先確認自己的上課路線','https://globalednews.com/taiwan-universities/','選校先走一遍自己的上課路線。','校門到了，離真正的教室可能還有一段路。','三條官方校園線索：中興大學要分清臺中與南投校區及當期交通安排；海大系所指引分列濱海與祥豐入口；政大則有山上、山下等不同區域。\n\n先確認系所與上課建築，再比較住宿、轉乘及步行路線。這不是說每個學生都要跨校區，也不以固定分鐘數保證通勤；以自己的課程與最新官方地圖為準。\n\n到國內大學資料庫查學校，順手把「實際上課地點」加入選校比較表。','選校先走一遍自己的上課路線。\n中興先分清臺中／南投校區；海大確認系所要走哪個入口；政大留意山上／山下位置。到資料庫查學校，再用官方地圖核對教室、住宿與轉乘。','taiwan-universities');campus['facebookCopy']='';campus['sources']=cs
+intro='台灣學生國際獎學金雷達\n找留學補助，想先看懂自己能申請哪些機會？\n\n環球國際教育新聞網提供免費開放、具公益性質的資訊整理，今日收錄385筆獎學金資料。可依國家、學位與申請狀態查找，了解補助、資格、期限及官方來源；收錄總量不代表全部開放。\nhttps://globalednews.com/scholarships/'
+au=['https://globalednews.com/scholarships/items/'+x['slug']+'/' for x in a]
+items=['1. 法律＋資料與AI｜EMILDAI兩年聯合碩士：最多12個全額獎學金含學費及每月1,400歐元，另有不同學費減免。台灣申請人須已完成學位，符合運算／法律路線與英語等條件；部分路線另需法文或西文。2027/1/17截止，官網未列時刻。\n'+au[0],'2. 輻射、微電子與光子學｜RADMEP+兩年碩士，芬蘭／比利時／法國：全額獎學金免參與費，每月最高1,400歐元、最長24個月。須相關科學學士及英語B2等條件；應屆生需在註冊前畢業。2027/2/9 12:00 UTC截止（台北20:00）。\n'+au[1],'3. 健康與福祉｜HYGIEIA兩年碩士，葡萄牙／塞爾維亞／西班牙：16個EMJM名額免學費，每月1,400歐元、最長24個月。須相關健康或生命科學等學歷與英語；應屆生學位文件最遲2027/7/31補齊。申請2/15截止，官網未列時刻。\n'+au[2]]
+nt='最新環球國際教育新聞\nAI時代選大學，除了工具課，也要看如何訓練判斷與提供回饋。本文對照MIT教育主張與Stanford研究，保留證據限制。\n'+nu
+full=intro+'\n\n2026-12-30 最新獎學金消息\n'+'\n\n'.join(items)+'\n\n'+nt+'\n\n'+cta
+radar=dict(campaign='scholarship',articleTitle='台灣學生國際獎學金雷達｜2026-12-30 EMILDAI、RADMEP+、HYGIEIA',articleUrl='https://globalednews.com/scholarships/',shortHook=intro.split('\n')[1],facebookCopy=full,instagramCopy=full,linkedinCopy=full,threadsCopy=intro+'\n下方依序接三項新獎學金與最新新聞；追蹤並免費加入會員，每週收到新聞與新增獎學金摘要、連結：'+member,threadReplies=['2026-12-30 最新獎學金消息\n'+items[0],items[1],items[2],nt+'\n\n'+cta],nativeTopic='獎學金',expectedTotal=385,totalStatus='PENDING_LIVE_VERIFICATION',originalPhoto=photos['emildai']['image'],sources=[dict(slug=x['slug'],sources=x['sources']) for x in a])
+for x in [news,diy,campus,radar]:
+ x.update(socialImage=f'/images/daily/{DATE}/'+x['campaign']+'-card.png',imageAlt=x['articleTitle'],copyVersion=DATE+'-v1',status='PREPARED_PENDING_LIVE',category=x['campaign'],topic=x['campaign'],verifiedAt=now)
+ assert len(x['threadsCopy'])<=500,(x['campaign'],len(x['threadsCopy']));assert len(x['instagramCopy'])<=2200;assert all(len(v)<=500 for v in x.get('threadReplies',[]));save(O/(x['campaign']+'.json'),x);print(x['campaign'],len(x['threadsCopy']),len(x['instagramCopy']))
+save(O/'new-facebook-page.json',{**news,'pageId':'61595164194381','account':'環球國際教育新聞網','assetId':'1355044634361784'})
+save(O/'promotion-publication-log.json',{'date':DATE,'timezone':'Asia/Taipei','status':'PREPARED_PENDING_LIVE','posts':[],'newFacebookPagePosts':[],'threadReplies':[],'deduplication':'Match date/account/article URL/topic/version with native public history immediately before each submission. No posts submitted yet.'})
+save(O/'threads-community-replies.json',{'date':DATE,'account':'ltuossdtw','status':'PENDING_NATIVE_SEARCH','replies':[]})
+r=read('docs/daily-reports/'+DATE+'.json');r['currentPhase']='BUILD';save('docs/daily-reports/'+DATE+'.json',r)

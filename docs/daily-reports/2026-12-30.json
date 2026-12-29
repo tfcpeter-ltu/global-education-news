@@ -1,0 +1,853 @@
+{
+  "date": "2026-12-30",
+  "startedAt": "2026-12-30T05:13:40.045236+08:00",
+  "status": "incomplete",
+  "currentPhase": "COMMIT_DEPLOY",
+  "baselineCommit": "8518e989315b40b35a929c303089effa81f06151",
+  "scholarshipBaselineSlugs": [
+    "2026-08-bristol-think-big",
+    "2026-08-manchester-global-futures-taiwan-2027",
+    "2026-08-mcgill-mccall-macbain",
+    "2026-08-melbourne-graduate-research",
+    "2026-08-melbourne-international-excellence-graduate-2027",
+    "2026-08-moe-eu-scholarship",
+    "2026-08-moe-government-sponsored-study",
+    "2026-08-moe-new-southbound-internship",
+    "2026-08-moe-overseas-scholarship",
+    "2026-08-moe-study-abroad-fly",
+    "2026-08-moe-study-abroad-internship",
+    "2026-08-moe-study-abroad-needy",
+    "2026-08-moe-top100-phd",
+    "2026-08-monash-awards-2027",
+    "2026-08-oxford-clarendon",
+    "2026-08-sydney-vcis-2027",
+    "2026-08-tgpi-dream-factory",
+    "2026-08-tgpi-global-flight",
+    "2026-08-ubc-four-year-doctoral-fellowship",
+    "2026-08-ubc-imes",
+    "2026-08-ubc-international-scholars-2027",
+    "2026-08-ubc-killam-doctoral-2027",
+    "2026-08-ucl-global-masters",
+    "2026-08-ucl-global-undergraduate",
+    "2026-08-unsw-scientia-2027",
+    "2026-08-uq-international-high-achievers-2027",
+    "2026-08-utoronto-pearson-2027",
+    "2026-09-adelaide-academic-excellence-2027",
+    "2026-09-adelaide-merit-2027",
+    "2026-09-auckland-international-student-excellence-2027",
+    "2026-09-cardiff-vice-chancellor-taiwan-january-2027",
+    "2026-09-chevening-delta-climate-2027",
+    "2026-09-chevening-taiwan",
+    "2026-09-daad-architecture-masters",
+    "2026-09-deakin-excellence-international-2027",
+    "2026-09-deakin-international-merit-2027",
+    "2026-09-deakin-vice-chancellor-international-2027",
+    "2026-09-dundee-east-asia-undergraduate-january-2027",
+    "2026-09-dundee-global-excellence-undergraduate-january-2027",
+    "2026-09-erasmus-mundus-2027",
+    "2026-09-eth-zurich-esop-2027",
+    "2026-09-exeter-pgt-taiwan-january-2027",
+    "2026-09-fulbright-experience-america-research-award",
+    "2026-09-fulbright-non-academic-professional-award",
+    "2026-09-fulbright-senior-research-award",
+    "2026-09-gates-cambridge-2027",
+    "2026-09-harvard-academy-scholars-2027",
+    "2026-09-harvard-radcliffe-fellowship-2027",
+    "2026-09-hkpfs-2027",
+    "2026-09-imperial-presidents-phd-2027",
+    "2026-09-kent-international-undergraduate-january-2027",
+    "2026-09-knight-hennessy-2027",
+    "2026-09-latrobe-high-achiever-2027",
+    "2026-09-leicester-global-excellence-jan-apr-2027",
+    "2026-09-macquarie-vcis-2027",
+    "2026-09-monash-international-merit-2027",
+    "2026-09-ntu-taiwan-scholarship-jan-2027",
+    "2026-09-ntu-taiwan-stem-scholarship-jan-2027",
+    "2026-09-oxford-clarendon-2027",
+    "2026-09-rmit-up-academic-english-bursary-2027",
+    "2026-09-strathclyde-sbs-international-masters-jan-2027",
+    "2026-09-sydney-rtp-international-2027",
+    "2026-09-taiwan-anu-phd-scholarship-2027",
+    "2026-09-tasmanian-international-scholarship-2027",
+    "2026-09-ubc-international-scholars-2027",
+    "2026-09-uc-berkeley-beahrs-elp-2027",
+    "2026-09-uni-iowa-partner-state-taiwan-2027",
+    "2026-09-university-iowa-national-scholars-2027",
+    "2026-09-unsw-international-scientia-2027",
+    "2026-09-uow-postgraduate-academic-excellence-2027",
+    "2026-09-uow-university-excellence-2027",
+    "2026-09-utoronto-lester-b-pearson-2027",
+    "2026-09-yenching-academy-2027-taiwan",
+    "2026-10-alabama-international-automatic-merit-2027",
+    "2026-10-american-university-egls-2027",
+    "2026-10-aut-north-asia-2027",
+    "2026-10-bangor-vice-chancellor-january-2027",
+    "2026-10-bath-international-excellence-ug-2027",
+    "2026-10-boise-state-international-fall-2027",
+    "2026-10-bond-business-postgraduate-bursary",
+    "2026-10-bond-international-stand-out",
+    "2026-10-bond-undergraduate-excellence",
+    "2026-10-bournemouth-academic-excellence-january-2027",
+    "2026-10-canterbury-guardian-commerce-2027",
+    "2026-10-canterbury-international-first-year-offshore-2027",
+    "2026-10-cardiff-vice-chancellor-january-2027",
+    "2026-10-cumbria-international-undergraduate-january-2027",
+    "2026-10-curtin-future-leaders-2027",
+    "2026-10-curtin-global-excellence-2027",
+    "2026-10-dayton-international-merit",
+    "2026-10-dundee-global-excellence-september-2027",
+    "2026-10-ecu-north-asia-2027",
+    "2026-10-essex-international-undergraduate-2027",
+    "2026-10-exeter-taiwan-pgt-2027",
+    "2026-10-flinders-excellence-2027",
+    "2026-10-flinders-global-2027",
+    "2026-10-flinders-kickstart-2027",
+    "2026-10-griffith-academic-merit-2027",
+    "2026-10-griffith-vice-chancellor-2027",
+    "2026-10-herts-chancellor-january-2027",
+    "2026-10-iowa-state-international-excellence",
+    "2026-10-iowa-state-international-merit-oneapp-2027",
+    "2026-10-kansas-ku-excellence-2027",
+    "2026-10-kent-pgt-january-2027",
+    "2026-10-kent-state-global-scholarship",
+    "2026-10-kent-state-honors-scholarship",
+    "2026-10-kentucky-bluegrass-2027",
+    "2026-10-kentucky-presidential-2027",
+    "2026-10-kentucky-singletary-2027",
+    "2026-10-lancaster-management-progression-2027",
+    "2026-10-lancaster-masters-excellence-2027",
+    "2026-10-lancaster-regional-taiwan-2027",
+    "2026-10-lancaster-undergraduate-international-excellence-2027",
+    "2026-10-lancaster-undergraduate-regional-2027",
+    "2026-10-lincoln-pathway-merit-2027",
+    "2026-10-lincoln-taught-master-merit-2027",
+    "2026-10-lincoln-undergraduate-vice-chancellor-2027",
+    "2026-10-london-met-east-asia-2027",
+    "2026-10-massey-creative-excellence-masters-2027",
+    "2026-10-massey-toroa-postgraduate-2027",
+    "2026-10-massey-toroa-undergraduate-2027",
+    "2026-10-memphis-community-college-transfer-spring-2027",
+    "2026-10-memphis-graduate-nonresident-merit",
+    "2026-10-memphis-undergraduate-international-merit-2027",
+    "2026-10-miami-ohio-presidential-fellows-2027",
+    "2026-10-miami-ohio-youarewelcomehere-2027",
+    "2026-10-michigan-state-nonresident",
+    "2026-10-missouri-st-provost-international-merit-2027",
+    "2026-10-mizzou-international-honors-2027",
+    "2026-10-mizzou-international-merit-2027",
+    "2026-10-nebraska-global-laureate-2027",
+    "2026-10-newcastle-australia-international-excellence-2027",
+    "2026-10-newcastle-vc-international-undergraduate-2027",
+    "2026-10-ntu-taiwan-january-2027",
+    "2026-10-oklahoma-award-excellence-2027",
+    "2026-10-okstate-international-achievement-freshmen-2027",
+    "2026-10-oregon-state-taiwan-regional",
+    "2026-10-otago-global-masters-2027",
+    "2026-10-otago-global-undergraduate-2027",
+    "2026-10-otago-international-academic-excellence-2027",
+    "2026-10-oxford-brookes-january-2027",
+    "2026-10-portland-state-international-achievement-2027",
+    "2026-10-portsmouth-chancellor-merit-january-2027",
+    "2026-10-qmul-global-talent-pgt-2027",
+    "2026-10-qub-pgt-january-2027",
+    "2026-10-rgu-early-payment-january-2027",
+    "2026-10-rgu-january-2027",
+    "2026-10-sheffield-international-pgt-2027",
+    "2026-10-sheffield-international-undergraduate-2027",
+    "2026-10-st-andrews-tesol-january-2027",
+    "2026-10-stirling-east-asia-pgt-2027",
+    "2026-10-stirling-vice-chancellor-pgt-january-2027",
+    "2026-10-strathclyde-science-january-2027",
+    "2026-10-swansea-international-excellence-january-2027",
+    "2026-10-uea-pg-merit-2027",
+    "2026-10-uni-international-excel-2027",
+    "2026-10-uni-transfer-scholar-2027",
+    "2026-10-unisq-international-excellence-2027",
+    "2026-10-uwa-global-excellence-2027",
+    "2026-10-vuw-postgraduate-international-2027",
+    "2026-10-vuw-undergraduate-international-2027",
+    "2026-10-waikato-research-masters-2027",
+    "2026-10-waikato-vice-chancellor-2027",
+    "2026-10-waterloo-international-entrance-2027",
+    "2026-10-western-sydney-international-undergraduate-2027",
+    "2026-10-westminster-pg-excellence-january-2027",
+    "2026-11-amase-materials-masters-2027",
+    "2026-11-aston-pg-international-community-january-2027",
+    "2026-11-bangor-deans-research-2026-27",
+    "2026-11-bangor-deans-undergraduate",
+    "2026-11-bangor-heads-school-research-2026-27",
+    "2026-11-bcu-international-postgraduate-january-2027",
+    "2026-11-bcu-international-undergraduate-january-2027",
+    "2026-11-boustany-cambridge-mba-2027",
+    "2026-11-boustany-cambridge-philosophy-phd-2027",
+    "2026-11-brighton-deans-january-2027",
+    "2026-11-brighton-stem-january-2027",
+    "2026-11-brighton-vc-january-2027",
+    "2026-11-cdu-global-merit-2027",
+    "2026-11-central-washington-international",
+    "2026-11-cumbria-global-business-excellence-mba-jan-2027",
+    "2026-11-dundee-family-january-2027",
+    "2026-11-dundee-global-january-2027",
+    "2026-11-durham-inspiring-excellence-postgraduate-2027",
+    "2026-11-durham-inspiring-excellence-undergraduate-2027",
+    "2026-11-ernst-mach-fachhochschule-2027",
+    "2026-11-ernst-mach-worldwide-2027",
+    "2026-11-exeter-excellence-undergraduate-2027",
+    "2026-11-herts-ug-tri-annual-january-2027",
+    "2026-11-hokkaido-isp-2027",
+    "2026-11-imsoglo-soils-global-change-2027",
+    "2026-11-jees-toyota-tsusho-2027",
+    "2026-11-kawashima-shoji-2027",
+    "2026-11-keele-undergraduate-global-2027",
+    "2026-11-kingston-international-merit-january-2027",
+    "2026-11-kyoritsu-foundation-2027",
+    "2026-11-leicester-chancellor-international-taught-masters",
+    "2026-11-lincoln-uk-global-leaders-september-2027",
+    "2026-11-lincoln-uk-global-postgraduate-january-2027",
+    "2026-11-lincoln-uk-global-undergraduate-2027",
+    "2026-11-lincoln-uk-international-alumni-january-2027",
+    "2026-11-mitsui-trade-scholarship-2027",
+    "2026-11-ngk-international-student-2027",
+    "2026-11-noha-humanitarian-action-2027",
+    "2026-11-nottingham-trent-sibling-january-2027",
+    "2026-11-peo-international-peace-2027",
+    "2026-11-reading-foundation-excellence-january-2027",
+    "2026-11-reading-frank-palmer-february-2027",
+    "2026-11-reading-masters-excellence-2027",
+    "2026-11-reading-undergraduate-excellence-2027",
+    "2026-11-rmit-melbourne-foundation-academic-2027",
+    "2026-11-rmit-up-general-english-bursary-asia-2027",
+    "2026-11-royal-holloway-international-undergraduate-2027",
+    "2026-11-seiho-scholarship-2027",
+    "2026-11-seiwa-international-2027",
+    "2026-11-sheffield-hallam-recent-graduate-january-2027",
+    "2026-11-simmons-distinguished-scholar",
+    "2026-11-southampton-75-business-2027",
+    "2026-11-southampton-75-pg-2027",
+    "2026-11-stirling-international-undergraduate-2027",
+    "2026-11-strathclyde-engineering-international-jan-2027",
+    "2026-11-strathclyde-hass-deans-january-2027",
+    "2026-11-surrey-international-excellence-postgraduate-2027",
+    "2026-11-surrey-international-excellence-undergraduate-2027",
+    "2026-11-surrey-mba-service-stewardship-2027",
+    "2026-11-taiwan-berkeley-phd-2027",
+    "2026-11-taiwan-caltech-phd-2027",
+    "2026-11-taiwan-cambridge-phd-2027",
+    "2026-11-taiwan-epfl-phd-2027",
+    "2026-11-taiwan-harvard-phd-2027",
+    "2026-11-taiwan-jhu-phd-2027",
+    "2026-11-taiwan-ku-leuven-phd-2027",
+    "2026-11-taiwan-kyoto-phd-2027",
+    "2026-11-taiwan-northwestern-phd-2027",
+    "2026-11-taiwan-uchicago-phd-2027",
+    "2026-11-taiwan-usc-phd-2027",
+    "2026-11-taiwan-washu-phd-2027",
+    "2026-11-tokyo-st-timothy-international-student",
+    "2026-11-trent-moore-family-2027",
+    "2026-11-twente-nl-scholarship-masters-2027",
+    "2026-11-university-oregon-icsp-2027",
+    "2026-11-uow-country-scholarship-2027",
+    "2026-11-westminster-early-acceptance-january-2027",
+    "2026-11-wichita-global-select",
+    "2026-11-wsu-international-merit-spring-2027",
+    "2026-11-yamaha-music-support-2027",
+    "2026-12-amir-eit-materials-recycling-2027",
+    "2026-12-biopham-masters-2027",
+    "2026-12-clmce-childrens-literature-2027",
+    "2026-12-codas-communications-data-science-2027",
+    "2026-12-copernicus-digital-earth-2027",
+    "2026-12-cyberus-consortium-fee-waiver-2027",
+    "2026-12-densys-energy-masters-2027",
+    "2026-12-dgist-international-undergraduate-2027",
+    "2026-12-each-masters-2027",
+    "2026-12-ediss-erasmus-mundus-2027",
+    "2026-12-egei-economics-globalisation-2027",
+    "2026-12-emabg-masters-2027",
+    "2026-12-emai-ai-tuition-waiver-2027",
+    "2026-12-emerald-masters-2027",
+    "2026-12-emimep-masters-2027",
+    "2026-12-emle-law-economics-2027",
+    "2026-12-emlex-masters-2027",
+    "2026-12-emmir-masters-2027",
+    "2026-12-emotion-masters-2027",
+    "2026-12-emship-masters-2027",
+    "2026-12-emsse-systems-engineering-2027",
+    "2026-12-epico-electric-vehicle-control-2027",
+    "2026-12-epog-jm-2027",
+    "2026-12-eu4m-mechatronics-2027",
+    "2026-12-euroculture-masters-2027",
+    "2026-12-europhotonics-erasmus-mundus-2027",
+    "2026-12-europubhealth-masters-2027",
+    "2026-12-fipdes-masters-2027",
+    "2026-12-frp-composite-materials-erasmus-mundus-2027",
+    "2026-12-geotech-geospatial-technologies-2027",
+    "2026-12-globe-masters-2027",
+    "2026-12-glodep-global-development-policy-2027",
+    "2026-12-grenfin-masters-2027",
+    "2026-12-groundwatch-groundwater-climate-2027",
+    "2026-12-human-response-erasmus-mundus-2027",
+    "2026-12-idoh-next-one-health-2027",
+    "2026-12-ilspsd-international-law-peace-2027",
+    "2026-12-imatec-tuition-waiver-2027",
+    "2026-12-imesc-masters-2027",
+    "2026-12-imim-innovative-medicine-2027",
+    "2026-12-imlex-imaging-masters-2027",
+    "2026-12-intermaths-masters-2027",
+    "2026-12-journalism-masters-2027",
+    "2026-12-live-vaccinology-2027",
+    "2026-12-m3ep-masters-2027",
+    "2026-12-maia-masters-2027",
+    "2026-12-marine-masters-2027",
+    "2026-12-membiomed-membrane-masters-2027",
+    "2026-12-mespom-financial-aid-2027",
+    "2026-12-mipdal-intellectual-property-data-law-2027",
+    "2026-12-multiphase-sustainable-engineering-2027",
+    "2026-12-murcs-urban-climate-2027",
+    "2026-12-nucphys-nuclear-physics-2027",
+    "2026-12-paris-cite-smarts-up-2027",
+    "2026-12-planthealth-masters-2027",
+    "2026-12-reanima-animation-erasmus-mundus-2027",
+    "2026-12-replay-game-design-2027",
+    "2026-12-resco-masters-2027",
+    "2026-12-sarena-masters-2027",
+    "2026-12-smaccs-masters-2027",
+    "2026-12-steps-masters-2027",
+    "2026-12-tccm-theoretical-chemistry-2027",
+    "2026-12-wintour-2027",
+    "catalog-aalto-excellence",
+    "catalog-berea-international-aid",
+    "catalog-bocconi-access-100",
+    "catalog-bocconi-access-80-60",
+    "catalog-bocconi-boost",
+    "catalog-bocconi-sport",
+    "catalog-chalmers-ipoet",
+    "catalog-daad-all-disciplines",
+    "catalog-daad-fine-art",
+    "catalog-daad-music",
+    "catalog-daad-performing-arts",
+    "catalog-duke-karsh",
+    "catalog-eiffel-master",
+    "catalog-eiffel-phd",
+    "catalog-emory-scholars",
+    "catalog-epfl-excellence",
+    "catalog-erasmus-mundus",
+    "catalog-eth-esop",
+    "catalog-geneva-excellence",
+    "catalog-gks-graduate",
+    "catalog-gks-undergraduate",
+    "catalog-goh-keng-swee",
+    "catalog-goi-ies",
+    "catalog-harvard-international-aid",
+    "catalog-helsinki-scholarship",
+    "catalog-jasso-honors",
+    "catalog-kaist-graduate",
+    "catalog-kaist-undergraduate",
+    "catalog-knight-hennessy",
+    "catalog-kth-scholarship",
+    "catalog-kyoto-iup",
+    "catalog-lund-global",
+    "catalog-maastricht-brightlands",
+    "catalog-maastricht-global-studies",
+    "catalog-maastricht-high-potential",
+    "catalog-maastricht-social-justice",
+    "catalog-maeci-italy",
+    "catalog-master-mind-flanders",
+    "catalog-mext-japanese-studies",
+    "catalog-mext-kosen-2027",
+    "catalog-mext-research-2027",
+    "catalog-mext-specialized-training-2027",
+    "catalog-mext-teacher-training",
+    "catalog-mext-undergraduate-2027",
+    "catalog-miami-stamps",
+    "catalog-mit-international-aid",
+    "catalog-nl-scholarship",
+    "catalog-nus-international-undergraduate",
+    "catalog-nus-science-technology",
+    "catalog-padua-excellence",
+    "catalog-paris-saclay-idex",
+    "catalog-radboud-nl-scholarship",
+    "catalog-radboud-scholarship",
+    "catalog-science-leuven",
+    "catalog-sciencespo-boutmy",
+    "catalog-snu-gsfs",
+    "catalog-swiss-phd",
+    "catalog-swiss-research-fellowship",
+    "catalog-taiwan-kaist-phd",
+    "catalog-tampere-scholarship",
+    "catalog-trinity-global-excellence",
+    "catalog-tudelft-justus",
+    "catalog-turku-merit",
+    "catalog-ucd-global-excellence",
+    "catalog-uppsala-global",
+    "catalog-utokyo-fellowship",
+    "catalog-utwente-scholarship",
+    "catalog-vanderbilt-cornelius",
+    "catalog-vanderbilt-ingram",
+    "catalog-yale-international-aid",
+    "ect-one-health-erasmus-mundus-2027",
+    "sucat-sustainable-catalysis-erasmus-mundus-2027",
+    "telme-language-education-erasmus-mundus-2027"
+  ],
+  "scholarshipAdditions": [
+    {
+      "slug": "2026-12-emildai-law-data-ai-2027",
+      "path": "src/pages/scholarships/items/2026-12-emildai-law-data-ai-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-emildai-law-data-ai-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-emildai-law-data-ai-2027/",
+      "kind": "scholarship",
+      "key": "emildai",
+      "sources": [
+        {
+          "label": "EMILDAI — scholarships and fee waivers",
+          "url": "https://emildai.eu/admissions/scholarships-and-fee-waivers/"
+        },
+        {
+          "label": "European Commission — Taiwan country classification",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        },
+        {
+          "label": "EMILDAI — how to apply",
+          "url": "https://emildai.eu/admissions/how-to-apply/"
+        },
+        {
+          "label": "EMILDAI — FAQ",
+          "url": "https://emildai.eu/admissions/faq/"
+        },
+        {
+          "label": "Dublin City University — renewed EU funding, November 12",
+          "url": "https://www.dcu.ie/humanities-and-social-sciences/news/2026/nov/dcu-led-european-master-law-data-and-ai-awarded-eu36"
+        },
+        {
+          "label": "European Commission — worldwide EMJM applications",
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+    },
+    {
+      "slug": "2026-12-radmep-radiation-photonics-2027",
+      "path": "src/pages/scholarships/items/2026-12-radmep-radiation-photonics-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-radmep-radiation-photonics-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-radmep-radiation-photonics-2027/",
+      "kind": "scholarship",
+      "key": "radmep",
+      "sources": [
+        {
+          "label": "RADMEP+ — scholarships",
+          "url": "https://master-radmep.org/scholarships/"
+        },
+        {
+          "label": "European Commission — Taiwan country classification",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        },
+        {
+          "label": "RADMEP+ — current application call",
+          "url": "https://master-radmep.org/how-to-apply/"
+        },
+        {
+          "label": "RADMEP+ — academic and language eligibility",
+          "url": "https://master-radmep.org/eligibility/"
+        },
+        {
+          "label": "European Commission — worldwide EMJM applications",
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+    },
+    {
+      "slug": "2026-12-hygieia-health-wellbeing-2027",
+      "path": "src/pages/scholarships/items/2026-12-hygieia-health-wellbeing-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-hygieia-health-wellbeing-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-hygieia-health-wellbeing-2027/",
+      "kind": "scholarship",
+      "key": "hygieia",
+      "sources": [
+        {
+          "label": "HYGIEIA — current admission and scholarships",
+          "url": "https://www.hygieiamaster.eu/admission"
+        },
+        {
+          "label": "European Commission — Taiwan country classification",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        },
+        {
+          "label": "HYGIEIA — FAQ and pending-degree requirements",
+          "url": "https://www.hygieiamaster.eu/faq"
+        },
+        {
+          "label": "HYGIEIA — consortium and programme",
+          "url": "https://www.hygieiamaster.eu/"
+        },
+        {
+          "label": "European Commission — worldwide EMJM applications",
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+    }
+  ],
+  "news": [],
+  "preflight": {
+    "nativeAccountsVerified": true,
+    "accounts": [
+      "FB LTUOSSDTaiwan asset101904929207004",
+      "Instagram ltuossdtw",
+      "Threads ltuossdtw",
+      "LinkedIn Peter Chen /in/peter-chen-26a754228/",
+      "FB61595164194381 asset1355044634361784"
+    ],
+    "checkedAt": "2026-12-30T05:08:00+08:00",
+    "publicationEntryAvailable": true,
+    "priorDayPostsNeverResent": true
+  },
+  "scholarshipBaselineCount": 382,
+  "preparedNews": [
+    {
+      "slug": "us-ai-university-learning-judgment-2026",
+      "path": "src/pages/news/us-ai-university-learning-judgment-2026.md",
+      "url": "https://globalednews.com/news/us-ai-university-learning-judgment-2026/",
+      "kind": "news",
+      "key": "us",
+      "sources": [
+        {
+          "label": "MIT — AI and the Future of Education report, August 2026",
+          "url": "https://aiandeducation.mit.edu/report/"
+        },
+        {
+          "label": "Stanford Digital Economy Lab — Canaries in the Coal Mine, revised August 2026",
+          "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+        },
+        {
+          "label": "TIME — L. Rafael Reif commentary, December 29",
+          "url": "https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-30T05:27:57.111712+08:00"
+    },
+    {
+      "slug": "uk-sunderland-strike-ballot-job-cuts-2026",
+      "path": "src/pages/news/uk-sunderland-strike-ballot-job-cuts-2026.md",
+      "url": "https://globalednews.com/news/uk-sunderland-strike-ballot-job-cuts-2026/",
+      "kind": "news",
+      "key": "uk",
+      "sources": [
+        {
+          "label": "UCU — December 22 strike-ballot result",
+          "url": "https://www.ucu.org.uk/article/14757/UCU-members-at-the-University-of-Sunderland-vote-for-strike-action-in-redundancies-row"
+        },
+        {
+          "label": "BBC / AOL — Jonny Manning report, December 23",
+          "url": "https://www.aol.ca/articles/university-staff-back-strikes-over-180905000.html"
+        },
+        {
+          "label": "University, UCU and UNISON — joint November statement",
+          "url": "https://www.ucu.org.uk/article/14708/Joint-statement-from-the-University-of-Sunderland-UCU-and-UNISON"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-30T05:27:57.111712+08:00"
+    },
+    {
+      "slug": "south-korea-international-graduates-employment-2025-data",
+      "path": "src/pages/news/south-korea-international-graduates-employment-2025-data.md",
+      "url": "https://globalednews.com/news/south-korea-international-graduates-employment-2025-data/",
+      "kind": "news",
+      "key": "kr",
+      "sources": [
+        {
+          "label": "Korean Ministry of Education — 2025 graduate employment statistics, December 29",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795758"
+        },
+        {
+          "label": "Yonhap — Go Sang-min report, December 29",
+          "url": "https://www.yna.co.kr/view/AKR20261228145700530"
+        },
+        {
+          "label": "CASRAI — foreign-graduate outcomes and denominators",
+          "url": "https://casrai.org/news/south-korea-foreign-graduates-half-left-2025-2026"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-30T05:27:57.111712+08:00"
+    }
+  ],
+  "scholarshipChecks": [
+    {
+      "slug": "2026-12-emildai-law-data-ai-2027",
+      "path": "src/pages/scholarships/items/2026-12-emildai-law-data-ai-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-emildai-law-data-ai-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-emildai-law-data-ai-2027/",
+      "kind": "scholarship",
+      "key": "emildai",
+      "sources": [
+        {
+          "label": "EMILDAI — scholarships and fee waivers",
+          "url": "https://emildai.eu/admissions/scholarships-and-fee-waivers/"
+        },
+        {
+          "label": "European Commission — Taiwan country classification",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        },
+        {
+          "label": "EMILDAI — how to apply",
+          "url": "https://emildai.eu/admissions/how-to-apply/"
+        },
+        {
+          "label": "EMILDAI — FAQ",
+          "url": "https://emildai.eu/admissions/faq/"
+        },
+        {
+          "label": "Dublin City University — renewed EU funding, November 12",
+          "url": "https://www.dcu.ie/humanities-and-social-sciences/news/2026/nov/dcu-led-european-master-law-data-and-ai-awarded-eu36"
+        },
+        {
+          "label": "European Commission — worldwide EMJM applications",
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+    },
+    {
+      "slug": "2026-12-radmep-radiation-photonics-2027",
+      "path": "src/pages/scholarships/items/2026-12-radmep-radiation-photonics-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-radmep-radiation-photonics-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-radmep-radiation-photonics-2027/",
+      "kind": "scholarship",
+      "key": "radmep",
+      "sources": [
+        {
+          "label": "RADMEP+ — scholarships",
+          "url": "https://master-radmep.org/scholarships/"
+        },
+        {
+          "label": "European Commission — Taiwan country classification",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        },
+        {
+          "label": "RADMEP+ — current application call",
+          "url": "https://master-radmep.org/how-to-apply/"
+        },
+        {
+          "label": "RADMEP+ — academic and language eligibility",
+          "url": "https://master-radmep.org/eligibility/"
+        },
+        {
+          "label": "European Commission — worldwide EMJM applications",
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+    },
+    {
+      "slug": "2026-12-hygieia-health-wellbeing-2027",
+      "path": "src/pages/scholarships/items/2026-12-hygieia-health-wellbeing-2027.md",
+      "publishedPath": "src/pages/scholarships/items/2026-12-hygieia-health-wellbeing-2027.md",
+      "url": "https://globalednews.com/scholarships/items/2026-12-hygieia-health-wellbeing-2027/",
+      "kind": "scholarship",
+      "key": "hygieia",
+      "sources": [
+        {
+          "label": "HYGIEIA — current admission and scholarships",
+          "url": "https://www.hygieiamaster.eu/admission"
+        },
+        {
+          "label": "European Commission — Taiwan country classification",
+          "url": "https://erasmus-plus.ec.europa.eu/programme-guide/part-a/eligible-countries"
+        },
+        {
+          "label": "HYGIEIA — FAQ and pending-degree requirements",
+          "url": "https://www.hygieiamaster.eu/faq"
+        },
+        {
+          "label": "HYGIEIA — consortium and programme",
+          "url": "https://www.hygieiamaster.eu/"
+        },
+        {
+          "label": "European Commission — worldwide EMJM applications",
+          "url": "https://erasmus-plus.ec.europa.eu/opportunities/individuals/students/erasmus-mundus-joint-masters"
+        }
+      ],
+      "eligibleTaiwan": true,
+      "open": true,
+      "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
+      "isNew": true,
+      "baselineAbsent": true,
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+    }
+  ],
+  "scholarshipTotalPrepared": 385,
+  "dependencyAudit": {
+    "checkedAt": "2026-12-30T05:27:57.111712+08:00",
+    "status": "PASS",
+    "high": 0,
+    "critical": 0,
+    "moderate": 6,
+    "low": 2,
+    "tests": "Raw production registry audit and four regression tests passed. No exceptions extended."
+  },
+  "archiveRemediation": {
+    "status": "prepared-pending-live",
+    "articles": [
+      {
+        "slug": "canada-uganda-immunequity-research-2026",
+        "url": "https://globalednews.com/news/canada-uganda-immunequity-research-2026/",
+        "englishUrl": "https://globalednews.com/en/news/canada-uganda-immunequity-research-2026/",
+        "originalPublishedAt": "2026-10-27T05:18:30.060671+08:00",
+        "updatedAt": "2026-12-30T05:33:34.618885+08:00"
+      },
+      {
+        "slug": "memorial-international-enrolment-measures-2026",
+        "url": "https://globalednews.com/news/memorial-international-enrolment-measures-2026/",
+        "englishUrl": "https://globalednews.com/en/news/memorial-international-enrolment-measures-2026/",
+        "originalPublishedAt": "2026-10-26T05:11:51.822053+08:00",
+        "updatedAt": "2026-12-30T05:33:34.618885+08:00"
+      },
+      {
+        "slug": "canada-language-programs-2025-survey-decline",
+        "url": "https://globalednews.com/news/canada-language-programs-2025-survey-decline/",
+        "englishUrl": "https://globalednews.com/en/news/canada-language-programs-2025-survey-decline/",
+        "originalPublishedAt": "2026-09-25T05:19:00+08:00",
+        "updatedAt": "2026-12-30T05:33:34.618885+08:00"
+      }
+    ],
+    "queueBefore": 65,
+    "queueRemoval": "Only after deployed public readback"
+  },
+  "preparedPeterImports": [
+    {
+      "slug": "application-essay-student-voice-20261229",
+      "url": "https://globalednews.com/peter/application-essay-student-voice-20261229/",
+      "sourceId": "122154448155172155",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0bF7nUW7LmqaD3ciQ3MA2LCeKNxPUojo472wY5QSoRBsWdV8ugqZx6Xs8R1cLyyCVl&id=61585164670358",
+      "sourceVerifiedAt": "2026-12-30T05:34:30.258323+08:00"
+    }
+  ],
+  "peterReview": {
+    "status": "fewer-new-posts",
+    "availableNewCount": 1,
+    "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+    "sourceUrls": [
+      "https://www.facebook.com/permalink.php?story_fbid=pfbid0bF7nUW7LmqaD3ciQ3MA2LCeKNxPUojo472wY5QSoRBsWdV8ugqZx6Xs8R1cLyyCVl&id=61585164670358",
+      "https://www.facebook.com/profile.php?id=61585164670358"
+    ],
+    "note": "Latest December29 essay original verified in native permalink dialog at10:05; two next December28 originals122154374007172155/122154373815172155 already imported. Exactly one net-new item, no duplicate."
+  },
+  "sunmoonReview": {
+    "url": "https://www.sunmoonnews.com.tw/",
+    "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+    "qualifyingImports": 0,
+    "note": "Homepage and recent December headlines actually read; no independently corroborated new international-education story selected."
+  },
+  "ltuMediaReview": {
+    "status": "PASS",
+    "date": "2026-12-30",
+    "selectedIndices": [
+      0,
+      1,
+      3
+    ],
+    "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+    "sourceUrls": [
+      "https://www.ctee.com.tw/news/20250623700886-431204",
+      "https://money.udn.com/money/story/5723/8815124",
+      "https://www.businesstoday.com.tw/article/category/183035/post/202508150011/"
+    ],
+    "note": "All three historical original reports read in native browser. BusinessToday is sponsored editorial content; historical outcomes do not guarantee future admission. Existing LTN/SETN/CBC safety holds not retried."
+  },
+  "campusLeads": [
+    {
+      "school": "中興大學",
+      "url": "https://www2.nchu.edu.tw/about-route-map/mid/81/id/",
+      "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+      "finding": "Distinguish Taichung and Nantou campus routes; check current timetable and actual course location."
+    },
+    {
+      "school": "臺灣海洋大學",
+      "url": "https://imee.ntou.edu.tw/p/412-1055-7469.php?Lang=zh-tw",
+      "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+      "finding": "Department directions distinguish Binhai and Xiangfeng entrances; campus destination must be specific."
+    },
+    {
+      "school": "政治大學",
+      "url": "https://osa.nccu.edu.tw/freshmen/新生秘笈/認識政大校園",
+      "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+      "finding": "Official guide distinguishes hillside and lower campus; match classroom, housing and access routes."
+    }
+  ],
+  "imageReview": {
+    "checkedAt": "2026-12-30T05:34:30.258323+08:00",
+    "originalPhotoCount": 8,
+    "allLicensed": true,
+    "allVisuallyInspected": true,
+    "note": "Eight distinct licensed campus originals. Generated campus card rejected because visible building lettering changed; do not publish rejected version."
+  },
+  "threadsCommunityReplies": [
+    {
+      "status": "PUBLISHED",
+      "account": "ltuossdtw",
+      "parentId": "DhiE00wnQ8d",
+      "parentUrl": "https://www.threads.com/@a0922361335/post/DhiE00wnQ8d",
+      "id": "DhjEklFk7gQ",
+      "url": "https://www.threads.com/@ltuossdtw/post/DhjEklFk7gQ",
+      "publishedAt": "2026-12-30T05:44:04+08:00",
+      "verifiedAt": "2026-12-30T05:45:17.724004+08:00",
+      "text": "你讀的是建築設計學士（F2001），還是碩士呢？若是 F2001，官方列的校區是 Caulfield；選房可先把「到工作室的門到門路線」列進比較，而不只看離市中心多近。\n\n建議用平日上課與晚間返家兩個時段，比較轉乘、步行、租金加交通費，以及搬模型是否方便。若住 CBD，也可先實走到校路線再決定。\n\n模型方面，官方確認課程包含實體模型、工坊與數位製作；但不能據此斷言一年級每週要做幾個。可向系上索取當學期 studio 課綱，問清實體／數位模型比例、材料費與工坊開放時間。\n\n官方課程：https://www.monash.edu/study/courses/find-a-course/architectural-design-f2001",
+      "sourceUrls": [
+        "https://www.monash.edu/study/courses/find-a-course/architectural-design-f2001?international=true"
+      ],
+      "verification": "Native public permalink shows account, complete text, original question and datetime 2026-12-29T21:44:04.000Z. No prior own reply visible. No invented experience or workload count."
+    }
+  ],
+  "build": {
+    "verifiedAt": "2026-12-30T05:49:28.972980+08:00",
+    "status": "PASS",
+    "astroPages": 936,
+    "canonicalSitemapUrls": 11394,
+    "bilingualPageGroups": 1276,
+    "englishNewUntranslatedStrings": 0,
+    "checks": [
+      "dependency gate 0 high 0 critical",
+      "dependency audit regression",
+      "news depth tests and actual depth validation",
+      "Facebook photo evidence",
+      "scholarship freshness",
+      "weekly scholarship RSS",
+      "annual GA4 aggregation 6 tests",
+      "Astro",
+      "nine-language build",
+      "social photo previews 11421 from642 originals",
+      "search canonical sitemap",
+      "bilingual routes and option values",
+      "education SEO",
+      "vlog416",
+      "IELTS cloud,key,teaching,practice,academy,payment",
+      "public service safety"
+    ],
+    "translationAudit": "Machine-language warnings retained in news-audit.json; full editorial Chinese/English supplied for new and rewritten content.",
+    "sessionExitCode": 0
+  }
+}

@@ -1,0 +1,12 @@
+1276 pages; 36444 distinct strings; 0 new translations
+th 0 / 403
+th 0 / 89
+hi 0 / 403
+ar 0 / 403
+ar 0 / 138
+ko 0 / 403
+ja 0 / 403
+vi 0 / 403
+News translation audit: 327 articles; Counter({('th', 'check-numbers'): 1271, ('ar', 'check-numbers'): 1267, ('hi', 'check-numbers'): 1266, ('ar', 'check-script'): 127, ('th', 'check-script'): 63, ('th', 'check-length'): 13, ('hi', 'check-length'): 7})
+::warning::Review possible translation discrepancies in news-audit.json
+{"pages": 1275, "translationStrings": 53581, "newStrings": 0, "engine": "Argos/OpenNMT zh-en 1.9 / CTranslate2", "englishPrefix": "/en/", "languages": ["zh", "zh-hans", "en", "ko", "ja", "vi", "th", "hi", "ar"], "translatedAt": "2026-12-29T21:41:05Z"}
