@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29",
+  "method": "原生YouTube逐字稿匯出至本機暫存讀畢，未保存或重製影片、音訊。",
+  "records": [
+    {
+      "id": "f7JqeOr3Huk",
+      "coverage": "0:03–4:06",
+      "supported": "友誼與支持"
+    },
+    {
+      "id": "3j7BYyR93WQ",
+      "coverage": "0:00–11:46",
+      "supported": "媒體印象、跨文化觀察；不引述音樂歌詞"
+    },
+    {
+      "id": "AI9O_dcY-ck",
+      "coverage": "0:00–5:03",
+      "supported": "臨床背景到跨領域研究；自動字幕只摘要描述交叉支持內容"
+    },
+    {
+      "id": "iyn7cHsInvw",
+      "coverage": "0:09–6:12",
+      "supported": "回顧相聚、失落與時間；醫療細節不轉述"
+    },
+    {
+      "id": "tgHBaL4mUaI",
+      "coverage": "0:07–6:58",
+      "supported": "同學支持、致謝；校史未另查不寫"
+    },
+    {
+      "id": "cJ-fATK3mnc",
+      "coverage": "無字幕；原生播放0:21/0:24",
+      "supported": "官方描述不含學分、AI與參考素材揭露"
+    }
+  ],
+  "music": "五外部入選字幕未見音樂演奏標示；Ilya結尾Music排除。LTU不下載重製，只用原始嵌入。"
+}
