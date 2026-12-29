@@ -1,0 +1,9 @@
+{
+  "checkedAt": "2026-12-30T06:26:32.117580+08:00",
+  "command": "node scripts/verify-daily-delivery.mjs 2026-12-30",
+  "exitCode": 1,
+  "status": "INCOMPLETE",
+  "remainingDeliverables": 4,
+  "onlyBlocker": "Facebook monthly external-link quota; today-specific no-link format decision pending",
+  "evidence": "docs/daily-checks/2026-12-30/daily-verification.txt"
+}

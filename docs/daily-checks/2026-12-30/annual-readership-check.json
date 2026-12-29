@@ -1,0 +1,31 @@
+{
+  "checkedAt": "2026-12-30T06:25:22.517149+08:00",
+  "status": "PASS",
+  "propertyId": "552079571",
+  "firstDataDate": "2026-08-31",
+  "endDate": "2026-12-29",
+  "sessions": 19589,
+  "views": 28680,
+  "fullPeriodUsers": 17754,
+  "countries": 99,
+  "annualStatus": {
+    "2026": "open"
+  },
+  "aggregateEquality": true,
+  "countryRowSum": 19876,
+  "countryRowNote": "GA4 dimension sums are retained as reported; do not replace independently reported total sessions.",
+  "uniqueUsersStatus": "ga4-full-period",
+  "latestWorkflow": {
+    "id": 52480050448,
+    "status": "completed",
+    "conclusion": "success",
+    "event": "schedule",
+    "head_sha": "31ba5e6a128f520ca5f96beb125e1ce9e4bf77b6",
+    "created_at": "2026-12-29T08:16:46Z",
+    "updated_at": "2026-12-29T08:17:19Z",
+    "html_url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52480050448"
+  },
+  "schedule": "15 1 * * * (09:15 Asia/Taipei); existing workflow unchanged",
+  "yearClosing": "Refresh prior-year January 1–6; finalize January 7 or next successful run; finalized years skipped",
+  "cloudSyncVerified": false
+}

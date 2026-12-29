@@ -1,0 +1,431 @@
+- navigation "閱讀語言":
+  - link "繁體中文":
+    - /url: https://globalednews.com/scholarships/
+  - link "简体中文":
+    - /url: https://globalednews.com/zh-hans/scholarships/
+  - link "English":
+    - /url: https://globalednews.com/en/scholarships/
+  - link "한국어":
+    - /url: https://globalednews.com/ko/scholarships/
+  - link "日本語":
+    - /url: https://globalednews.com/ja/scholarships/
+  - link "Tiếng Việt":
+    - /url: https://globalednews.com/vi/scholarships/
+  - link "ไทย":
+    - /url: https://globalednews.com/th/scholarships/
+  - link "हिन्दी":
+    - /url: https://globalednews.com/hi/scholarships/
+  - link "العربية":
+    - /url: https://globalednews.com/ar/scholarships/
+  - link "မြန်မာ ↗":
+    - /url: https://translate.google.com/translate?sl=zh-TW&tl=my&u=https%3A%2F%2Fglobalednews.com%2Fscholarships%2F
+- banner:
+  - generic: 環球國際教育新聞網 · TAIWAN EDITION · EST. 2026
+  - button "☰ 選單"
+  - link "⌕ 站內搜尋":
+    - /url: /search/
+  - link "LINE 升學諮詢":
+    - /url: https://lin.ee/4QqTZ2S
+  - link "Global Education News 環球國際教育新聞網 首頁":
+    - /url: /
+    - generic: Global Education News
+    - generic: 環球國際教育新聞網
+    - text: 國內外國際教育新聞・大學科系選擇與申請・獎學金雷達
+    - text: 深度探討文章-Peter 的國際教育講座
+  - text: EUROPEAN ACADEMIC EDITION · SCHOLARSHIPS · FELLOWSHIPS · RESEARCH MOBILITY
+- main:
+  - main:
+    - generic: ✦
+    - generic: ✦
+    - text: ACADEMIC REVIEW
+    - generic: GLOBAL EDUCATION NEWS ◆ EUROPEAN SCHOLARSHIP REVIEW
+    - heading "國際獎學金雷達" [level=1]
+    - paragraph: 385+ 全球獎學金資料庫 ｜ 查核日期與申請狀態逐筆列示
+    - paragraph: 從台灣學生的視角，整理全球獎學金、政府補助、研究資助與國際大學機會。以官方來源、台灣資格與截止日為核心，建立可以長期搜尋與追蹤的國際升學資料庫。
+    - link "▤ 立即查看獎學金":
+      - /url: "#all-opportunities"
+      - generic: ▤
+      - text: 立即查看獎學金
+    - link "台灣官方補助":
+      - /url: "#taiwan-programs"
+    - link "今日精選":
+      - /url: "#today-picks"
+    - paragraph: 全庫盤點涵蓋連結與申請時程，不代表每筆資格、金額都已重新通過雙重查核。待複查與下一輪項目保留供追蹤；「開放中」仍須核對個別資格。
+    - complementary "獎學金雷達統計":
+      - text: ◆
+      - generic: BY THE NUMBERS
+      - generic: ◎
+      - strong: 385+
+      - generic: 全球機會
+      - emphasis: SCHOLARSHIPS
+      - generic: ▥
+      - strong: 92+
+      - generic: 國家與地區
+      - emphasis: COUNTRIES
+      - generic: ◷
+      - strong: "3"
+      - generic: 本日查核精選
+      - emphasis: DAILY SELECTION
+      - generic: ◇
+      - strong: Review
+      - generic: 逐筆標示查核狀態
+      - emphasis: EDITORIAL REVIEW
+      - generic: ACADEMIA
+    - region "獎學金搜尋與篩選":
+      - generic: SEARCH THE SCHOLARSHIP ARCHIVE
+      - strong: 搜尋全球獎學金資料庫
+      - paragraph: 輸入獎學金名稱、學校、國家或關鍵字，再依學位、補助與申請狀態縮小範圍。
+      - search:
+        - generic: ⌕
+        - generic: SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD
+        - searchbox "SCHOLARSHIP · UNIVERSITY · COUNTRY · KEYWORD" [active]: HYGIEIA
+        - button "搜尋獎學金"
+        - generic: ◎
+        - combobox "國家":
+          - option "國家／地區"
+          - option "中國／北京"
+          - option "日本"
+          - option "比利時"
+          - option "比利時／愛爾蘭／葡萄牙"
+          - option "比利時及歐洲合作國"
+          - option "加拿大"
+          - option "全球"
+          - option "全球（不含中國大陸及港澳）"
+          - option "全球／依學門"
+          - option "匈牙利／西班牙／葡萄牙／法國"
+          - option "多國"
+          - option "西班牙、義大利、法國及德國"
+          - option "西班牙／比利時／法國"
+          - option "西班牙／法國／義大利"
+          - option "西班牙／法國／葡萄牙"
+          - option "西班牙／德國／義大利／葡萄牙"
+          - option "西班牙及歐洲合作國家"
+          - option "法國"
+          - option "法國／西班牙／葡萄牙（依課程路徑）"
+          - option "法國／西班牙／德國"
+          - option "法國／芬蘭／愛爾蘭／西班牙／波蘭（依路徑）"
+          - option "法國／義大利／西班牙／波蘭"
+          - option "法國／義大利／德國"
+          - option "法國／德國／西班牙／芬蘭／立陶宛（依學程路徑）"
+          - option "法國／德國／義大利／西班牙"
+          - option "法國／歐洲多國"
+          - option "法國／盧森堡／比利時"
+          - option "法國及跨國合作校"
+          - option "法國等歐洲合作國家"
+          - option "芬蘭"
+          - option "芬蘭、法國、葡萄牙、德國、西班牙合作校"
+          - option "芬蘭／比利時／法國"
+          - option "芬蘭／歐洲多國"
+          - option "美國"
+          - option "美國／加拿大"
+          - option "英國"
+          - option "英國／芬蘭／西班牙"
+          - option "英國／威爾斯"
+          - option "英國／蘇格蘭"
+          - option "英國及歐洲合作國家"
+          - option "香港"
+          - option "紐西蘭"
+          - option "捷克／西班牙／芬蘭"
+          - option "捷克／德國／法國"
+          - option "荷蘭"
+          - option "荷蘭／瑞典／德國／愛沙尼亞"
+          - option "荷蘭／歐洲多國"
+          - option "奧地利"
+          - option "奧地利／希臘／瑞典或英國"
+          - option "奧地利／法國／捷克"
+          - option "愛爾蘭"
+          - option "愛爾蘭及合作國家（依路線）"
+          - option "新加坡"
+          - option "新南向國家"
+          - option "瑞士"
+          - option "瑞典"
+          - option "義大利"
+          - option "義大利、西班牙及比利時"
+          - option "義大利／奧地利／德國／法國／西班牙"
+          - option "義大利／德國／法國（部分路線含英國倫敦）"
+          - option "義大利等跨國學程"
+          - option "葡萄牙／比利時／芬蘭"
+          - option "葡萄牙／西班牙／法國／義大利（依路線）"
+          - option "葡萄牙／挪威／烏干達"
+          - option "葡萄牙／荷蘭／德國"
+          - option "葡萄牙／塞爾維亞／西班牙" [selected]
+          - option "跨國（芬蘭、法國、日本）"
+          - option "德國"
+          - option "德國／愛沙尼亞／法國／西班牙／英國（依路徑）"
+          - option "德國／葡萄牙／西班牙"
+          - option "德國／歐洲多國"
+          - option "德國及跨國伙伴"
+          - option "德國及歐洲合作大學"
+          - option "德國等跨國學程"
+          - option "歐洲多國"
+          - option "歐洲多國（依聯合碩士移動路徑）"
+          - option "歐洲跨國"
+          - option "歐洲跨國（丹麥等）"
+          - option "歐洲跨國（比利時等）"
+          - option "歐洲跨國（西班牙等）"
+          - option "歐洲跨國（法國、義大利、西班牙）"
+          - option "歐洲跨國（法國、義大利、德國）"
+          - option "歐洲跨國（法國等）"
+          - option "歐洲跨國（波蘭、法國等）"
+          - option "歐洲跨國（愛沙尼亞等）"
+          - option "歐洲跨國（義大利等）"
+          - option "歐洲跨國聯合課程"
+          - option "歐盟"
+          - option "歐盟／多國"
+          - option "歐盟／歐洲"
+          - option "澳洲"
+          - option "韓國"
+        - generic: 🎓
+        - combobox "學位":
+          - option "學位層級"
+          - option "大學"
+          - option "學士"
+          - option "碩士" [selected]
+          - option "博士"
+          - option "研究"
+        - generic: ◇
+        - combobox "補助類型":
+          - option "補助類型" [selected]
+          - option "全額"
+          - option "學費"
+          - option "生活費"
+          - option "部分補助"
+        - generic: ♢
+        - combobox "狀態":
+          - option "申請狀態"
+          - option "開放中" [selected]
+          - option "尚未開放"
+          - option "下一輪追蹤"
+          - option "待複查"
+          - option "本輪已截止"
+          - option "限已完成前階段者"
+        - button "↻ 清除篩選"
+    - generic: THE SCHOLARSHIP ARCHIVE
+    - heading "探索全部獎學金" [level=2]
+    - paragraph: Scholarships · Fellowships · Research Funding · International Mobility
+    - strong: "1"
+    - generic: 個符合條件的機會
+    - text: ROYAL ACADEMIC ARCHIVE
+    - article:
+      - generic: 🌐
+      - text: 葡萄牙／塞爾維亞／西班牙
+      - generic: 開放中
+      - heading "HYGIEIA 2027健康與福祉聯合碩士：16個獎學金名額，涵蓋學費及月津貼" [level=3]:
+        - link "HYGIEIA 2027健康與福祉聯合碩士：16個獎學金名額，涵蓋學費及月津貼":
+          - /url: /scholarships/items/2026-12-hygieia-health-wellbeing-2027
+      - generic: 碩士
+      - generic: 官方獎學金
+      - term: 補助
+      - definition: 16個EMJM名額：全額學費及每月€1,400，最長24個月
+      - term: 截止
+      - definition: 2027-02-15（官網未列截止時刻）
+      - paragraph:
+        - text: 時程盤點：未記錄
+        - text: 資格查核日期：2026-12-30
+      - generic: 台灣資格請見個別條件
+      - link "詳情 →":
+        - /url: /scholarships/items/2026-12-hygieia-health-wellbeing-2027
+      - text: ROYAL ACADEMIC ARCHIVE
+    - text: ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE ROYAL ACADEMIC ARCHIVE
+    - complementary "廣告：獎學金資料庫後":
+      - generic: ADVERTISEMENT · 廣告
+      - generic: GLOBAL EDUCATION NEWS
+      - strong: 大學與國際教育招生合作
+      - paragraph: 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+      - link "洽詢此版位":
+        - /url: /advertise/
+        - text: 洽詢此版位 ↗
+    - generic: EDITOR'S SELECTION
+    - heading "今日精選" [level=2]
+    - generic: 2026年12月30日 · Curated & Verified
+    - article:
+      - generic: 🌐
+      - text: 愛爾蘭及合作國家（依路線）
+      - generic: 開放中
+      - generic: 國際獎學金
+      - heading "EMILDAI 2027法律、資料與AI碩士：全額獎學金與學費減免分開比較" [level=3]:
+        - link "EMILDAI 2027法律、資料與AI碩士：全額獎學金與學費減免分開比較":
+          - /url: /scholarships/items/2026-12-emildai-law-data-ai-2027
+      - paragraph: 2027–2029第一輪至1月17日，最多12個全額EMJM名額含學費與每月€1,400；台灣申請者須已完成學位，並核對法律或運算路線及語言門檻。
+      - generic: FUNDING · 補助
+      - strong: 全額EMJM：學費＋每月€1,400，最長24個月；另有學費減免
+      - generic: LEVEL · 學位
+      - strong: 碩士
+      - generic: DEADLINE · 截止
+      - strong: 2027-01-17（官網未列截止時刻）
+      - generic: ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+      - link "查看申請重點 →":
+        - /url: /scholarships/items/2026-12-emildai-law-data-ai-2027
+    - article:
+      - generic: 🌐
+      - text: 葡萄牙／塞爾維亞／西班牙
+      - generic: 開放中
+      - generic: 國際獎學金
+      - heading "HYGIEIA 2027健康與福祉聯合碩士：16個獎學金名額，涵蓋學費及月津貼" [level=3]:
+        - link "HYGIEIA 2027健康與福祉聯合碩士：16個獎學金名額，涵蓋學費及月津貼":
+          - /url: /scholarships/items/2026-12-hygieia-health-wellbeing-2027
+      - paragraph: 2027–2029申請至2月15日，健康及生命科學等相關背景台灣學生可競爭EMJM；跨葡萄牙、塞爾維亞與西班牙，應屆生須留意7月31日學位文件期限。
+      - generic: FUNDING · 補助
+      - strong: 16個EMJM名額：全額學費及每月€1,400，最長24個月
+      - generic: LEVEL · 學位
+      - strong: 碩士
+      - generic: DEADLINE · 截止
+      - strong: 2027-02-15（官網未列截止時刻）
+      - generic: ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+      - link "查看申請重點 →":
+        - /url: /scholarships/items/2026-12-hygieia-health-wellbeing-2027
+    - article:
+      - generic: 🌐
+      - text: 芬蘭／比利時／法國
+      - generic: 開放中
+      - generic: 國際獎學金
+      - heading "RADMEP+ 2027輻射、微電子與光子學碩士：學費及每月€1,400獎學金機會" [level=3]:
+        - link "RADMEP+ 2027輻射、微電子與光子學碩士：學費及每月€1,400獎學金機會":
+          - /url: /scholarships/items/2026-12-radmep-radiation-photonics-2027
+      - paragraph: 理工背景台灣學生可申請2027–2029學程，2月9日12:00 UTC截止；全額EMJM與部分學費減免不同，先確認物理及相關學科準備。
+      - generic: FUNDING · 補助
+      - strong: 全額EMJM涵蓋參與費及每月€1,400，最長24個月
+      - generic: LEVEL · 學位
+      - strong: 碩士
+      - generic: DEADLINE · 截止
+      - strong: 2027-02-09 12:00 UTC（台北20:00）
+      - generic: ✓ 台灣學生：可申請（須符合當期學歷、國籍及獎學金條件）
+      - link "查看申請重點 →":
+        - /url: /scholarships/items/2026-12-radmep-radiation-photonics-2027
+    - complementary "廣告：獎學金精選區後":
+      - generic: ADVERTISEMENT · 廣告
+      - generic: GLOBAL EDUCATION NEWS
+      - strong: 大學與國際教育招生合作
+      - paragraph: 讓有興趣的學生在探索學校與申請資訊時，看見您的課程與活動。
+      - link "洽詢此版位":
+        - /url: /advertise/
+        - text: 洽詢此版位 ↗
+    - generic: TAIWAN FUNDING & MOBILITY PROGRAMMES
+    - heading "從台灣出發，走向世界" [level=2]
+    - paragraph: 從教育部學海系列到公費留學與青年海外圓夢，把台灣本地可用的國際資源納入同一套升學與研究規劃。
+    - link "◆ ✈ 學海飛颺":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ✈
+      - text: 學海飛颺
+    - link "◆ ◇ 學海惜珠":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ◇
+      - text: 學海惜珠
+    - link "◆ ▤ 學海築夢":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ▤
+      - text: 學海築夢
+    - link "◆ ✦ 新南向學海築夢":
+      - /url: https://www.studyabroad.moe.gov.tw/new/index.php/
+      - text: ◆
+      - generic: ✦
+      - text: 新南向學海築夢
+    - link "◆ ↗ 青年百億海外圓夢":
+      - /url: https://twpathfinder.yda.gov.tw/
+      - text: ◆
+      - generic: ↗
+      - text: 青年百億海外圓夢
+    - link "◆ 🎓 留學獎學金":
+      - /url: https://www.scholarship.moe.gov.tw/scholarship
+      - text: ◆
+      - generic: 🎓
+      - text: 留學獎學金
+    - link "◆ ▥ 公費留學":
+      - /url: https://www.scholarship.moe.gov.tw/exam-v2/student/login
+      - text: ◆
+      - generic: ▥
+      - text: 公費留學
+    - generic: EDITORIAL & VERIFICATION STANDARD
+    - heading "獎學金資料庫，同樣採用新聞編輯室的查核標準。" [level=2]
+    - generic: "01"
+    - paragraph:
+      - strong: Official Source
+      - text: 政府、大學、基金會或主辦單位原始公告。
+    - generic: "02"
+    - paragraph:
+      - strong: Cross-check
+      - text: FAQ、招生頁、官方窗口或可靠來源。
+    - generic: "03"
+    - paragraph:
+      - strong: Taiwan Eligibility
+      - text: 國籍、居住地、學位與申請方式。
+    - generic: "04"
+    - paragraph:
+      - strong: Deadline Tracking
+      - text: 開放、延期、截止與下一年度更新。
+    - text: VERITAS · SCIENTIA · MOBILITAS
+- complementary "廣告":
+  - button "關閉廣告": ×
+  - generic: ADVERTISEMENT · 廣告
+  - img "大學招生廣告示意圖"
+  - strong: 國際獎學金廣告版位
+  - paragraph: 向查找獎學金的學生介紹資助機會。
+  - link "了解廣告合作 ↗":
+    - /url: /advertise/
+- contentinfo:
+  - heading "環球國際教育新聞網 | Global Education News" [level=3]
+  - paragraph: 涵蓋國內外國際教育新聞、大學科系選擇與申請、獎學金雷達，以及深度探討文章-Peter 的國際教育講座。
+  - link "開啟留學DIY導航 Study Abroad Navigator":
+    - /url: /study-abroad/
+    - strong: 留學DIY導航
+    - generic: Study Abroad Navigator
+    - generic: →
+  - paragraph:
+    - link "Global Education Weekly｜免費電子報":
+      - /url: /newsletter/
+      - strong: Global Education Weekly｜免費電子報
+  - paragraph:
+    - link "Peter的國際教育講座":
+      - /url: /peter/
+      - strong: Peter的國際教育講座
+  - paragraph:
+    - link "Facebook 粉絲專頁 ↗":
+      - /url: https://www.facebook.com/profile.php?id=61585164670358
+  - text: © 2026 環球國際教育新聞網 Global Education News. All rights reserved.
+  - heading "LTU 環球國際教育新聞網編輯部" [level=3]
+  - paragraph: LTU Global Education News Editorial Desk
+  - paragraph:
+    - link "關於我們 About":
+      - /url: /about/
+  - paragraph:
+    - link "編輯政策 Editorial Policy":
+      - /url: /editorial-policy/
+  - paragraph:
+    - link "更正政策 Corrections":
+      - /url: /corrections/
+  - paragraph:
+    - link "editor.jsti.ltu@gmail.com":
+      - /url: mailto:editor.jsti.ltu@gmail.com
+  - heading "合作與透明度" [level=3]
+  - paragraph:
+    - text: 營運者：布萊斯教育有限公司
+    - text: 統一編號：91023087
+  - paragraph:
+    - link "網站安全與服務識別":
+      - /url: /security/
+  - paragraph:
+    - link "廣告合作 Advertising":
+      - /url: /advertise/
+  - paragraph:
+    - link "聯絡我們 Contact":
+      - /url: /contact/
+  - paragraph:
+    - link "利益揭露 Disclosure":
+      - /url: /disclosure/
+  - paragraph:
+    - link "隱私權政策 Privacy":
+      - /url: /privacy/
+  - generic "網站累積瀏覽統計":
+    - generic: READERSHIP
+    - text: 累積瀏覽
+    - strong: —
+- paragraph:
+  - link "照片來源與授權 · 分享用裁切":
+    - /url: /image-credits/#787ec4d1b3d0dfef97a70780.jpg
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

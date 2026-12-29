@@ -1,0 +1,32 @@
+[
+  {
+    "id": 52480050448,
+    "status": "completed",
+    "conclusion": "success",
+    "event": "schedule",
+    "head_sha": "31ba5e6a128f520ca5f96beb125e1ce9e4bf77b6",
+    "created_at": "2026-12-29T08:16:46Z",
+    "updated_at": "2026-12-29T08:17:19Z",
+    "html_url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52480050448"
+  },
+  {
+    "id": 52252729971,
+    "status": "completed",
+    "conclusion": "success",
+    "event": "schedule",
+    "head_sha": "b70ba57fa3fd4d2e8e547bdae1b33069ecb06ce3",
+    "created_at": "2026-12-28T08:01:11Z",
+    "updated_at": "2026-12-28T08:01:48Z",
+    "html_url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52252729971"
+  },
+  {
+    "id": 52072926843,
+    "status": "completed",
+    "conclusion": "success",
+    "event": "schedule",
+    "head_sha": "cd1400c752da3203fec48a32e343cd4d6b92bf35",
+    "created_at": "2026-12-27T07:07:10Z",
+    "updated_at": "2026-12-27T07:07:44Z",
+    "html_url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52072926843"
+  }
+]

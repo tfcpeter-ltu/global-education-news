@@ -2,7 +2,7 @@
   "date": "2026-12-30",
   "startedAt": "2026-12-30T05:13:40.045236+08:00",
   "status": "incomplete",
-  "currentPhase": "COMMIT_DEPLOY",
+  "currentPhase": "VERIFY",
   "baselineCommit": "8518e989315b40b35a929c303089effa81f06151",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -427,7 +427,8 @@
       "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Deployed and verified on public detail, radar and weekly RSS.",
+      "publishedVerifiedAt": "2026-12-30T05:59:39.334135+08:00"
     },
     {
       "slug": "2026-12-radmep-radiation-photonics-2027",
@@ -463,7 +464,8 @@
       "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Deployed and verified on public detail, radar and weekly RSS.",
+      "publishedVerifiedAt": "2026-12-30T05:59:39.334135+08:00"
     },
     {
       "slug": "2026-12-hygieia-health-wellbeing-2027",
@@ -499,7 +501,8 @@
       "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Deployed and verified on public detail, radar and weekly RSS.",
+      "publishedVerifiedAt": "2026-12-30T05:59:39.334135+08:00"
     }
   ],
   "news": [],
@@ -624,7 +627,8 @@
       "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Deployed and verified on public detail, radar and weekly RSS.",
+      "publishedVerifiedAt": "2026-12-30T05:59:39.334135+08:00"
     },
     {
       "slug": "2026-12-radmep-radiation-photonics-2027",
@@ -660,7 +664,8 @@
       "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Deployed and verified on public detail, radar and weekly RSS.",
+      "publishedVerifiedAt": "2026-12-30T05:59:39.334135+08:00"
     },
     {
       "slug": "2026-12-hygieia-health-wellbeing-2027",
@@ -696,7 +701,8 @@
       "verifiedAt": "2026-12-30T05:27:57.111712+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. EMILDAI completed-degree rule; RADMEP cutoff 12:00 UTC; HYGIEIA pending diploma July31. Deployed and verified on public detail, radar and weekly RSS.",
+      "publishedVerifiedAt": "2026-12-30T05:59:39.334135+08:00"
     }
   ],
   "scholarshipTotalPrepared": 385,
@@ -710,32 +716,38 @@
     "tests": "Raw production registry audit and four regression tests passed. No exceptions extended."
   },
   "archiveRemediation": {
-    "status": "prepared-pending-live",
+    "status": "complete",
     "articles": [
       {
         "slug": "canada-uganda-immunequity-research-2026",
         "url": "https://globalednews.com/news/canada-uganda-immunequity-research-2026/",
         "englishUrl": "https://globalednews.com/en/news/canada-uganda-immunequity-research-2026/",
         "originalPublishedAt": "2026-10-27T05:18:30.060671+08:00",
-        "updatedAt": "2026-12-30T05:33:34.618885+08:00"
+        "updatedAt": "2026-12-30T05:33:34.618885+08:00",
+        "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
       },
       {
         "slug": "memorial-international-enrolment-measures-2026",
         "url": "https://globalednews.com/news/memorial-international-enrolment-measures-2026/",
         "englishUrl": "https://globalednews.com/en/news/memorial-international-enrolment-measures-2026/",
         "originalPublishedAt": "2026-10-26T05:11:51.822053+08:00",
-        "updatedAt": "2026-12-30T05:33:34.618885+08:00"
+        "updatedAt": "2026-12-30T05:33:34.618885+08:00",
+        "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
       },
       {
         "slug": "canada-language-programs-2025-survey-decline",
         "url": "https://globalednews.com/news/canada-language-programs-2025-survey-decline/",
         "englishUrl": "https://globalednews.com/en/news/canada-language-programs-2025-survey-decline/",
         "originalPublishedAt": "2026-09-25T05:19:00+08:00",
-        "updatedAt": "2026-12-30T05:33:34.618885+08:00"
+        "updatedAt": "2026-12-30T05:33:34.618885+08:00",
+        "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
       }
     ],
     "queueBefore": 65,
-    "queueRemoval": "Only after deployed public readback"
+    "queueRemoval": "Removed only after public bilingual readback",
+    "commit": "9263442051a1112a771a963926172434945adf11",
+    "liveEvidence": "docs/daily-checks/2026-12-30/live-acceptance.json",
+    "queueAfter": 62
   },
   "preparedPeterImports": [
     {
@@ -849,5 +861,441 @@
     ],
     "translationAudit": "Machine-language warnings retained in news-audit.json; full editorial Chinese/English supplied for new and rewritten content.",
     "sessionExitCode": 0
+  },
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/us-ai-university-learning-judgment-2026/",
+      "status": "PUBLISHED",
+      "id": "DhjGq3yI9YX",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhjGq3yI9YX/",
+      "publishedAt": "2026-12-30T06:02:24+08:00",
+      "verifiedAt": "2026-12-29T22:05:22.952Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:05:22.952Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/instagram-news-public.png",
+      "copyVersion": "2026-12-30-v1"
+    },
+    {
+      "campaign": "news",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/us-ai-university-learning-judgment-2026/",
+      "status": "PUBLISHED",
+      "id": "DhjGvScE7s6",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhjGvScE7s6",
+      "publishedAt": "2026-12-30T06:03:00+08:00",
+      "verifiedAt": "2026-12-29T22:05:22.958Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:05:22.958Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/threads-news-public.png",
+      "copyVersion": "2026-12-30-v1"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "account": "Peter Chen",
+      "articleUrl": "https://globalednews.com/news/us-ai-university-learning-judgment-2026/",
+      "status": "PUBLISHED",
+      "id": "7543799407390126080",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_ai%E6%99%82%E4%BB%A3%E9%81%B8%E5%A4%A7%E5%AD%B8%E9%99%A4%E4%BA%86%E5%B7%A5%E5%85%B7%E8%AA%B2%E6%9B%B4%E8%A6%81%E7%9C%8B%E5%88%A4%E6%96%B7%E5%8A%9B-%E5%AD%B8%E7%94%9F%E5%9F%B9%E9%A4%8A%E5%88%A4%E6%96%B7%E5%8A%9B%E9%9C%80%E8%A6%81%E5%93%AA%E4%BA%9B%E5%8F%AF%E8%A7%80%E5%AF%9F%E7%9A%84%E6%95%99%E5%AD%B8%E8%A8%AD%E8%A8%88-ugcPost-7543799407390126080-TB1I/",
+      "publishedAt": "2026-12-29T22:05:30.533Z",
+      "publishedAtBasis": "Observed native submission time; public page confirmed within one minute",
+      "verifiedAt": "2026-12-29T22:07:07.989Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:07:07.989Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/linkedin-news-public.png",
+      "copyVersion": "2026-12-30-v1"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "id": "DhjHcSgo-8j",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhjHcSgo-8j/",
+      "publishedAt": "2026-12-30T06:09:09+08:00",
+      "verifiedAt": "2026-12-29T22:11:01.992Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:11:01.992Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/instagram-scholarship-public.png",
+      "copyVersion": "2026-12-30-v1"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "threads",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/scholarships/",
+      "status": "PUBLISHED",
+      "id": "DhjHfCbkzUs",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhjHfCbkzUs",
+      "publishedAt": "2026-12-30T06:09:31+08:00",
+      "verifiedAt": "2026-12-29T22:11:01.994Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:11:01.994Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/threads-scholarship-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "threadStatus": "COMPLETE",
+      "nativeTopic": "獎學金"
+    },
+    {
+      "campaign": "scholarship",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543800619804065792",
+      "publicUrl": "https://www.linkedin.com/posts/peter-chen-26a754228_%E5%8F%B0%E7%81%A3%E5%AD%B8%E7%94%9F%E5%9C%8B%E9%9A%9B%E7%8D%8E%E5%AD%B8%E9%87%91%E9%9B%B7%E9%81%94-%E6%89%BE%E7%95%99%E5%AD%B8%E8%A3%9C%E5%8A%A9%E6%83%B3%E5%85%88%E7%9C%8B%E6%87%82%E8%87%AA%E5%B7%B1%E8%83%BD%E7%94%B3%E8%AB%8B%E5%93%AA%E4%BA%9B%E6%A9%9F%E6%9C%83-%E7%92%B0%E7%90%83%E5%9C%8B%E9%9A%9B%E6%95%99%E8%82%B2%E6%96%B0%E8%81%9E%E7%B6%B2%E6%8F%90%E4%BE%9B%E5%85%8D%E8%B2%BB%E9%96%8B%E6%94%BE-ugcPost-7543800619804065792-uXwP/",
+      "publishedAt": "2026-12-29T22:10:18.872Z",
+      "publishedAtBasis": "Observed native submission time; platform displays relative time",
+      "verifiedAt": "2026-12-29T22:14:22.149Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:14:22.149Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/linkedin-scholarship-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/scholarships/"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "threads",
+      "account": "@ltuossdtw",
+      "id": "DhjIMaiE7td",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhjIMaiE7td",
+      "publishedAt": "2026-12-29T22:15:43.000Z",
+      "verifiedAt": "2026-12-29T22:16:33.633Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:16:33.633Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/threads-study-abroad-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "instagram",
+      "account": "@ltuossdtw",
+      "id": "DhjIN9pI2y8",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhjIN9pI2y8/",
+      "publishedAt": "2026-12-29T22:15:56.000Z",
+      "verifiedAt": "2026-12-29T22:17:25.422Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:17:25.422Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/instagram-study-abroad-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543802185365733377",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543802185365733377/",
+      "publishedAt": "2026-12-29T22:16:33.636Z",
+      "publishedAtBasis": "Observed native submission time; platform displays relative time",
+      "verifiedAt": "2026-12-29T22:17:25.487Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:17:25.487Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/linkedin-study-abroad-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/study-abroad/"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "account": "@ltuossdtw",
+      "id": "DhjIc9wE7Of",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhjIc9wE7Of",
+      "publishedAt": "2026-12-29T22:17:59.000Z",
+      "verifiedAt": "2026-12-29T22:18:35.936Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:18:35.936Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/threads-taiwan-universities-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "account": "Peter Chen /in/peter-chen-26a754228/",
+      "id": "7543802703492239360",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7543802703492239360/",
+      "publishedAt": "2026-12-29T22:18:35.939Z",
+      "publishedAtBasis": "Observed native submission time; platform displays relative time",
+      "verifiedAt": "2026-12-29T22:19:15.548Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:19:15.548Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/linkedin-taiwan-universities-public.png",
+      "copyVersion": "2026-12-30-v1",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "instagram",
+      "account": "ltuossdtw",
+      "status": "PUBLISHED",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "id": "DhjIli3I8D1",
+      "publicUrl": "https://www.instagram.com/ltuossdtw/p/DhjIli3I8D1/",
+      "publishedAt": "2026-12-29T22:19:09.000Z",
+      "verifiedAt": "2026-12-29T22:20:10.311Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-29T22:20:10.311Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/daily-checks/2026-12-30/instagram-taiwan-universities-public.png",
+      "copyVersion": "2026-12-30-v1"
+    }
+  ],
+  "newsPublished": [
+    {
+      "slug": "us-ai-university-learning-judgment-2026",
+      "path": "src/pages/news/us-ai-university-learning-judgment-2026.md",
+      "url": "https://globalednews.com/news/us-ai-university-learning-judgment-2026/",
+      "kind": "news",
+      "key": "us",
+      "sources": [
+        {
+          "label": "MIT — AI and the Future of Education report, August 2026",
+          "url": "https://aiandeducation.mit.edu/report/"
+        },
+        {
+          "label": "Stanford Digital Economy Lab — Canaries in the Coal Mine, revised August 2026",
+          "url": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/"
+        },
+        {
+          "label": "TIME — L. Rafael Reif commentary, December 29",
+          "url": "https://time.com/article/2026/12/29/what-universities-must-teach-students-in-the-ai-era/"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-30T05:27:57.111712+08:00",
+      "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
+    },
+    {
+      "slug": "uk-sunderland-strike-ballot-job-cuts-2026",
+      "path": "src/pages/news/uk-sunderland-strike-ballot-job-cuts-2026.md",
+      "url": "https://globalednews.com/news/uk-sunderland-strike-ballot-job-cuts-2026/",
+      "kind": "news",
+      "key": "uk",
+      "sources": [
+        {
+          "label": "UCU — December 22 strike-ballot result",
+          "url": "https://www.ucu.org.uk/article/14757/UCU-members-at-the-University-of-Sunderland-vote-for-strike-action-in-redundancies-row"
+        },
+        {
+          "label": "BBC / AOL — Jonny Manning report, December 23",
+          "url": "https://www.aol.ca/articles/university-staff-back-strikes-over-180905000.html"
+        },
+        {
+          "label": "University, UCU and UNISON — joint November statement",
+          "url": "https://www.ucu.org.uk/article/14708/Joint-statement-from-the-University-of-Sunderland-UCU-and-UNISON"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-30T05:27:57.111712+08:00",
+      "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
+    },
+    {
+      "slug": "south-korea-international-graduates-employment-2025-data",
+      "path": "src/pages/news/south-korea-international-graduates-employment-2025-data.md",
+      "url": "https://globalednews.com/news/south-korea-international-graduates-employment-2025-data/",
+      "kind": "news",
+      "key": "kr",
+      "sources": [
+        {
+          "label": "Korean Ministry of Education — 2025 graduate employment statistics, December 29",
+          "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795758"
+        },
+        {
+          "label": "Yonhap — Go Sang-min report, December 29",
+          "url": "https://www.yna.co.kr/view/AKR20261228145700530"
+        },
+        {
+          "label": "CASRAI — foreign-graduate outcomes and denominators",
+          "url": "https://casrai.org/news/south-korea-foreign-graduates-half-left-2025-2026"
+        }
+      ],
+      "sourceCheckedAt": "2026-12-30T05:27:57.111712+08:00",
+      "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
+    }
+  ],
+  "scholarshipTotalVerified": 385,
+  "peterImports": [
+    {
+      "slug": "application-essay-student-voice-20261229",
+      "url": "https://globalednews.com/peter/application-essay-student-voice-20261229/",
+      "sourceId": "122154448155172155",
+      "sourceUrl": "https://www.facebook.com/permalink.php?story_fbid=pfbid0bF7nUW7LmqaD3ciQ3MA2LCeKNxPUojo472wY5QSoRBsWdV8ugqZx6Xs8R1cLyyCVl&id=61585164670358",
+      "sourceVerifiedAt": "2026-12-30T05:34:30.258323+08:00",
+      "verifiedAt": "2026-12-30T05:59:39.334135+08:00"
+    }
+  ],
+  "deployment": {
+    "commit": "9263442051a1112a771a963926172434945adf11",
+    "status": "success",
+    "verifiedAt": "2026-12-30T06:25:22.517149+08:00",
+    "runId": 52621287493,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52621287493",
+    "build": "success",
+    "deploy": "success",
+    "indexNow": "success"
+  },
+  "acceptance": {
+    "desktop": {
+      "width": 1280,
+      "homeBrand": true,
+      "threeNews": true,
+      "photosVisible": true,
+      "evidence": "live-desktop-1280.png"
+    },
+    "mobile": {
+      "width": 360,
+      "home": true,
+      "menu": true,
+      "search": {
+        "query": "Sunderland",
+        "results": 1
+      },
+      "scholarshipResultReadable": true,
+      "evidence": [
+        "live-mobile-360.png",
+        "live-mobile-menu.png",
+        "live-mobile-search.png",
+        "live-mobile-radar-result.png"
+      ]
+    },
+    "seo": true,
+    "images": true,
+    "filters": {
+      "degree": "碩士",
+      "status": "開放中",
+      "entries": [
+        "EMILDAI",
+        "RADMEP",
+        "HYGIEIA"
+      ],
+      "countryAndQueryEachResult": 1
+    },
+    "rss": true,
+    "sitemaps": true,
+    "verifiedAt": "2026-12-29T22:21:33.239Z",
+    "evidence": [
+      "docs/daily-checks/2026-12-30/live-acceptance.json",
+      "docs/daily-checks/2026-12-30/native-ui-acceptance.json"
+    ]
+  },
+  "annualReadershipCheck": {
+    "checkedAt": "2026-12-30T06:25:22.517149+08:00",
+    "status": "PASS",
+    "propertyId": "552079571",
+    "firstDataDate": "2026-08-31",
+    "endDate": "2026-12-29",
+    "sessions": 19589,
+    "views": 28680,
+    "fullPeriodUsers": 17754,
+    "countries": 99,
+    "annualStatus": {
+      "2026": "open"
+    },
+    "aggregateEquality": true,
+    "countryRowSum": 19876,
+    "countryRowNote": "GA4 dimension sums are retained as reported; do not replace independently reported total sessions.",
+    "uniqueUsersStatus": "ga4-full-period",
+    "latestWorkflow": {
+      "id": 52480050448,
+      "status": "completed",
+      "conclusion": "success",
+      "event": "schedule",
+      "head_sha": "31ba5e6a128f520ca5f96beb125e1ce9e4bf77b6",
+      "created_at": "2026-12-29T08:16:46Z",
+      "updated_at": "2026-12-29T08:17:19Z",
+      "html_url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/52480050448"
+    },
+    "schedule": "15 1 * * * (09:15 Asia/Taipei); existing workflow unchanged",
+    "yearClosing": "Refresh prior-year January 1–6; finalize January 7 or next successful run; finalized years skipped",
+    "cloudSyncVerified": false
+  },
+  "blockers": [
+    {
+      "date": "2026-12-30",
+      "detectedAt": "2026-12-29T22:06:00.753Z",
+      "mainSubmittedAt": "2026-12-29T22:02:05.774Z",
+      "newPageSubmittedAt": "2026-12-29T22:02:41.618Z",
+      "limit": 8,
+      "remaining": 0,
+      "accounts": [
+        "LTUOSSDTaiwan",
+        "61595164194381"
+      ],
+      "publicHistoryAfterSubmission": {
+        "mainLatestId": "1166551029454427",
+        "newLatestId": "122134439133505473",
+        "todayNewsAbsent": true
+      },
+      "impact": [
+        "facebook/news",
+        "facebook/scholarship",
+        "facebook/study-abroad",
+        "new-facebook/news"
+      ],
+      "status": "PLATFORM_LINK_QUOTA_BLOCKED",
+      "notApprovalRejection": true
+    }
+  ],
+  "updatedAt": "2026-12-30T06:25:22.517149+08:00",
+  "newFacebookPagePost": {
+    "pageId": "61595164194381",
+    "status": "BLOCKED_PLATFORM_LINK_QUOTA",
+    "articleUrl": "https://globalednews.com/news/us-ai-university-learning-judgment-2026/",
+    "evidence": "docs/daily-checks/2026-12-30/facebook-quota-status.json"
+  },
+  "publicDeliverySummary": {
+    "regularPublished": 12,
+    "regularRequired": 15,
+    "newFacebookPublished": 0,
+    "newFacebookRequired": 1,
+    "scholarshipThreadChildren": 4,
+    "communityReplies": 1,
+    "pending": [
+      "facebook/news",
+      "facebook/scholarship",
+      "facebook/study-abroad",
+      "new-facebook/news"
+    ]
+  },
+  "verification": {
+    "checkedAt": "2026-12-30T06:26:32.117580+08:00",
+    "command": "node scripts/verify-daily-delivery.mjs 2026-12-30",
+    "exitCode": 1,
+    "status": "INCOMPLETE",
+    "remainingDeliverables": 4,
+    "onlyBlocker": "Facebook monthly external-link quota; today-specific no-link format decision pending",
+    "evidence": "docs/daily-checks/2026-12-30/daily-verification.txt"
   }
 }

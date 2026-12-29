@@ -15,7 +15,7 @@
   ],
   "nativeTopic": "獎學金",
   "expectedTotal": 385,
-  "totalStatus": "PENDING_LIVE_VERIFICATION",
+  "totalStatus": "VERIFIED_LIVE",
   "originalPhoto": "/images/daily/2026-12-30/emildai.jpg",
   "sources": [
     {
@@ -106,5 +106,13 @@
   "topic": "scholarship",
   "verifiedAt": "2026-12-30T05:35:41.337577+08:00",
   "xCopy": "台灣學生國際獎學金雷達\n找留學補助，想先看懂自己能申請哪些機會？\n\n環球國際教育新聞網提供免費開放、具公益性質的資訊整理，今日收錄385筆獎學金資料。可依國家、學位與申請狀態查找，了解補助、資格、期限及官方來源；收錄總量不代表全部開放。\nhttps://globalednews.com/scholarships/\n下方依序接三項新獎學金與最新新聞；追蹤並免費加入會員，每週收到新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/",
-  "CTA": "閱讀全文、收藏提問，追蹤並免費加入會員接收每週新聞與新增獎學金。"
+  "CTA": "閱讀全文、收藏提問，追蹤並免費加入會員接收每週新聞與新增獎學金。",
+  "liveTotalVerifiedAt": "2026-12-29T22:06:55.383Z",
+  "cardValidation": {
+    "width": 1080,
+    "height": 1350,
+    "mobilePreviewWidth": 360,
+    "status": "PASS",
+    "count": 385
+  }
 }

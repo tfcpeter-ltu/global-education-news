@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-30",
+  "detectedAt": "2026-12-29T22:06:00.753Z",
+  "mainSubmittedAt": "2026-12-29T22:02:05.774Z",
+  "newPageSubmittedAt": "2026-12-29T22:02:41.618Z",
+  "limit": 8,
+  "remaining": 0,
+  "accounts": [
+    "LTUOSSDTaiwan",
+    "61595164194381"
+  ],
+  "publicHistoryAfterSubmission": {
+    "mainLatestId": "1166551029454427",
+    "newLatestId": "122134439133505473",
+    "todayNewsAbsent": true
+  },
+  "impact": [
+    "facebook/news",
+    "facebook/scholarship",
+    "facebook/study-abroad",
+    "new-facebook/news"
+  ],
+  "status": "PLATFORM_LINK_QUOTA_BLOCKED",
+  "notApprovalRejection": true
+}

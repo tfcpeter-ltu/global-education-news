@@ -1,0 +1,49 @@
+{
+  "verifiedAt": "2026-12-29T22:21:33.239Z",
+  "status": "PASS",
+  "desktop": {
+    "width": 1280,
+    "homeBrand": true,
+    "threeNews": true,
+    "photosVisible": true,
+    "evidence": "live-desktop-1280.png"
+  },
+  "mobile": {
+    "width": 360,
+    "home": true,
+    "menu": true,
+    "search": {
+      "query": "Sunderland",
+      "results": 1
+    },
+    "scholarshipResultReadable": true,
+    "evidence": [
+      "live-mobile-360.png",
+      "live-mobile-menu.png",
+      "live-mobile-search.png",
+      "live-mobile-radar-result.png"
+    ]
+  },
+  "filters": {
+    "degree": "碩士",
+    "status": "開放中",
+    "entries": [
+      "EMILDAI",
+      "RADMEP",
+      "HYGIEIA"
+    ],
+    "countryAndQueryEachResult": 1
+  },
+  "diy": {
+    "query": "Aarhus",
+    "result": 1,
+    "totalUniversityRecords": 335
+  },
+  "readership": {
+    "start": "2026-08-31",
+    "end": "2026-12-29",
+    "sessions": 19589,
+    "users": 17754,
+    "countries": 99
+  }
+}

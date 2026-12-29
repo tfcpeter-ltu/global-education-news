@@ -1,20 +1,8 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 65,
+  "remaining": 62,
   "items": [
-    {
-      "path": "src/pages/news/canada-uganda-immunequity-research-2026.md",
-      "date": "\"2026-10-27T05:18:30.060671+08:00\"",
-      "bodyCjk": 291,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/memorial-international-enrolment-measures-2026.md",
-      "date": "\"2026-10-26T05:11:51.822053+08:00\"",
-      "bodyCjk": 286,
-      "needsEditorialReview": true
-    },
     {
       "path": "src/pages/news/birmingham-hkmu-commercial-law-pathway-2027.md",
       "date": "\"2026-09-29T06:40:00+08:00\"",
@@ -25,12 +13,6 @@
       "path": "src/pages/news/canada-international-student-arrivals-july-2026.md",
       "date": "\"2026-09-28T05:35:00+08:00\"",
       "bodyCjk": 278,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/canada-language-programs-2025-survey-decline.md",
-      "date": "\"2026-09-25T05:19:00+08:00\"",
-      "bodyCjk": 536,
       "needsEditorialReview": true
     },
     {
@@ -394,7 +376,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-28T06:10:51.078026+08:00",
+  "updatedAt": "2026-12-30T06:25:22.517149+08:00",
   "completedBatches": [
     {
       "date": "2026-11-07",

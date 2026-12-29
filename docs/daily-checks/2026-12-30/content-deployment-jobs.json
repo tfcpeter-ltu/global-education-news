@@ -1,0 +1,20 @@
+[
+  {
+    "id": 162836192255,
+    "name": "build",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  {
+    "id": 162839627482,
+    "name": "deploy",
+    "status": "completed",
+    "conclusion": "success"
+  },
+  {
+    "id": 162840242551,
+    "name": "indexnow",
+    "status": "completed",
+    "conclusion": "success"
+  }
+]

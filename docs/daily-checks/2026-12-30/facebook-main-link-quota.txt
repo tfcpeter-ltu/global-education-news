@@ -1,0 +1,224 @@
+- button
+- heading "建立貼文" [level=1]
+- toolbar
+- heading "想要建立廣告貼文嗎？" [level=4]
+- button "關閉":
+  - generic: 關閉
+- generic: 廣告貼文只能在 Facebook 上建立。一旦你在「發佈到」區段中選擇你的 Facebook 粉絲專頁，「貼文詳細資料」中就會出現一個切換開關，可讓你將此設定為廣告貼文。
+- button "查看更多":
+  - generic: 查看更多
+- generic "發佈到":
+  - heading "發佈到" [level=3]
+  - generic: 發佈到
+  - 'combobox "發佈到 LTU OSSD #1加拿大 台加高中雙聯學制"':
+    - img "Facebook"
+    - generic: "LTU OSSD #1加拿大 台加高中雙聯學制"
+- generic "影音素材":
+  - heading "影音素材" [level=3]
+  - generic: 分享相片和影片。
+  - list:
+    - list:
+      - generic: 1122 x 1402
+      - button "編輯相片":
+        - generic: 編輯相片
+      - button "編輯":
+        - generic: 編輯
+      - button "移除相片":
+        - generic: 移除相片
+      - generic: 1920 x 1278
+      - button "編輯相片":
+        - generic: 編輯相片
+      - button "編輯":
+        - generic: 編輯
+      - button "移除相片":
+        - generic: 移除相片
+  - button "新增相片 / 影片":
+    - generic: 新增相片 / 影片
+- generic "貼文詳細資料":
+  - heading "貼文詳細資料" [level=3]
+  - switch "將此建立為廣告貼文"
+  - generic: 將此建立為廣告貼文
+  - heading "文字" [level=4]
+  - combobox "在對話方塊中寫點內容，即可為貼文加上文字。":
+    - generic: AI時代選大學，除了工具課，更要看判斷力。
+    - generic: 給準備赴美的家庭：把「創新教學」問成看得見的課程與回饋。
+    - generic: MIT前校長12月29日的評論，強調基礎知識、實作、判斷與人際理解。這是教育主張，不是美國新招生規定。
+    - generic: 選校時可以問：學生是否需要解釋推理、比較證據？作品出錯後，誰會提供回饋？有研究中心，不代表每位大學生都能取得研究職位。
+    - generic: 本文對照MIT既有教學報告與Stanford就業研究，說明研究限制，避免把「AI曝險職類的相對變化」誤讀成全美青年失業率。
+    - generic: https://globalednews.com/news/us-ai-university-learning-judgment-2026/
+    - generic: 追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/
+    - generic: 照片：Madcoverboy (talk) / CC BY-SA 3.0；授權 https://globalednews.com/images/daily/2026-12-30/credits.html#us
+  - button "新增主題標籤":
+    - generic: 新增主題標籤
+  - button "選擇表情符號":
+    - generic: 選擇表情符號
+  - list
+  - button "用其他語言撰寫貼文":
+    - generic: 用其他語言撰寫貼文
+  - strong: 使用 AI 撰寫
+  - link "修正文法":
+    - /url: "#"
+  - link "縮短":
+    - /url: "#"
+  - link "長篇":
+    - /url: "#"
+  - link "有趣":
+    - /url: "#"
+  - link "專業":
+    - /url: "#"
+  - link "更多":
+    - /url: "#"
+    - text: 更多
+  - button "感受／活動":
+  - button "地點":
+  - button "接收訊息" [disabled]:
+  - button "接收 WhatsApp 訊息" [disabled]:
+  - button "吸引用戶來電" [disabled]:
+  - button "更多功能":
+  - link "剩餘0個連結" [expanded] [active]:
+    - /url: "#"
+    - generic: 剩餘0個連結
+    - status: 剩餘0個連結
+  - status: 透過 Meta One 獲得更多連結福利 你這個月已用完全部8個 Facebook 連結 連結數量上限適用於你建立的 Reel、貼文和留言，導向支援的聯盟行銷和 Meta 技術的連結數量則無上限。
+- heading "排程" [level=3]
+- generic: 設定日期和時間
+- switch "設定日期和時間"
+- heading "協作者" [level=3]
+- generic: 你最多可邀請 5 位協作者共享這則貼文的創作署名。對方會收到通知，並可接受或拒絕邀請。
+- generic: 輸入用戶名稱或粉絲專頁網址
+- combobox "輸入用戶名稱或粉絲專頁網址"
+- heading "分享到" [level=3]
+- switch "分享到 Facebook 限時動態"
+- img "Facebook"
+- generic: "LTU OSSD #1加拿大 台加高中雙聯學制"
+- generic: Facebook 限時動態 ・ 公開
+- generic "隱私設定":
+  - heading "隱私設定" [level=3]
+  - generic: 調整隱私設定，以控制能在動態消息、Watch、搜尋結果和你的個人檔案上看到你貼文的對象。
+  - grid:
+    - row "所有人 Facebook 的用戶或非用戶都可以看到你的貼文。":
+      - gridcell "所有人 Facebook 的用戶或非用戶都可以看到你的貼文。":
+        - radio "所有人 Facebook 的用戶或非用戶都可以看到你的貼文。" [checked]
+        - generic: 所有人
+        - generic: Facebook 的用戶或非用戶都可以看到你的貼文。
+    - row "特定對象 選擇可看到你貼文的特定 Facebook 用戶。":
+      - gridcell "特定對象 選擇可看到你貼文的特定 Facebook 用戶。":
+        - radio "特定對象 選擇可看到你貼文的特定 Facebook 用戶。"
+        - generic: 特定對象
+        - generic: 選擇可看到你貼文的特定 Facebook 用戶。
+- switch "加強推廣"
+- generic: 加強推廣
+- button "取消":
+  - generic: 取消
+- button "稍後再完成":
+  - generic: 稍後再完成
+- button "發佈":
+  - generic: 發佈
+- heading "Facebook 動態消息預覽" [level=3]
+- button "桌面版" [pressed]:
+  - generic: 桌面版
+- button "行動版":
+  - generic: 行動版
+- article:
+  - heading [level=2]: "LTU OSSD #1加拿大 台加高中雙聯學制"
+  - generic: 剛剛
+  - generic: ·
+  - generic: AI時代選大學，除了工具課，更要看判斷力。
+  - generic: 給準備赴美的家庭：把「創新教學」問成看得見的課程與回饋。
+  - generic: MIT前校長12月29日的評論，強調基礎知識、實作、判斷與人際理解。這是教育主張，不是美國新招生規定。
+  - generic: 選校時可以問：學生是否需要解釋推理、比較證據？作品出錯後，誰會提供回饋？有研究中心，不代表每位大學生都能取得研究職位。
+  - text: 本文對照MIT既有教學報告與Stanford就業研究，說明研究限制，避免把「AI曝險職類的相對變化」誤讀成全美青年失業率。……
+  - button: 查看更多
+  - generic: 讚
+  - generic: 留言
+  - generic: 分享
+- article
+- tooltip "透過 Meta One 獲得更多連結福利 關閉 你這個月已用完全部8個 Facebook 連結 連結數量上限適用於你建立的 Reel、貼文和留言，導向支援的聯盟行銷和 Meta 技術的連結數量則無上限。 深入瞭解 取得 Meta One 刪除連結":
+  - heading "透過 Meta One 獲得更多連結福利" [level=3]
+  - button "關閉":
+    - generic: 關閉
+  - generic: 你這個月已用完全部8個 Facebook 連結
+  - text: 連結數量上限適用於你建立的 Reel、貼文和留言，導向支援的聯盟行銷和 Meta 技術的連結數量則無上限。
+  - link "深入瞭解":
+    - /url: /help/1929252614431792/
+  - button "取得 Meta One":
+    - generic: 取得 Meta One
+  - button "刪除連結":
+    - generic: 刪除連結
+- button "Meta AI 商家助理"
+- generic: "1"
+- status: 未讀訊息
+- button "Meta Business Suite":
+  - generic: Meta Business Suite
+- button "切換帳號":
+  - img "Instagram"
+  - img "Facebook"
+- navigation "連結":
+  - generic: 連結
+  - list:
+    - link "首頁":
+      - /url: https://business.facebook.com/latest/home?asset_id=101904929207004
+      - generic: 首頁
+    - generic: 首頁
+    - link "通知":
+      - generic: 通知
+    - generic: 通知
+    - link "廣告管理員":
+      - generic: 廣告管理員
+    - generic: 廣告管理員
+    - link "收件匣":
+      - /url: https://business.facebook.com/latest/inbox?asset_id=101904929207004
+      - generic: 收件匣
+    - generic: 收件匣
+    - link "潛在顧客中心":
+      - /url: https://business.facebook.com/latest/leads_center?asset_id=101904929207004
+      - generic: 潛在顧客中心
+    - generic: 潛在顧客中心
+    - link "內容":
+      - /url: https://business.facebook.com/latest/posts?asset_id=101904929207004
+      - generic: 內容
+    - generic: 內容
+    - link "創作者行銷":
+      - /url: https://business.facebook.com/creator_marketing_hub/overview/?asset_id=101904929207004
+      - generic: 創作者行銷
+    - generic: 創作者行銷
+    - link "規劃工具":
+      - /url: https://business.facebook.com/latest/content_calendar?asset_id=101904929207004
+      - generic: 規劃工具
+    - generic: 規劃工具
+    - link "廣告":
+      - /url: https://business.facebook.com/latest/ad_center/ads_summary?asset_id=101904929207004
+      - generic: 廣告
+    - generic: 廣告
+    - link "洞察報告":
+      - /url: https://business.facebook.com/latest/insights?asset_id=101904929207004
+      - generic: 洞察報告
+    - generic: 洞察報告
+    - link "營利":
+      - /url: https://business.facebook.com/latest/monetization?asset_id=101904929207004
+      - generic: 營利
+    - generic: 營利
+    - link "所有工具":
+      - generic: 所有工具
+    - generic: 所有工具
+    - button "編輯邊欄導覽":
+      - generic: 編輯
+- link "建立":
+  - generic: 建立
+- generic: 建立
+- link "搜尋":
+  - generic: 搜尋
+- generic: 搜尋
+- navigation "連結":
+  - generic: 連結
+  - list:
+    - link "設定":
+      - /url: https://business.facebook.com/latest/settings/profiles
+      - generic: 設定
+    - generic: 設定
+- link "使用說明":
+  - generic: 使用說明
+- generic: 使用說明
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋
