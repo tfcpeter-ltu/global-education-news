@@ -1,40 +1,40 @@
 {
   "status": "ready",
-  "updatedAt": "2026-12-29T08:17:09.561Z",
+  "updatedAt": "2026-12-30T07:52:14.142Z",
   "period": "all-time",
   "articlePeriod": "rolling-7-days",
   "audiencePeriod": "all-time",
   "audienceDisplay": "ready",
   "startDate": "2026-08-31",
-  "endDate": "2026-12-29",
+  "endDate": "2026-12-30",
   "timeZone": "Asia/Taipei",
-  "totalSessions": 19589,
-  "totalUsers": 17754,
+  "totalSessions": 20328,
+  "totalUsers": 18524,
   "popularArticles": [
     {
       "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球國際教育新聞網",
       "path": "/news/",
-      "views": 19
+      "views": 27
     },
     {
       "title": "港中大擬釐清撤銷學位條文：哪些是現有權力，哪些仍待修例？｜環球國際教育新聞網 Global Education News",
       "path": "/news/cuhk-degree-revocation-ordinance-proposal-2026/",
-      "views": 15
-    },
-    {
-      "title": "國際教育新聞｜全球大學、留學政策與招生動態｜環球教育新聞網",
-      "path": "/news/",
-      "views": 14
-    },
-    {
-      "title": "芬蘭留學新法分兩階段上路：家屬等待期4月起、語言證明10月起｜環球教育新聞網 Global Education News",
-      "path": "/news/finland-student-residence-law-april-october-2027/",
-      "views": 14
+      "views": 18
     },
     {
       "title": "AI 假引用進入學術論文：留學研究計畫不能只核對網址｜環球國際教育新聞網 Global Education News",
       "path": "/news/ai-hallucinated-citations-nature-research-december-2026/",
-      "views": 12
+      "views": 13
+    },
+    {
+      "title": "日本研議限制大學擴張：留學選校也要看能否穩定讀到畢業｜環球國際教育新聞網 Global Education News",
+      "path": "/news/japan-university-capacity-student-continuity-december-2026/",
+      "views": 13
+    },
+    {
+      "title": "澳洲研究設施新藍圖出爐：選研究所要追問設備與團隊能否持續運作｜環球國際教育新聞網 Global Education News",
+      "path": "/news/australia-research-infrastructure-roadmap-funding-2026/",
+      "views": 13
     }
   ],
   "countries": [
@@ -42,85 +42,99 @@
       "name": "新加坡",
       "mapName": "Singapore",
       "countryCode": "SG",
-      "sessions": 7351,
-      "share": 37.5
+      "sessions": 7761,
+      "share": 38.2
     },
     {
       "name": "台灣",
       "mapName": "Taiwan",
       "countryCode": "TW",
-      "sessions": 5335,
-      "share": 27.2
+      "sessions": 5342,
+      "share": 26.3
     },
     {
       "name": "美國",
       "mapName": "United States",
       "countryCode": "US",
-      "sessions": 2663,
+      "sessions": 2755,
       "share": 13.6
     },
     {
       "name": "中國",
       "mapName": "China",
       "countryCode": "CN",
-      "sessions": 742,
+      "sessions": 769,
       "share": 3.8
     },
     {
       "name": "加拿大",
       "mapName": "Canada",
       "countryCode": "CA",
-      "sessions": 584,
-      "share": 3
+      "sessions": 591,
+      "share": 2.9
     },
     {
       "name": "英國",
       "mapName": "United Kingdom",
       "countryCode": "GB",
-      "sessions": 359,
+      "sessions": 375,
       "share": 1.8
     },
     {
       "name": "荷蘭",
       "mapName": "Netherlands",
       "countryCode": "NL",
-      "sessions": 249,
+      "sessions": 264,
       "share": 1.3
     },
     {
       "name": "阿拉伯聯合大公國",
       "mapName": "United Arab Emirates",
       "countryCode": "AE",
-      "sessions": 183,
-      "share": 0.9
+      "sessions": 207,
+      "share": 1
     },
     {
       "name": "瑞典",
       "mapName": "Sweden",
       "countryCode": "SE",
-      "sessions": 176,
+      "sessions": 182,
       "share": 0.9
     },
     {
       "name": "印尼",
       "mapName": "Indonesia",
       "countryCode": "ID",
-      "sessions": 167,
+      "sessions": 177,
       "share": 0.9
     },
     {
       "name": "愛爾蘭",
       "mapName": "Ireland",
       "countryCode": "IE",
-      "sessions": 159,
+      "sessions": 160,
       "share": 0.8
     },
     {
       "name": "中國香港特別行政區",
       "mapName": "Hong Kong",
       "countryCode": "HK",
-      "sessions": 133,
+      "sessions": 136,
       "share": 0.7
+    },
+    {
+      "name": "德國",
+      "mapName": "Germany",
+      "countryCode": "DE",
+      "sessions": 124,
+      "share": 0.6
+    },
+    {
+      "name": "哥倫比亞",
+      "mapName": "Colombia",
+      "countryCode": "CO",
+      "sessions": 123,
+      "share": 0.6
     },
     {
       "name": "印度",
@@ -137,94 +151,80 @@
       "share": 0.6
     },
     {
-      "name": "哥倫比亞",
-      "mapName": "Colombia",
-      "countryCode": "CO",
-      "sessions": 118,
-      "share": 0.6
-    },
-    {
-      "name": "德國",
-      "mapName": "Germany",
-      "countryCode": "DE",
-      "sessions": 118,
-      "share": 0.6
-    },
-    {
       "name": "越南",
       "mapName": "Vietnam",
       "countryCode": "VN",
-      "sessions": 99,
-      "share": 0.5
-    },
-    {
-      "name": "日本",
-      "mapName": "Japan",
-      "countryCode": "JP",
-      "sessions": 94,
+      "sessions": 107,
       "share": 0.5
     },
     {
       "name": "奈及利亞",
       "mapName": "Nigeria",
       "countryCode": "NG",
-      "sessions": 94,
+      "sessions": 102,
+      "share": 0.5
+    },
+    {
+      "name": "日本",
+      "mapName": "Japan",
+      "countryCode": "JP",
+      "sessions": 95,
       "share": 0.5
     },
     {
       "name": "柬埔寨",
       "mapName": "Cambodia",
       "countryCode": "KH",
-      "sessions": 75,
+      "sessions": 83,
       "share": 0.4
     },
     {
       "name": "法國",
       "mapName": "France",
       "countryCode": "FR",
-      "sessions": 70,
+      "sessions": 74,
       "share": 0.4
     },
     {
       "name": "西班牙",
       "mapName": "Spain",
       "countryCode": "ES",
-      "sessions": 69,
+      "sessions": 72,
       "share": 0.4
     },
     {
       "name": "智利",
       "mapName": "Chile",
       "countryCode": "CL",
-      "sessions": 64,
+      "sessions": 66,
       "share": 0.3
     },
     {
       "name": "伊拉克",
       "mapName": "Iraq",
       "countryCode": "IQ",
-      "sessions": 57,
+      "sessions": 63,
       "share": 0.3
     },
     {
       "name": "菲律賓",
       "mapName": "Philippines",
       "countryCode": "PH",
-      "sessions": 54,
+      "sessions": 56,
       "share": 0.3
     },
     {
       "name": "秘魯",
       "mapName": "Peru",
       "countryCode": "PE",
-      "sessions": 48,
-      "share": 0.2
+      "sessions": 52,
+      "share": 0.3
     },
     {
       "name": "孟加拉",
       "mapName": "Bangladesh",
       "countryCode": "BD",
-      "sessions": 47,
+      "sessions": 50,
       "share": 0.2
     },
     {
@@ -242,52 +242,52 @@
       "share": 0.2
     },
     {
-      "name": "土耳其",
-      "mapName": "Türkiye",
-      "countryCode": "TR",
-      "sessions": 31,
-      "share": 0.2
-    },
-    {
       "name": "巴西",
       "mapName": "Brazil",
       "countryCode": "BR",
-      "sessions": 30,
+      "sessions": 33,
+      "share": 0.2
+    },
+    {
+      "name": "土耳其",
+      "mapName": "Türkiye",
+      "countryCode": "TR",
+      "sessions": 32,
       "share": 0.2
     },
     {
       "name": "肯亞",
       "mapName": "Kenya",
       "countryCode": "KE",
-      "sessions": 30,
+      "sessions": 31,
       "share": 0.2
     },
     {
       "name": "沙烏地阿拉伯",
       "mapName": "Saudi Arabia",
       "countryCode": "SA",
-      "sessions": 29,
+      "sessions": 31,
+      "share": 0.2
+    },
+    {
+      "name": "寮國",
+      "mapName": "Laos",
+      "countryCode": "LA",
+      "sessions": 27,
       "share": 0.1
     },
     {
       "name": "墨西哥",
       "mapName": "Mexico",
       "countryCode": "MX",
-      "sessions": 25,
-      "share": 0.1
-    },
-    {
-      "name": "寮國",
-      "mapName": "Laos",
-      "countryCode": "LA",
-      "sessions": 23,
+      "sessions": 27,
       "share": 0.1
     },
     {
       "name": "未識別地區",
       "mapName": "(not set)",
       "countryCode": "(not set)",
-      "sessions": 22,
+      "sessions": 23,
       "share": 0.1
     },
     {
@@ -315,7 +315,7 @@
       "name": "巴林",
       "mapName": "Bahrain",
       "countryCode": "BH",
-      "sessions": 13,
+      "sessions": 14,
       "share": 0.1
     },
     {
@@ -344,19 +344,19 @@
       "mapName": "Macao",
       "countryCode": "MO",
       "sessions": 10,
-      "share": 0.1
-    },
-    {
-      "name": "尼泊爾",
-      "mapName": "Nepal",
-      "countryCode": "NP",
-      "sessions": 9,
       "share": 0
     },
     {
       "name": "巴基斯坦",
       "mapName": "Pakistan",
       "countryCode": "PK",
+      "sessions": 10,
+      "share": 0
+    },
+    {
+      "name": "尼泊爾",
+      "mapName": "Nepal",
+      "countryCode": "NP",
       "sessions": 9,
       "share": 0
     },
@@ -389,16 +389,16 @@
       "share": 0
     },
     {
-      "name": "波蘭",
-      "mapName": "Poland",
-      "countryCode": "PL",
-      "sessions": 5,
-      "share": 0
-    },
-    {
       "name": "俄羅斯",
       "mapName": "Russia",
       "countryCode": "RU",
+      "sessions": 6,
+      "share": 0
+    },
+    {
+      "name": "波蘭",
+      "mapName": "Poland",
+      "countryCode": "PL",
       "sessions": 5,
       "share": 0
     },
@@ -733,6 +733,6 @@
     }
   ],
   "aggregation": "archived-years-plus-current-year",
-  "totalViews": 28680,
+  "totalViews": 29488,
   "uniqueUsersStatus": "ga4-full-period"
 }
