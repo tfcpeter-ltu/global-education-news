@@ -1,0 +1,13 @@
+{
+  "baseline": "140d8a2b9be643b63859de5264ab18668db27a07",
+  "before": 416,
+  "after": 422,
+  "baselineUnchanged": true,
+  "recommendationsUnchanged": true,
+  "idsUnique": true,
+  "englishSixSummaries": true,
+  "sourceTest": "node scripts/test-vlog.mjs passed",
+  "localAstroBuild": "passed",
+  "bilingualBuild": "running",
+  "checkedAt": "2026-12-30T04:10:47.673Z"
+}
