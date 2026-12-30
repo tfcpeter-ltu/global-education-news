@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-31",
+  "account": "ltuossdtw",
+  "status": "BLOCKED_AUTO_REVIEW",
+  "searchedAt": "2026-12-31T05:39:44.484943+08:00",
+  "searchScope": [
+    "留學 請問 — relevant and recent",
+    "獎學金 — relevant; opened recent original posts and existing replies"
+  ],
+  "replies": [],
+  "candidates": [
+    {
+      "originalUrl": "https://www.threads.com/@zgkkkj/post/Dhknfs2FkmD",
+      "replyText": "半年交換可以先查 JASSO「協定受入」獎學金，但不是自己直接向 JASSO 送件：要先確認日方接收學校當年度交換計畫是否獲補助，再按兩校流程甄選，交換錄取不等於一定有獎學金。\n\n先問原校國際處三件事：這一輪有無名額、校內截止日、可否與其他補助併領；也可一併詢問校內交換補助。官方說明：https://www.jasso.go.jp/en/ryugaku/scholarship_j/ukeire.html\n\n你預計哪一年／學期出發、台灣原校與日本接收學校是哪間？有這些資訊才好查當期機會。",
+      "status": "SUBMIT_REJECTED_AUTO_REVIEW",
+      "attemptedAt": "2026-12-31T05:38:00+08:00",
+      "timePrecision": "minute-approximate",
+      "reason": "This click would publish an external Threads reply, a consequential action, but the trusted user content does not authorize posting this specific message.",
+      "retryAllowed": false
+    },
+    {
+      "originalUrl": "https://www.threads.com/@smallwaterlow/post/DhkxyIwn_C4",
+      "status": "NOT_SUBMITTED",
+      "topic": "US graduate eligibility and scholarship sources; ask degree/field before individual assessment"
+    }
+  ],
+  "skipped": [
+    {
+      "originalUrl": "https://www.threads.com/@a0922361335/post/DhiE00wnQ8d",
+      "reason": "Already replied December30, reply DhjEklFk7gQ; never resend"
+    },
+    {
+      "originalUrl": "https://www.threads.com/@zgkkkj/post/Dhj8LURFqKD",
+      "reason": "Same author/question as newer selected original; avoid duplicate answer"
+    }
+  ]
+}

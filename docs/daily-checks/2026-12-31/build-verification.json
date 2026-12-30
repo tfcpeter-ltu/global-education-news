@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "completedAt": "2026-12-31T05:47:12.577036+08:00",
+  "astroPages": 943,
+  "languageGroups": 1284,
+  "canonicalUrls": 11466,
+  "localContentPages": 20,
+  "feeds": 4,
+  "tests": [
+    "complete pnpm build exit0",
+    "nine-language pages and unchanged option values",
+    "scholarship state",
+    "news depth 3 tests",
+    "annual readership 6 tests"
+  ],
+  "evidence": "docs/daily-checks/2026-12-31/build.log"
+}

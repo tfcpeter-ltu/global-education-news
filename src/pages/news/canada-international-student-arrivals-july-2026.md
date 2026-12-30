@@ -1,31 +1,46 @@
 ---
 layout: "../../layouts/ArticleLayout.astro"
-title: "加拿大7月國際新生入境回升92%：前7月仍僅28,200人"
-description: "加拿大 IRCC 最新資料顯示，2026年7月新學生入境5,820人、月增92%；但1至7月合計28,200人，較2024同期減少80%。"
+title: "加拿大7月國際新生入境回升：更新修訂數據，別把月增幅當錄取機率"
+description: "保留9月原刊日期並更新IRCC修訂值：7月5,795、6月3,010；新生入境、有效持證人數與核發配額是不同指標。"
 category: "國際學生政策"
 topic: "canada"
 image: "/images/news/canada-international-student-arrivals-july-2026.jpg"
 imageAlt: "加拿大多倫多大學 University College 校園資料照"
 imageCredit: "Nat；色彩修訂 DavidArthur／CC BY-SA 3.0（https://creativecommons.org/licenses/by-sa/3.0/）；資料照，縮圖壓縮及版面裁切"
 imageSource: "https://commons.wikimedia.org/wiki/File:University_College%2C_University_of_Toronto.jpg"
-sources: [{"label":"加拿大 IRCC｜學生與臨時工作者數據","url":"https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/students-workers.html"},{"label":"Moving2Canada｜7月新學生入境分析","url":"https://moving2canada.com/2026/09/new-student-arrivals-up-92-percent-in-july-but-worker-arrivals-decline/"}]
+sources: [{"label": "IRCC — arrivals and permit-holder statistics", "url": "https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/students-workers.html"}, {"label": "Moving2Canada — September report and later data table", "url": "https://moving2canada.com/2026/09/new-student-arrivals-up-92-percent-in-july-but-worker-arrivals-decline/"}]
 date: "2026-09-28T05:35:00+08:00"
 author: "LTU Global Education News 編輯部"
 tags: ["Canada","study-permit","international-students","data"]
+updated: "2026-12-31T05:28:07.072978+08:00"
 ---
 
-加拿大移民、難民及公民部（IRCC）更新 2026 年 7 月資料：當月共有 **5,820 名**新學生入境，較 6 月的 3,020 人增加約 **92%**。但 2026 年 1 至 7 月合計只有 **28,200 人**，較 2024 年同期少 113,830 人，減幅 **80%**。
+加拿大國際學生入境數字在暑假前後波動，對理解市場有幫助，卻不能直接預測個人錄取或簽證結果。本文保留2026年9月28日原刊日期，於12月31日重讀IRCC官方統計及Moving2Canada報導。原文引用7月5,820、6月3,020，是當時報導的數字；目前官方表格已修訂為5,795與3,010，這次明確更新而不把新舊版本混用。
 
-## 關鍵數字不能混用
+## 同一口徑、同一版本，才能比較
 
-- 2026 年新學生入境目標：155,000 人。
-- 1 至 7 月新學生入境：28,200 人。
-- 7 月單月：5,820 人；6 月為 3,020 人。
+按目前修訂值計算，7月比6月增加約92.5%。這個百分比的分母是6月新生入境人數，不是全部申請者，也不是所有在加拿大持有學生許可的人。原先約92%的描述與修訂後趨勢方向相同，但精確人數已有變化，不能在同一段落使用新月份數字卻保留舊加總而不說明。
 
-IRCC 的「新學生入境」以當月首次取得 study permit 的人計算，排除延簽與庇護申請者。因此，28,200 不是加拿大境內國際學生總數，也不是核發的所有學生許可數。
+目前官方表格中，1至7月逐月列值相加為28,115人；官方另提供截至10月的資料。行政統計會更新，且人數採約數處理，部分加總可能因四捨五入與修訂產生差異。讀者下載資料時應一併保存查核日期及統計涵蓋期間，避免隔幾個月後拿不同版本當成彼此矛盾的證據。
 
-## 對台灣申請者的意義
+Moving2Canada的報導內文仍可見最初5,820與3,020的說法，但其較後的月表已出現5,795與3,010。這種同頁不同更新層次，正是需要回到原始資料的原因。本文使用IRCC現行表格作為數值依據，獨立報導用來理解當時的觀察與背景；兩者共享政府資料，不能算成兩套獨立調查。
 
-7 月回升反映開學前的季節性，不能直接解讀成政策全面放寬。加拿大仍執行年度學簽上限、入學許可信驗證與財力要求。準備 2027 年入學的台灣學生，應先確認學校 DLI 資格、課程是否需要省級或地區證明信（PAL/TAL），以及自己的申請是否屬豁免類別。
+## 入境人數、持證存量與政策目標不同
 
-本文交叉閱讀 [IRCC 官方數據](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/reports-statistics/statistics-open-data/immigration-stats/students-workers.html) 與 [Moving2Canada 對 7 月資料的獨立整理](https://moving2canada.com/2026/09/new-student-arrivals-up-92-percent-in-july-but-worker-arrivals-decline/)。數字為 2026 年 7 月 31 日前資料，後續仍可能修訂。
+新生入境是某段期間的流量，持有有效學生許可者則是在特定日期的狀態人數。前者增加，不代表後者必然以相同幅度增加，因為期間內還可能有人完成課程、轉換身分或不再持有相同許可。官方的分類與排除項目亦有特定定義，不能把圖表中的一個總數當成所有臨時居民或全部校園國際生的普查。
+
+學生許可配額、預計新生入境目標，以及最後實際到達的人數，也不能互相替代。政策數字可能使用不同對象與期間，申請流程則有個人文件及資格審查。編輯部不從7月增加約九成推導「現在比較容易拿到簽證」，也不以全國下降或上升直接估算某一所學校的錄取機率。
+
+## 開學季波動需要放回時間背景
+
+獨立報導把暑期變化與秋季開學前的季節性聯繫起來；這是一種背景解釋，不能證明每位學生都因同一原因在7月抵達。觀察完整年度時，應比較相同月份、相同定義及可比版本，而不是只挑一個較低月份作分母。若要判斷長期趨勢，還需更多月份與政策背景，單一月增幅不足以回答。
+
+對正在申請的台灣家庭，更實際的做法是按自己的課程確認正式錄取、開學日期、所需文件與主管機關現行要求，再依確認的條件安排行程。社群中的市場數字可以提示要注意哪些變化，但不能取代申請清單。本文沒有審查讀者個案，也不提供保證核准、保證工作或保證永久居留的結論。
+
+若已取得學校通知，可把學校端與政府端的作業分開追蹤，分別記錄待補文件、聯絡窗口與最後確認事項。不要因某一端完成，就假設另一端也自動通過。這是一般資訊管理建議，不是對特定申請方式的法律判斷；遇到複雜條件，應取得適合個人情況的正式說明。
+
+這次修訂的價值在於讓數字可回查：保留原刊時間、指出資料修訂，並說清楚百分比能回答什麼。後續若IRCC再次更新表格，應沿用同樣方法重新比較，而不是把今天的值宣稱為永遠不會改變的最終結果。選校決策仍需要課程、支出與個人條件的完整評估。
+
+## 資料與報導方法
+
+本次歷史報導於2026年12月31日補強，保留原發布日期；重新閱讀所列來源並加入編輯分析，未進行現場採訪。

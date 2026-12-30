@@ -1,0 +1,7 @@
+{
+  "recordedAt": "2026-12-31T05:44:31.473865+08:00",
+  "action": "Native Instagram ltuossdtw filechooser.setFiles for news-card.png and au.jpg",
+  "rawReason": "This would transfer the two local images to Instagram, but the only explicit approval covers Facebook asset 101904929207004 and specifically excludes cross-posting to Instagram.",
+  "scope": "Exact Instagram news image upload; no retry or crossposting; saved automation contains separate native Instagram daily publishing authorization but review did not recognize it.",
+  "status": "BLOCKED_AUTO_REVIEW"
+}

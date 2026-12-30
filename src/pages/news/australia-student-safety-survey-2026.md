@@ -1,45 +1,46 @@
 ---
-title: "澳洲學生安全調查開放：符合資格的留學生可參與，墨爾本大學10月6日截止"
-description: "2026年全國學生安全調查涵蓋38所Universities Australia會員大學；在澳洲就讀、符合年齡與註冊條件的國際學生可收到邀請，期限須查各校通知。"
+title: "澳洲2026學生安全調查已截止：求助與正式申訴仍是不同管道"
+description: "補強9月歷史報導，移除仍可填答的誤導；調查、求助與申訴分開理解，不能把2021調查結果寫成2026新結論。"
 category: "澳洲高等教育"
 topic: "global"
 image: "https://upload.wikimedia.org/wikipedia/commons/7/7a/Old_Arts_Building._Parkville_Campus_of_University_of_Melbourne_%28cropped%29.JPG"
 imageAlt: "墨爾本大學Parkville校區Old Arts Building，2010年資料照"
 imageCredit: "Polly clip／Wikimedia Commons，CC BY-SA 3.0；2010年資料照，使用既有裁切版本"
 imageSource: "https://commons.wikimedia.org/wiki/File:Old_Arts_Building._Parkville_Campus_of_University_of_Melbourne_(cropped).JPG"
-sources: [{"label":"澳洲教育部｜9月17日公告","url":"https://www.education.gov.au/newsroom/articles/have-your-say-national-student-safety-survey-open"},{"label":"NSSS｜資格與填答FAQ","url":"https://nsss.edu.au/faqs/"},{"label":"UMSU｜墨爾本大學學生會說明","url":"https://umsu.unimelb.edu.au/support/survivors/nationalstudentsafetysurvey2026/"}]
+sources: [{"label": "National Student Safety Survey — official FAQs", "url": "https://nsss.edu.au/faqs/"}, {"label": "University of Melbourne Student Union — survey and support information", "url": "https://umsu.unimelb.edu.au/support/survivors/nationalstudentsafetysurvey2026/"}]
 layout: "../../layouts/ArticleLayout.astro"
 date: "2026-09-24T07:45:00+08:00"
 author: "LTU Global Education News 編輯部"
 tags: ["global", "higher-education", "australia"]
+updated: "2026-12-31T05:28:07.072978+08:00"
 ---
 
-澳洲教育部9月17日公告，2026年全國學生安全調查（NSSS）正在進行，逾120萬名學生有機會提供對性暴力及相關傷害的經驗與看法。調查由Roy Morgan執行，涵蓋38所Universities Australia會員大學，並非所有澳洲教育機構。
+赴澳洲讀書，校園安全資訊不應只在入學前看一次。本文保留2026年9月24日原刊日期，於12月31日重查全國學生安全調查說明及墨爾本大學學生會資料，修正已過期的填答邀請。學生會頁面列出的調查期為9月8日至10月6日，現在已截止；本篇不再把它當成今天仍開放的問卷宣傳。
 
-## 背景與本次變化
+## 調查用來理解經驗，不取代個別求助
 
-這是繼2016年與2021年後的第三次全國調查。沒有遭遇過傷害的學生也可提供意見；參與採自願方式。此次蒐集的是學生經驗，不能將「調查開放」解讀成已有2026年校園安全排名或事件比例。
+官方FAQ說明，2026 National Student Safety Survey由Universities Australia委託Roy Morgan進行，並有相關專業研究支援，涵蓋參與大學的學生經驗。符合條件的學生不需要曾遭受傷害才可參與，因為調查也希望理解環境與認知。參與範圍仍有年齡、所在地與學籍等條件，不宜把它改寫成全世界所有澳洲學生均可填答。
 
-## 留學生參與資格與例外
+問卷涉及性騷擾、性侵害及其他相關安全經驗，官方說明參與是自願的，受訪者可跳過問題或停止。這些設計是研究參與安排，不代表問卷可以直接處理緊急狀況或替個人完成正式申訴。讀者若需要協助，應使用學校當前的支援服務或所在地的適當緊急管道，而不是等待下一輪調查。
 
-依主辦單位FAQ，受邀者須在2026年6月30日已於參與大學註冊、在澳洲境內就讀且年滿16歲；本地與國際學生均在範圍內。境外修課、未滿16歲及部分不納入調查的課程類別除外。已完成5月前導調查者不會再受邀填答，原有回覆會納入資料。
+官方亦說明研究資料的去識別化處理。對學生而言，仍應在參與任何研究前閱讀當期隱私及使用說明，了解資料如何被使用。本文不宣稱任何網路表單具有超出其公告的保密保證，也不要求讀者在公開留言提供個人經歷。安全討論可以從制度與服務是否清楚開始，不必以公開揭露自己的事情換取資訊。
 
-## 期限以各校為準
+## 2021結果不能當成2026成果
 
-墨爾本大學學生會UMSU另行說明，該校調查於9月8日開放、10月6日截止，學生會收到Roy Morgan寄出的邀請。這是墨爾本大學的時程，其他學校應以各自通知為準，不能共用同一截止日。
+墨爾本大學學生會的說明引用2021調查，解釋為何需要改善預防與求助資訊；這些歷史結果不是2026調查已公布的新發現。本次查核沒有取得足以宣稱2026完整結果的資料，因此不提供新的校園排行、發生率或跨校比較。看到同頁同時出現舊數字與新調查名稱時，必須先確認各自的年份。
 
-## 填答安排
+學生會是不同於調查執行單位的學生組織，它提供學生觀點與求助入口，能交叉確認當地填答期間及服務資訊；不應因此把它當成另一套獨立調查。本文保留這項來源差異，也不把未驗證的社群傳聞當作某校安全狀況的定論。個別事件、全校制度與調查統計，各自需要相應證據。
 
-官方FAQ表示，通常需15至25分鐘，回覆會在分析前去識別化；學生可以略過不想回答的問題、暫停或停止。全國結果預計於2027年第一學期公布。
+## 選校時，可以先查支援是否容易找到
 
-## 對台灣學生與家長的影響
+編輯部建議，台灣學生在選校或抵達後，先確認學校是否有清楚的安全支援頁面、一般諮詢與正式申訴各由誰處理，以及非上班時間應如何取得協助。這不是要求所有人先提出申訴，而是知道有哪些選項。若網站只有抽象承諾，可以進一步詢問具體入口及服務範圍，不必先向公開帳號描述私人細節。
 
-編輯提醒：在澳洲就讀的台灣學生可先查學校信箱、確認寄件者與校方通知，再決定是否參與。家長可協助學生認識校內支持管道，尊重其是否分享個人經驗的選擇；問卷並不能取代個別求助或正式通報。
+墨爾本學生會頁面將心理諮商、Safer Community支援與其他服務分列，並指出尋求支援不必然等同提出正式申訴。不同學校的程序可能不同，不能把一所大學的做法直接套用到全澳洲。讀者應從自己學校的現行官方連結確認，尤其是服務時間、適用對象及聯繫方式可能更新。
 
-## 來源與圖片
+家長與學生討論安全時，可以先談遇到問題希望找誰、是否知道可信任的聯絡管道，以及如何在尊重學生意願下提供協助。不要把是否願意立即揭露或申訴，當成事情是否值得重視的判準。本文提供資訊查找方向，不替讀者判定個別事件、法律責任或醫療需要；具體情況應尋求相應專業服務。
 
-- [澳洲教育部｜9月17日公告](https://www.education.gov.au/newsroom/articles/have-your-say-national-student-safety-survey-open)
-- [NSSS｜資格與填答FAQ](https://nsss.edu.au/faqs/)
-- [UMSU｜墨爾本大學學生會說明](https://umsu.unimelb.edu.au/support/survivors/nationalstudentsafetysurvey2026/)
+後續若公布2026結果，應先看樣本、涵蓋對象、問法與發布日期，再判斷能否和2021比較。這次補強先把已截止的問卷與仍可使用的支援資訊分開，避免舊文章把需要幫助的人導向過期入口。對留學生而言，清楚知道去哪裡取得協助，比記住一個沒有背景的校園安全數字更實用。
 
-圖片：[Polly clip／Wikimedia Commons，CC BY-SA 3.0；2010年資料照，使用既有裁切版本](https://commons.wikimedia.org/wiki/File:Old_Arts_Building._Parkville_Campus_of_University_of_Melbourne_(cropped).JPG)；[CC BY-SA 3.0授權條款](https://creativecommons.org/licenses/by-sa/3.0/)。校園資料照不代表任何個別事件現場。
+## 資料與報導方法
+
+本次歷史報導於2026年12月31日補強，保留原發布日期；重新閱讀所列來源並加入編輯分析，未進行現場採訪。

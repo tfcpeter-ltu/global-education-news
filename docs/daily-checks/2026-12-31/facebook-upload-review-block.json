@@ -1,0 +1,13 @@
+{
+  "recordedAt": "2026-12-31T05:43:00.079683+08:00",
+  "attemptedAt": "2026-12-31T05:43:00+08:00",
+  "timePrecision": "minute-approximate",
+  "action": "Native Facebook LTUOSSDTaiwan asset101904929207004 filechooser.setFiles for two local images",
+  "files": [
+    "public/images/daily/2026-12-31/news-card.png",
+    "public/images/daily/2026-12-31/au.jpg"
+  ],
+  "rawReason": "This would upload two local image files to Facebook, an external consequential action, but trusted user content does not authorize transferring these files to that destination.",
+  "scope": "This exact Facebook upload; not a Facebook platform quota or all-platform publication rejection.",
+  "decision": "No retry or indirect transfer; request explicit specific approval and continue unaffected work."
+}
