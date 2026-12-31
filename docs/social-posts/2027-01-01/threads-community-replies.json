@@ -1,0 +1,27 @@
+{
+  "date": "2027-01-01",
+  "account": "ltuossdtw",
+  "checkedAt": "2026-12-31T21:16:55.070Z",
+  "status": "reviewed-no-suitable-new-question",
+  "publishedCount": 0,
+  "replies": [],
+  "searches": [
+    "留學：最相關及最近",
+    "獎學金 申請：最相關"
+  ],
+  "findings": [
+    {
+      "url": "https://www.threads.com/@thread.kcc/post/Dhe0udiD_DZ",
+      "reason": "Already answered by this account on December29; do not repeat."
+    },
+    {
+      "url": "https://www.threads.com/@ktpsoogilf/post/DhI0sS1BBTv",
+      "reason": "Read original and existing replies; detailed interview guidance already supplied, no clear unanswered point."
+    },
+    {
+      "url": "https://www.threads.com/@allochthonius_yh/post/Dhm7iX-iEyj",
+      "reason": "Personal award celebration, not a question."
+    }
+  ],
+  "note": "Recent 留學 results were unrelated discussion or tutoring recruitment. No quota-filling reply or promotional link sent."
+}

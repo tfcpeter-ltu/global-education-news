@@ -1,0 +1,21 @@
+✔ reviewed complete report passes (65.6817ms)
+✔ brief cannot count as a complete new report (93.9249ms)
+✔ changed body invalidates previous review (58.5145ms)
+✔ all-time countries are paginated, use the first recorded day and the same total denominator (13.9984ms)
+✔ an empty property stays pending; API failure does not produce fabricated data (0.375ms)
+✔ legacy weekly data is never shown as all-time; all countries reach the list and map (5.097ms)
+✔ year-end closes after the grace period and repeated updates never double-count archived years (0.4798ms)
+✔ saved annual totals survive unavailable historic GA4 queries without fabricating unique users (1.1743ms)
+✔ empty reports cannot erase a saved year; a changed reporting timezone cannot mix annual totals (0.2197ms)
+PASS: scholarship cutoff, stale review, restricted applicants, Taipei midnight and English labels
+✔ scripts\test-scholarship-status.mjs (60.4711ms)
+PASS: Taipei week boundary, proven additions, old updates, future dates, duplicates, current status and escaped linked summaries
+✔ scripts\test-weekly-scholarships.mjs (65.1704ms)
+ℹ tests 11
+ℹ suites 0
+ℹ pass 11
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 293.2447

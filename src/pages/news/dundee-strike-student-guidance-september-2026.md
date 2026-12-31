@@ -1,41 +1,44 @@
 ---
-title: "鄧迪大學五週罷工至10月23日：留學生仍須依課程通知出席"
-description: "鄧迪大學工會於9月21日至10月23日採取25天工業行動；學生會提醒依院系通知上課，校方評量減輕措施須按個案適用。"
+title: "鄧迪大學秋季罷工更新：最後一天暫停，學生如何確認補課與評量"
+description: "補強9月歷史報導：工會現行頁面記錄9月21日至10月22日共24天行動；區分原定日程、實際變更與個別課程安排。"
 category: "英國高等教育"
 topic: "global"
 image: "https://upload.wikimedia.org/wikipedia/commons/9/93/University_of_Dundee_-_Tower_Building.jpg"
 imageAlt: "鄧迪大學Tower Building於2006年的資料照，非本次罷工現場"
 imageCredit: "John Lord／Wikimedia Commons，CC BY 2.0；2006年資料照，版面可能裁切"
 imageSource: "https://commons.wikimedia.org/wiki/File:University_of_Dundee_-_Tower_Building.jpg"
-sources: [{"label":"Dundee UCU｜學生罷工說明","url":"https://sites.dundee.ac.uk/ducu/for-students/"},{"label":"DUSA｜9月21日學生會通知","url":"https://www.dusa.co.uk/news/ducu-strike-21-september-to-23-october"},{"label":"University of Dundee｜No detriment 評量指引","url":"https://www.dundee.ac.uk/guides/no-detriment-what-does-it-mean"}]
+sources: [{"label": "Dundee UCU — updated student guidance", "url": "https://sites.dundee.ac.uk/ducu/for-students/"}, {"label": "DUSA — September21 student notice", "url": "https://www.dusa.co.uk/news/ducu-strike-21-september-to-23-october"}, {"label": "University of Dundee — assessment guidance", "url": "https://www.dundee.ac.uk/guides/no-detriment-what-does-it-mean"}]
 layout: "../../layouts/ArticleLayout.astro"
 date: "2026-09-24T07:12:00+08:00"
 author: "LTU Global Education News 編輯部"
 tags: ["global", "higher-education", "uk"]
+updated: "2027-01-01T05:24:54.099088+08:00"
 ---
 
-鄧迪大學（University of Dundee）的UCU分會表示，工會於2026年9月21日至10月23日採取25天工業行動，訴求為排除強制裁員。學生會DUSA於9月21日確認，行動涵蓋第一學期最初五週；這不代表所有課程都已取消。
+曾以鄧迪大學秋季罷工新聞安排課業的學生，現在需要把原定日程與後續變更分開。本文保留2026年9月24日原刊日期，於2027年1月1日重新查核。工會目前公布，10月23日的行動已暫停，實際記錄為9月21日至10月22日共24天；舊文所述25天是原先計畫，不能繼續寫成完整發生的結果。
 
-## 背景與本次變化
+## 原定五週，最後一天另有變更
 
-DUSA說明，校方治理機構於9月8日同意，在自願措施未達人力縮減目標時可以使用強制裁員。工會與校方未就排除強制裁員達成共識，行動因此展開。本文不將任何一方對財務或教學品質的評價當成已證實結論。
+學生會DUSA在9月21日的通知，確實表示行動原定涵蓋學期最初五週，至10月23日結束。工會更新頁面則提醒10月23日應預期課程照常進行，或查閱最新改期通知。兩頁的時間點不同，因此不能只因日期不一致就認定其中一份來源錯誤；應在文章中交代後來發生了什麼變化。
 
-## 學生應掌握的安排
+工會將暫停行動與校方暫停強制裁員程序至11月5日的安排相連，並表示希望利用時間繼續協商。這是工會對當時進展的說明，並不等於強制裁員已永久排除、所有職位已保留，或往後不會再有爭議。本文不把一段歷史協商進展改寫成2027年所有問題都已解決。
 
-DUSA提醒：除非院系或授課教師另行通知，學生仍應照課表出席並按時交作業。DUSA轉述校方安排，因罷工取消的課程不應損害出席紀錄，包括因簽證要求受出席監測的學生；這項說明不能解讀為可自行缺席仍照常進行的課程。
+## 課程通知比籠統的停課印象更重要
 
-## 評量措施不是自動加分
+DUSA當時的學生指引要求，除非學院或教師另有通知，仍應依課表出席及按時交作業。校園出現工業行動，不代表每位教師、每個實驗室或所有支援服務都同時停止。對台灣學生而言，最直接的做法是逐門課確認安排，將已取消、改期、維持原定與尚待確認的課程分別記錄。
 
-校方於9月15日更新「No detriment」指引，說明考試委員會可考慮重大且無法避免的學習中斷，評估相關課程與學位結果。可採措施依實際影響、學術判斷及專業認證規範決定，並非每位學生一律加分、免試或保證通過。
+學生會轉述校方說明，因罷工取消的課程不應使出席紀錄受到負面影響，包括需要接受相關出席監測的學生。這項說明的前提是課程確實因行動取消，不能擴張為學生自行缺席仍照常上課的活動也無影響。如個人紀錄與通知不符，應帶著課程名稱、日期及通知向院系確認。
 
-## 對台灣學生與家長的影響
+校方的No Detriment指引，讓考試委員會考慮重大且無法避免的學習中斷，並依學術判斷處理評量與學位結果。它不是人人自動加分、免考或保證通過的制度。實際措施也可能受專業認證要求限制，學生應詢問自己的課程如何適用，而不是套用別的科系或同學的結果。
 
-編輯分析：已在鄧迪就讀的學生可保留課程取消通知與作業要求，遇到出席或評量疑問時，向院系及DUSA確認個別安排。準備申請者則應詢問目標課程的教學與支援現況，不應由工業行動直接推定所有科系停招，或學位不被承認。
+## 保存影響紀錄，分清一般措施與個人情況
 
-## 來源與圖片
+DUSA說明，僅因教學受罷工影響，學生不必另外提交減輕情況申請。這不表示疾病、家庭事件或其他個別困難都不需要依規定申報。編輯部建議先確認學校已採用的一般措施，再詢問個人的其他情況是否另有期限與文件要求，避免重複申請或漏掉真正需要處理的事項。
 
-- [Dundee UCU｜學生罷工說明](https://sites.dundee.ac.uk/ducu/for-students/)
-- [DUSA｜9月21日學生會通知](https://www.dusa.co.uk/news/ducu-strike-21-september-to-23-october)
-- [University of Dundee｜No detriment 評量指引](https://www.dundee.ac.uk/guides/no-detriment-what-does-it-mean)
+準備申請鄧迪的家庭，也不應從一則秋季罷工新聞推定所有科系停止招生，或學位失去承認。比較學校時，可向目標學程詢問目前師資、必修課、實驗或實習安排，以及遇到教學變動時的聯絡窗口。這些可核對的當期資訊，比以單一事件對整所大學作永久評價更有用。
 
-圖片：[John Lord／Wikimedia Commons，CC BY 2.0；2006年資料照，版面可能裁切](https://commons.wikimedia.org/wiki/File:University_of_Dundee_-_Tower_Building.jpg)；[CC BY 2.0授權條款](https://creativecommons.org/licenses/by/2.0/)。資料照僅呈現校園建築，非2026年事件現場。
+這次修訂的核心，是把學生會的原始通知、工會後續更新及校方評量規則放回各自時間背景。本文未調查每名學生實際損失，也未取得所有課程的補課結果，因此不宣稱每個人的學習影響已消除。需要個別協助者，應以目前課程通知與DUSA支援回覆作為下一步依據。
+
+## 資料與報導方法
+
+本次歷史報導於2027年1月1日補強，保留原發布日期；重新閱讀所列來源並加入編輯分析，未進行現場採訪。

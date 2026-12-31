@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "completedAt": "2027-01-01T05:39:28.103265+08:00",
+  "astroPages": 949,
+  "languageGroups": 1291,
+  "canonicalUrls": 11529,
+  "localContentPages": 20,
+  "feeds": 4,
+  "tests": [
+    "complete pnpm build exit0",
+    "post-build bilingual routes and unchanged form values",
+    "11 regression tests: news, scholarships, weekly RSS, annual readership",
+    "20 local Chinese/English pages and four feeds",
+    "SEO entry pages, schemas, links, sitemap and robots"
+  ],
+  "evidence": "build-final.log retained in OneDrive deliverables; post-build tests committed"
+}

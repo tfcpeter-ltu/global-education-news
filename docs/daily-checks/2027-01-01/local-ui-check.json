@@ -1,0 +1,23 @@
+{
+  "date": "2027-01-01",
+  "checkedAt": "2026-12-31T21:31:51.841Z",
+  "environment": "local preview only",
+  "desktop": {
+    "width": 1280,
+    "home": true,
+    "distinctThreePhotos": true
+  },
+  "mobile": {
+    "width": 360,
+    "home": true,
+    "scholarships": true
+  },
+  "filters": {
+    "DEAI": 1,
+    "GLOCAL": 1,
+    "EMMaH": 1,
+    "zero": 0,
+    "clear": 391
+  },
+  "productionVerified": false
+}

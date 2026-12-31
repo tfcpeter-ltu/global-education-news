@@ -1,0 +1,30 @@
+{
+  "checkedAt": "2027-01-01T05:34:15.172560+08:00",
+  "newsCountries": [
+    "United States",
+    "Belgium",
+    "Hong Kong"
+  ],
+  "selectionNotes": [
+    "UVA official January5 plan plus original Cavalier Daily faculty/student interviews.",
+    "KU Leuven official recovery guidance plus Veto original campus reporting and Belga reporting on Liège.",
+    "Hong Kong official list/annex plus The Standard names check and separately dated SCMP reporting for extension-outcome context. No independent survey claimed."
+  ],
+  "rejectedNews": [
+    "Exeter/Brunel India and Lakehead English topics overlapped existing coverage.",
+    "Korean KSTAR alternative did not obtain a sufficiently usable primary source in this review."
+  ],
+  "awards": {
+    "baseline": 388,
+    "new": 3,
+    "preparedTotal": 391,
+    "DEAI": "Current admissions page January18 conflicts with older January11 notice. Both future at January1; earlier January11 completion recommended; conflict prominently disclosed.",
+    "EMMaH": "Only fee-waiver funding counted; full monthly scholarships already allocated.",
+    "GLOCAL": "Two stipend payment options are alternatives from the same award, not additive."
+  },
+  "rejectedAwards": [
+    "IMBRSea 2027 admission call did not supply current full scholarship or fee-waiver funding."
+  ],
+  "historicalCorrection": "Dundee original25-day plan corrected to union updated24-day record with October23 suspended; original publication date preserved.",
+  "social": "No publication before successful website deployment and native duplicate check."
+}
