@@ -11,7 +11,7 @@
   "socialImage": "/images/daily/2026-12-31/study-abroad-card.png",
   "imageAlt": "Waikato：從社群爭取建校，到確認實際上課地點",
   "copyVersion": "2026-12-31-v1",
-  "status": "PARTIALLY_PUBLISHED",
+  "status": "PUBLISHED",
   "category": "study-abroad",
   "topic": "study-abroad",
   "verifiedAt": "2026-12-31T05:35:35.054081+08:00",
@@ -66,7 +66,43 @@
       "account": "ltuossdtw",
       "articleUrl": "https://globalednews.com/study-abroad/",
       "imageCount": 2
+    },
+    {
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-31T03:31:01.192Z",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T03:31:01.192Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-31/facebook-study-abroad-public.png",
+      "copyVersion": "2026-12-31-no-external-link-approved",
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "id": "1168783329231197",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1168783329231197",
+      "submittedAt": "2026-12-31T03:29:58.823Z",
+      "imageCount": 2,
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-31T03:31:01.191Z",
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-study-abroad-public.png",
+      "photoAttachments": [
+        {
+          "id": "1168763655899831",
+          "url": "https://www.facebook.com/photo/?fbid=1168763655899831"
+        },
+        {
+          "id": "1168763662566497",
+          "url": "https://www.facebook.com/photo/?fbid=1168763662566497"
+        }
+      ],
+      "photoAttachedAt": "2026-12-31T03:02:34.085Z",
+      "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-study-abroad-photo-ready.png",
+      "copyAddedAt": "2026-12-31T03:02:34.517Z"
     }
   ],
-  "publishedVerifiedAt": "2026-12-31T03:23:52.660Z"
+  "publishedVerifiedAt": "2026-12-31T03:36:55.971Z",
+  "pendingPlatforms": [],
+  "facebookCopyOriginal": "選紐西蘭大學，先確認你的課程在哪個校區上。\nWaikato的校史能認識學校；校區與課程才決定每天怎麼生活。\n\nWaikato在1964年於Hamilton開學，背後是地方社群長期爭取的成果。今天比較學程時，仍要逐一確認是在Hamilton、Tauranga或其他地點授課，不能只看同一個大學名稱就推定地點相同。\n\n把科系、授課校區、住處與日常交通放在同一張比較表，再查當期英文、學歷、費用與截止日。校史與排名都不能代替這些細節。\n\n到留學DIY導航搜尋 University of Waikato，從官方入口繼續確認。\nhttps://globalednews.com/study-abroad/\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/\n照片：New Zealand Tertiary Education Union from New Zealand / CC BY-SA 2.0；授權 https://globalednews.com/images/daily/2026-12-31/credits.html#study-abroad",
+  "facebookFormatApproval": "docs/social-posts/2026-12-31/facebook-format-approval.json",
+  "facebookPublishedCopyVersion": "2026-12-31-no-external-link-approved",
+  "facebookPublishedCopy": "選紐西蘭大學，先確認你的課程在哪個校區上。\nWaikato的校史能認識學校；校區與課程才決定每天怎麼生活。\n\nWaikato在1964年於Hamilton開學，背後是地方社群長期爭取的成果。今天比較學程時，仍要逐一確認是在Hamilton、Tauranga或其他地點授課，不能只看同一個大學名稱就推定地點相同。\n\n把科系、授課校區、住處與日常交通放在同一張比較表，再查當期英文、學歷、費用與截止日。校史與排名都不能代替這些細節。\n\n到留學DIY導航搜尋 University of Waikato，從官方入口繼續確認。\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。\n照片：New Zealand Tertiary Education Union from New Zealand / CC BY-SA 2.0\n\n閱讀完整資訊：請從粉專介紹的網站入口，前往環球國際教育新聞網對應專區。"
 }

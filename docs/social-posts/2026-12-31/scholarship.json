@@ -85,7 +85,7 @@
   "socialImage": "/images/daily/2026-12-31/scholarship-card.png",
   "imageAlt": "台灣學生國際獎學金雷達｜2026-12-31 FLOODRisk、GREENANO、LASCALA",
   "copyVersion": "2026-12-31-v1",
-  "status": "PARTIALLY_PUBLISHED",
+  "status": "PUBLISHED",
   "category": "scholarship",
   "topic": "scholarship",
   "verifiedAt": "2026-12-31T05:35:35.054081+08:00",
@@ -174,7 +174,44 @@
       "account": "Peter Chen",
       "articleUrl": "https://globalednews.com/scholarships/",
       "imageCount": 1
+    },
+    {
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-31T03:29:58.585Z",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T03:29:58.585Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-31/facebook-scholarship-public.png",
+      "copyVersion": "2026-12-31-no-external-link-approved",
+      "campaign": "scholarship",
+      "network": "facebook",
+      "id": "1168782079231322",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1168782079231322",
+      "submittedAt": "2026-12-31T03:28:18.466Z",
+      "imageCount": 2,
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-31T03:29:58.584Z",
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-scholarship-public.png",
+      "photoAttachments": [
+        {
+          "id": "1168778392565024",
+          "url": "https://www.facebook.com/photo/?fbid=1168778392565024"
+        },
+        {
+          "id": "1168778372565026",
+          "url": "https://www.facebook.com/photo/?fbid=1168778372565026"
+        }
+      ],
+      "photoAttachedAt": "2026-12-31T03:23:02.147Z",
+      "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-scholarship-photo-ready.png",
+      "copyAddedAt": "2026-12-31T03:23:02.597Z",
+      "formatApproval": "facebook-format-approval.json"
     }
   ],
-  "publishedVerifiedAt": "2026-12-31T03:23:52.660Z"
+  "publishedVerifiedAt": "2026-12-31T03:36:55.971Z",
+  "pendingPlatforms": [],
+  "facebookCopyOriginal": "台灣學生國際獎學金雷達\n找獎學金，不想在不同國家的網站來回翻？先把補助、資格和期限放在一起比較。\n\n環球國際教育新聞網提供免費開放、具公益性質的資訊整理，今日收錄388筆獎學金資料。可依國家、學位與申請狀態查找，了解補助、資格、期限及官方來源；收錄總量不代表全部開放。\nhttps://globalednews.com/scholarships/\n\n2026-12-31 最新獎學金消息\n1. 防洪與水環境｜FLOODRisk兩年跨國碩士，德／荷／西／斯：完整獎助含學費、保險及每月€1,400，最長24個月。台灣相關理工學士須符合成績、英文與文件要求；台灣適用1/3 23:59 CET截止（台北1/4 06:59），不是較晚的另一輪。\nhttps://globalednews.com/scholarships/items/2026-12-floodrisk-master-2027/\n\n2. 永續奈米材料｜GREENANO，法／義／斯兩年碩士：完整獎助含學費、保險與每月€1,400，最長24個月；部分減免無月補助。須相關理工學士與英文，應屆生開學前畢業。1/6 23:59巴黎截止（台北1/7 06:59）。\nhttps://globalednews.com/scholarships/items/2026-12-greenano-nanomaterials-2027/\n\n3. 雷射與加速器｜LASCALA兩年跨國碩士：完整獎助約12名，含學費與每月€1,400共24個月。須物理、工程、光學等相關背景；現為博士生或已持博士者不符資格。2/17 23:59巴黎截止（台北2/18 06:59）；首筆補助9月底，先備抵達費用。\nhttps://globalednews.com/scholarships/items/2026-12-lascala-lasers-accelerators-2027/\n\n最新環球國際教育新聞\n澳洲485家屬新規：畢業生自己的資格與家屬能否加入是不同問題，先核對簽證歷史及送件日期。\nhttps://globalednews.com/news/australia-485-family-eligibility-november-2026/\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/",
+  "facebookFormatApproval": "docs/social-posts/2026-12-31/facebook-format-approval.json",
+  "facebookPublishedCopyVersion": "2026-12-31-no-external-link-approved",
+  "facebookPublishedCopy": "台灣學生國際獎學金雷達\n找獎學金，不想在不同國家的網站來回翻？先把補助、資格和期限放在一起比較。\n\n環球國際教育新聞網提供免費開放、具公益性質的資訊整理，今日收錄388筆獎學金資料。可依國家、學位與申請狀態查找，了解補助、資格、期限及官方來源；收錄總量不代表全部開放。\n\n2026-12-31 最新獎學金消息\n1. 防洪與水環境｜FLOODRisk兩年跨國碩士，德／荷／西／斯：完整獎助含學費、保險及每月€1,400，最長24個月。台灣相關理工學士須符合成績、英文與文件要求；台灣適用1/3 23:59 CET截止（台北1/4 06:59），不是較晚的另一輪。\n\n2. 永續奈米材料｜GREENANO，法／義／斯兩年碩士：完整獎助含學費、保險與每月€1,400，最長24個月；部分減免無月補助。須相關理工學士與英文，應屆生開學前畢業。1/6 23:59巴黎截止（台北1/7 06:59）。\n\n3. 雷射與加速器｜LASCALA兩年跨國碩士：完整獎助約12名，含學費與每月€1,400共24個月。須物理、工程、光學等相關背景；現為博士生或已持博士者不符資格。2/17 23:59巴黎截止（台北2/18 06:59）；首筆補助9月底，先備抵達費用。\n\n最新環球國際教育新聞\n澳洲485家屬新規：畢業生自己的資格與家屬能否加入是不同問題，先核對簽證歷史及送件日期。\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。\n\n閱讀完整資訊：請從粉專介紹的網站入口，前往環球國際教育新聞網對應專區。"
 }

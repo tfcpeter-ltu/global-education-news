@@ -32,5 +32,19 @@
     "runId": 52706608422,
     "conclusion": "success",
     "event": "workflow_dispatch"
+  },
+  "productionReadback": {
+    "verifiedAt": "2026-12-31T05:53:15.261063+08:00",
+    "url": "https://globalednews.com/en/",
+    "sessions": 20328,
+    "fullPeriodUsers": 18524,
+    "countryRows": 99,
+    "firstDate": "2026-08-31",
+    "lastDate": "2026-12-30",
+    "mapVisible": true,
+    "evidence": [
+      "live-annual-readership.txt",
+      "live-annual-readership.jpg"
+    ]
   }
 }

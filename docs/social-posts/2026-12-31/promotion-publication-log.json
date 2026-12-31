@@ -239,16 +239,149 @@
       "account": "ltuossdtw",
       "articleUrl": "https://globalednews.com/taiwan-universities/",
       "imageCount": 2
+    },
+    {
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-31T03:29:58.585Z",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T03:29:58.585Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-31/facebook-scholarship-public.png",
+      "copyVersion": "2026-12-31-no-external-link-approved",
+      "campaign": "scholarship",
+      "network": "facebook",
+      "id": "1168782079231322",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1168782079231322",
+      "submittedAt": "2026-12-31T03:28:18.466Z",
+      "imageCount": 2,
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-31T03:29:58.584Z",
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-scholarship-public.png",
+      "photoAttachments": [
+        {
+          "id": "1168778392565024",
+          "url": "https://www.facebook.com/photo/?fbid=1168778392565024"
+        },
+        {
+          "id": "1168778372565026",
+          "url": "https://www.facebook.com/photo/?fbid=1168778372565026"
+        }
+      ],
+      "photoAttachedAt": "2026-12-31T03:23:02.147Z",
+      "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-scholarship-photo-ready.png",
+      "copyAddedAt": "2026-12-31T03:23:02.597Z",
+      "formatApproval": "facebook-format-approval.json"
+    },
+    {
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-31T03:31:01.192Z",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T03:31:01.192Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-31/facebook-study-abroad-public.png",
+      "copyVersion": "2026-12-31-no-external-link-approved",
+      "campaign": "study-abroad",
+      "network": "facebook",
+      "id": "1168783329231197",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1168783329231197",
+      "submittedAt": "2026-12-31T03:29:58.823Z",
+      "imageCount": 2,
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-31T03:31:01.191Z",
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-study-abroad-public.png",
+      "photoAttachments": [
+        {
+          "id": "1168763655899831",
+          "url": "https://www.facebook.com/photo/?fbid=1168763655899831"
+        },
+        {
+          "id": "1168763662566497",
+          "url": "https://www.facebook.com/photo/?fbid=1168763662566497"
+        }
+      ],
+      "photoAttachedAt": "2026-12-31T03:02:34.085Z",
+      "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-study-abroad-photo-ready.png",
+      "copyAddedAt": "2026-12-31T03:02:34.517Z"
+    },
+    {
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-31T03:34:56.819Z",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T03:34:56.819Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-31/facebook-news-public.png",
+      "copyVersion": "2026-12-31-no-external-link-approved",
+      "campaign": "news",
+      "network": "facebook",
+      "id": "1168785425897654",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1168785425897654",
+      "submittedAt": "2026-12-31T03:33:22.002Z",
+      "imageCount": 2,
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-31T03:34:56.819Z",
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-news-public.png",
+      "photoAttachments": [
+        {
+          "id": "1168784602564403",
+          "url": "https://www.facebook.com/photo/?fbid=1168784602564403"
+        },
+        {
+          "id": "1168784619231068",
+          "url": "https://www.facebook.com/photo/?fbid=1168784619231068"
+        }
+      ],
+      "photoAttachedAt": "2026-12-31T03:32:28.774Z",
+      "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-news-fresh-photo-ready.png",
+      "copyAddedAt": "2026-12-31T03:32:28.838Z"
     }
   ],
-  "newFacebookPagePost": null,
-  "updatedAt": "2026-12-31T03:23:52.660Z",
-  "status": "INCOMPLETE_FACEBOOK_LINK_QUOTA",
-  "notes": "12 regular posts publicly verified, scholarship root plus 4 children and QA1 complete. Main and new Facebook native composers confirm 0 external links remaining. Dec31-specific no-link format question pending; no paid upgrade and no repeated submissions.",
-  "pending": [
-    "news/facebook",
-    "scholarship/facebook",
-    "study-abroad/facebook",
-    "new-facebook-page"
-  ]
+  "newFacebookPagePost": {
+    "status": "PUBLISHED",
+    "verifiedAt": "2026-12-31T03:35:32.067Z",
+    "mediaStatus": "VERIFIED",
+    "mediaVerifiedAt": "2026-12-31T03:35:32.067Z",
+    "mediaKind": "uploaded-photo",
+    "mediaEvidence": "docs/social-posts/2026-12-31/facebook-newpage-public.png",
+    "copyVersion": "2026-12-31-no-external-link-approved",
+    "campaign": "new-facebook-page",
+    "network": "facebook",
+    "pageId": "61595164194381",
+    "articleUrl": "https://globalednews.com/news/australia-485-family-eligibility-november-2026/",
+    "id": "122135099301505473",
+    "publicUrl": "https://www.facebook.com/61595164194381/posts/122135099301505473",
+    "submittedAt": "2026-12-31T03:34:40.476Z",
+    "imageCount": 2,
+    "previewStatus": "VERIFIED",
+    "previewVerifiedAt": "2026-12-31T03:35:32.067Z",
+    "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-newpage-public.png",
+    "photoAttachments": [
+      {
+        "id": "122135098869505473",
+        "url": "https://www.facebook.com/photo/?fbid=122135098869505473"
+      },
+      {
+        "id": "122135098893505473",
+        "url": "https://www.facebook.com/photo/?fbid=122135098893505473"
+      }
+    ],
+    "photoAttachedAt": "2026-12-31T03:34:23.534Z",
+    "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-newpage-fresh-photo-ready.png",
+    "copyAddedAt": "2026-12-31T03:34:23.596Z"
+  },
+  "updatedAt": "2026-12-31T03:36:55.971Z",
+  "status": "COMPLETE",
+  "notes": "15 regular posts plus one new Facebook page post publicly verified. Facebook main3 and newpage1 use the user-approved Dec31 no-external-link copy. Native photos and full text checked. Scholarship Threads root plus four child posts and one community reply verified separately. No duplicate posts or paid advertising.",
+  "pending": [],
+  "facebookFormatApproval": {
+    "approvedAt": "2026-12-31T03:25:02.179Z",
+    "userText": "同意，發布今日四則無外部連結版本",
+    "date": "2026-12-31",
+    "scope": [
+      "news/facebook",
+      "scholarship/facebook",
+      "study-abroad/facebook",
+      "new-facebook-page"
+    ],
+    "reviewFile": "facebook-no-link-review.json"
+  }
 }

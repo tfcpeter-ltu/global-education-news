@@ -11,7 +11,7 @@
   "socialImage": "/images/daily/2026-12-31/news-card.png",
   "imageAlt": "澳洲485簽證家屬新規：規劃畢業後生活，先確認誰能一起申請",
   "copyVersion": "2026-12-31-v1",
-  "status": "PARTIALLY_PUBLISHED",
+  "status": "PUBLISHED",
   "category": "news",
   "topic": "news",
   "verifiedAt": "2026-12-31T05:35:35.054081+08:00",
@@ -69,7 +69,43 @@
       "account": "Peter Chen",
       "articleUrl": "https://globalednews.com/news/australia-485-family-eligibility-november-2026/",
       "imageCount": 2
+    },
+    {
+      "status": "PUBLISHED",
+      "verifiedAt": "2026-12-31T03:34:56.819Z",
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T03:34:56.819Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2026-12-31/facebook-news-public.png",
+      "copyVersion": "2026-12-31-no-external-link-approved",
+      "campaign": "news",
+      "network": "facebook",
+      "id": "1168785425897654",
+      "publicUrl": "https://www.facebook.com/LTUOSSDTaiwan/posts/1168785425897654",
+      "submittedAt": "2026-12-31T03:33:22.002Z",
+      "imageCount": 2,
+      "previewStatus": "VERIFIED",
+      "previewVerifiedAt": "2026-12-31T03:34:56.819Z",
+      "publicPhotoScreenshot": "docs/social-posts/2026-12-31/facebook-news-public.png",
+      "photoAttachments": [
+        {
+          "id": "1168784602564403",
+          "url": "https://www.facebook.com/photo/?fbid=1168784602564403"
+        },
+        {
+          "id": "1168784619231068",
+          "url": "https://www.facebook.com/photo/?fbid=1168784619231068"
+        }
+      ],
+      "photoAttachedAt": "2026-12-31T03:32:28.774Z",
+      "photoReadyEvidence": "docs/social-posts/2026-12-31/facebook-news-fresh-photo-ready.png",
+      "copyAddedAt": "2026-12-31T03:32:28.838Z"
     }
   ],
-  "publishedVerifiedAt": "2026-12-31T03:23:52.660Z"
+  "publishedVerifiedAt": "2026-12-31T03:36:55.971Z",
+  "pendingPlatforms": [],
+  "facebookCopyOriginal": "澳洲畢業後想和家人一起生活？485家屬條件要另外查。\n給台灣學生與家長：先把自己的資格、家屬身分與送件日期分開整理。\n\n11月13日起的新申請適用家屬限制與例外。台灣不在指定太平洋／東協國籍名單，但仍須檢查其他適用條件，不能一句話說全部可以或全部不行。\n\n家屬現有與近期簽證、是否須合併送件，都可能影響答案。政府也提醒：ImmiAccount能填入家屬，不代表申請就有效。\n\n我們對照官方法規、說明文件與12月30日專業評論，整理家庭規劃前該確認的問題。\nhttps://globalednews.com/news/australia-485-family-eligibility-november-2026/\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結：https://globalednews.com/newsletter/",
+  "facebookFormatApproval": "docs/social-posts/2026-12-31/facebook-format-approval.json",
+  "facebookPublishedCopyVersion": "2026-12-31-no-external-link-approved",
+  "facebookPublishedCopy": "澳洲畢業後想和家人一起生活？485家屬條件要另外查。\n給台灣學生與家長：先把自己的資格、家屬身分與送件日期分開整理。\n\n11月13日起的新申請適用家屬限制與例外。台灣不在指定太平洋／東協國籍名單，但仍須檢查其他適用條件，不能一句話說全部可以或全部不行。\n\n家屬現有與近期簽證、是否須合併送件，都可能影響答案。政府也提醒：ImmiAccount能填入家屬，不代表申請就有效。\n\n我們對照官方法規、說明文件與12月30日專業評論，整理家庭規劃前該確認的問題。\n\n追蹤環球國際教育新聞網，免費加入會員，每週收到國際教育新聞與新增獎學金摘要、連結。\n\n閱讀完整資訊：請從粉專介紹的網站入口，前往環球國際教育新聞網對應專區。"
 }
