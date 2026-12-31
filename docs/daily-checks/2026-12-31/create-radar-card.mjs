@@ -1,0 +1,11 @@
+import fs from 'node:fs';
+import sharp from 'sharp';
+const live = JSON.parse(fs.readFileSync('docs/daily-checks/2026-12-31/live-acceptance.json','utf8'));
+if(live.status!=='PASS'||live.scholarshipTotal!==388) throw Error('Live scholarship total not verified');
+const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1350" viewBox="0 0 1080 1350"><rect width="1080" height="1350" fill="#f6f2e9"/><path d="M68 66H1012" stroke="#b59a57" stroke-width="7"/><g fill="#142d48" font-family="Microsoft JhengHei, sans-serif" font-weight="900"><text x="72" y="222" font-size="132">台灣學生</text><text x="72" y="380" font-size="132">國際獎學金</text><text x="72" y="546" font-size="148">雷達</text><text x="66" y="852" font-size="304">${live.scholarshipTotal}</text><text x="82" y="940" font-size="70">筆獎學金資料</text><text x="80" y="1046" font-size="57">免費查詢・公益資訊</text></g><path d="M80 1095H1000" stroke="#b59a57" stroke-width="3"/><g fill="#142d48" font-family="Microsoft JhengHei, sans-serif"><text x="80" y="1152" font-size="38" font-weight="700">環球國際教育新聞網</text><text x="80" y="1206" font-size="36">globalednews.com/scholarships/</text><text x="80" y="1252" font-size="31">收錄總量，申請狀態請見網站</text><text x="1000" y="1306" font-size="32" text-anchor="end">2026.12.31　台北</text></g></svg>`;
+const base='public/images/daily/2026-12-31/scholarship-card';
+fs.writeFileSync(base+'.svg',svg);
+await sharp(Buffer.from(svg)).png().toFile(base+'.png');
+await sharp(Buffer.from(svg)).resize({width:360}).png().toFile('docs/daily-checks/2026-12-31/scholarship-card-mobile.png');
+const p='docs/social-posts/2026-12-31/scholarship.json';const s=JSON.parse(fs.readFileSync(p,'utf8'));s.totalStatus='VERIFIED_LIVE';s.totalVerifiedAt=live.verifiedAt;s.totalEvidence='docs/daily-checks/2026-12-31/live-acceptance.json';s.cardCreatedAt=new Date().toISOString();fs.writeFileSync(p,JSON.stringify(s,null,2)+'\n');
+console.log('Created original vector information card from verified live total',live.scholarshipTotal);

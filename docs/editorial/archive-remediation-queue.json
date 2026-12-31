@@ -1,26 +1,8 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 62,
+  "remaining": 59,
   "items": [
-    {
-      "path": "src/pages/news/birmingham-hkmu-commercial-law-pathway-2027.md",
-      "date": "\"2026-09-29T06:40:00+08:00\"",
-      "bodyCjk": 208,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/canada-international-student-arrivals-july-2026.md",
-      "date": "\"2026-09-28T05:35:00+08:00\"",
-      "bodyCjk": 278,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/australia-student-safety-survey-2026.md",
-      "date": "\"2026-09-24T07:45:00+08:00\"",
-      "bodyCjk": 536,
-      "needsEditorialReview": true
-    },
     {
       "path": "src/pages/news/dundee-strike-student-guidance-september-2026.md",
       "date": "\"2026-09-24T07:12:00+08:00\"",
@@ -376,7 +358,7 @@
       "needsEditorialReview": true
     }
   ],
-  "updatedAt": "2026-12-30T06:25:22.517149+08:00",
+  "updatedAt": "2026-12-31T11:08:24.212036+08:00",
   "completedBatches": [
     {
       "date": "2026-11-07",
@@ -637,19 +619,39 @@
     "evidence": "docs/daily-checks/2026-12-28/live-acceptance.json"
   },
   "lastCompleted": {
-    "date": "2026-12-22",
-    "count": 3,
-    "slugs": [
-      "cu-denver-hyderabad-campus-2027",
-      "australia-uac-international-offers-october-2026",
-      "cmu-miami-campus-three-billion-gift-2026"
+    "date": "2026-12-31",
+    "articles": [
+      {
+        "slug": "birmingham-hkmu-commercial-law-pathway-2027",
+        "url": "https://globalednews.com/news/birmingham-hkmu-commercial-law-pathway-2027/",
+        "englishUrl": "https://globalednews.com/en/news/birmingham-hkmu-commercial-law-pathway-2027/",
+        "originalPublishedAt": "2026-09-29T06:40:00+08:00",
+        "updatedAt": "2026-12-31T05:28:07.072978+08:00",
+        "verifiedAt": "2026-12-31T11:08:24.212036+08:00"
+      },
+      {
+        "slug": "canada-international-student-arrivals-july-2026",
+        "url": "https://globalednews.com/news/canada-international-student-arrivals-july-2026/",
+        "englishUrl": "https://globalednews.com/en/news/canada-international-student-arrivals-july-2026/",
+        "originalPublishedAt": "2026-09-28T05:35:00+08:00",
+        "updatedAt": "2026-12-31T05:28:07.072978+08:00",
+        "verifiedAt": "2026-12-31T11:08:24.212036+08:00"
+      },
+      {
+        "slug": "australia-student-safety-survey-2026",
+        "url": "https://globalednews.com/news/australia-student-safety-survey-2026/",
+        "englishUrl": "https://globalednews.com/en/news/australia-student-safety-survey-2026/",
+        "originalPublishedAt": "2026-09-24T07:45:00+08:00",
+        "updatedAt": "2026-12-31T05:28:07.072978+08:00",
+        "verifiedAt": "2026-12-31T11:08:24.212036+08:00"
+      }
     ],
-    "commit": "a8d4920e1d195e5c6f169c46ef84b19e5650fa29",
-    "verifiedAt": "2026-12-22T09:23:09.615491+08:00",
-    "liveEvidence": "docs/daily-checks/2026-12-22/live-acceptance.json"
+    "commit": "7226abb3640705ebb69e9e248f1967101eb6ebd5",
+    "verifiedAt": "2026-12-31T11:08:24.212036+08:00",
+    "liveEvidence": "docs/daily-checks/2026-12-31/live-acceptance.json"
   },
   "lastVerifiedAt": "2026-12-22T09:23:09.615491+08:00",
-  "lastRemediationDate": "2026-12-28",
+  "lastRemediationDate": "2026-12-31",
   "reviewedAt": "2026-12-25T06:24:04.808114+08:00",
   "reconciliation": {
     "previousCount": 80,

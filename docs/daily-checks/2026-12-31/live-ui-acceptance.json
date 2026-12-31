@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-31T03:19:57.215Z",
+  "desktop": {
+    "width": 1280,
+    "pageWidth": 1265,
+    "threeDistinctNewsPhotos": true
+  },
+  "mobile": {
+    "width": 360,
+    "pageWidth": 345,
+    "horizontalOverflow": false
+  },
+  "radar": {
+    "total": 388,
+    "searches": [
+      "FLOODRisk",
+      "GREENANO",
+      "LASCALA"
+    ],
+    "degreeAndOpenFilter": true,
+    "countryFilter": true,
+    "enterAndSearchButton": true,
+    "searchButtonOpensSingleResult": true,
+    "zeroResultsHint": true,
+    "clearReturns388": true,
+    "visibleBeforeMore": 27,
+    "visibleAfterMore": 51
+  },
+  "evidence": [
+    "live-desktop-home.png",
+    "live-mobile-home.png",
+    "live-mobile-radar.png",
+    "live-radar-388.txt",
+    "live-radar-clear.txt"
+  ]
+}

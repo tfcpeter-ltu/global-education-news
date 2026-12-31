@@ -1,0 +1,19 @@
+{
+  "at": "2026-12-31T10:56:20.8284787+08:00",
+  "advisory": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
+  "package": "js-yaml",
+  "previous": "4.3.2",
+  "fixed": "4.3.3",
+  "changedFiles": [
+    "pnpm-lock.yaml"
+  ],
+  "rawHigh": 0,
+  "rawCritical": 0,
+  "rawModerate": 6,
+  "rawLow": 2,
+  "gateChanged": false,
+  "build": "PASS",
+  "failedRunId": 52888793853,
+  "buildCompletedAt": "2026-12-31T11:02:52.1806693+08:00",
+  "patchedCommit": "7226abb3640705ebb69e9e248f1967101eb6ebd5"
+}
