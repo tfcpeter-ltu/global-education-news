@@ -1,8 +1,8 @@
 {
   "date": "2027-01-01",
   "startedAt": "2027-01-01T05:03:30.4152914+08:00",
-  "status": "in-progress",
-  "currentPhase": "COMMIT_DEPLOY",
+  "status": "blocked",
+  "currentPhase": "PUBLISH",
   "baselineCommit": "e36db41f2524ea6bd891e2afbb16f4f957a5db05",
   "scholarshipBaselineSlugs": [
     "2026-08-bristol-think-big",
@@ -394,7 +394,93 @@
     "sucat-sustainable-catalysis-erasmus-mundus-2027",
     "telme-language-education-erasmus-mundus-2027"
   ],
-  "newsPublished": [],
+  "newsPublished": [
+    {
+      "slug": "uva-chatgpt-edu-january-2027-course-rules",
+      "path": "src/pages/news/uva-chatgpt-edu-january-2027-course-rules.md",
+      "url": "https://globalednews.com/news/uva-chatgpt-edu-january-2027-course-rules/",
+      "kind": "news",
+      "key": "uva",
+      "sources": [
+        {
+          "label": "UVA — December 1 academic policy and access notice",
+          "url": "https://studentaffairs.virginia.edu/communications/2026/ai-teaching-learning-and-research-uva-what-comes-next"
+        },
+        {
+          "label": "The Cavalier Daily — December 26 independent interviews",
+          "url": "https://www.cavalierdaily.com/article/2026/12/uva-to-offer-new-ai-tools-in-spring-semester-students-and-faculty-share-their-approval"
+        },
+        {
+          "label": "UVA ITS — ChatGPT access",
+          "url": "https://servicenow.virginia.edu/its?id=itsweb_kb_article&sys_id=3001ecf147f33258bb2b9c7b116d439f"
+        },
+        {
+          "label": "UVA — January AI learning programme",
+          "url": "https://ai.provost.virginia.edu/five-days-in-january"
+        }
+      ],
+      "sourceCheckedAt": "2027-01-01T05:25:57.929524+08:00",
+      "verifiedAt": "2027-01-01T05:50:19.860617+08:00"
+    },
+    {
+      "slug": "belgium-toledo-blackboard-restored-january-exams-2027",
+      "path": "src/pages/news/belgium-toledo-blackboard-restored-january-exams-2027.md",
+      "url": "https://globalednews.com/news/belgium-toledo-blackboard-restored-january-exams-2027/",
+      "kind": "news",
+      "key": "leuven",
+      "sources": [
+        {
+          "label": "KU Leuven — teaching and support guidance",
+          "url": "https://admin.kuleuven.be/icts/toledo/lecturers-en"
+        },
+        {
+          "label": "Veto — original campus reporting and December 28 updates",
+          "url": "https://www.veto.be/onderwijs/black-out-bij-blackboard-is-voorbij-voor-de-ku-leuven/378120"
+        },
+        {
+          "label": "The Brussels Times / Belga — December 28 restoration reporting",
+          "url": "https://www.brusselstimes.com/technology/2466395/learning-platforms-restored-as-belgian-universities-avoid-exam-disruption"
+        },
+        {
+          "label": "KU Leuven — current operational status",
+          "url": "https://status.kuleuven.io/"
+        }
+      ],
+      "sourceCheckedAt": "2027-01-01T05:25:57.929524+08:00",
+      "verifiedAt": "2027-01-01T05:50:19.860617+08:00"
+    },
+    {
+      "slug": "hong-kong-top-talent-list-197-january-2027",
+      "path": "src/pages/news/hong-kong-top-talent-list-197-january-2027.md",
+      "url": "https://globalednews.com/news/hong-kong-top-talent-list-197-january-2027/",
+      "kind": "news",
+      "key": "hk",
+      "sources": [
+        {
+          "label": "Hong Kong Government — December 28 annual update",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122400235.htm"
+        },
+        {
+          "label": "SCMP — December2 reporting on extension outcomes; historical context",
+          "url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376613/how-much-are-top-talent-arrivals-making-they-extend-stays-hong-kong"
+        },
+        {
+          "label": "The Standard — December 28 reporting by Ava Xiong",
+          "url": "https://www.thestandard.com.hk/news/article/352493/HK-updates-list-of-eligible-universities-under-Top-Talent-Pass-Scheme-to-197"
+        },
+        {
+          "label": "Government — 2027 university list and removal note",
+          "url": "https://gia.info.gov.hk/general/202612/28/P2026122400237_557966_1_1798104249519.pdf"
+        },
+        {
+          "label": "Immigration Department — current TTPS criteria",
+          "url": "https://www.immd.gov.hk/hkt/services/visas/TTPS.html"
+        }
+      ],
+      "sourceCheckedAt": "2027-01-01T05:25:57.929524+08:00",
+      "verifiedAt": "2027-01-01T05:50:19.860617+08:00"
+    }
+  ],
   "scholarshipAdditions": [
     {
       "slug": "2027-01-glocal-erasmus-mundus-2027",
@@ -426,7 +512,8 @@
       "verifiedAt": "2027-01-01T05:25:57.929524+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Deployed and publicly read back.",
+      "publishedVerifiedAt": "2027-01-01T05:50:19.860617+08:00"
     },
     {
       "slug": "2027-01-deai-erasmus-mundus-2027",
@@ -458,7 +545,8 @@
       "verifiedAt": "2027-01-01T05:25:57.929524+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Deployed and publicly read back.",
+      "publishedVerifiedAt": "2027-01-01T05:50:19.860617+08:00"
     },
     {
       "slug": "2027-01-emmah-fee-waiver-2027",
@@ -490,7 +578,8 @@
       "verifiedAt": "2027-01-01T05:25:57.929524+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Deployed and publicly read back.",
+      "publishedVerifiedAt": "2027-01-01T05:50:19.860617+08:00"
     }
   ],
   "scholarshipChecks": [
@@ -524,7 +613,8 @@
       "verifiedAt": "2027-01-01T05:25:57.929524+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Deployed and publicly read back.",
+      "publishedVerifiedAt": "2027-01-01T05:50:19.860617+08:00"
     },
     {
       "slug": "2027-01-deai-erasmus-mundus-2027",
@@ -556,7 +646,8 @@
       "verifiedAt": "2027-01-01T05:25:57.929524+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Deployed and publicly read back.",
+      "publishedVerifiedAt": "2027-01-01T05:50:19.860617+08:00"
     },
     {
       "slug": "2027-01-emmah-fee-waiver-2027",
@@ -588,16 +679,60 @@
       "verifiedAt": "2027-01-01T05:25:57.929524+08:00",
       "isNew": true,
       "baselineAbsent": true,
-      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Pending deployment."
+      "updateSummary": "New 2027 intake verified against programme funding, admission and Taiwan eligibility. GLOCAL funding options and January14 deadline; DEAI current/older deadline conflict disclosed; EMMaH fee waiver only, no living stipend. Deployed and publicly read back.",
+      "publishedVerifiedAt": "2027-01-01T05:50:19.860617+08:00"
     }
   ],
   "peterImports": [],
-  "socialPosts": [],
+  "socialPosts": [
+    {
+      "campaign": "news",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "id": "DhoPtWlkxze",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhoPtWlkxze",
+      "publishedAt": "2026-12-31T21:57:33.184Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/uva-chatgpt-edu-january-2027-course-rules/",
+      "verifiedAt": "2026-12-31T21:58:38.693Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T21:58:38.693Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/threads-news-public.png",
+      "copyVersion": "2027-01-01-v1"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "status": "PUBLISHED",
+      "id": "7544522544645672960",
+      "activityId": "7544522545337868288",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7544522545337868288/",
+      "publishedAt": "2026-12-31T21:59:01.345Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "Peter Chen",
+      "articleUrl": "https://globalednews.com/news/uva-chatgpt-edu-january-2027-course-rules/",
+      "verifiedAt": "2026-12-31T22:00:04.604Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T22:00:04.604Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-news-public.png",
+      "copyVersion": "2027-01-01-v1"
+    }
+  ],
   "gaps": [
-    "Instagram @ltuossdtw login absent; only us26423 available at 05:01 Taipei"
+    "13 of 15 regular main posts and new Facebook page 1 remain unpublished.",
+    "Instagram: four posts await correct ltuossdtw login; current us26423 account is not authorized.",
+    "Facebook: main three and new page one blocked by monthly 8/8 external-link quota; four no-link format drafts await Jan1-specific approval.",
+    "Threads: scholarship five-segment thread and DIY submit actually rejected by automatic approval review; specific approval requested, unanswered. Campus draft included in pending review, not itself rejected.",
+    "LinkedIn: scholarship submit actually rejected by automatic approval review. Scholarship/DIY/campus original drafts await pending specific review; DIY/campus not themselves rejected."
   ],
   "manualActions": [
-    "Restore native Instagram @ltuossdtw login"
+    "Restore native Instagram login for @ltuossdtw.",
+    "Respond to pending Jan1 four Facebook no-link format review, Threads five-segment scholarship review and five remaining Threads/LinkedIn originals review."
   ],
   "preparedNews": [
     {
@@ -694,32 +829,38 @@
     "tests": "Raw production registry audit and four regression tests passed. No exceptions extended."
   },
   "archiveRemediation": {
-    "status": "prepared-pending-live",
+    "status": "complete",
     "articles": [
       {
         "slug": "dundee-strike-student-guidance-september-2026",
         "url": "https://globalednews.com/news/dundee-strike-student-guidance-september-2026/",
         "englishUrl": "https://globalednews.com/en/news/dundee-strike-student-guidance-september-2026/",
         "originalPublishedAt": "2026-09-24T07:12:00+08:00",
-        "updatedAt": "2027-01-01T05:24:54.099088+08:00"
+        "updatedAt": "2027-01-01T05:24:54.099088+08:00",
+        "verifiedAt": "2027-01-01T05:50:19.860617+08:00"
       },
       {
         "slug": "hong-kong-hung-shui-kiu-university-land-2026",
         "url": "https://globalednews.com/news/hong-kong-hung-shui-kiu-university-land-2026/",
         "englishUrl": "https://globalednews.com/en/news/hong-kong-hung-shui-kiu-university-land-2026/",
         "originalPublishedAt": "2026-09-22T21:08:58.817544+00:00",
-        "updatedAt": "2027-01-01T05:24:54.099088+08:00"
+        "updatedAt": "2027-01-01T05:24:54.099088+08:00",
+        "verifiedAt": "2027-01-01T05:50:19.860617+08:00"
       },
       {
         "slug": "idp-blackstone-proposal-rejected-september-2026",
         "url": "https://globalednews.com/news/idp-blackstone-proposal-rejected-september-2026/",
         "englishUrl": "https://globalednews.com/en/news/idp-blackstone-proposal-rejected-september-2026/",
         "originalPublishedAt": "2026-09-22T21:08:58.817544+00:00",
-        "updatedAt": "2027-01-01T05:24:54.099088+08:00"
+        "updatedAt": "2027-01-01T05:24:54.099088+08:00",
+        "verifiedAt": "2027-01-01T05:50:19.860617+08:00"
       }
     ],
     "queueBefore": 59,
-    "queueRemoval": "Only after deployed public readback"
+    "queueRemoval": "After live bilingual readback",
+    "commit": "49bd6be5288d82ec64341b7edb2a488f1d4bc595",
+    "liveEvidence": "docs\\daily-checks\\2027-01-01\\live-acceptance.json",
+    "queueAfter": 56
   },
   "peterReview": {
     "status": "no-new-posts",
@@ -787,7 +928,7 @@
     "allLicensed": true,
     "allVisuallyInspected": true,
     "note": "Seven distinct actual campus photographs inspected in contact sheet; UVA reused only in its separate navigator social feature. Three news images are distinct. Social cards await separate check.",
-    "socialCards360px": "Three non-scholarship cards inspected: full headlines readable, dated2027-01-01. Radar card pending live verification."
+    "socialCards360px": "All four title cards inspected at 360px; radar391/date2027-01-01/fullservice title and formal brand verified after production radar readback."
   },
   "threadsCommunityReview": {
     "status": "reviewed-no-suitable-new-question",
@@ -804,5 +945,84 @@
     "bilingualRegression": "PASS",
     "localContentAcceptance": "docs/daily-checks/2027-01-01/local-content-acceptance.json",
     "verification": "docs/daily-checks/2027-01-01/build-verification.json"
+  },
+  "deployment": {
+    "commit": "49bd6be5288d82ec64341b7edb2a488f1d4bc595",
+    "status": "success",
+    "verifiedAt": "2027-01-01T05:50:19.860617+08:00",
+    "runId": 53042625967,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/53042625967"
+  },
+  "acceptance": {
+    "desktop": true,
+    "mobile": true,
+    "seo": true,
+    "verifiedAt": "2027-01-01T05:50:19.860617+08:00",
+    "httpEvidence": "docs\\daily-checks\\2027-01-01\\live-acceptance.json",
+    "nativeEvidence": "docs\\daily-checks\\2027-01-01\\live-ui-check.json",
+    "rss": "weekly-feed.xml PASS"
+  },
+  "scholarshipTotalVerified": 391,
+  "updatedAt": "2026-12-31T22:24:03.652Z",
+  "approvalRejections": [
+    {
+      "discoveredAt": "2027-01-01T06:01:48.554108+08:00",
+      "type": "automatic-approval-rejection",
+      "action": "Click Threads publish for five-segment scholarship thread @ltuossdtw",
+      "reason": "This clicks the consequential Threads publish control for a five-segment public thread; the trusted user instructions do not specifically authorize publishing this exact external payload, account, or scope.",
+      "scope": "Only this five-segment Threads scholarship publication; no retry or workaround; draft preserved. Other platforms and campaigns not declared rejected.",
+      "status": "BLOCKED_PENDING_SPECIFIC_APPROVAL"
+    },
+    {
+      "discoveredAt": "2027-01-01T06:03:59.732058+08:00",
+      "action": "linkedin-scholarship native publish",
+      "type": "automatic-approval-rejection",
+      "reason": "This publishes a separate LinkedIn scholarship post, while the explicit approval covered only the five-segment Threads post and did not authorize this LinkedIn payload or submission.",
+      "status": "BLOCKED_PENDING_SPECIFIC_APPROVAL",
+      "noRetry": true
+    },
+    {
+      "discoveredAt": "2027-01-01T06:03:59.732058+08:00",
+      "action": "threads-study-abroad native publish",
+      "type": "automatic-approval-rejection",
+      "reason": "This publishes a separate public Threads university-history post; the explicit approval covered only the scholarship thread and does not authorize this campaign or payload.",
+      "status": "BLOCKED_PENDING_SPECIFIC_APPROVAL",
+      "noRetry": true
+    }
+  ],
+  "publicationSummary": {
+    "regularPublished": 2,
+    "regularRequired": 15,
+    "newFacebookPublished": 0,
+    "newFacebookRequired": 1,
+    "threadsCommunityReplies": 0,
+    "unpublishedMainPosts": 14
+  },
+  "nextAction": "Resume only missing posts after relevant blocker resolution; do not resubmit two verified news posts. Pending approval is not approval.",
+  "maintenanceBuild": {
+    "status": "PASS",
+    "verifiedAt": "2026-12-31T22:24:03.652Z",
+    "buildExitCode": 0,
+    "bilingualExitCode": 0,
+    "astroPages": 949,
+    "canonicalUrls": 11529,
+    "bilingualGroups": 1291,
+    "schoolMajorComparisons": 4006,
+    "focusedCases": [
+      "no selected major",
+      "Liberal Arts",
+      "Art & Design",
+      "Engineering"
+    ],
+    "nativeLocalEvidence": "docs/daily-checks/2027-01-01/local-guidance-fix.json",
+    "buildLog": "build-guidance-final.log",
+    "bilingualLog": "bilingual-guidance-final.log",
+    "rawLogsLocation": "OneDrive daily delivery source snapshot",
+    "recovery": "Earlier incomplete local builds retained as diagnostic logs; final serial build completed successfully. No source or remote history was deleted."
+  },
+  "validation": {
+    "status": "INCOMPLETE",
+    "reason": "Only 13 regular social posts and new Facebook page post remain missing",
+    "evidence": "docs/daily-checks/2027-01-01/daily-verification.txt"
   }
 }

@@ -1,0 +1,8 @@
+{
+  "discoveredAt": "2027-01-01T06:03:59.732058+08:00",
+  "action": "threads-study-abroad native publish",
+  "type": "automatic-approval-rejection",
+  "reason": "This publishes a separate public Threads university-history post; the explicit approval covered only the scholarship thread and does not authorize this campaign or payload.",
+  "status": "BLOCKED_PENDING_SPECIFIC_APPROVAL",
+  "noRetry": true
+}

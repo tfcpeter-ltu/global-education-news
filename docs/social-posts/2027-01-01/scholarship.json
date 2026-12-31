@@ -15,7 +15,7 @@
   ],
   "nativeTopic": "獎學金",
   "expectedTotal": 391,
-  "totalStatus": "PENDING_LIVE_VERIFICATION",
+  "totalStatus": "VERIFIED_LIVE",
   "originalPhoto": "/images/daily/2027-01-01/glasgow.jpg",
   "sources": [
     {
@@ -88,5 +88,8 @@
   "status": "PREPARED_PENDING_LIVE",
   "category": "scholarship",
   "topic": "scholarship",
-  "verifiedAt": "2027-01-01T05:27:44.233426+08:00"
+  "verifiedAt": "2027-01-01T05:27:44.233426+08:00",
+  "totalVerifiedAt": "2027-01-01T05:50:19.860617+08:00",
+  "totalEvidence": "docs/daily-checks/2027-01-01/live-acceptance.json",
+  "cardCreatedAt": "2026-12-31T21:50:33.008Z"
 }

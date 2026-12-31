@@ -1,0 +1,8 @@
+{
+  "discoveredAt": "2027-01-01T06:03:59.732058+08:00",
+  "action": "linkedin-scholarship native publish",
+  "type": "automatic-approval-rejection",
+  "reason": "This publishes a separate LinkedIn scholarship post, while the explicit approval covered only the five-segment Threads post and did not authorize this LinkedIn payload or submission.",
+  "status": "BLOCKED_PENDING_SPECIFIC_APPROVAL",
+  "noRetry": true
+}

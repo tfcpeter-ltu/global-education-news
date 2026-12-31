@@ -1,0 +1,103 @@
+- navigation:
+  - link "Threads":
+    - /url: /
+    - img "Threads"
+  - link "首頁":
+    - /url: /
+    - img "首頁"
+  - link "搜尋":
+    - /url: /search
+    - img "搜尋"
+  - link "訊息":
+    - /url: /messages/
+    - img "訊息"
+  - link "通知":
+    - /url: /activity
+    - img "通知"
+  - link "個人檔案":
+    - /url: /@ltuossdtw
+    - img "個人檔案"
+  - link "洞察報告":
+    - /url: /insights/
+    - img "洞察報告"
+  - link "台股":
+    - /url: /search?q=%E5%8F%B0%E8%82%A1&serp_type=tags&tag_id=18280855960087606
+    - img "台股"
+  - link "美食":
+    - /url: /search?q=%E7%BE%8E%E9%A3%9F&serp_type=tags&tag_id=18407468278002529
+    - img "美食"
+  - link "健身":
+    - /url: /search?q=%E5%81%A5%E8%BA%AB&serp_type=tags&tag_id=18396807922041782
+    - img "健身"
+  - button "新串文":
+- button "返回":
+  - img "返回"
+- link "直欄標題":
+  - /url: /@ltuossdtw/post/DhoPtWlkxze
+  - heading "串文" [level=1]:
+    - generic: 串文
+- button "通知設定":
+  - img "通知設定"
+- button "更多":
+  - img "更多"
+- region "直欄內文":
+  - link "ltuossdtw的大頭貼照":
+    - /url: /@ltuossdtw
+    - img "ltuossdtw的大頭貼照"
+  - link "ltuossdtw":
+    - /url: /@ltuossdtw
+    - generic: ltuossdtw
+  - link "幾秒前":
+    - /url: /@ltuossdtw/post/DhoPtWlkxze
+    - time:
+      - generic "幾秒前": 1 分鐘
+  - button "更多":
+    - img "更多"
+  - text: 赴美上課，免費AI帳號不等於每份作業都能用。維吉尼亞大學預計1/5提供ChatGPT Edu等工具；各課仍有使用界線。開學前先查課綱、揭露要求與資料保護，別把自己的推理全交出去。
+  - link "globalednews.com/news…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnews%2Fuva-chatgpt-edu-january-2027-course-rules%2F&e=AUCRJ1m3SkutVb40IARWPDJYbgx7qkalEXa4JON9xbbdGgDt7lZXvGcXGkgOfFJsZ_Ep8kFVWRnp2-BDUjTGPYfTQhsMUq7x7SVfjXCjuP7IX3gN5mrCCsoLORztgYgR3GiK9aQ
+  - text: 免費會員每週收新聞與新增獎學金：
+  - link "globalednews.com/newsl…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fnewsletter%2F&e=AUCRJ1m3SkutVb40IARWPDJYbgx7qkalEXa4JON9xbbdGgDt7lZXvGcXGkgOfFJsZ_Ep8kFVWRnp2-BDUjTGPYfTQhsMUq7x7SVfjXCjuP7IX3gN5mrCCsoLORztgYgR3GiK9aQ
+  - text: 照片：Mark Lagola (original) and Ben Lunsford (this version) / CC BY-SA 2.0；授權
+  - link "globalednews.com/image…":
+    - /url: https://l.threads.com/?u=https%3A%2F%2Fglobalednews.com%2Fimages%2Fdaily%2F2027-01-01%2Fcredits.html%23uva&e=AUCRJ1m3SkutVb40IARWPDJYbgx7qkalEXa4JON9xbbdGgDt7lZXvGcXGkgOfFJsZ_Ep8kFVWRnp2-BDUjTGPYfTQhsMUq7x7SVfjXCjuP7IX3gN5mrCCsoLORztgYgR3GiK9aQ
+  - button "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 31, 2026. 可能是文字的圖像.":
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 31, 2026. 可能是文字的圖像."
+  - button "將影音內容合併為全景"
+  - button "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 31, 2026. 可能是蒙蒂塞洛、巴特農神殿和文字的圖像.":
+    - img "Photo by LTU 布萊斯OSSD 台加雙聯學制 on December 31, 2026. 可能是蒙蒂塞洛、巴特農神殿和文字的圖像."
+  - button "讚":
+    - img "讚"
+  - button "回覆":
+    - img "回覆"
+  - button "轉發":
+    - img "轉發"
+  - button "分享":
+    - img "分享"
+  - button "儲存":
+    - img "儲存"
+  - link "查看洞察報告":
+    - /url: /insights/post/DhoPtWlkxze
+    - img "查看洞察報告"
+  - generic: 尚無回覆
+  - img "ltuossdtw的大頭貼照"
+  - textbox "文字欄位空白。請輸入內容以撰寫新貼文。" [active]:
+    - paragraph
+  - generic: 回覆ltuossdtw……
+  - button "附加影音內容":
+  - button "新增 GIF":
+  - button "展開撰寫工具":
+- contentinfo:
+  - list:
+    - generic: © 2026
+    - link "《Threads 使用條款》":
+      - /url: https://help.instagram.com/769983657850450
+    - link "《隱私政策》":
+      - /url: https://help.instagram.com/515230437301944
+    - link "《Cookie 政策》":
+      - /url: https://help.instagram.com/1896641480634370/
+- button
+- img "Monica"
+- generic: Ctrl+M
+- text: 解釋

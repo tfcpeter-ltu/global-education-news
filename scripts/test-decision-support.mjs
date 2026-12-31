@@ -1,0 +1,12 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import vm from 'node:vm';
+const context={window:{}};
+vm.runInNewContext(fs.readFileSync('public/study-abroad/decision-support.js','utf8'),context);
+const api=context.window.STUDENT_DECISION_SUPPORT;
+const university={name:'University of Virginia',country:'us',majors:['Art & Design','Engineering']};
+assert.equal(api.describe(university,'').req.prereq,api.familyReq('').prereq,'No selected major must not infer portfolio requirements from first catalog entry');
+assert.doesNotMatch(api.describe(university,'Liberal Arts').req.prereq,/作品集/,'Liberal Arts is not a portfolio-based art program');
+assert.match(api.describe(university,'Art & Design').req.prereq,/作品集/,'Explicit creative major retains tailored guidance');
+assert.match(api.describe(university,'Engineering').req.prereq,/Physics/,'Explicit engineering major retains tailored guidance');
+console.log('PASS: unselected major, Liberal Arts, Art & Design, Engineering');

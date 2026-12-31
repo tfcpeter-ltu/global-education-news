@@ -1,5 +1,48 @@
 {
-  "posts": [],
   "date": "2027-01-01",
-  "status": "not-published"
+  "timezone": "Asia/Taipei",
+  "status": "BLOCKED",
+  "posts": [
+    {
+      "campaign": "news",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "id": "DhoPtWlkxze",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/DhoPtWlkxze",
+      "publishedAt": "2026-12-31T21:57:33.184Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/news/uva-chatgpt-edu-january-2027-course-rules/",
+      "verifiedAt": "2026-12-31T21:58:38.693Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T21:58:38.693Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/threads-news-public.png",
+      "copyVersion": "2027-01-01-v1"
+    },
+    {
+      "campaign": "news",
+      "network": "linkedin",
+      "status": "PUBLISHED",
+      "id": "7544522544645672960",
+      "activityId": "7544522545337868288",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7544522545337868288/",
+      "publishedAt": "2026-12-31T21:59:01.345Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "Peter Chen",
+      "articleUrl": "https://globalednews.com/news/uva-chatgpt-edu-january-2027-course-rules/",
+      "verifiedAt": "2026-12-31T22:00:04.604Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2026-12-31T22:00:04.604Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-news-public.png",
+      "copyVersion": "2027-01-01-v1"
+    }
+  ],
+  "newFacebookPagePosts": [],
+  "threadReplies": [],
+  "deduplication": "Native account/latest-public-history and daily ledger checked before submission. Two news posts publicly verified; never resend. Facebook attempts confirmed absent from published content.",
+  "updatedAt": "2026-12-31T22:08:34.135Z"
 }

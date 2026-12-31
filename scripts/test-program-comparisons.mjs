@@ -31,3 +31,8 @@ assert.equal(coverage.schools,data.length);
 assert.equal(coverage.pairs,pairs);
 assert.equal(descriptions.size,pairs,'Each school-major pair must have a distinct comparison description');
 console.log(`PASS: ${coverage.schools} schools, ${coverage.majors} majors, ${pairs} school-major comparisons, ${required.length} fields each.`);
+
+const liberal=insights.get(data.find(s=>s.name==='University of Virginia'),'Liberal Arts');
+assert.doesNotMatch(JSON.stringify(liberal),/作品集|創意製作|studio/,'Liberal Arts must not be classified as portfolio-based art');
+assert.match(insights.get(data[0],'Art & Design').focus,/作品集/);
+console.log('PASS: Liberal Arts classification and explicit Art & Design');

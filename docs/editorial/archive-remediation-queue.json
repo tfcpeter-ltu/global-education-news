@@ -1,26 +1,8 @@
 {
   "status": "pending",
   "order": "newest first, then currently consequential policies",
-  "remaining": 59,
+  "remaining": 56,
   "items": [
-    {
-      "path": "src/pages/news/dundee-strike-student-guidance-september-2026.md",
-      "date": "\"2026-09-24T07:12:00+08:00\"",
-      "bodyCjk": 502,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/hong-kong-hung-shui-kiu-university-land-2026.md",
-      "date": "\"2026-09-22T21:08:58.817544+00:00\"",
-      "bodyCjk": 385,
-      "needsEditorialReview": true
-    },
-    {
-      "path": "src/pages/news/idp-blackstone-proposal-rejected-september-2026.md",
-      "date": "\"2026-09-22T21:08:58.817544+00:00\"",
-      "bodyCjk": 343,
-      "needsEditorialReview": true
-    },
     {
       "path": "src/pages/news/uwa-mumbai-campus-approval-chennai-pending-2026.md",
       "date": "\"2026-09-22T21:08:58.817544+00:00\"",

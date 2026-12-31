@@ -17,7 +17,7 @@ const familyReq=(m='')=>{
  if(/pharmacy|biomedical|life sciences|biology/.test(s))return {prereq:'常見 Biology／Chemistry，部分課程要求 Mathematics。',extra:'確認是否為專業註冊型課程，或偏研究型生命科學。'};
  if(/engineering|computer|software|ai|data science|mathematics|statistics/.test(s))return {prereq:'Mathematics 幾乎是核心；工程常另看 Physics／Chemistry，CS／AI 可能重數學能力。',extra:'確認課程偏理論、軟體、AI、硬體、產業專案或 Co-op。'};
  if(/business|finance|accounting|economics|analytics|supply chain/.test(s))return {prereq:'多數商學不要求特定科學科目，但 Economics／Finance／Analytics 常更重 Mathematics。',extra:'比較實習、placement、專業認證與城市商業環境。'};
- if(/art|design|animation|film|fashion|architecture|interior/.test(s))return {prereq:'學術成績之外，作品集／selection task 常是核心。',extra:'城市產業、設備、studio 課程與 portfolio 指導通常比綜合排名更有決定性。'};
+ if(/\b(?:art|fine arts|visual arts|design|animation|film|fashion|architecture|interior)\b/.test(s))return {prereq:'學術成績之外，作品集／selection task 常是核心。',extra:'城市產業、設備、studio 課程與 portfolio 指導通常比綜合排名更有決定性。'};
  if(/music|composition|musical theatre/.test(s))return {prereq:'通常重 audition／作品／音樂背景，不宜只用一般學術門檻判斷。',extra:'師資、演出機會、錄音設備與產業連結要一起看。'};
  if(/psychology/.test(s))return {prereq:'部分大學偏好 Mathematics／Science；若未來想走臨床／諮商，要另外研究專業資格。',extra:'心理學學士與臨床／諮商執照不是同一件事。'};
  return {prereq:'依科系確認指定先修科目、英文與補充資料。',extra:'不要只看總平均，應逐校逐科系核對。'};
@@ -43,7 +43,7 @@ const profileWarnings=(x,major='',profile={})=>{const out=[];if(profile.english&
 window.STUDENT_DECISION_SUPPORT={
  describe(x,major,profile={}){
    const docs=countryDocs[x.country]||{platform:'校方指定流程',docs:['成績單','畢業／在學證明','英文成績'],note:'依官方招生頁為準。'};
-   const req=familyReq(major||x.majors?.[0]||'');
+   const req=familyReq(major||'');
    const prestige=prestigeNames.includes(x.name)?'全球聲望／研究型強':'需依科系與領域判讀';
    const local=localStrong.includes(x.name)?'當地產業／實務評價通常比單看世界排名更有參考價值':'當地評價需看科系、城市與雇主市場';
    const research=hasGoal(x,/名校|研究/)?'研究導向較強':'研究強度依科系判讀';

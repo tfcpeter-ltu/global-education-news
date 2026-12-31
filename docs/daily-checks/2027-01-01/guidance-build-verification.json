@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "verifiedAt": "2026-12-31T22:24:03.652Z",
+  "buildExitCode": 0,
+  "bilingualExitCode": 0,
+  "astroPages": 949,
+  "canonicalUrls": 11529,
+  "bilingualGroups": 1291,
+  "schoolMajorComparisons": 4006,
+  "focusedCases": [
+    "no selected major",
+    "Liberal Arts",
+    "Art & Design",
+    "Engineering"
+  ],
+  "nativeLocalEvidence": "docs/daily-checks/2027-01-01/local-guidance-fix.json",
+  "buildLog": "build-guidance-final.log",
+  "bilingualLog": "bilingual-guidance-final.log",
+  "rawLogsLocation": "OneDrive daily delivery source snapshot",
+  "recovery": "Earlier incomplete local builds retained as diagnostic logs; final serial build completed successfully. No source or remote history was deleted."
+}
