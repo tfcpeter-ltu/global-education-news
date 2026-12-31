@@ -1,0 +1,14 @@
+{
+  "baseline": "181c6d8d24a1d62ada590df1ba61e77e236f7d70",
+  "before": 422,
+  "after": 428,
+  "baselineUnchanged": true,
+  "recommendationsUnchanged": true,
+  "idsUnique": true,
+  "englishSixSummaries": true,
+  "sourceTest": "node scripts/test-vlog.mjs passed",
+  "localAstroBuild": "passed 943 pages",
+  "localBilingualBuild": "blocked: Python3.14 missing opencc; no bypass or test change; full bilingual and built verification delegated to unchanged CI",
+  "liveAcceptance": false,
+  "checkedAt": "2026-12-31T04:16:11.804Z"
+}

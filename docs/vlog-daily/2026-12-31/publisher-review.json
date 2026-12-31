@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-31",
+  "verifiedAt": "2026-12-31T04:16:11.806Z",
+  "records": [
+    {
+      "channel": "NTU College of Computing and Data Science",
+      "official": "https://www.ntu.edu.sg/computing",
+      "evidence": "官方頁CCDS社群YouTube連至UCNSaFyFPonGbx2EAGFBkwgA，與影片一致"
+    },
+    {
+      "channel": "AUT",
+      "official": "https://www.aut.ac.nz/youtube",
+      "evidence": "官方頁轉至AUTUniversity頻道，標題與原始影片及頻道一致"
+    },
+    {
+      "channel": "USC Annenberg",
+      "official": "https://annenberg.usc.edu/news/spotlight/billie-jean-king-offers-usc-annenberg-graduates-wisdom-champion-and-sporty-surprise",
+      "evidence": "官方2024-05-10文章嵌入4hsbbBqzoOY"
+    },
+    {
+      "channel": "Monash University",
+      "official": "https://www.monash.edu/alumni/alumni-events/graduation/speaker-profiles",
+      "evidence": "原始官方頻道及官方演講者頁相符；影片描述載明2021-05-27，2022上傳"
+    },
+    {
+      "channel": "The University of Edinburgh",
+      "official": "https://www.youtube.com/watch?v=CEfx8vhljIE",
+      "evidence": "原始大學官方頻道、完整描述及具名逐字稿一致"
+    },
+    {
+      "channel": "Peter",
+      "official": "https://www.youtube.com/channel/UCpQEfgKcfpTvhO768DopAuA",
+      "evidence": "已指定頻道且原生可見管理權；LTU商業關聯、AI示意明示"
+    }
+  ]
+}
