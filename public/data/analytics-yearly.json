@@ -3,38 +3,38 @@
   "source": "GA4",
   "firstDataDate": "2026-08-31",
   "timeZone": "Asia/Taipei",
-  "updatedAt": "2026-12-31T07:55:49.308Z",
+  "updatedAt": "2027-01-01T08:10:45.282Z",
   "userCountNote": "Yearly users are unique within each year only; adding them does not produce cross-year unique users.",
   "years": {
     "2026": {
       "year": 2026,
       "startDate": "2026-08-31",
       "endDate": "2026-12-31",
-      "status": "open",
-      "updatedAt": "2026-12-31T07:55:49.308Z",
-      "totalSessions": 20776,
-      "totalUsers": 19140,
-      "views": 30133,
+      "status": "closing",
+      "updatedAt": "2027-01-01T08:10:45.282Z",
+      "totalSessions": 20939,
+      "totalUsers": 19361,
+      "views": 30375,
       "countries": [
         {
           "mapName": "Singapore",
           "countryCode": "SG",
-          "sessions": 8151
+          "sessions": 8309
         },
         {
           "mapName": "Taiwan",
           "countryCode": "TW",
-          "sessions": 5343
+          "sessions": 5358
         },
         {
           "mapName": "United States",
           "countryCode": "US",
-          "sessions": 2845
+          "sessions": 2873
         },
         {
           "mapName": "China",
           "countryCode": "CN",
-          "sessions": 797
+          "sessions": 803
         },
         {
           "mapName": "Canada",
@@ -44,7 +44,7 @@
         {
           "mapName": "United Kingdom",
           "countryCode": "GB",
-          "sessions": 378
+          "sessions": 379
         },
         {
           "mapName": "Netherlands",
@@ -64,7 +64,7 @@
         {
           "mapName": "Indonesia",
           "countryCode": "ID",
-          "sessions": 184
+          "sessions": 185
         },
         {
           "mapName": "Ireland",
@@ -104,7 +104,7 @@
         {
           "mapName": "Nigeria",
           "countryCode": "NG",
-          "sessions": 104
+          "sessions": 105
         },
         {
           "mapName": "Japan",
@@ -149,7 +149,7 @@
         {
           "mapName": "Bangladesh",
           "countryCode": "BD",
-          "sessions": 50
+          "sessions": 52
         },
         {
           "mapName": "Thailand",
@@ -202,13 +202,13 @@
           "sessions": 20
         },
         {
-          "mapName": "Bahrain",
-          "countryCode": "BH",
-          "sessions": 16
-        },
-        {
           "mapName": "Iran",
           "countryCode": "IR",
+          "sessions": 17
+        },
+        {
+          "mapName": "Bahrain",
+          "countryCode": "BH",
           "sessions": 16
         },
         {
@@ -217,14 +217,14 @@
           "sessions": 15
         },
         {
-          "mapName": "New Zealand",
-          "countryCode": "NZ",
+          "mapName": "Malaysia",
+          "countryCode": "MY",
           "sessions": 13
         },
         {
-          "mapName": "Malaysia",
-          "countryCode": "MY",
-          "sessions": 12
+          "mapName": "New Zealand",
+          "countryCode": "NZ",
+          "sessions": 13
         },
         {
           "mapName": "Kazakhstan",
@@ -247,6 +247,16 @@
           "sessions": 9
         },
         {
+          "mapName": "Argentina",
+          "countryCode": "AR",
+          "sessions": 8
+        },
+        {
+          "mapName": "Morocco",
+          "countryCode": "MA",
+          "sessions": 8
+        },
+        {
           "mapName": "Austria",
           "countryCode": "AT",
           "sessions": 7
@@ -255,16 +265,6 @@
           "mapName": "Finland",
           "countryCode": "FI",
           "sessions": 7
-        },
-        {
-          "mapName": "Morocco",
-          "countryCode": "MA",
-          "sessions": 7
-        },
-        {
-          "mapName": "Argentina",
-          "countryCode": "AR",
-          "sessions": 6
         },
         {
           "mapName": "Russia",
@@ -509,6 +509,133 @@
         {
           "mapName": "Yemen",
           "countryCode": "YE",
+          "sessions": 1
+        }
+      ]
+    },
+    "2027": {
+      "year": 2027,
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-01",
+      "status": "open",
+      "updatedAt": "2027-01-01T08:10:45.282Z",
+      "totalSessions": 323,
+      "totalUsers": 320,
+      "views": 332,
+      "countries": [
+        {
+          "mapName": "Singapore",
+          "countryCode": "SG",
+          "sessions": 217
+        },
+        {
+          "mapName": "United States",
+          "countryCode": "US",
+          "sessions": 33
+        },
+        {
+          "mapName": "China",
+          "countryCode": "CN",
+          "sessions": 21
+        },
+        {
+          "mapName": "Taiwan",
+          "countryCode": "TW",
+          "sessions": 12
+        },
+        {
+          "mapName": "Netherlands",
+          "countryCode": "NL",
+          "sessions": 6
+        },
+        {
+          "mapName": "France",
+          "countryCode": "FR",
+          "sessions": 4
+        },
+        {
+          "mapName": "Germany",
+          "countryCode": "DE",
+          "sessions": 4
+        },
+        {
+          "mapName": "Colombia",
+          "countryCode": "CO",
+          "sessions": 3
+        },
+        {
+          "mapName": "Nigeria",
+          "countryCode": "NG",
+          "sessions": 3
+        },
+        {
+          "mapName": "Cambodia",
+          "countryCode": "KH",
+          "sessions": 2
+        },
+        {
+          "mapName": "Chile",
+          "countryCode": "CL",
+          "sessions": 2
+        },
+        {
+          "mapName": "Iraq",
+          "countryCode": "IQ",
+          "sessions": 2
+        },
+        {
+          "mapName": "Saudi Arabia",
+          "countryCode": "SA",
+          "sessions": 2
+        },
+        {
+          "mapName": "Spain",
+          "countryCode": "ES",
+          "sessions": 2
+        },
+        {
+          "mapName": "United Arab Emirates",
+          "countryCode": "AE",
+          "sessions": 2
+        },
+        {
+          "mapName": "Bangladesh",
+          "countryCode": "BD",
+          "sessions": 1
+        },
+        {
+          "mapName": "Hong Kong",
+          "countryCode": "HK",
+          "sessions": 1
+        },
+        {
+          "mapName": "Japan",
+          "countryCode": "JP",
+          "sessions": 1
+        },
+        {
+          "mapName": "Mexico",
+          "countryCode": "MX",
+          "sessions": 1
+        },
+        {
+          "mapName": "Sweden",
+          "countryCode": "SE",
+          "sessions": 1
+        },
+        {
+          "mapName": "Thailand",
+          "countryCode": "TH",
+          "sessions": 1
+        },
+        {
+          "mapName": "United Kingdom",
+          "countryCode": "GB",
+          "sessions": 1
+        },
+        {
+          "mapName": "Vietnam",
+          "countryCode": "VN",
           "sessions": 1
         }
       ]
