@@ -1,0 +1,21 @@
+{
+  "date": "2027-01-01",
+  "baseline": "0b50b60ef6d474472b374b748417cd666a8a9161",
+  "baselineCount": 428,
+  "newCount": 434,
+  "netAdditions": 6,
+  "external": 5,
+  "ltu": 1,
+  "allBaselineEntriesPreserved": true,
+  "newIdsAbsentFromBaseline": true,
+  "requiredFieldsVerified": true,
+  "sourceTest": "passed 434",
+  "localAstro": "passed 879 pages",
+  "localBilingualExtract": "1221 pages,20601 distinct strings; 3 pre-existing scholarship-label fragments missing; new Vlog titles/descriptions/originalTitles fully overridden",
+  "newVlogEnglishComplete": true,
+  "fullBilingualAndBuiltVlog": "pending corresponding CI",
+  "websiteLive": false,
+  "socialPublished": 0,
+  "securityChecksUnchanged": true,
+  "oneDrivePackagesInstalled": false
+}

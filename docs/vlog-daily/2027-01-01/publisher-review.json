@@ -1,0 +1,58 @@
+{
+  "date": "2027-01-01",
+  "verifiedAt": "2027-01-01T04:12:59.298Z",
+  "records": [
+    {
+      "id": "vQMQjHv5pEM",
+      "channel": "Massachusetts Institute of Technology (MIT)",
+      "channelId": "UCFe-pfe0a9bDvWy74Jd7vFg",
+      "evidence": "大學官方YouTube原始上傳；頻道名稱、ID、描述與字幕一致",
+      "url": "https://www.youtube.com/watch?v=vQMQjHv5pEM"
+    },
+    {
+      "id": "ijXl3v0oD74",
+      "channel": "University of Edinburgh Business School",
+      "channelId": "UCPKhzn1iwQ5audtsrX_Hngg",
+      "evidence": "大學官方YouTube原始上傳；頻道名稱、ID、描述與字幕一致",
+      "url": "https://www.youtube.com/watch?v=ijXl3v0oD74"
+    },
+    {
+      "id": "L4vl5iAMK50",
+      "channel": "Monash University",
+      "channelId": "UCO3krgSinpAjqXE1DU47-cA",
+      "evidence": "大學官方YouTube原始上傳；頻道名稱、ID、描述與字幕一致",
+      "url": "https://www.youtube.com/watch?v=L4vl5iAMK50"
+    },
+    {
+      "id": "KlpcovDeYp8",
+      "channel": "UBC Studios Okanagan",
+      "channelId": "UCxfKeKkbCJ6RyBjH3GJx__w",
+      "evidence": "大學官方YouTube原始上傳；頻道名稱、ID、描述與字幕一致",
+      "url": "https://www.youtube.com/watch?v=KlpcovDeYp8"
+    },
+    {
+      "id": "BM2HMoK5aIU",
+      "channel": "Harvard University",
+      "channelId": "UCLv7Gzc3VTO6ggFlXY0sOyw",
+      "evidence": "大學官方YouTube原始上傳；頻道名稱、ID、描述與字幕一致",
+      "url": "https://www.youtube.com/watch?v=BM2HMoK5aIU"
+    },
+    {
+      "id": "Xx2RpgMmjbQ",
+      "channel": "Peterの國際教育講座",
+      "channelId": "UCpQEfgKcfpTvhO768DopAuA",
+      "evidence": "指定Peter頻道；原生AI標籤與channel管理入口可辨，LTU相關描述",
+      "url": "https://www.youtube.com/watch?v=Xx2RpgMmjbQ"
+    }
+  ],
+  "additionalOfficialSources": [
+    {
+      "url": "https://news.mit.edu/2026/commencement-address-lisa-su-0528",
+      "subject": "蘇姿丰2026演講官方文字頁"
+    },
+    {
+      "url": "https://www.business-school.ed.ac.uk/index.php/about/news/resilience-relationships-learning",
+      "subject": "Danny2024商學院官方文章"
+    }
+  ]
+}
