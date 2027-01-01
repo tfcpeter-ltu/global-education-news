@@ -721,18 +721,73 @@
       "mediaKind": "uploaded-photo",
       "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-news-public.png",
       "copyVersion": "2027-01-01-v1"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "threads",
+      "status": "PUBLISHED",
+      "id": "Dhod7GhE04j",
+      "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dhod7GhE04j",
+      "publishedAt": "2027-01-01T00:01:46.726Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "ltuossdtw",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "verifiedAt": "2027-01-01T00:02:35.962Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2027-01-01T00:02:35.962Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/threads-taiwan-universities-public.png",
+      "copyVersion": "2027-01-01-v1"
+    },
+    {
+      "campaign": "study-abroad",
+      "network": "linkedin",
+      "status": "PUBLISHED",
+      "id": "7544553685385695233",
+      "activityId": "7544553686165938176",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7544553686165938176/",
+      "publishedAt": "2027-01-01T00:02:44.969Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "Peter Chen",
+      "articleUrl": "https://globalednews.com/study-abroad/",
+      "verifiedAt": "2027-01-01T00:03:52.688Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2027-01-01T00:03:52.688Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-study-abroad-public.png",
+      "copyVersion": "2027-01-01-v1"
+    },
+    {
+      "campaign": "taiwan-universities",
+      "network": "linkedin",
+      "status": "PUBLISHED",
+      "id": "7544554248051634177",
+      "activityId": "7544554249041608706",
+      "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7544554249041608706/",
+      "publishedAt": "2027-01-01T00:04:59.043Z",
+      "publishedAtBasis": "Observed native submission time",
+      "account": "Peter Chen",
+      "articleUrl": "https://globalednews.com/taiwan-universities/",
+      "verifiedAt": "2027-01-01T00:05:31.268Z",
+      "imageCount": 2,
+      "mediaStatus": "VERIFIED",
+      "mediaVerifiedAt": "2027-01-01T00:05:31.268Z",
+      "mediaKind": "uploaded-photo",
+      "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-taiwan-universities-public.png",
+      "copyVersion": "2027-01-01-v1"
     }
   ],
   "gaps": [
-    "13 of 15 regular main posts and new Facebook page 1 remain unpublished.",
-    "Instagram: four posts await correct ltuossdtw login; current us26423 account is not authorized.",
-    "Facebook: main three and new page one blocked by monthly 8/8 external-link quota; four no-link format drafts await Jan1-specific approval.",
-    "Threads: scholarship five-segment thread and DIY submit actually rejected by automatic approval review; specific approval requested, unanswered. Campus draft included in pending review, not itself rejected.",
-    "LinkedIn: scholarship submit actually rejected by automatic approval review. Scholarship/DIY/campus original drafts await pending specific review; DIY/campus not themselves rejected."
+    "10 of 15 regular main posts and new Facebook page 1 remain unpublished.",
+    "Instagram four posts: ltuossdtw login still requires restoration; native login modal rechecked at 08:00 audit.",
+    "Facebook main three plus new page one: both native composers still show monthly 8/8 external links used, 0 remaining; Jan1 four no-link format decision unanswered.",
+    "Threads scholarship five-segment thread and study-abroad post, LinkedIn scholarship: earlier exact automatic-review rejections remain unresolved; not retried."
   ],
   "manualActions": [
-    "Restore native Instagram login for @ltuossdtw.",
-    "Respond to pending Jan1 four Facebook no-link format review, Threads five-segment scholarship review and five remaining Threads/LinkedIn originals review."
+    "Restore native Instagram @ltuossdtw login.",
+    "Approve or reject concrete Jan1 Facebook four no-link copies and the three previously rejected original publications (Threads scholarship/DIY, LinkedIn scholarship)."
   ],
   "preparedNews": [
     {
@@ -947,11 +1002,11 @@
     "verification": "docs/daily-checks/2027-01-01/build-verification.json"
   },
   "deployment": {
-    "commit": "49bd6be5288d82ec64341b7edb2a488f1d4bc595",
+    "commit": "5be2026b8e97c070a892913cfb62474ba6c2d0d5",
     "status": "success",
-    "verifiedAt": "2027-01-01T05:50:19.860617+08:00",
-    "runId": 53042625967,
-    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/53042625967"
+    "verifiedAt": "2026-12-31T22:34:30.692Z",
+    "runId": 53048043848,
+    "url": "https://github.com/tfcpeter-ltu/global-education-news/actions/runs/53048043848"
   },
   "acceptance": {
     "desktop": true,
@@ -963,7 +1018,7 @@
     "rss": "weekly-feed.xml PASS"
   },
   "scholarshipTotalVerified": 391,
-  "updatedAt": "2026-12-31T22:24:03.652Z",
+  "updatedAt": "2027-01-01T00:06:29.240Z",
   "approvalRejections": [
     {
       "discoveredAt": "2027-01-01T06:01:48.554108+08:00",
@@ -991,14 +1046,14 @@
     }
   ],
   "publicationSummary": {
-    "regularPublished": 2,
+    "regularPublished": 5,
     "regularRequired": 15,
     "newFacebookPublished": 0,
     "newFacebookRequired": 1,
     "threadsCommunityReplies": 0,
-    "unpublishedMainPosts": 14
+    "unpublishedMainPosts": 11
   },
-  "nextAction": "Resume only missing posts after relevant blocker resolution; do not resubmit two verified news posts. Pending approval is not approval.",
+  "nextAction": "Resume only 11 missing main posts and necessary scholarship continuations after applicable blocker resolution. Five verified public main posts must never be resent.",
   "maintenanceBuild": {
     "status": "PASS",
     "verifiedAt": "2026-12-31T22:24:03.652Z",
@@ -1022,7 +1077,71 @@
   },
   "validation": {
     "status": "INCOMPLETE",
-    "reason": "Only 13 regular social posts and new Facebook page post remain missing",
-    "evidence": "docs/daily-checks/2027-01-01/daily-verification.txt"
+    "reason": "Only 10 regular social posts and new Facebook page post remain missing",
+    "evidence": "docs/daily-checks/2027-01-01/0800-daily-verification.txt"
+  },
+  "reporting0800": {
+    "checkedAt": "2027-01-01T00:06:29.240Z",
+    "remoteMain": "5be2026b8e97c070a892913cfb62474ba6c2d0d5",
+    "newPosts": [
+      {
+        "campaign": "taiwan-universities",
+        "network": "threads",
+        "status": "PUBLISHED",
+        "id": "Dhod7GhE04j",
+        "publicUrl": "https://www.threads.com/@ltuossdtw/post/Dhod7GhE04j",
+        "publishedAt": "2027-01-01T00:01:46.726Z",
+        "publishedAtBasis": "Observed native submission time",
+        "account": "ltuossdtw",
+        "articleUrl": "https://globalednews.com/taiwan-universities/",
+        "verifiedAt": "2027-01-01T00:02:35.962Z",
+        "imageCount": 2,
+        "mediaStatus": "VERIFIED",
+        "mediaVerifiedAt": "2027-01-01T00:02:35.962Z",
+        "mediaKind": "uploaded-photo",
+        "mediaEvidence": "docs/social-posts/2027-01-01/threads-taiwan-universities-public.png",
+        "copyVersion": "2027-01-01-v1"
+      },
+      {
+        "campaign": "study-abroad",
+        "network": "linkedin",
+        "status": "PUBLISHED",
+        "id": "7544553685385695233",
+        "activityId": "7544553686165938176",
+        "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7544553686165938176/",
+        "publishedAt": "2027-01-01T00:02:44.969Z",
+        "publishedAtBasis": "Observed native submission time",
+        "account": "Peter Chen",
+        "articleUrl": "https://globalednews.com/study-abroad/",
+        "verifiedAt": "2027-01-01T00:03:52.688Z",
+        "imageCount": 2,
+        "mediaStatus": "VERIFIED",
+        "mediaVerifiedAt": "2027-01-01T00:03:52.688Z",
+        "mediaKind": "uploaded-photo",
+        "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-study-abroad-public.png",
+        "copyVersion": "2027-01-01-v1"
+      },
+      {
+        "campaign": "taiwan-universities",
+        "network": "linkedin",
+        "status": "PUBLISHED",
+        "id": "7544554248051634177",
+        "activityId": "7544554249041608706",
+        "publicUrl": "https://www.linkedin.com/feed/update/urn:li:activity:7544554249041608706/",
+        "publishedAt": "2027-01-01T00:04:59.043Z",
+        "publishedAtBasis": "Observed native submission time",
+        "account": "Peter Chen",
+        "articleUrl": "https://globalednews.com/taiwan-universities/",
+        "verifiedAt": "2027-01-01T00:05:31.268Z",
+        "imageCount": 2,
+        "mediaStatus": "VERIFIED",
+        "mediaVerifiedAt": "2027-01-01T00:05:31.268Z",
+        "mediaKind": "uploaded-photo",
+        "mediaEvidence": "docs/social-posts/2027-01-01/linkedin-taiwan-universities-public.png",
+        "copyVersion": "2027-01-01-v1"
+      }
+    ],
+    "priorWebsiteAcceptance": "2027-01-01T06:33:03.116610+08:00",
+    "notes": "Three unblocked publications completed in 08 slot under standing authorization. No earlier denied action retried. No new approval rejection in 08 slot."
   }
 }
