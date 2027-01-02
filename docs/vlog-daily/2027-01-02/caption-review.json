@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-02",
+  "method": "原生YouTube可用字幕全文讀取，僅保存查核主題及範圍，不保存或重製影片音訊。",
+  "records": [
+    {
+      "id": "8b_LtJFnGTs",
+      "coverage": "0:00–4:22",
+      "supported": "科系內涵、持續學習及支持；不重述投資結果"
+    },
+    {
+      "id": "E0BMJyYE4yk",
+      "coverage": "0:00–4:34",
+      "supported": "學習、社群及同儕連結；不推薦熬夜"
+    },
+    {
+      "id": "M0AmM0V15yU",
+      "coverage": "0:01–5:47",
+      "supported": "口音、表達、學生團隊承擔責任；不一般化文化家庭"
+    },
+    {
+      "id": "FZh_0uRgrg4",
+      "coverage": "0:00–18:19",
+      "supported": "技術挫折、坦承問題、AI展望屬觀點；非就業或投資保證"
+    },
+    {
+      "id": "Ji0dcpoh6sA",
+      "coverage": "0:00–6:56",
+      "supported": "研究提案比喻、設計修正與致謝"
+    },
+    {
+      "id": "SdHCTSEwb3Q",
+      "coverage": "無字幕，原生5秒播放至結尾，AI標籤與官方描述可見",
+      "supported": "LTU服務方向，非真實見證或完整服務介紹"
+    }
+  ],
+  "limits": "五則外部可用字幕未見音樂演奏標記，不能由字幕證明完全無背景聲。"
+}
