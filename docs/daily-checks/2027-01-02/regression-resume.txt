@@ -1,0 +1,21 @@
+✔ known advisory is blocked without verified patch (2.1559ms)
+✔ only exact advisory and patched versions can be locally mitigated (0.3103ms)
+✔ new critical advisory remains blocking alongside local mitigation (0.1662ms)
+✔ malformed, failed and incomplete audits fail closed (0.2993ms)
+✔ reviewed complete report passes (94.1739ms)
+✔ brief cannot count as a complete new report (79.331ms)
+✔ changed body invalidates previous review (74.8439ms)
+✔ all-time countries are paginated, use the first recorded day and the same total denominator (30.3172ms)
+✔ an empty property stays pending; API failure does not produce fabricated data (0.524ms)
+✔ legacy weekly data is never shown as all-time; all countries reach the list and map (22.922ms)
+✔ year-end closes after the grace period and repeated updates never double-count archived years (0.9452ms)
+✔ saved annual totals survive unavailable historic GA4 queries without fabricating unique users (2.3761ms)
+✔ empty reports cannot erase a saved year; a changed reporting timezone cannot mix annual totals (0.4209ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 348.8478

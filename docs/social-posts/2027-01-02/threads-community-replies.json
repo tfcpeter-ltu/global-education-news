@@ -1,0 +1,31 @@
+{
+  "date": "2027-01-02",
+  "account": "ltuossdtw",
+  "checkedAt": "2027-01-02T05:36:43.001794+08:00",
+  "status": "REVIEWED_NO_SUITABLE_NEW_QUESTION",
+  "replies": [],
+  "count": 0,
+  "searches": [
+    {
+      "query": "留學 請問",
+      "views": [
+        "relevant",
+        "recent"
+      ],
+      "findings": "Recent results mostly unrelated conversation, announcements or wishes. Monash architecture housing question already answered December 30; older discussions not selected."
+    },
+    {
+      "query": "獎學金",
+      "views": [
+        "relevant",
+        "recent"
+      ],
+      "findings": "Recent results included announcements, award celebrations and unrelated debate. Medical scholarship question already answered December 29. No fresh unanswered suitable question selected."
+    }
+  ],
+  "deduplicatedParents": [
+    "https://www.threads.com/@a0922361335/post/DhiE00wnQ8d",
+    "https://www.threads.com/@thread.kcc/post/Dhe0udiD_DZ"
+  ],
+  "note": "No replies sent; no claim to an exhaustive platform-wide search."
+}
